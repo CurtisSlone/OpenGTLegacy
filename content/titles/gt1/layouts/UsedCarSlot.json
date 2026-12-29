@@ -1,0 +1,21 @@
+{
+ "title": "gt1",
+ "name": "UsedCarSlot",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/UsedCarSlot",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU 800128B0 keeps MENU_RAW entry 4 (USEDCAR); 80012900: entry + lw(entry + 0x10 + 4 i)",
+   "role": "byte offset of slot i's lists (from the entry start)",
+   "link": {
+    "to": "UsedCarCount",
+    "at": true,
+    "base": "title.gt1.menu.used_car_slot.lists"
+   }
+  }
+ ]
+}

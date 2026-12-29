@@ -1,0 +1,110 @@
+{
+ "title": "gt3",
+ "name": "Gt3BodyType",
+ "size": 176,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BodyType",
+ "fields": [
+  {
+   "name": "hull_count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "hull points (<= 8)",
+   "unit": "",
+   "evidence": "GadgetDesc (T167); gt3-format BodyType",
+   "path": "title.course.body_type.hull_count"
+  },
+  {
+   "name": "inertia_x",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "principal inertia",
+   "unit": "kg.m^2",
+   "evidence": "",
+   "path": "title.course.body_type.inertia_x"
+  },
+  {
+   "name": "inertia_y",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.body_type.inertia_y"
+  },
+  {
+   "name": "inertia_z",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.body_type.inertia_z"
+  },
+  {
+   "name": "hull",
+   "at": 16,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "8 x (x, y, z, 1)",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.body_type.hull",
+   "len": 128
+  },
+  {
+   "name": "radius",
+   "at": 144,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.body_type.radius"
+  },
+  {
+   "name": "mass",
+   "at": 148,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "kg",
+   "evidence": "",
+   "path": "title.course.body_type.mass"
+  },
+  {
+   "name": "inv_mass",
+   "at": 152,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "1/kg",
+   "evidence": "",
+   "path": "title.course.body_type.inv_mass"
+  },
+  {
+   "name": "words",
+   "at": 156,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "",
+   "path": "",
+   "len": 16
+  },
+  {
+   "name": "model",
+   "at": 172,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "GTM1 offset (0xB0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.body_type.model"
+  }
+ ]
+}

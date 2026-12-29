@@ -1,0 +1,104 @@
+{
+ "title": "gt4",
+ "name": "SpecdbCourse",
+ "size": 22,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbCourse",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "UnistrDB string id: the course code (crs/<code>, crs/<code>.ad)",
+   "evidence": "00447730 -> 00397868 builds the path; data: all 110 codes = file names",
+   "path": "title.gt4.specdb.specdb_course.code"
+  },
+  {
+   "name": "code_strdb",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "415 on every row (string ref tag)",
+   "evidence": "census",
+   "path": "title.gt4.specdb.specdb_course.code_strdb"
+  },
+  {
+   "name": "flags_text",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "UnistrDB id of a 4-hex-digit text (1000, 0ff0, 1ff0, 0000)",
+   "evidence": "data; reader not traced",
+   "path": "title.gt4.specdb.specdb_course.flags_text"
+  },
+  {
+   "name": "flags_text_strdb",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "415 on every row",
+   "evidence": "census",
+   "path": "title.gt4.specdb.specdb_course.flags_text_strdb"
+  },
+  {
+   "name": "course_type",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "surface kind of the course",
+   "evidence": "RaceSpec__getCourseType -> GetADPsource default, STEER mode 4 curve",
+   "enum": {
+    "0": "tarmac",
+    "1": "wet (tsukuba_wet)",
+    "2": "dirt",
+    "3": "snow"
+   },
+   "path": "title.gt4.specdb.specdb_course.course_type"
+  },
+  {
+   "name": "max_cars",
+   "at": 17,
+   "ty": "u8",
+   "status": "p",
+   "role": "returned to the menu scripts as an integer by the native 0x1B2F10 (COURSE row via 00448748, +0x11); GT4 Revisited database.md:147: the most cars on the course (1 special stages and gymkhanas, 2 roads, 6 circuits)",
+   "evidence": "001B2F10 (0x1B2FC8 lbu +0x11) (pass 8); census",
+   "path": "title.gt4.specdb.specdb_course.max_cars"
+  },
+  {
+   "name": "kind_18",
+   "at": 18,
+   "ty": "u8",
+   "status": "open",
+   "role": "2 on special stages / gymkhanas, 1 lasvegas",
+   "evidence": "census"
+  },
+  {
+   "name": "kind_19",
+   "at": 19,
+   "ty": "u8",
+   "status": "open",
+   "role": "1, lasvegas 2",
+   "evidence": "census"
+  },
+  {
+   "name": "kind_20",
+   "at": 20,
+   "ty": "u8",
+   "status": "open",
+   "role": "0 / 1",
+   "evidence": "census"
+  },
+  {
+   "name": "kind_21",
+   "at": 21,
+   "ty": "u8",
+   "status": "open",
+   "role": "0 / 1 / 2",
+   "evidence": "census"
+  }
+ ],
+ "root": "course",
+ "tables": [
+  "COURSE"
+ ]
+}

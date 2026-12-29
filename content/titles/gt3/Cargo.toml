@@ -1,0 +1,26 @@
+[package]
+name = "title-gt3"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+ovol.workspace = true
+title-disc.workspace = true
+miniz_oxide.workspace = true
+serde_json.workspace = true
+block_compression.workspace = true
+libm.workspace = true
+
+[build-dependencies]
+layout-check = { path = "../../layout-check" }
+
+[dev-dependencies]
+# The game volume built from the repository's assets/ (the makers and the insert facts).
+assets.workspace = true
+sha2.workspace = true
+layout-check = { path = "../../layout-check" }
+
+[lints]
+workspace = true

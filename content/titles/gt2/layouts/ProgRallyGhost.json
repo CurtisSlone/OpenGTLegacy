@@ -1,0 +1,1191 @@
+{
+ "title": "gt2",
+ "name": "ProgRallyGhost",
+ "size": 36956,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgRallyGhost",
+ "fields": [
+  {
+   "name": "su_h00_0",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head bytes 0..5 (u8 0)"
+  },
+  {
+   "name": "su_h00_1",
+   "at": 1,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head bytes 0..5 (u8 1)"
+  },
+  {
+   "name": "su_h00_2",
+   "at": 2,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head bytes 0..5 (u8 2)"
+  },
+  {
+   "name": "su_h00_3",
+   "at": 3,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head bytes 0..5 (u8 3)"
+  },
+  {
+   "name": "su_h00_4",
+   "at": 4,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head bytes 0..5 (u8 4)"
+  },
+  {
+   "name": "su_h00_5",
+   "at": 5,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head bytes 0..5 (u8 5)"
+  },
+  {
+   "name": "su_handicap",
+   "at": 6,
+   "ty": "i8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "player handicap step"
+  },
+  {
+   "name": "su_h07_0",
+   "at": 7,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head bytes 7..8 (u8 0)"
+  },
+  {
+   "name": "su_h07_1",
+   "at": 8,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head bytes 7..8 (u8 1)"
+  },
+  {
+   "name": "su_mode",
+   "at": 9,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "race start mode"
+  },
+  {
+   "name": "su_race_type",
+   "at": 10,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read (11 in all 81)",
+   "role": "race type"
+  },
+  {
+   "name": "su_licence",
+   "at": 11,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "licence index (row of the save licence table)"
+  },
+  {
+   "name": "su_test",
+   "at": 12,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "test index within the licence"
+  },
+  {
+   "name": "su_rolling",
+   "at": 13,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "rolling start flag"
+  },
+  {
+   "name": "su_h0e",
+   "at": 14,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head byte 14"
+  },
+  {
+   "name": "su_laps",
+   "at": 15,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "laps (255 in timed tests)"
+  },
+  {
+   "name": "su_event_id_0",
+   "at": 16,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 0)"
+  },
+  {
+   "name": "su_event_id_1",
+   "at": 17,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 1)"
+  },
+  {
+   "name": "su_event_id_2",
+   "at": 18,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 2)"
+  },
+  {
+   "name": "su_event_id_3",
+   "at": 19,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 3)"
+  },
+  {
+   "name": "su_event_id_4",
+   "at": 20,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 4)"
+  },
+  {
+   "name": "su_event_id_5",
+   "at": 21,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 5)"
+  },
+  {
+   "name": "su_event_id_6",
+   "at": 22,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 6)"
+  },
+  {
+   "name": "su_event_id_7",
+   "at": 23,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 7)"
+  },
+  {
+   "name": "su_event_id_8",
+   "at": 24,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 8)"
+  },
+  {
+   "name": "su_event_id_9",
+   "at": 25,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 9)"
+  },
+  {
+   "name": "su_event_id_10",
+   "at": 26,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 10)"
+  },
+  {
+   "name": "su_event_id_11",
+   "at": 27,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 11)"
+  },
+  {
+   "name": "su_event_id_12",
+   "at": 28,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 12)"
+  },
+  {
+   "name": "su_event_id_13",
+   "at": 29,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 13)"
+  },
+  {
+   "name": "su_event_id_14",
+   "at": 30,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 14)"
+  },
+  {
+   "name": "su_event_id_15",
+   "at": 31,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "event id text (u8 15)"
+  },
+  {
+   "name": "su_course_0",
+   "at": 32,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 0)"
+  },
+  {
+   "name": "su_course_1",
+   "at": 33,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 1)"
+  },
+  {
+   "name": "su_course_2",
+   "at": 34,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 2)"
+  },
+  {
+   "name": "su_course_3",
+   "at": 35,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 3)"
+  },
+  {
+   "name": "su_course_4",
+   "at": 36,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 4)"
+  },
+  {
+   "name": "su_course_5",
+   "at": 37,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 5)"
+  },
+  {
+   "name": "su_course_6",
+   "at": 38,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 6)"
+  },
+  {
+   "name": "su_course_7",
+   "at": 39,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 7)"
+  },
+  {
+   "name": "su_course_8",
+   "at": 40,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 8)"
+  },
+  {
+   "name": "su_course_9",
+   "at": 41,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 9)"
+  },
+  {
+   "name": "su_course_10",
+   "at": 42,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 10)"
+  },
+  {
+   "name": "su_course_11",
+   "at": 43,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 11)"
+  },
+  {
+   "name": "su_course_12",
+   "at": 44,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 12)"
+  },
+  {
+   "name": "su_course_13",
+   "at": 45,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 13)"
+  },
+  {
+   "name": "su_course_14",
+   "at": 46,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 14)"
+  },
+  {
+   "name": "su_course_15",
+   "at": 47,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 15)"
+  },
+  {
+   "name": "su_course_16",
+   "at": 48,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 16)"
+  },
+  {
+   "name": "su_course_17",
+   "at": 49,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 17)"
+  },
+  {
+   "name": "su_course_18",
+   "at": 50,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 18)"
+  },
+  {
+   "name": "su_course_19",
+   "at": 51,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 19)"
+  },
+  {
+   "name": "su_course_20",
+   "at": 52,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 20)"
+  },
+  {
+   "name": "su_course_21",
+   "at": 53,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 21)"
+  },
+  {
+   "name": "su_course_22",
+   "at": 54,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 22)"
+  },
+  {
+   "name": "su_course_23",
+   "at": 55,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 23)"
+  },
+  {
+   "name": "su_course_24",
+   "at": 56,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 24)"
+  },
+  {
+   "name": "su_course_25",
+   "at": 57,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 25)"
+  },
+  {
+   "name": "su_course_26",
+   "at": 58,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 26)"
+  },
+  {
+   "name": "su_course_27",
+   "at": 59,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 27)"
+  },
+  {
+   "name": "su_course_28",
+   "at": 60,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 28)"
+  },
+  {
+   "name": "su_course_29",
+   "at": 61,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 29)"
+  },
+  {
+   "name": "su_course_30",
+   "at": 62,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 30)"
+  },
+  {
+   "name": "su_course_31",
+   "at": 63,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "course name text (u8 31)"
+  },
+  {
+   "name": "su_w40",
+   "at": 64,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up word +0x40"
+  },
+  {
+   "name": "su_board_set_0",
+   "at": 68,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 0)"
+  },
+  {
+   "name": "su_board_set_1",
+   "at": 69,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 1)"
+  },
+  {
+   "name": "su_board_set_2",
+   "at": 70,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 2)"
+  },
+  {
+   "name": "su_board_set_3",
+   "at": 71,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 3)"
+  },
+  {
+   "name": "su_board_set_4",
+   "at": 72,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 4)"
+  },
+  {
+   "name": "su_board_set_5",
+   "at": 73,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 5)"
+  },
+  {
+   "name": "su_board_set_6",
+   "at": 74,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 6)"
+  },
+  {
+   "name": "su_board_set_7",
+   "at": 75,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 7)"
+  },
+  {
+   "name": "su_board_set_8",
+   "at": 76,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 8)"
+  },
+  {
+   "name": "su_board_set_9",
+   "at": 77,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 9)"
+  },
+  {
+   "name": "su_board_set_10",
+   "at": 78,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 10)"
+  },
+  {
+   "name": "su_board_set_11",
+   "at": 79,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 11)"
+  },
+  {
+   "name": "su_board_set_12",
+   "at": 80,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 12)"
+  },
+  {
+   "name": "su_board_set_13",
+   "at": 81,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 13)"
+  },
+  {
+   "name": "su_board_set_14",
+   "at": 82,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 14)"
+  },
+  {
+   "name": "su_board_set_15",
+   "at": 83,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "trackside board set name (u8 15)"
+  },
+  {
+   "name": "su_seed",
+   "at": 84,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "board shuffle seed"
+  },
+  {
+   "name": "su_h58",
+   "at": 88,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "kind-3 car start value (unit not followed)"
+  },
+  {
+   "name": "su_h5a_0",
+   "at": 90,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head bytes 0x5A..0x5B (u8 0)"
+  },
+  {
+   "name": "su_h5a_1",
+   "at": 91,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up head bytes 0x5A..0x5B (u8 1)"
+  },
+  {
+   "name": "e0_car",
+   "at": 92,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1 (the ghost car); the car code of the entry",
+   "role": "car code",
+   "path": "title.program.prog_rally_ghost.e0_car"
+  },
+  {
+   "name": "e0_w04",
+   "at": 96,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1",
+   "role": "entry word +4 (paint / wheel)",
+   "path": "title.program.prog_rally_ghost.e0_w04"
+  },
+  {
+   "name": "e0_setup",
+   "at": 100,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; the ghost's set-up block (its spec is built by ovl4 80013108 -> 800770BC)",
+   "role": "set-up block (0x84)",
+   "len": 132,
+   "elem": [
+    {
+     "to": "RaceCarSetup"
+    }
+   ],
+   "path": "title.program.prog_rally_ghost.e0_setup"
+  },
+  {
+   "name": "e0_b8c",
+   "at": 232,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; 80012CD4 reads it only in race type 6",
+   "role": "entry byte +0x8C",
+   "path": "title.program.prog_rally_ghost.e0_b8c"
+  },
+  {
+   "name": "e0_grid",
+   "at": 233,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; 80012CD4: start slot row v x 12",
+   "role": "grid slot",
+   "path": "title.program.prog_rally_ghost.e0_grid"
+  },
+  {
+   "name": "e0_kind",
+   "at": 234,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to entry 1, then 80069CEC writes 2 (ghost) over it before any read",
+   "role": "car kind"
+  },
+  {
+   "name": "e0_b8f",
+   "at": 235,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; 80012CD4 v44 -> 80033330",
+   "role": "entry byte +0x8F",
+   "path": "title.program.prog_rally_ghost.e0_b8f"
+  },
+  {
+   "name": "e0_tail_00",
+   "at": 236,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0x90",
+   "path": "title.program.prog_rally_ghost.e0_tail_00"
+  },
+  {
+   "name": "e0_tail_04",
+   "at": 240,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0x94",
+   "path": "title.program.prog_rally_ghost.e0_tail_04"
+  },
+  {
+   "name": "e0_tail_08",
+   "at": 244,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0x98",
+   "path": "title.program.prog_rally_ghost.e0_tail_08"
+  },
+  {
+   "name": "e0_tail_0c",
+   "at": 248,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0x9C",
+   "path": "title.program.prog_rally_ghost.e0_tail_0c"
+  },
+  {
+   "name": "e0_tail_10",
+   "at": 252,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xA0",
+   "path": "title.program.prog_rally_ghost.e0_tail_10"
+  },
+  {
+   "name": "e0_tail_14",
+   "at": 256,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xA4",
+   "path": "title.program.prog_rally_ghost.e0_tail_14"
+  },
+  {
+   "name": "e0_tail_18",
+   "at": 260,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xA8",
+   "path": "title.program.prog_rally_ghost.e0_tail_18"
+  },
+  {
+   "name": "e0_tail_1c",
+   "at": 264,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xAC",
+   "path": "title.program.prog_rally_ghost.e0_tail_1c"
+  },
+  {
+   "name": "e0_tail_20",
+   "at": 268,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xB0",
+   "path": "title.program.prog_rally_ghost.e0_tail_20"
+  },
+  {
+   "name": "e0_tail_24",
+   "at": 272,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xB4",
+   "path": "title.program.prog_rally_ghost.e0_tail_24"
+  },
+  {
+   "name": "e0_tail_28",
+   "at": 276,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xB8",
+   "path": "title.program.prog_rally_ghost.e0_tail_28"
+  },
+  {
+   "name": "e0_tail_2c",
+   "at": 280,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xBC",
+   "path": "title.program.prog_rally_ghost.e0_tail_2c"
+  },
+  {
+   "name": "e0_tail_30",
+   "at": 284,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xC0",
+   "path": "title.program.prog_rally_ghost.e0_tail_30"
+  },
+  {
+   "name": "e0_tail_34",
+   "at": 288,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xC4",
+   "path": "title.program.prog_rally_ghost.e0_tail_34"
+  },
+  {
+   "name": "e0_tail_38",
+   "at": 292,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xC8",
+   "path": "title.program.prog_rally_ghost.e0_tail_38"
+  },
+  {
+   "name": "e0_tail_3c",
+   "at": 296,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to set-up entry 1; reader not followed",
+   "role": "entry word +0xCC",
+   "path": "title.program.prog_rally_ghost.e0_tail_3c"
+  },
+  {
+   "name": "entries1_5",
+   "at": 300,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up entries 1..5",
+   "len": 1040,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  },
+  {
+   "name": "su_tail",
+   "at": 1340,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up bytes 0x53C..0x581",
+   "len": 70,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  },
+  {
+   "name": "su_row_a",
+   "at": 1410,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "save table row a"
+  },
+  {
+   "name": "su_row_b",
+   "at": 1412,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "save table row b"
+  },
+  {
+   "name": "su_h586_0",
+   "at": 1414,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up bytes 0x586..0x587 (u8 0)"
+  },
+  {
+   "name": "su_h586_1",
+   "at": 1415,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up bytes 0x586..0x587 (u8 1)"
+  },
+  {
+   "name": "su_flags",
+   "at": 1416,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "set-up flag word"
+  },
+  {
+   "name": "res_w0",
+   "at": 1420,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "result word 0"
+  },
+  {
+   "name": "res_state",
+   "at": 1424,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "result state"
+  },
+  {
+   "name": "res_time",
+   "at": 1428,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "result time",
+   "unit": "ms"
+  },
+  {
+   "name": "grid_block",
+   "at": 1432,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "grid / standings block",
+   "len": 148,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  },
+  {
+   "name": "b0_timing",
+   "at": 1580,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to block 1. no reader of car block 1 in these races: 8002C718, 80013824, 8001374C take block 1 only for a control-type-3 car (set-up kind 4), 80016CBC and 80050EF0 only in race type 0, 80012410 -> 80012304 only in race type 6 (8003C0D8), the replay writer 80069858 takes block 1 only in race type 0, 80069C68 / 80069BD0 are the race-type-6 ghost save; the race-start reset 8001523C (8005E20C on both blocks, 8005E534 on save + 0xC508) is skipped in replay mode",
+   "role": "timing block (lap and split records)",
+   "len": 252,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  },
+  {
+   "name": "b0_ticks",
+   "at": 1832,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to block 1 + 0xFC; 80012CD4 case 2 -> 80016344 play mode: ticks left := this (800163B4)",
+   "role": "stream: ticks recorded",
+   "unit": "ticks (30 Hz)",
+   "path": "title.program.prog_rally_ghost.b0_ticks"
+  },
+  {
+   "name": "b0_left",
+   "at": 1836,
+   "ty": "i32",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied; 80012CD4 attaches the stream and calls 80016344 in play mode (arg 1: the replay flag D_800A920C for the kind-3 player of a licence demo, constant 1 for the kind-2 ghost outside race type 6): it zeroes +0x14..+0x18, sets +0x0C = 0, +0x0E = 0, +0x04 = +0x00, +0x08 = -1, +0x12 = capacity (0x4400) before any read, so the file bytes here are overwritten",
+   "role": "stream: ticks left"
+  },
+  {
+   "name": "b0_run",
+   "at": 1840,
+   "ty": "i32",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied; 80012CD4 attaches the stream and calls 80016344 in play mode (arg 1: the replay flag D_800A920C for the kind-3 player of a licence demo, constant 1 for the kind-2 ghost outside race type 6): it zeroes +0x14..+0x18, sets +0x0C = 0, +0x0E = 0, +0x04 = +0x00, +0x08 = -1, +0x12 = capacity (0x4400) before any read, so the file bytes here are overwritten",
+   "role": "stream: run count"
+  },
+  {
+   "name": "b0_ended",
+   "at": 1844,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied; 80012CD4 attaches the stream and calls 80016344 in play mode (arg 1: the replay flag D_800A920C for the kind-3 player of a licence demo, constant 1 for the kind-2 ghost outside race type 6): it zeroes +0x14..+0x18, sets +0x0C = 0, +0x0E = 0, +0x04 = +0x00, +0x08 = -1, +0x12 = capacity (0x4400) before any read, so the file bytes here are overwritten",
+   "role": "stream: ended flag"
+  },
+  {
+   "name": "b0_pos",
+   "at": 1846,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied; 80012CD4 attaches the stream and calls 80016344 in play mode (arg 1: the replay flag D_800A920C for the kind-3 player of a licence demo, constant 1 for the kind-2 ghost outside race type 6): it zeroes +0x14..+0x18, sets +0x0C = 0, +0x0E = 0, +0x04 = +0x00, +0x08 = -1, +0x12 = capacity (0x4400) before any read, so the file bytes here are overwritten",
+   "role": "stream: read position"
+  },
+  {
+   "name": "b0_written",
+   "at": 1848,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to block 1; playback does not read it and 80069858 does not take block 1 here; playback of all 81 ends exactly at this length",
+   "role": "stream: bytes written",
+   "unit": "bytes"
+  },
+  {
+   "name": "b0_capacity",
+   "at": 1850,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied; 80012CD4 attaches the stream and calls 80016344 in play mode (arg 1: the replay flag D_800A920C for the kind-3 player of a licence demo, constant 1 for the kind-2 ghost outside race type 6): it zeroes +0x14..+0x18, sets +0x0C = 0, +0x0E = 0, +0x04 = +0x00, +0x08 = -1, +0x12 = capacity (0x4400) before any read, so the file bytes here are overwritten",
+   "role": "stream: capacity"
+  },
+  {
+   "name": "b0_flag",
+   "at": 1852,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied; 80012CD4 attaches the stream and calls 80016344 in play mode (arg 1: the replay flag D_800A920C for the kind-3 player of a licence demo, constant 1 for the kind-2 ghost outside race type 6): it zeroes +0x14..+0x18, sets +0x0C = 0, +0x0E = 0, +0x04 = +0x00, +0x08 = -1, +0x12 = capacity (0x4400) before any read, so the file bytes here are overwritten",
+   "role": "stream: pending flag byte"
+  },
+  {
+   "name": "b0_values_0",
+   "at": 1853,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied; 80012CD4 attaches the stream and calls 80016344 in play mode (arg 1: the replay flag D_800A920C for the kind-3 player of a licence demo, constant 1 for the kind-2 ghost outside race type 6): it zeroes +0x14..+0x18, sets +0x0C = 0, +0x0E = 0, +0x04 = +0x00, +0x08 = -1, +0x12 = capacity (0x4400) before any read, so the file bytes here are overwritten",
+   "role": "stream: pending values (u8 0)"
+  },
+  {
+   "name": "b0_values_1",
+   "at": 1854,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied; 80012CD4 attaches the stream and calls 80016344 in play mode (arg 1: the replay flag D_800A920C for the kind-3 player of a licence demo, constant 1 for the kind-2 ghost outside race type 6): it zeroes +0x14..+0x18, sets +0x0C = 0, +0x0E = 0, +0x04 = +0x00, +0x08 = -1, +0x12 = capacity (0x4400) before any read, so the file bytes here are overwritten",
+   "role": "stream: pending values (u8 1)"
+  },
+  {
+   "name": "b0_values_2",
+   "at": 1855,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied; 80012CD4 attaches the stream and calls 80016344 in play mode (arg 1: the replay flag D_800A920C for the kind-3 player of a licence demo, constant 1 for the kind-2 ghost outside race type 6): it zeroes +0x14..+0x18, sets +0x0C = 0, +0x0E = 0, +0x04 = +0x00, +0x08 = -1, +0x12 = capacity (0x4400) before any read, so the file bytes here are overwritten",
+   "role": "stream: pending values (u8 2)"
+  },
+  {
+   "name": "b0_values_3",
+   "at": 1856,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied; 80012CD4 attaches the stream and calls 80016344 in play mode (arg 1: the replay flag D_800A920C for the kind-3 player of a licence demo, constant 1 for the kind-2 ghost outside race type 6): it zeroes +0x14..+0x18, sets +0x0C = 0, +0x0E = 0, +0x04 = +0x00, +0x08 = -1, +0x12 = capacity (0x4400) before any read, so the file bytes here are overwritten",
+   "role": "stream: pending values (u8 3)"
+  },
+  {
+   "name": "b0_data",
+   "at": 1857,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): copied to block 1 + 0x115 and played as the ghost's input stream by 800163B4 (80014074); bytes past the last entry are never reached",
+   "role": "stream data: run-length coded per-tick inputs",
+   "len": 17411,
+   "elem": [
+    {
+     "to": "MenuGmrStreamByte"
+    }
+   ],
+   "path": "title.program.prog_rally_ghost.b0_data"
+  },
+  {
+   "name": "b1_timing",
+   "at": 19268,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "car block 1 timing block",
+   "len": 252,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  },
+  {
+   "name": "b1_spec",
+   "at": 19520,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "race spec of the demo car (448 bytes)",
+   "len": 448,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  },
+  {
+   "name": "b1_restored",
+   "at": 19968,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "car block 1 + 700 .. + 4359",
+   "len": 3660,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  },
+  {
+   "name": "b1_rest",
+   "at": 23628,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "dirt (resident 80069CEC copies +92..+299 and +1580..+19267 only): outside the two copied ranges: never read",
+   "role": "car block 1 + 4360 .. end",
+   "len": 13328,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  }
+ ]
+}

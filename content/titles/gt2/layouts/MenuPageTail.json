@@ -1,0 +1,102 @@
+{
+ "title": "gt2",
+ "name": "MenuPageTail",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuPageTail",
+ "fields": [
+  {
+   "name": "maker",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; D_800A8A70 byte 0: 80014380 action 152 compares it with the garage car's byte +0x85; 8001D2CC passes it to 80020A0C -> 80022620 -> 800224B0 (used-car list of the week); 0..38, 255 = none",
+   "role": "maker (dealer) index of the page",
+   "bits": [
+    0,
+    8
+   ],
+   "path": "title.menu.menu_page_tail.maker"
+  },
+  {
+   "name": "keep_back",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; D_800A8A70 bit 8: 8001D2CC keeps or swaps the back page on entry",
+   "role": "back-page rule",
+   "bits": [
+    8,
+    1
+   ],
+   "path": "title.menu.menu_page_tail.keep_back"
+  },
+  {
+   "name": "skip_black",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; D_800A8A70 bit 9: 80021D1C skips flat cells of color 0; 8001B9AC tests it",
+   "role": "skip black flat cells",
+   "bits": [
+    9,
+    1
+   ],
+   "path": "title.menu.menu_page_tail.skip_black"
+  },
+  {
+   "name": "flags_mid",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; no reader of bits 10-15 (D_800A8A70 users: 80020EB8 clear, 80014380 byte 0, 8001D2CC bit 8, 8001B9AC / 80021D1C bit 9); 0 in all",
+   "role": "unused",
+   "bits": [
+    10,
+    6
+   ]
+  },
+  {
+   "name": "music",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; D_800A8A72 (byte 2): 8001D2CC -> 80018FA4 (menu music track) unless 255 or the current one",
+   "role": "menu music track (255 = keep)",
+   "bits": [
+    16,
+    8
+   ],
+   "path": "title.menu.menu_page_tail.music"
+  },
+  {
+   "name": "flags_hi",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; no reader of byte 3 (no D_800A8A73 user); 0 in all",
+   "role": "unused",
+   "bits": [
+    24,
+    8
+   ]
+  },
+  {
+   "name": "back_page",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; D_800A8A68 -> menu state +8 (8001D118, 8001D2CC); 8001D68C returns it for cancel (80014380 cases 2, 3, 18)",
+   "role": "back (cancel) page; -1 = none",
+   "path": "title.menu.menu_page_tail.back_page"
+  },
+  {
+   "name": "picture",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; D_800529B8: when it changes, 80020FA8 loads commonpic member n (slot 0xB0) and 80021358 uploads its CLUTs; its cells are drawn under the page (80021F74)",
+   "role": "background picture (commonpic member)",
+   "path": "title.menu.menu_page_tail.picture"
+  }
+ ]
+}

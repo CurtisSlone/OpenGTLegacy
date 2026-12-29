@@ -1,0 +1,36 @@
+{
+ "title": "gt1",
+ "name": "InstProgramHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/InstProgramHead",
+ "fields": [
+  {
+   "name": "tones",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002EC60: loop count over the tone indices",
+   "role": "tone count",
+   "path": "title.inst_program_head.tones"
+  },
+  {
+   "name": "pan",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002EC50: added to the channel and tone pan",
+   "role": "program pan (64 center)",
+   "path": "title.inst_program_head.pan"
+  },
+  {
+   "name": "volume",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002EBFC: channel volume x v >> 14",
+   "role": "program volume",
+   "scale": 6.103515625e-05,
+   "path": "title.inst_program_head.volume"
+  }
+ ]
+}

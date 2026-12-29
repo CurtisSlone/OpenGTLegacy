@@ -1,0 +1,46 @@
+{
+ "title": "gt2",
+ "name": "TroWall",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroWall",
+ "fields": [
+  {
+   "name": "a",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027F50 (high-mesh vertex word 0)",
+   "role": "vertex a",
+   "path": "title.course.tro_wall.a"
+  },
+  {
+   "name": "b",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027F50",
+   "role": "vertex b",
+   "path": "title.course.tro_wall.b"
+  },
+  {
+   "name": "nx",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80027F50 (e+0x1E = -nx)",
+   "role": "normal x",
+   "unit": "4.12",
+   "path": "title.course.tro_wall.nx"
+  },
+  {
+   "name": "nz",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80027F50 (e+0x1C = nz)",
+   "role": "normal z",
+   "unit": "4.12",
+   "path": "title.course.tro_wall.nz"
+  }
+ ]
+}

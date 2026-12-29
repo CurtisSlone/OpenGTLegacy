@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "ReplayChainTail",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayChainTail",
+ "fields": [
+  {
+   "name": "byte",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "the bytes of a replay file's last 128-byte block after its last record (0..127): GTOS 80010E78 / GTMAIN 8002CBF4 read the record(s) by their own lengths (+0x34C) and stop; values not checked against the writer",
+   "role": "block tail (unread)"
+  }
+ ]
+}

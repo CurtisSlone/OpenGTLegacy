@@ -1,0 +1,27 @@
+{
+ "title": "gt1",
+ "name": "ReplayVolumeTail",
+ "size": 120,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayVolumeTail",
+ "fields": [
+  {
+   "name": "edc",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTOS 80013AD0: EDC (8003AE00) of file +0..+0x177F with this word zeroed, stored at +0x1708; matches",
+   "role": "volume check code",
+   "path": "title.replay.replay_volume_tail.edc"
+  },
+  {
+   "name": "pad",
+   "at": 4,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "0",
+   "role": "zero up to the data blocks (+0x1780)",
+   "len": 116,
+   "path": "title.replay.replay_volume_tail.pad"
+  }
+ ]
+}

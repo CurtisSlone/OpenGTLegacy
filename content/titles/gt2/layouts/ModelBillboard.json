@@ -1,0 +1,160 @@
+{
+ "title": "gt2",
+ "name": "ModelBillboard",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt2/samples/ModelBillboard",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784",
+   "role": "x",
+   "path": "title.course.model_billboard.x"
+  },
+  {
+   "name": "y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784",
+   "role": "y",
+   "path": "title.course.model_billboard.y"
+  },
+  {
+   "name": "z",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784 (VZ0)",
+   "role": "z",
+   "path": "title.course.model_billboard.z"
+  },
+  {
+   "name": "zhi",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "reaches 16-bit GTE VZ registers only (upper half dropped); 0 or 1",
+   "role": "inert"
+  },
+  {
+   "name": "width",
+   "at": 8,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784",
+   "role": "width",
+   "path": "title.course.model_billboard.width"
+  },
+  {
+   "name": "height",
+   "at": 10,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784",
+   "role": "height",
+   "path": "title.course.model_billboard.height"
+  },
+  {
+   "name": "color",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GP0 command word into the packet",
+   "role": "color word",
+   "path": "title.course.model_billboard.color"
+  },
+  {
+   "name": "u0",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "u0",
+   "path": "title.course.model_billboard.u0"
+  },
+  {
+   "name": "v0",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "v0",
+   "path": "title.course.model_billboard.v0"
+  },
+  {
+   "name": "clut",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GP0 CLUT",
+   "role": "CLUT",
+   "path": "title.course.model_billboard.clut"
+  },
+  {
+   "name": "u1",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "u1",
+   "path": "title.course.model_billboard.u1"
+  },
+  {
+   "name": "v1",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "v1",
+   "path": "title.course.model_billboard.v1"
+  },
+  {
+   "name": "tpage",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GP0 tpage",
+   "role": "tpage",
+   "path": "title.course.model_billboard.tpage"
+  },
+  {
+   "name": "u2",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "u2",
+   "path": "title.course.model_billboard.u2"
+  },
+  {
+   "name": "v2",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "v2",
+   "path": "title.course.model_billboard.v2"
+  },
+  {
+   "name": "u3",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "swl at +0x25: w6 >> 16",
+   "role": "u3",
+   "path": "title.course.model_billboard.u3"
+  },
+  {
+   "name": "v3",
+   "at": 27,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "v3",
+   "path": "title.course.model_billboard.v3"
+  }
+ ]
+}

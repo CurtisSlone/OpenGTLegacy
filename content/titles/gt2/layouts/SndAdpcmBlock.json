@@ -1,0 +1,107 @@
+{
+ "title": "gt2",
+ "name": "SndAdpcmBlock",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndAdpcmBlock",
+ "fields": [
+  {
+   "name": "shift",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "uploaded whole: 80067FB0 DMAs sample_bytes after the header to sound RAM (8007C178 / 8007C230); the SPU decodes the blocks from a tone or entry start address; SPU ADPCM block byte 0 bits 0-3",
+   "role": "ADPCM shift",
+   "bits": [
+    0,
+    4
+   ],
+   "path": "title.sound.snd_adpcm_block.shift"
+  },
+  {
+   "name": "filter",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "uploaded whole: 80067FB0 DMAs sample_bytes after the header to sound RAM (8007C178 / 8007C230); the SPU decodes the blocks from a tone or entry start address; byte 0 bits 4-6",
+   "role": "ADPCM prediction filter",
+   "bits": [
+    4,
+    3
+   ],
+   "path": "title.sound.snd_adpcm_block.filter"
+  },
+  {
+   "name": "hdr_bit7",
+   "at": 0,
+   "ty": "u8",
+   "status": "open",
+   "evidence": "SPU use of byte 0 bit 7 not settled here",
+   "role": "byte 0 bit 7",
+   "bits": [
+    7,
+    1
+   ]
+  },
+  {
+   "name": "loop_end",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "uploaded whole: 80067FB0 DMAs sample_bytes after the header to sound RAM (8007C178 / 8007C230); the SPU decodes the blocks from a tone or entry start address; byte 1 bit 0: jump to the repeat address after this block",
+   "role": "loop end flag",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.sound.snd_adpcm_block.loop_end"
+  },
+  {
+   "name": "loop_repeat",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "uploaded whole: 80067FB0 DMAs sample_bytes after the header to sound RAM (8007C178 / 8007C230); the SPU decodes the blocks from a tone or entry start address; byte 1 bit 1: with loop_end, keep playing (else release)",
+   "role": "loop repeat flag",
+   "bits": [
+    1,
+    1
+   ],
+   "path": "title.sound.snd_adpcm_block.loop_repeat"
+  },
+  {
+   "name": "loop_start",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "uploaded whole: 80067FB0 DMAs sample_bytes after the header to sound RAM (8007C178 / 8007C230); the SPU decodes the blocks from a tone or entry start address; byte 1 bit 2: this block becomes the repeat address (GT2 never writes 0x1F801C0E)",
+   "role": "loop start flag",
+   "bits": [
+    2,
+    1
+   ],
+   "path": "title.sound.snd_adpcm_block.loop_start"
+  },
+  {
+   "name": "flags_hi",
+   "at": 1,
+   "ty": "u8",
+   "status": "open",
+   "evidence": "SPU use of byte 1 bits 3-7 not settled here",
+   "role": "byte 1 bits 3-7",
+   "bits": [
+    3,
+    5
+   ]
+  },
+  {
+   "name": "data",
+   "at": 2,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "uploaded whole: 80067FB0 DMAs sample_bytes after the header to sound RAM (8007C178 / 8007C230); the SPU decodes the blocks from a tone or entry start address; 28 4-bit samples, low nibble first",
+   "role": "ADPCM samples",
+   "len": 14,
+   "path": "title.sound.snd_adpcm_block.data"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+# `cargo xtask <command>`: the workspace's own checks and tasks (tools/xtask).
+[alias]
+xtask = "run --package xtask --"

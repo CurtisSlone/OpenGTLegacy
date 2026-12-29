@@ -1,0 +1,42 @@
+{
+ "title": "gt1",
+ "name": "TrackWall",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackWall",
+ "fields": [
+  {
+   "name": "a",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "walls 800241AC (from 80023F00 for the section and its neighbors): w0 & 0xFFFF x 8 into the high mesh vertices (section +0xA4)",
+   "role": "vertex a (high mesh)"
+  },
+  {
+   "name": "b",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "walls 800241AC (from 80023F00 for the section and its neighbors): w0 >> 16 x 8",
+   "role": "vertex b (high mesh)"
+  },
+  {
+   "name": "nx",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "walls 800241AC (from 80023F00 for the section and its neighbors): lwc2 VXY0 from +4; stored back as the hit normal (80024304, 800243D4)",
+   "role": "wall normal x",
+   "unit": "1/4096"
+  },
+  {
+   "name": "nz",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as nx",
+   "role": "wall normal z",
+   "unit": "1/4096"
+  }
+ ]
+}

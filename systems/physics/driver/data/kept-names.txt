@@ -1,0 +1,36 @@
+Doing.Driving
+Doing.Sliding f64
+Doing.Forward f64 f64
+Doing.Backward f64 f64
+Hands.doing Doing
+Hands.got f64
+Hands.across f64
+Hands.across_speed f64
+Hands.lacks f64
+Hands.set bool
+Hands.off_s f64
+Hands.stood_s f64
+Hands.waited_s f64
+Hands.round f64
+Hands.steer f64
+Hands.pedal f64
+Hands.traffic Mind
+Mind.to f64
+Mind.kept f64
+Mind.held f64
+Mind.open f64
+Mind.open_s f64
+Mind.waited f64
+Mind.rub f64
+Place.k u64
+Place.s f64
+Place.n f64
+Seen.place Place
+Seen.p [f64; 2]
+Seen.on f64
+Seen.left f64
+Seen.slows f64
+Seen.turned f64
+Seen.half [f64; 2]
+Seen.there bool
+Seen.person bool

@@ -1,0 +1,10 @@
+[package]
+name = "engine-storage"
+description = "The engine's save folder: whole files written atomically (a temporary file, then a rename) with one backup of the file as it was before the last write, and a read that falls back to the backup when the file is missing or its own check refuses it. Also the writer thread: appends and write jobs in order, off the caller's thread, timed. Also the byte rules stored files share and a value format with named fields (keep). Knows no file format, no title and no game."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

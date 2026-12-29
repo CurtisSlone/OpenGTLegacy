@@ -1,0 +1,48 @@
+{
+ "title": "gt2",
+ "name": "MenuArcHead",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcHead",
+ "fields": [
+  {
+   "name": "magic_0",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 loads slot 90 (/crstim.arc); readers use +0x10 + 12k only (80027460, 8002EAB4); \"@(#)GT-ARC\" and 2 zeros",
+   "role": "tag (u32 0)"
+  },
+  {
+   "name": "magic_1",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 loads slot 90 (/crstim.arc); readers use +0x10 + 12k only (80027460, 8002EAB4); \"@(#)GT-ARC\" and 2 zeros",
+   "role": "tag (u32 1)"
+  },
+  {
+   "name": "magic_2",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 loads slot 90 (/crstim.arc); readers use +0x10 + 12k only (80027460, 8002EAB4); \"@(#)GT-ARC\" and 2 zeros",
+   "role": "tag (u32 2)"
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl0 80027460 loads slot 90 (/crstim.arc); no reader; 1",
+   "role": "unknown (1)"
+  },
+  {
+   "name": "count",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl0 80027460 loads slot 90 (/crstim.arc); no reader: entries are picked by fixed index (0, 1, 2 and one of 3..5 by the .crsinfo flags); 6",
+   "role": "entry count"
+  }
+ ]
+}

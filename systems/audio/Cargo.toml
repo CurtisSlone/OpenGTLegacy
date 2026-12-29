@@ -1,0 +1,16 @@
+[package]
+name = "audio"
+description = "The race's sound: what each car sounds like from read-only values of a tick (rpm, the physics' engine mix levels, pause), turned into engine-audio commands. Never writes game state; title-neutral."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-audio.workspace = true
+ovol.workspace = true
+title-disc.workspace = true
+symphonia.workspace = true
+
+[lints]
+workspace = true

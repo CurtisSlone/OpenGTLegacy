@@ -1,0 +1,21 @@
+version: 1
+id: gtl-event-amateur-uk
+name: "UK Nationals"
+entry:
+  countries: [GB]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [98, 106]
+races:
+  - laps: 3
+    courses: [gt3-trialmt, gt4-trialmt, gt2-mountain, gt1-mountain]
+  - laps: 3
+    courses: [gt2-rev_short, gt4-r-grandvalley-east, gt1-rev-short, gt3-r-midfield]
+  - laps: 3
+    courses: [gt4-deepforest, gt2-test_in2, gt1-test-in2, gt3-deepforest]
+  - laps: 3
+    courses: [gt1-rev-autumn, gt2-rev_autumn, gt4-r-autumn, gt3-r-trialmt]
+  - laps: 3
+    courses: [gt3-r-apricot, gt2-new_parmas_rev, gt4-r-apricot, gt1-rev-mountain]
+prize:
+  cars: [gt4-tvr-0003, gt2-vch5n, gt3-tv0011]

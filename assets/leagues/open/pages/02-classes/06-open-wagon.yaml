@@ -1,0 +1,20 @@
+version: 1
+id: gtl-event-open-wagon
+name: "Wagon Cup"
+entry:
+  tags: [wagon]
+opponents:
+  pace_s: [102, 115]
+races:
+  - laps: 2
+    courses: [gt4-fisco, gt2-testline, gt3-testcourse, gt1-testline]
+  - laps: 2
+    courses: [gt3-grandvalley, gt4-grandvalley, gt2-circuit, gt1-circuit]
+  - laps: 2
+    courses: [gt1-autumn, gt2-autumn, gt4-autumn, gt3-trialmt]
+  - laps: 2
+    courses: [gt2-roma, gt3-rome, gt1-circuit, gt4-seoul]
+pays: [2500, 1500, 1000, 700, 500, 300]
+title_bonus: 8000
+prize:
+  cars: [gt4-subr0012, gt3-sb0074, gt2-n2s4n]

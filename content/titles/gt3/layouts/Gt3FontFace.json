@@ -1,0 +1,149 @@
+{
+ "title": "gt3",
+ "name": "Gt3FontFace",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3FontFace",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "name offset (key of the font dictionary)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_face.name"
+  },
+  {
+   "name": "glyphs",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "glyph table offset",
+   "unit": "bytes",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_face.glyphs"
+  },
+  {
+   "name": "first",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "first code",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_face.first"
+  },
+  {
+   "name": "last",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "last code",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_face.last"
+  },
+  {
+   "name": "width",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "character width",
+   "unit": "px",
+   "evidence": "T499 text_char_width",
+   "path": "title.font.font_face.width"
+  },
+  {
+   "name": "line_height",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "line height",
+   "unit": "px",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_face.line_height"
+  },
+  {
+   "name": "ascent",
+   "at": 14,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "line top to baseline",
+   "unit": "px",
+   "evidence": "font_apply_align",
+   "path": "title.font.font_face.ascent"
+  },
+  {
+   "name": "kern_rows",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rows of the kerning profiles",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_face.kern_rows"
+  },
+  {
+   "name": "kanji_w",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "kanji cell width",
+   "unit": "px",
+   "evidence": "font_put_kanji",
+   "path": "title.font.font_face.kanji_w"
+  },
+  {
+   "name": "kanji_h",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "kanji cell height",
+   "unit": "px",
+   "evidence": "font_put_kanji",
+   "path": "title.font.font_face.kanji_h"
+  },
+  {
+   "name": "kanji_x",
+   "at": 18,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "kanji cell x offset",
+   "unit": "px",
+   "evidence": "font_put_kanji",
+   "path": "title.font.font_face.kanji_x"
+  },
+  {
+   "name": "kanji_y",
+   "at": 19,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "kanji cell y offset",
+   "unit": "px",
+   "evidence": "font_put_kanji",
+   "path": "title.font.font_face.kanji_y"
+  },
+  {
+   "name": "w14",
+   "at": 20,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc unk_14[8]: no access",
+   "path": "",
+   "len": 8
+  },
+  {
+   "name": "tex",
+   "at": 28,
+   "ty": "u32",
+   "status": "unread",
+   "role": "texture pointer slot, set at relocation from the texture table",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc: font->tex = fs->tex[i] (the file value is overwritten)",
+   "path": ""
+  }
+ ]
+}

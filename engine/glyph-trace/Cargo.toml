@@ -1,0 +1,12 @@
+[package]
+name = "glyph-trace"
+description = "Bitmap glyphs traced into smooth outlines (marching squares, corners kept, cubic Bezier fits) and an antialiased outline rasterizer. Title-neutral, no dependencies: the font tools write the outlines as OpenType, the menus and HUD trace a title's glyphs at startup and rasterize them at the sizes they draw."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

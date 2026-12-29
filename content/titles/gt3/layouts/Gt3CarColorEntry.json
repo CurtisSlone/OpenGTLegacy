@@ -1,0 +1,39 @@
+{
+ "title": "gt3",
+ "name": "Gt3CarColorEntry",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CarColorEntry",
+ "fields": [
+  {
+   "name": "car",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "car model code id (sorted)",
+   "unit": "",
+   "evidence": "findCar",
+   "path": "title.car_color.car_color_entry.car",
+   "len": 8
+  },
+  {
+   "name": "color_count",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "colors of the car",
+   "unit": "",
+   "evidence": "getNumColors",
+   "path": "title.car_color.car_color_entry.color_count"
+  },
+  {
+   "name": "list",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of its color codes from the list area (past the total word)",
+   "unit": "bytes",
+   "evidence": "getColor",
+   "path": "title.car_color.car_color_entry.list"
+  }
+ ]
+}

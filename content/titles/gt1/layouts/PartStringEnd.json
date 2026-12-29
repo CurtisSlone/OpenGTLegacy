@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "PartStringEnd",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartStringEnd",
+ "fields": [
+  {
+   "name": "nul",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "string terminator: callers copy the text with strcpy (GTMAIN 8001EC5C -> 8007BD70); 0 on all 4,061",
+   "role": "NUL",
+   "path": "title.part_string_end.nul"
+  }
+ ]
+}

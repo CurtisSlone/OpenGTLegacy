@@ -1,0 +1,227 @@
+{
+ "title": "gt1",
+ "name": "SkyFaceF3",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt1/samples/SkyFaceF3",
+ "fields": [
+  {
+   "name": "v0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN sky draw 8001A79C: w0 & 0xFFF",
+   "role": "vertex index 0",
+   "bits": [
+    0,
+    12
+   ],
+   "path": "title.sky.face.f3.v.0"
+  },
+  {
+   "name": "v1",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN sky draw 8001A79C: (w0 >> 9) & 0x7FF8",
+   "role": "vertex index 1",
+   "bits": [
+    12,
+    12
+   ],
+   "path": "title.sky.face.f3.v.1"
+  },
+  {
+   "name": "ot_first",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN sky draw 8001A79C: (w0 >> 24) & 1 links the packet to OT entry ctx +0x304 (1) or the next one (0); 1 on the textured faces, 0 on the rest",
+   "role": "OT entry choice",
+   "bits": [
+    24,
+    1
+   ],
+   "path": "title.sky.face.f3.ot_first"
+  },
+  {
+   "name": "w0_hi",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "only bit 24 of w0 >> 24 is tested; 0 on all",
+   "role": "unread",
+   "bits": [
+    25,
+    7
+   ]
+  },
+  {
+   "name": "v2",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN sky draw 8001A79C: w1 & 0xFFF",
+   "role": "vertex index 2",
+   "bits": [
+    0,
+    12
+   ],
+   "path": "title.sky.face.f3.v.2"
+  },
+  {
+   "name": "v3",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "the triangle loops read w1 & 0xFFF only; equal to v2 on all",
+   "role": "unread",
+   "bits": [
+    12,
+    12
+   ]
+  },
+  {
+   "name": "w1_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "masked off; 0 on all",
+   "role": "unread",
+   "bits": [
+    24,
+    8
+   ]
+  },
+  {
+   "name": "link",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "GTMAIN sky draw 8001A79C writes the OT link into tag bytes 0-2 (swl) before the packet is queued; 0 on all",
+   "role": "GPU tag link (unread)",
+   "bits": [
+    0,
+    24
+   ]
+  },
+  {
+   "name": "words",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "tag byte 3 stays from the file: the GPU DMA reads it as the packet length; 4 F3, 5 F4, 6 G3, 8 G4, 9 FT4",
+   "role": "packet word count",
+   "bits": [
+    24,
+    8
+   ],
+   "path": "title.sky.face.f3.words"
+  },
+  {
+   "name": "r",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU packet color word, drawn from the face buffer itself (the draw fills only the xy words and the tag link)",
+   "role": "color r",
+   "unit": "1/255",
+   "path": "title.sky.face.f3.color.r"
+  },
+  {
+   "name": "g",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU packet color word, drawn from the face buffer itself (the draw fills only the xy words and the tag link)",
+   "role": "color g",
+   "unit": "1/255",
+   "path": "title.sky.face.f3.color.g"
+  },
+  {
+   "name": "b",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU packet color word, drawn from the face buffer itself (the draw fills only the xy words and the tag link)",
+   "role": "color b",
+   "unit": "1/255",
+   "path": "title.sky.face.f3.color.b"
+  },
+  {
+   "name": "raw",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU command bit 0 (raw texture; set but without effect on the untextured kinds)",
+   "role": "raw texture",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.sky.face.f3.color.raw"
+  },
+  {
+   "name": "semi",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU command bit 1 (0x2E: the cloud faces of tpage blend 2, subtract)",
+   "role": "semi-transparent",
+   "bits": [
+    1,
+    1
+   ],
+   "path": "title.sky.face.f3.color.semi"
+  },
+  {
+   "name": "kind",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU command bits 2-4 (textured, quad, Gouraud; fixed per list)",
+   "role": "packet kind bits",
+   "bits": [
+    2,
+    3
+   ],
+   "path": "title.sky.face.f3.color.kind"
+  },
+  {
+   "name": "command",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU command bits 5-7: 1 = polygon",
+   "role": "GPU command",
+   "bits": [
+    5,
+    3
+   ],
+   "path": "title.sky.face.f3.color.command"
+  },
+  {
+   "name": "xy0",
+   "at": 16,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "GTMAIN sky draw 8001A79C writes the projected corner (swc2 / sw) before the packet is queued; 0 on all",
+   "role": "screen xy slot (unread)"
+  },
+  {
+   "name": "xy1",
+   "at": 20,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "GTMAIN sky draw 8001A79C writes the projected corner (swc2 / sw) before the packet is queued; 0 on all",
+   "role": "screen xy slot (unread)"
+  },
+  {
+   "name": "xy2",
+   "at": 24,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "GTMAIN sky draw 8001A79C writes the projected corner (swc2 / sw) before the packet is queued; 0 on all",
+   "role": "screen xy slot (unread)"
+  }
+ ]
+}

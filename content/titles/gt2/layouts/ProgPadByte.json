@@ -1,0 +1,16 @@
+{
+ "title": "gt2",
+ "name": "ProgPadByte",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgPadByte",
+ "fields": [
+  {
+   "name": "byte",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader takes these bytes (the field's own evidence); typed as single bytes",
+   "role": "unread byte"
+  }
+ ]
+}

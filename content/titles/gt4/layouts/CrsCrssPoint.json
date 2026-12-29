@@ -1,0 +1,47 @@
+{
+ "title": "gt4",
+ "name": "CrsCrssPoint",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsCrssPoint",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "x",
+   "evidence": "legacy COURSE-FORMAT.md 13",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crss_point.x"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "y",
+   "evidence": "legacy COURSE-FORMAT.md 13",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crss_point.y"
+  },
+  {
+   "name": "z",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "z",
+   "evidence": "legacy COURSE-FORMAT.md 13",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crss_point.z"
+  },
+  {
+   "name": "weight",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "0 for gate points, 1 for emitting points",
+   "evidence": "legacy COURSE-FORMAT.md 13 (gates A / B, points)",
+   "path": "title.gt4.course.crs_crss_point.weight"
+  }
+ ]
+}

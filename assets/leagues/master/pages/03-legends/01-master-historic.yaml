@@ -1,0 +1,22 @@
+version: 1
+id: gtl-event-master-historic
+name: "Historic Racers"
+entry:
+  car_kind: race
+  not_tags: [rally]
+  year: { max: 1979 }
+opponents:
+  pace_s: [83, 89.5]
+races:
+  - laps: 4
+    courses: [gt4-fisco-old, gt2-testline, gt1-testline, gt3-apricot]
+  - laps: 5
+    courses: [gt1-test-in2, gt2-test_in2, gt3-deepforest, gt4-deepforest]
+  - laps: 4
+    courses: [gt3-r-rome, gt2-rev_roma, gt1-rev-circuit, gt4-r-seoul]
+  - laps: 4
+    courses: [gt2-mountain, gt1-mountain, gt3-trialmt, gt4-trialmt]
+pays: [16000, 9600, 6400, 4500, 3200, 2000]
+title_bonus: 70000
+prize:
+  cars: [gt4-chap0002, gt2-usccr, gt3-fo0007]

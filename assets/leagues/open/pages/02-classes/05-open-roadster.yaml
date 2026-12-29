@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-open-roadster
+name: "Roadster Cup"
+entry:
+  tags: [open]
+  power_hp: { max: 250 }
+opponents:
+  pace_s: [104, 117]
+races:
+  - laps: 2
+    courses: [gt2-laguna, gt4-laguna, gt3-laguna, gt1-short]
+  - laps: 2
+    courses: [gt3-montecarlo, gt4-montecarlo, gt2-roma, gt1-circuit]
+  - laps: 2
+    courses: [gt3-apricot, gt4-apricot, gt2-mountain, gt1-mountain]
+  - laps: 2
+    courses: [gt1-rev-short, gt2-rev_short, gt4-r-grandvalley-east, gt3-r-deepforest]
+  - laps: 2
+    courses: [gt2-tahiti_t, gt1-mountain, gt3-apricot, gt4-trialmt]
+pays: [3000, 1800, 1200, 800, 600, 400]
+title_bonus: 12000
+prize:
+  cars: [gt3-ho0086, gt2-h2s2n, gt4-mazd0022]

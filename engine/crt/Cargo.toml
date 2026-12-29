@@ -1,0 +1,17 @@
+[package]
+name = "engine-crt"
+description = "The CRT as a simulated device : a picture as a video signal, an electron beam with a current-dependent spot, a mask, a persistent phosphor that decays across fields, glass, and the display mapping. CPU reference; engine-render's GPU pass takes its constants from it. Title-neutral, no data."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-core.workspace = true
+
+[dev-dependencies]
+# (the still example's pictures)
+png.workspace = true
+
+[lints]
+workspace = true

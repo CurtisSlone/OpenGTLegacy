@@ -1,0 +1,52 @@
+{
+ "title": "gt3",
+ "name": "Gt3Wheel",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Wheel",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.wheel.id"
+  },
+  {
+   "name": "price",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "price slot (100 on all); read by getPartPrice (T483), the wheel shop charges gameconf wheel (CAR-FORMAT 8.2)",
+   "unit": "credits",
+   "evidence": "WheelRecord.price",
+   "path": "title.paramdb.wheel.price"
+  },
+  {
+   "name": "name",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "wheel file name (paramstr)",
+   "unit": "",
+   "evidence": "getWheelName",
+   "path": "title.paramdb.wheel.name"
+  },
+  {
+   "name": "pad",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "role": "past the last field",
+   "unit": "",
+   "evidence": "",
+   "path": ""
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t24"
+ ]
+}

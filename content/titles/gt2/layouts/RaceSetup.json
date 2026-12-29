@@ -1,0 +1,1021 @@
+{
+ "title": "gt2",
+ "name": "RaceSetup",
+ "size": 1420,
+ "samples": "$GTL_SAMPLES/gt2/samples/RaceSetup",
+ "fields": [
+  {
+   "name": "su_h00_0",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head bytes 0..5 (u8 0)",
+   "path": "title.race.race_setup.su_h00_0"
+  },
+  {
+   "name": "su_h00_1",
+   "at": 1,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head bytes 0..5 (u8 1)",
+   "path": "title.race.race_setup.su_h00_1"
+  },
+  {
+   "name": "su_h00_2",
+   "at": 2,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head bytes 0..5 (u8 2)",
+   "path": "title.race.race_setup.su_h00_2"
+  },
+  {
+   "name": "su_h00_3",
+   "at": 3,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head bytes 0..5 (u8 3)",
+   "path": "title.race.race_setup.su_h00_3"
+  },
+  {
+   "name": "su_h00_4",
+   "at": 4,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head bytes 0..5 (u8 4)",
+   "path": "title.race.race_setup.su_h00_4"
+  },
+  {
+   "name": "su_h00_5",
+   "at": 5,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head bytes 0..5 (u8 5)",
+   "path": "title.race.race_setup.su_h00_5"
+  },
+  {
+   "name": "su_handicap",
+   "at": 6,
+   "ty": "i8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 80012CD4 reads o->b6 for kind 3 (and kind 4) cars: sc = v x 5 << 1 when v > 0 (kind 4: when v < 0), passed negated to 80033330; 0 in all 180",
+   "role": "player handicap step",
+   "path": "title.race.race_setup.su_handicap"
+  },
+  {
+   "name": "su_h07_0",
+   "at": 7,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head bytes 7..8 (u8 0)",
+   "path": "title.race.race_setup.su_h07_0"
+  },
+  {
+   "name": "su_h07_1",
+   "at": 8,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head bytes 7..8 (u8 1)",
+   "path": "title.race.race_setup.su_h07_1"
+  },
+  {
+   "name": "su_mode",
+   "at": 9,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 80069E38 writes 1 right after the load, before any read (80011F64 switches on it: 0 race, 1 replay, 2 the third start path); 2 in all files",
+   "role": "race start mode"
+  },
+  {
+   "name": "su_race_type",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 80011F64, 80012378 (== 6), 80017CA8, 8002C718, 80016CBC, 80069858 switch on it; 3 = licence test in all 180",
+   "role": "race type",
+   "path": "title.race.race_setup.su_race_type"
+  },
+  {
+   "name": "su_licence",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C: row of the save licence table (save + 0x1418 + v x 1640); 0..5",
+   "role": "licence index (row of the save licence table)",
+   "path": "title.race.race_setup.su_licence"
+  },
+  {
+   "name": "su_test",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C: + v x 164 within the licence row; 0..9",
+   "role": "test index within the licence",
+   "path": "title.race.race_setup.su_test"
+  },
+  {
+   "name": "su_rolling",
+   "at": 13,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): set-up +0xD (pass 2, P2.2: 80033330 -> 800330C8, 0 = standing start); 0 or 1",
+   "role": "rolling start flag",
+   "path": "title.race.race_setup.su_rolling"
+  },
+  {
+   "name": "su_h0e",
+   "at": 14,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head byte 14",
+   "path": "title.race.race_setup.su_h0e"
+  },
+  {
+   "name": "su_laps",
+   "at": 15,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): set-up +0xF laps (pass 2, P2.2: 800356C0, 8003C3A0, 80017024); 1, 2, 255",
+   "role": "laps (255 in timed tests)",
+   "path": "title.race.race_setup.su_laps"
+  },
+  {
+   "name": "su_event_id_0",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 0)",
+   "path": "title.race.race_setup.su_event_id_0"
+  },
+  {
+   "name": "su_event_id_1",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 1)",
+   "path": "title.race.race_setup.su_event_id_1"
+  },
+  {
+   "name": "su_event_id_2",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 2)",
+   "path": "title.race.race_setup.su_event_id_2"
+  },
+  {
+   "name": "su_event_id_3",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 3)",
+   "path": "title.race.race_setup.su_event_id_3"
+  },
+  {
+   "name": "su_event_id_4",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 4)",
+   "path": "title.race.race_setup.su_event_id_4"
+  },
+  {
+   "name": "su_event_id_5",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 5)",
+   "path": "title.race.race_setup.su_event_id_5"
+  },
+  {
+   "name": "su_event_id_6",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 6)",
+   "path": "title.race.race_setup.su_event_id_6"
+  },
+  {
+   "name": "su_event_id_7",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 7)",
+   "path": "title.race.race_setup.su_event_id_7"
+  },
+  {
+   "name": "su_event_id_8",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 8)",
+   "path": "title.race.race_setup.su_event_id_8"
+  },
+  {
+   "name": "su_event_id_9",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 9)",
+   "path": "title.race.race_setup.su_event_id_9"
+  },
+  {
+   "name": "su_event_id_10",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 10)",
+   "path": "title.race.race_setup.su_event_id_10"
+  },
+  {
+   "name": "su_event_id_11",
+   "at": 27,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 11)",
+   "path": "title.race.race_setup.su_event_id_11"
+  },
+  {
+   "name": "su_event_id_12",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 12)",
+   "path": "title.race.race_setup.su_event_id_12"
+  },
+  {
+   "name": "su_event_id_13",
+   "at": 29,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 13)",
+   "path": "title.race.race_setup.su_event_id_13"
+  },
+  {
+   "name": "su_event_id_14",
+   "at": 30,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 14)",
+   "path": "title.race.race_setup.su_event_id_14"
+  },
+  {
+   "name": "su_event_id_15",
+   "at": 31,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 8004DCA0 and 8002B11C look the event record up by this text (8007821C(D_80092B64, set-up + 16)) for the target times (8003D764); \"LIA03\" etc., NUL padded",
+   "role": "event id text (u8 15)",
+   "path": "title.race.race_setup.su_event_id_15"
+  },
+  {
+   "name": "su_course_0",
+   "at": 32,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 0)",
+   "path": "title.race.race_setup.su_course_0"
+  },
+  {
+   "name": "su_course_1",
+   "at": 33,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 1)",
+   "path": "title.race.race_setup.su_course_1"
+  },
+  {
+   "name": "su_course_2",
+   "at": 34,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 2)",
+   "path": "title.race.race_setup.su_course_2"
+  },
+  {
+   "name": "su_course_3",
+   "at": 35,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 3)",
+   "path": "title.race.race_setup.su_course_3"
+  },
+  {
+   "name": "su_course_4",
+   "at": 36,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 4)",
+   "path": "title.race.race_setup.su_course_4"
+  },
+  {
+   "name": "su_course_5",
+   "at": 37,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 5)",
+   "path": "title.race.race_setup.su_course_5"
+  },
+  {
+   "name": "su_course_6",
+   "at": 38,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 6)",
+   "path": "title.race.race_setup.su_course_6"
+  },
+  {
+   "name": "su_course_7",
+   "at": 39,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 7)",
+   "path": "title.race.race_setup.su_course_7"
+  },
+  {
+   "name": "su_course_8",
+   "at": 40,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 8)",
+   "path": "title.race.race_setup.su_course_8"
+  },
+  {
+   "name": "su_course_9",
+   "at": 41,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 9)",
+   "path": "title.race.race_setup.su_course_9"
+  },
+  {
+   "name": "su_course_10",
+   "at": 42,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 10)",
+   "path": "title.race.race_setup.su_course_10"
+  },
+  {
+   "name": "su_course_11",
+   "at": 43,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 11)",
+   "path": "title.race.race_setup.su_course_11"
+  },
+  {
+   "name": "su_course_12",
+   "at": 44,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 12)",
+   "path": "title.race.race_setup.su_course_12"
+  },
+  {
+   "name": "su_course_13",
+   "at": 45,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 13)",
+   "path": "title.race.race_setup.su_course_13"
+  },
+  {
+   "name": "su_course_14",
+   "at": 46,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 14)",
+   "path": "title.race.race_setup.su_course_14"
+  },
+  {
+   "name": "su_course_15",
+   "at": 47,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 15)",
+   "path": "title.race.race_setup.su_course_15"
+  },
+  {
+   "name": "su_course_16",
+   "at": 48,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 16)",
+   "path": "title.race.race_setup.su_course_16"
+  },
+  {
+   "name": "su_course_17",
+   "at": 49,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 17)",
+   "path": "title.race.race_setup.su_course_17"
+  },
+  {
+   "name": "su_course_18",
+   "at": 50,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 18)",
+   "path": "title.race.race_setup.su_course_18"
+  },
+  {
+   "name": "su_course_19",
+   "at": 51,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 19)",
+   "path": "title.race.race_setup.su_course_19"
+  },
+  {
+   "name": "su_course_20",
+   "at": 52,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 20)",
+   "path": "title.race.race_setup.su_course_20"
+  },
+  {
+   "name": "su_course_21",
+   "at": 53,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 21)",
+   "path": "title.race.race_setup.su_course_21"
+  },
+  {
+   "name": "su_course_22",
+   "at": 54,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 22)",
+   "path": "title.race.race_setup.su_course_22"
+  },
+  {
+   "name": "su_course_23",
+   "at": 55,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 23)",
+   "path": "title.race.race_setup.su_course_23"
+  },
+  {
+   "name": "su_course_24",
+   "at": 56,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 24)",
+   "path": "title.race.race_setup.su_course_24"
+  },
+  {
+   "name": "su_course_25",
+   "at": 57,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 25)",
+   "path": "title.race.race_setup.su_course_25"
+  },
+  {
+   "name": "su_course_26",
+   "at": 58,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 26)",
+   "path": "title.race.race_setup.su_course_26"
+  },
+  {
+   "name": "su_course_27",
+   "at": 59,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 27)",
+   "path": "title.race.race_setup.su_course_27"
+  },
+  {
+   "name": "su_course_28",
+   "at": 60,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 28)",
+   "path": "title.race.race_setup.su_course_28"
+  },
+  {
+   "name": "su_course_29",
+   "at": 61,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 29)",
+   "path": "title.race.race_setup.su_course_29"
+  },
+  {
+   "name": "su_course_30",
+   "at": 62,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 30)",
+   "path": "title.race.race_setup.su_course_30"
+  },
+  {
+   "name": "su_course_31",
+   "at": 63,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass; text such as \"L_smokeymountain2\", NUL padded",
+   "role": "course name text (u8 31)",
+   "path": "title.race.race_setup.su_course_31"
+  },
+  {
+   "name": "su_w40",
+   "at": 64,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): copied into the saved replay's catalogue entry +0x44 by 80072408 / 800724A8 (only if the run is saved)",
+   "role": "set-up word +0x40",
+   "path": "title.race.race_setup.su_w40"
+  },
+  {
+   "name": "su_board_set_0",
+   "at": 68,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 0)",
+   "path": "title.race.race_setup.su_board_set_0"
+  },
+  {
+   "name": "su_board_set_1",
+   "at": 69,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 1)",
+   "path": "title.race.race_setup.su_board_set_1"
+  },
+  {
+   "name": "su_board_set_2",
+   "at": 70,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 2)",
+   "path": "title.race.race_setup.su_board_set_2"
+  },
+  {
+   "name": "su_board_set_3",
+   "at": 71,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 3)",
+   "path": "title.race.race_setup.su_board_set_3"
+  },
+  {
+   "name": "su_board_set_4",
+   "at": 72,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 4)",
+   "path": "title.race.race_setup.su_board_set_4"
+  },
+  {
+   "name": "su_board_set_5",
+   "at": 73,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 5)",
+   "path": "title.race.race_setup.su_board_set_5"
+  },
+  {
+   "name": "su_board_set_6",
+   "at": 74,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 6)",
+   "path": "title.race.race_setup.su_board_set_6"
+  },
+  {
+   "name": "su_board_set_7",
+   "at": 75,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 7)",
+   "path": "title.race.race_setup.su_board_set_7"
+  },
+  {
+   "name": "su_board_set_8",
+   "at": 76,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 8)",
+   "path": "title.race.race_setup.su_board_set_8"
+  },
+  {
+   "name": "su_board_set_9",
+   "at": 77,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 9)",
+   "path": "title.race.race_setup.su_board_set_9"
+  },
+  {
+   "name": "su_board_set_10",
+   "at": 78,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 10)",
+   "path": "title.race.race_setup.su_board_set_10"
+  },
+  {
+   "name": "su_board_set_11",
+   "at": 79,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 11)",
+   "path": "title.race.race_setup.su_board_set_11"
+  },
+  {
+   "name": "su_board_set_12",
+   "at": 80,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 12)",
+   "path": "title.race.race_setup.su_board_set_12"
+  },
+  {
+   "name": "su_board_set_13",
+   "at": 81,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 13)",
+   "path": "title.race.race_setup.su_board_set_13"
+  },
+  {
+   "name": "su_board_set_14",
+   "at": 82,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 14)",
+   "path": "title.race.race_setup.su_board_set_14"
+  },
+  {
+   "name": "su_board_set_15",
+   "at": 83,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574 matches it against the .crstims.tsd set names (the default D_8002F164 is used only when set-up +9 is 0; after the load +9 is 1); \"General01\" etc., NUL padded",
+   "role": "trackside board set name (u8 15)",
+   "path": "title.race.race_setup.su_board_set_15"
+  },
+  {
+   "name": "su_seed",
+   "at": 84,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): ovl0 80027574: seed of the board shuffle (800839F0); rewritten from 8007D14C(-1) only when the replay flag D_800A920C is 0, so a replay shows the stored shuffle",
+   "role": "board shuffle seed",
+   "path": "title.race.race_setup.su_seed"
+  },
+  {
+   "name": "su_h58",
+   "at": 88,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 80012CD4 (kind 3): car + 0x684 = v x 0x927C0 >> 12",
+   "role": "kind-3 car start value (unit not followed)",
+   "path": "title.race.race_setup.su_h58"
+  },
+  {
+   "name": "su_h5a_0",
+   "at": 90,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head bytes 0x5A..0x5B (u8 0)",
+   "path": "title.race.race_setup.su_h5a_0"
+  },
+  {
+   "name": "su_h5a_1",
+   "at": 91,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up head bytes 0x5A..0x5B (u8 1)",
+   "path": "title.race.race_setup.su_h5a_1"
+  },
+  {
+   "name": "entries",
+   "at": 92,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). six 208-byte car entries (80012CD4 walks them by kind)",
+   "role": "car entries",
+   "len": 1248,
+   "elem": [
+    {
+     "to": "RaceEntry"
+    }
+   ],
+   "path": "title.race.race_setup.entries"
+  },
+  {
+   "name": "su_t1340",
+   "at": 1340,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1340",
+   "path": "title.race.race_setup.su_t1340"
+  },
+  {
+   "name": "su_t1344",
+   "at": 1344,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1344",
+   "path": "title.race.race_setup.su_t1344"
+  },
+  {
+   "name": "su_t1348",
+   "at": 1348,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1348",
+   "path": "title.race.race_setup.su_t1348"
+  },
+  {
+   "name": "su_t1352",
+   "at": 1352,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1352",
+   "path": "title.race.race_setup.su_t1352"
+  },
+  {
+   "name": "su_t1356",
+   "at": 1356,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1356",
+   "path": "title.race.race_setup.su_t1356"
+  },
+  {
+   "name": "su_t1360",
+   "at": 1360,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1360",
+   "path": "title.race.race_setup.su_t1360"
+  },
+  {
+   "name": "su_t1364",
+   "at": 1364,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1364",
+   "path": "title.race.race_setup.su_t1364"
+  },
+  {
+   "name": "su_t1368",
+   "at": 1368,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1368",
+   "path": "title.race.race_setup.su_t1368"
+  },
+  {
+   "name": "su_t1372",
+   "at": 1372,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1372",
+   "path": "title.race.race_setup.su_t1372"
+  },
+  {
+   "name": "su_t1376",
+   "at": 1376,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1376",
+   "path": "title.race.race_setup.su_t1376"
+  },
+  {
+   "name": "su_t1380",
+   "at": 1380,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1380",
+   "path": "title.race.race_setup.su_t1380"
+  },
+  {
+   "name": "su_t1384",
+   "at": 1384,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1384",
+   "path": "title.race.race_setup.su_t1384"
+  },
+  {
+   "name": "su_t1388",
+   "at": 1388,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1388",
+   "path": "title.race.race_setup.su_t1388"
+  },
+  {
+   "name": "su_t1392",
+   "at": 1392,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1392",
+   "path": "title.race.race_setup.su_t1392"
+  },
+  {
+   "name": "su_t1396",
+   "at": 1396,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1396",
+   "path": "title.race.race_setup.su_t1396"
+  },
+  {
+   "name": "su_t1400",
+   "at": 1400,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1400",
+   "path": "title.race.race_setup.su_t1400"
+  },
+  {
+   "name": "su_t1404",
+   "at": 1404,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed; width from the decomp access census (structs.json G:D_801C9340)",
+   "role": "set-up value +1404",
+   "path": "title.race.race_setup.su_t1404"
+  },
+  {
+   "name": "su_t1406",
+   "at": 1406,
+   "ty": "i8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed; width from the decomp access census (structs.json G:D_801C9340)",
+   "role": "set-up value +1406",
+   "path": "title.race.race_setup.su_t1406"
+  },
+  {
+   "name": "su_t1407",
+   "at": 1407,
+   "ty": "i8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed; width from the decomp access census (structs.json G:D_801C9340)",
+   "role": "set-up value +1407",
+   "path": "title.race.race_setup.su_t1407"
+  },
+  {
+   "name": "su_t1408",
+   "at": 1408,
+   "ty": "i8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed; width from the decomp access census (structs.json G:D_801C9340)",
+   "role": "set-up value +1408",
+   "path": "title.race.race_setup.su_t1408"
+  },
+  {
+   "name": "su_t1409",
+   "at": 1409,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). set-up bytes 1340..1409; per-field role not followed",
+   "role": "set-up value +1409",
+   "path": "title.race.race_setup.su_t1409"
+  },
+  {
+   "name": "su_row_a",
+   "at": 1410,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 80011F64: with su_row_b, when both >= 0 it reads save + 15476 + a x 6696 + b x 164 + 156 bit 0x4000 into su_flags bit 3; -1 in all",
+   "role": "save table row a",
+   "path": "title.race.race_setup.su_row_a"
+  },
+  {
+   "name": "su_row_b",
+   "at": 1412,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 80011F64 (see su_row_a); -1 in all",
+   "role": "save table row b",
+   "path": "title.race.race_setup.su_row_b"
+  },
+  {
+   "name": "su_h586_0",
+   "at": 1414,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up bytes 0x586..0x587 (u8 0)",
+   "path": "title.race.race_setup.su_h586_0"
+  },
+  {
+   "name": "su_h586_1",
+   "at": 1415,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): race set-up byte (save + 0xBF7C + n), live after the load; the replay writer 80069858 copies the whole set-up if the run is saved; per-byte role not followed in this pass",
+   "role": "set-up bytes 0x586..0x587 (u8 1)",
+   "path": "title.race.race_setup.su_h586_1"
+  },
+  {
+   "name": "su_flags",
+   "at": 1416,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race set-up (save + 0xBF7C = D_801C9340 + 49020; the replay files carry it whole, the gmr loader 800699D4 and the lgf loader 8004E3B4 load it over the live set-up). as the licence demo's set-up (statuses as proved for that load): lgf (ovl0 8004E3B4 loads it over save + 0xBF7C, then the race restarts on it in replay mode): 80011F64 clears bit 3 and sets it from the save table (su_row_a / b); other bits not followed",
+   "role": "set-up flag word",
+   "path": "title.race.race_setup.su_flags"
+  }
+ ]
+}

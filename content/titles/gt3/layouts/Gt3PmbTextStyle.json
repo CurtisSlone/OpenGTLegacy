@@ -1,0 +1,88 @@
+{
+ "title": "gt3",
+ "name": "Gt3PmbTextStyle",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3PmbTextStyle",
+ "fields": [
+  {
+   "name": "one",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "role": "1",
+   "unit": "",
+   "evidence": "Rev menu.md (facts only)",
+   "path": "title.menu.pmb_text_style.one"
+  },
+  {
+   "name": "align",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "anchor (low nibble), marquee 0x10, typewriter 0x20",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_text_style.align"
+  },
+  {
+   "name": "r",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_text_style.r"
+  },
+  {
+   "name": "g",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_text_style.g"
+  },
+  {
+   "name": "b",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_text_style.b"
+  },
+  {
+   "name": "a",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "0x80 = opaque",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_text_style.a"
+  },
+  {
+   "name": "text",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "string offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_text_style.text"
+  },
+  {
+   "name": "font",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "font spec offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_text_style.font"
+  }
+ ]
+}

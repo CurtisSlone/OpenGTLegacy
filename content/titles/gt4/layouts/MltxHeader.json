@@ -1,0 +1,56 @@
+{
+ "title": "gt4",
+ "name": "MltxHeader",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt4/samples/MltxHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'MLTX'",
+   "evidence": "GT3 Revisited text.md:74-99 (MLTX, \"unchanged\" per GT4 Revisited FORMATS.md); GT4 has 11 pools (file size = pool offset + 11 x pool size)",
+   "path": "title.gt4.misc.mltx_header.magic"
+  },
+  {
+   "name": "version",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "version (2)",
+   "evidence": "GT3 Revisited text.md:74-99 (MLTX, \"unchanged\" per GT4 Revisited FORMATS.md); GT4 has 11 pools (file size = pool offset + 11 x pool size)",
+   "path": "title.gt4.misc.mltx_header.version"
+  },
+  {
+   "name": "pools",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of language pool 0",
+   "evidence": "GT3 Revisited text.md:74-99 (MLTX, \"unchanged\" per GT4 Revisited FORMATS.md); GT4 has 11 pools (file size = pool offset + 11 x pool size)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.mltx_header.pools"
+  },
+  {
+   "name": "entries",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "entry count",
+   "evidence": "GT3 Revisited text.md:74-99 (MLTX, \"unchanged\" per GT4 Revisited FORMATS.md); GT4 has 11 pools (file size = pool offset + 11 x pool size)",
+   "path": "title.gt4.misc.mltx_header.entries"
+  },
+  {
+   "name": "pool_size",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "bytes per language pool",
+   "evidence": "GT3 Revisited text.md:74-99 (MLTX, \"unchanged\" per GT4 Revisited FORMATS.md); GT4 has 11 pools (file size = pool offset + 11 x pool size)",
+   "unit": "bytes",
+   "path": "title.gt4.misc.mltx_header.pool_size"
+  }
+ ],
+ "note": "text/realtime.dat: header, entries, keys (TextByte), then the language pools (TextByte: each value NUL padded to the longest translation)"
+}

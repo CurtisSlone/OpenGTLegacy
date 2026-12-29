@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-open-classic
+name: "Classic Car Cup"
+entry:
+  year: { max: 1979 }
+  power_hp: { max: 250 }
+opponents:
+  pace_s: [104, 122]
+races:
+  - laps: 2
+    courses: [gt4-fisco-old, gt2-testline, gt3-apricot, gt1-testline]
+  - laps: 3
+    courses: [gt4-tsukuba, gt2-autumn, gt1-autumn, gt3-midfield]
+  - laps: 2
+    courses: [gt1-mountain, gt2-mountain, gt4-trialmt, gt3-trialmt]
+  - laps: 2
+    courses: [gt2-rev_roma, gt3-r-rome, gt1-rev-circuit, gt4-r-seoul]
+  - laps: 2
+    courses: [gt3-r-apricot, gt2-new_parmas_rev, gt4-r-apricot, gt1-rev-mountain]
+pays: [3000, 1800, 1200, 800, 600, 400]
+title_bonus: 12000
+prize:
+  cars: [gt4-niss0001, gt2-n24zn]

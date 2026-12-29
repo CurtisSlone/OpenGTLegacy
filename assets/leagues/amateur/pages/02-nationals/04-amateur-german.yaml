@@ -1,0 +1,21 @@
+version: 1
+id: gtl-event-amateur-german
+name: "German Nationals"
+entry:
+  countries: [DE]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [99, 107]
+races:
+  - laps: 3
+    courses: [gt2-reverse, gt4-r-apricot, gt3-r-apricot, gt1-rev-mountain]
+  - laps: 3
+    courses: [gt4-highspeedring, gt2-testline, gt1-testline, gt3-midfield]
+  - laps: 2
+    courses: [gt3-route11, gt1-outbahn, gt4-route5, gt2-highway]
+  - laps: 4
+    courses: [gt1-rev-shortway, gt2-rshortway, gt4-r-route5-club, gt3-r-deepforest]
+  - laps: 3
+    courses: [gt3-r-trialmt, gt1-rev-mountain, gt2-rev_mountain, gt4-r-trialmt]
+prize:
+  cars: [gt4-bmw-0008, gt2-gmc4n, gt3-au0005]

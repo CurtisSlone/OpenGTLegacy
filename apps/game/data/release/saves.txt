@@ -1,0 +1,5 @@
+Your careers (career.gtls, career-2.gtls and so on, each with its backup, .bak) and your ghosts (ghosts.gtlg). Copy this
+folder to keep them safe.
+
+To start from a Gran Turismo 2 memory card, put the card file (.mcd, .mcr) or save (.gt2s) in here and choose it in New
+Game, or import it in the Garage later. The card is only read.

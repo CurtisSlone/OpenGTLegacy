@@ -1,0 +1,49 @@
+{
+ "title": "gt2",
+ "name": "DbTireSize",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbTireSize",
+ "fields": [
+  {
+   "name": "rim",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092A64/A74 [0x66/0x67]; 80075EBC",
+   "role": "rim diameter",
+   "unit": "m (inch byte)",
+   "path": ".size.rim_m",
+   "scale": 0.0254
+  },
+  {
+   "name": "width",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x68/0x69]",
+   "role": "width = v*10 + 5 mm",
+   "unit": "10 mm (+5); fill: m",
+   "path": ".size.width_m",
+   "fill": "(raw(width) * 10 + 5) / 1000"
+  },
+  {
+   "name": "profile",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x6A/0x6B]",
+   "role": "aspect = v*5 %",
+   "unit": "fraction (5 % steps)",
+   "path": ".size.aspect",
+   "scale": 0.05
+  },
+  {
+   "name": "unread_03",
+   "at": 3,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  }
+ ]
+}

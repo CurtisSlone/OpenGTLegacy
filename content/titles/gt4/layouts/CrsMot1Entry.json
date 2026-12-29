@@ -1,0 +1,113 @@
+{
+ "title": "gt4",
+ "name": "CrsMot1Entry",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsMot1Entry",
+ "fields": [
+  {
+   "name": "clips",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the clip numbers (CrsMot1ClipIndex x clips_n)",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_mot1_entry.clips"
+  },
+  {
+   "name": "start",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "start time in the sequence",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "s",
+   "path": "title.gt4.course.crs_mot1_entry.start"
+  },
+  {
+   "name": "offset",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "offset into the clips",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "s",
+   "path": "title.gt4.course.crs_mot1_entry.offset"
+  },
+  {
+   "name": "duration",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "duration",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "s",
+   "path": "title.gt4.course.crs_mot1_entry.duration"
+  },
+  {
+   "name": "clips_n",
+   "at": 16,
+   "ty": "u16",
+   "status": "p",
+   "role": "clip count (several: blended by the caller's place, or picked)",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_mot1_entry.clips_n"
+  },
+  {
+   "name": "reversed",
+   "at": 18,
+   "ty": "u8",
+   "status": "p",
+   "role": "played backwards (bool)",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_mot1_entry.reversed"
+  },
+  {
+   "name": "mode",
+   "at": 19,
+   "ty": "u8",
+   "status": "p",
+   "role": "leave mode when passed: 0 at its end, 1 when its loop allows, 2 at once",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_mot1_entry.mode"
+  },
+  {
+   "name": "held",
+   "at": 20,
+   "ty": "u8",
+   "status": "p",
+   "role": "held at its end (bool)",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_mot1_entry.held"
+  },
+  {
+   "name": "zero_15",
+   "at": 21,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on all",
+   "evidence": "census",
+   "len": 3
+  },
+  {
+   "name": "name",
+   "at": 24,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the entry name (0 none)",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_mot1_entry.name"
+  },
+  {
+   "name": "number",
+   "at": 28,
+   "ty": "i32",
+   "status": "p",
+   "role": "the number a caller asks for (-1 none)",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_mot1_entry.number"
+  }
+ ],
+ "note": "Mot1 sequence entries"
+}

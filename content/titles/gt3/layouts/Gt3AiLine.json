@@ -1,0 +1,26 @@
+{
+ "title": "gt3",
+ "name": "Gt3AiLine",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3AiLine",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "nodes in the line (0: an empty line)",
+   "unit": "",
+   "evidence": "gt3-decomp T368 Line.count",
+   "path": "title.course.ai_line.count",
+   "link": {
+    "to": "Gt3AiNode",
+    "at": true,
+    "after": true,
+    "count": "count",
+    "list": true,
+    "base": "title.course.ai.nodes"
+   }
+  }
+ ]
+}

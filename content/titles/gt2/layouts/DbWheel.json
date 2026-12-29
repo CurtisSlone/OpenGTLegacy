@@ -1,0 +1,83 @@
+{
+ "title": "gt2",
+ "name": "DbWheel",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbWheel",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076ED0 (OR into set-up word 0), 80021AF8, 80021B24",
+   "role": "wheel id",
+   "path": "title.cardb.db_wheel.id"
+  },
+  {
+   "name": "unread_04",
+   "at": 4,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader; {0,1}",
+   "role": "unread"
+  },
+  {
+   "name": "unread_05",
+   "at": 5,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "variant_rm",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80021B24, 80021BD8 (& 31)",
+   "role": "variant on a racing-modified car",
+   "bits": [
+    0,
+    5
+   ],
+   "path": "title.cardb.db_wheel.variant_rm"
+  },
+  {
+   "name": "variant_rm_hi",
+   "at": 6,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "& 31 drops bits 5-7",
+   "role": "unread",
+   "bits": [
+    5,
+    3
+   ]
+  },
+  {
+   "name": "variant",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80076ED0 (& 31) -> set-up word 0 bits 8-12",
+   "role": "wheel variant",
+   "bits": [
+    0,
+    5
+   ],
+   "path": "title.cardb.db_wheel.variant"
+  },
+  {
+   "name": "variant_hi",
+   "at": 7,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "& 31 drops bits 5-7",
+   "role": "unread",
+   "bits": [
+    5,
+    3
+   ]
+  }
+ ]
+}

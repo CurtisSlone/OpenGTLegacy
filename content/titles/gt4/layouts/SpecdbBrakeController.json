@@ -1,0 +1,50 @@
+{
+ "title": "gt4",
+ "name": "SpecdbBrakeController",
+ "size": 11,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbBrakeController",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_brake_controller.price"
+  },
+  {
+   "name": "stage",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage (0 stock)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_brake_controller.stage"
+  },
+  {
+   "name": "front",
+   "at": 3,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "{steps, min, max, default step}; ABS gain = value / 10",
+   "evidence": "00441970 -> 003F9870",
+   "len": 4,
+   "path": "title.gt4.specdb.specdb_brake_controller.front"
+  },
+  {
+   "name": "rear",
+   "at": 7,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "00441970",
+   "len": 4,
+   "path": "title.gt4.specdb.specdb_brake_controller.rear"
+  }
+ ],
+ "tables": [
+  "BRAKECONTROLLER"
+ ]
+}

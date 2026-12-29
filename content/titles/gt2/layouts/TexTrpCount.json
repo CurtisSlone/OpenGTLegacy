@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "TexTrpCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexTrpCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80027254 loops count times (count - 1 != -1)",
+   "role": "number of TIMs in the pack",
+   "unit": "TIMs",
+   "path": "title.texture.tex_trp_count.count"
+  }
+ ]
+}

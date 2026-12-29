@@ -1,0 +1,22 @@
+{
+ "title": "gt2",
+ "name": "MenuGmrBlockUnused",
+ "size": 128,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGmrBlockUnused",
+ "fields": [
+  {
+   "name": "block",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); blocks (file + 5504 + 128 b) in no played demo's chain",
+   "role": "unused block",
+   "len": 128,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  }
+ ]
+}

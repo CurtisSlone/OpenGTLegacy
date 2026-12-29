@@ -1,0 +1,44 @@
+{
+ "title": "gt2",
+ "name": "OvlGlyphMetric",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/OvlGlyphMetric",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "ovl4 D_80051FC4 (24 rows of 8 bytes): glyph metrics; ovl4 8001F210 matches +0 (id), 8001FB24 / 8001FB7C sum +6 (width), 8001F96C adds +2, +4 to the pen position and reads +6; ",
+   "role": "glyph id",
+   "path": "title.program.ovl_glyph_metric.id"
+  },
+  {
+   "name": "dx",
+   "at": 2,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "ovl4 D_80051FC4 (24 rows of 8 bytes): glyph metrics; ovl4 8001F210 matches +0 (id), 8001FB24 / 8001FB7C sum +6 (width), 8001F96C adds +2, +4 to the pen position and reads +6; ",
+   "role": "x offset",
+   "path": "title.program.ovl_glyph_metric.dx"
+  },
+  {
+   "name": "dy",
+   "at": 4,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "ovl4 D_80051FC4 (24 rows of 8 bytes): glyph metrics; ovl4 8001F210 matches +0 (id), 8001FB24 / 8001FB7C sum +6 (width), 8001F96C adds +2, +4 to the pen position and reads +6; ",
+   "role": "y offset",
+   "path": "title.program.ovl_glyph_metric.dy"
+  },
+  {
+   "name": "width",
+   "at": 6,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "ovl4 D_80051FC4 (24 rows of 8 bytes): glyph metrics; ovl4 8001F210 matches +0 (id), 8001FB24 / 8001FB7C sum +6 (width), 8001F96C adds +2, +4 to the pen position and reads +6; ",
+   "role": "advance width",
+   "path": "title.program.ovl_glyph_metric.width"
+  }
+ ]
+}

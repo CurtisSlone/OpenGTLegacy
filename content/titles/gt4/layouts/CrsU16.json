@@ -1,0 +1,18 @@
+{
+ "title": "gt4",
+ "name": "CrsU16",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsU16",
+ "fields": [
+  {
+   "name": "value",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "role": "Vls0 sample point model list word: the first is the count, then model indices",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap",
+   "path": "title.gt4.course.crs_u16.value"
+  }
+ ],
+ "note": "Vls0 point model lists {u16 n, n x u16} (CrsVls0Point +0); the cells (+0x14 table) hold 0-terminated point offsets (CrsOffset)"
+}

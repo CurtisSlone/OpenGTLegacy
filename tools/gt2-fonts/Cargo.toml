@@ -1,0 +1,24 @@
+[package]
+name = "gt2-fonts"
+description = "GT2's sprite fonts and HUD numerals read from the player's disc and traced into vector OpenType (CFF) fonts, with a specimen and a match check per font."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "gt2-fonts"
+path = "src/main.rs"
+
+[dependencies]
+ovol.workspace = true
+title-disc.workspace = true
+title-gt2 = { path = "../../content/titles/gt2" }
+miniz_oxide.workspace = true
+png.workspace = true
+# Reads the written fonts back for the match check and the specimens (the version already in the lock, via eframe).
+skrifa = "=0.42.1"
+glyph-trace.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,17 @@
+version: 1
+id: gtl-event-master-snow
+name: "World Rally: Snow"
+entry:
+  tires: snow
+  tags: [rally]
+races:
+  - laps: 6
+    courses: [gt4-icerace, gt2-nn_dirt_2, gt3-smtsouth]
+  - laps: 4
+    courses: [gt4-nursnow, gt3-smtnorth, gt2-no_name_dirt]
+  - laps: 6
+    courses: [gt4-r-icerace, gt2-nn_dirt_2_rev, gt3-r-smtsouth]
+  - laps: 4
+    courses: [gt4-r-nursnow, gt3-r-smtnorth, gt2-no_name_dirt_rev]
+prize:
+  cars: [gt4-fdeu0004, gt2-m2w5r, gt3-la0011]

@@ -1,0 +1,25 @@
+{
+ "title": "gt2",
+ "name": "MenuPageHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuPageHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; it starts at +4 (800213B0 reads p0 + 4); no other reader of the page buffer (D_800529B4 users: 80020D44 set, 800211E8, 800213B0); \"GM\" 03 00 in all 16,802 pages",
+   "role": "page tag"
+  },
+  {
+   "name": "groups",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; loop bound (r_s3); the groups are also copied to D_800529C4 with this count (8008CEF0) and drawn by 80022264 -> 800220B4 when nonzero; 0..3",
+   "role": "sprite groups",
+   "path": "title.menu.menu_page_head.groups"
+  }
+ ]
+}

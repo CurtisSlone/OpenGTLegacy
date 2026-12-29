@@ -1,0 +1,28 @@
+{
+ "title": "gt1",
+ "name": "CourseCameraPathHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseCameraPathHead",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "paths 800249CC (size) and 8001D308 (0 -> linear 8001CD38, 1 -> cubic 8001CE98)",
+   "role": "path kind",
+   "enum": {
+    "0": "linear",
+    "1": "cubic"
+   }
+  },
+  {
+   "name": "points",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800249CC / 8001CD58 lhu +2",
+   "role": "point count"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "title": "gt3",
+ "name": "Gt3Propshaft",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Propshaft",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.propshaft.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.propshaft.car"
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.propshaft.stage"
+  },
+  {
+   "name": "friction_pct",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "engine friction multiplier",
+   "unit": "%",
+   "evidence": "prop_shaft()",
+   "path": "title.paramdb.propshaft.friction_pct"
+  },
+  {
+   "name": "wheel_front_pct",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.propshaft.wheel_front_pct"
+  },
+  {
+   "name": "wheel_rear_pct",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.propshaft.wheel_rear_pct"
+  },
+  {
+   "name": "shaft_front_pct",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.propshaft.shaft_front_pct"
+  },
+  {
+   "name": "shaft_rear_pct",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.propshaft.shaft_rear_pct"
+  },
+  {
+   "name": "unused_16",
+   "at": 22,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "PropellerShaftRecord.unk_16",
+   "path": "",
+   "len": 6
+  },
+  {
+   "name": "price",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.propshaft.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t16"
+ ]
+}

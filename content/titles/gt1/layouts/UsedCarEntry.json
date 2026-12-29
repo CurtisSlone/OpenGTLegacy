@@ -1,0 +1,45 @@
+{
+ "title": "gt1",
+ "name": "UsedCarEntry",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/UsedCarEntry",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU 80011014: x 1000 into the list row +0x10, the unit of SPEC +0x184 (1/100 Cr); the buy 80011A48 takes it in place of +0x184",
+   "role": "used price",
+   "unit": "Cr",
+   "scale": 10.0,
+   "path": "title.gt1.used_car_entry.price_cr"
+  },
+  {
+   "name": "spec_record",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU 80010FA8 & 0x1FF; the 62 values are the SPEC records with lot = used lot only",
+   "role": "SPEC record (0-based)",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.gt1.used_car_entry.car"
+  },
+  {
+   "name": "color_code",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU 8001105C >> 9 -> 80010CFC: the paint code character",
+   "role": "paint code (ASCII)",
+   "bits": [
+    9,
+    7
+   ],
+   "path": "title.gt1.used_car_entry.paint"
+  }
+ ]
+}

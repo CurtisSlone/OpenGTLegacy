@@ -1,0 +1,451 @@
+{
+ "title": "gt2",
+ "name": "CarModelHead",
+ "size": 2180,
+ "samples": "$GTL_SAMPLES/gt2/samples/CarModelHead",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader: 80060F2C reads from 0x868; GT\\x02 + 0 in every file",
+   "role": "file tag"
+  },
+  {
+   "name": "shadow_ptr_ram",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "written by 80060F2C (shadow pointer) before any read; 0 in file",
+   "role": "RAM slot"
+  },
+  {
+   "name": "tread_color",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80067354 reads M+8+4*row (row = DrawInfo+1, 0 in every menu) into scratch 0x3B0; 80066E08 tread POLY_F4 (0x00FFFFFF & v) | 0x28000000; overwritten by 8006146C in races (80028D88 rows 0..3) and in menus only with a wheel id (8001AC20, 8001AEF8, ovl2 80015A98); stock wheel records all have id 0, so the garage, ovl4 car displays and arcade menus draw the file value (0 = black treads)",
+   "role": "tread color for menu cars with no wheel id (BBGGRR)",
+   "bits": [
+    0,
+    24
+   ],
+   "path": "title.car_model.car_model_head.tread_color"
+  },
+  {
+   "name": "tread_color_hi",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "masked off by 80066E08 (& 0x00FFFFFF); 0 in all",
+   "role": "unused",
+   "bits": [
+    24,
+    8
+   ]
+  },
+  {
+   "name": "tread_rows_ram_0",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "rows 1..3 are read only in races, where 80028D88 writes all rows (8006146C) before any draw; zeros in the file",
+   "role": "RAM tread rows 1..3 (u32 0)"
+  },
+  {
+   "name": "tread_rows_ram_1",
+   "at": 16,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "rows 1..3 are read only in races, where 80028D88 writes all rows (8006146C) before any draw; zeros in the file",
+   "role": "RAM tread rows 1..3 (u32 1)"
+  },
+  {
+   "name": "tread_rows_ram_2",
+   "at": 20,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "rows 1..3 are read only in races, where 80028D88 writes all rows (8006146C) before any draw; zeros in the file",
+   "role": "RAM tread rows 1..3 (u32 2)"
+  },
+  {
+   "name": "menu_tire_radius_f",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80061414 -> 80061218 (garage 8001AC20, 8001AEF8, ovl2 80015A98); radius also 80061454 (menu car lift); race 80017F2C overwrites the result",
+   "role": "front menu tire radius",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.menu_tire_radius_f",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "menu_tire_width_f",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80061414 -> 80061218 (garage 8001AC20, 8001AEF8, ovl2 80015A98); radius also 80061454 (menu car lift); race 80017F2C overwrites the result",
+   "role": "front menu tire width",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.menu_tire_width_f",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "menu_tire_radius_r",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80061414 -> 80061218 (garage 8001AC20, 8001AEF8, ovl2 80015A98); radius also 80061454 (menu car lift); race 80017F2C overwrites the result",
+   "role": "rear menu tire radius",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.menu_tire_radius_r",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "menu_tire_width_r",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80061414 -> 80061218 (garage 8001AC20, 8001AEF8, ovl2 80015A98); radius also 80061454 (menu car lift); race 80017F2C overwrites the result",
+   "role": "rear menu tire width",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.menu_tire_width_r",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel0_x",
+   "at": 32,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl0 80017E00 -> 80017DA4: track = 2*(|x| - tire_w/2)",
+   "role": "wheel 0 x (outer face of the tire)",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel0_x",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel0_y",
+   "at": 34,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800613A0 (menus, DrawInfo wheel y); wheel 0 also 80061454; races do not read y",
+   "role": "wheel 0 y",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel0_y",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel0_z",
+   "at": 36,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl0 80017F2C (race wheel z -> car+0x7D0+16w), 800613A0 (menus)",
+   "role": "wheel 0 z",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel0_z",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel0_menu_x",
+   "at": 38,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800613A0 (garage/menu DrawInfo wheel x)",
+   "role": "wheel 0 menu x",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel0_menu_x",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel1_x",
+   "at": 40,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader: races read x of wheels 0 and 2 only (80017E00); menus use menu_x (800613A0)",
+   "role": "wheel 1 x (outer face of the tire)",
+   "unit": "m",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel1_y",
+   "at": 42,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800613A0 (menus, DrawInfo wheel y); wheel 0 also 80061454; races do not read y",
+   "role": "wheel 1 y",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel1_y",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel1_z",
+   "at": 44,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl0 80017F2C (race wheel z -> car+0x7D0+16w), 800613A0 (menus)",
+   "role": "wheel 1 z",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel1_z",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel1_menu_x",
+   "at": 46,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800613A0 (garage/menu DrawInfo wheel x)",
+   "role": "wheel 1 menu x",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel1_menu_x",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel2_x",
+   "at": 48,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl0 80017E00 -> 80017DA4: track = 2*(|x| - tire_w/2)",
+   "role": "wheel 2 x (outer face of the tire)",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel2_x",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel2_y",
+   "at": 50,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800613A0 (menus, DrawInfo wheel y); wheel 0 also 80061454; races do not read y",
+   "role": "wheel 2 y",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel2_y",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel2_z",
+   "at": 52,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl0 80017F2C (race wheel z -> car+0x7D0+16w), 800613A0 (menus)",
+   "role": "wheel 2 z",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel2_z",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel2_menu_x",
+   "at": 54,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800613A0 (garage/menu DrawInfo wheel x)",
+   "role": "wheel 2 menu x",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel2_menu_x",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel3_x",
+   "at": 56,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader: races read x of wheels 0 and 2 only (80017E00); menus use menu_x (800613A0)",
+   "role": "wheel 3 x (outer face of the tire)",
+   "unit": "m",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel3_y",
+   "at": 58,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800613A0 (menus, DrawInfo wheel y); wheel 0 also 80061454; races do not read y",
+   "role": "wheel 3 y",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel3_y",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel3_z",
+   "at": 60,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl0 80017F2C (race wheel z -> car+0x7D0+16w), 800613A0 (menus)",
+   "role": "wheel 3 z",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel3_z",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "wheel3_menu_x",
+   "at": 62,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800613A0 (garage/menu DrawInfo wheel x)",
+   "role": "wheel 3 menu x",
+   "unit": "m",
+   "path": "title.car_model.car_model_head.wheel3_menu_x",
+   "scale": 0.000244140625
+  },
+  {
+   "name": "tpage_ram",
+   "at": 64,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "written by 80060F2C (hub tpage/CLUT) before any read",
+   "role": "RAM slot"
+  },
+  {
+   "name": "tire_geom_ram",
+   "at": 68,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "written by 80061218 (race 80017F2C, garage 8001AC20 / 8001AEF8, ovl2 80015A98) before every wheel draw (80067000 / 80066E08); the models drawn without it (ovl0 slot 24 licence boards gt-?n via 8004DE60, slot 25 gtprz via 80059770, ovl2 t002n) are drawn body only (80048674 p4 = 1 -> 80048448; ovl2 800146EC): the file zeros are never read",
+   "role": "tire geometry (RAM), file zeros",
+   "len": 2084,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  },
+  {
+   "name": "lod_count",
+   "at": 2152,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80060F2C, 8007ACD8, 8007AE04",
+   "role": "LOD count (3)",
+   "path": "title.car_model.car_model_head.lod_count"
+  },
+  {
+   "name": "lod0_key_lo",
+   "at": 2156,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "8007ACD8 squares key_u32 >> 14: bits 0-13 dropped",
+   "role": "key low bits",
+   "bits": [
+    0,
+    14
+   ]
+  },
+  {
+   "name": "lod0_key_lo_live",
+   "at": 2156,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007ACD8: (key_u32 >> 14)^2, so bits 14-15 enter the key (0 on disc)",
+   "role": "key bits 14-15",
+   "bits": [
+    14,
+    2
+   ],
+   "path": "title.car_model.car_model_head.lod0_key_lo_live"
+  },
+  {
+   "name": "lod0_max_dist",
+   "at": 2158,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007ACD8 -> 8007AE04 via 80067354: drawn while t17 < ((key>>14)^2), t17 = squared distance in 1/4 m scaled by view+0x78; view+0x78 = ((max(w,h)/2) << 12) / H written only by 8007B284; race views (80010088) are 320 wide; H 277/216/190 for the player cameras (80010298, save +0xB2), TV 74..32767, fly-by 160..921; only cars other than the watched one are tested (800140A4 DrawInfo+0); the mirror and menus force the LOD",
+   "role": "LOD 0 switch distance: v x H / 160 m in race views (default H 216: LOD 0 < 6.75 m, LOD 1 < 20.3 m, LOD 2 < 405 m, beyond: not drawn)",
+   "unit": "m at H = 160 (race view: v x H / 160 m)",
+   "path": "title.car_model.car_model_head.lod0_max_dist"
+  },
+  {
+   "name": "lod0_offset",
+   "at": 2160,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "overwritten by 80060F2C with a pointer derived from the counts",
+   "role": "file offset of the LOD block"
+  },
+  {
+   "name": "lod1_key_lo",
+   "at": 2164,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "8007ACD8 squares key_u32 >> 14: bits 0-13 dropped",
+   "role": "key low bits",
+   "bits": [
+    0,
+    14
+   ]
+  },
+  {
+   "name": "lod1_key_lo_live",
+   "at": 2164,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007ACD8: (key_u32 >> 14)^2, so bits 14-15 enter the key (0 on disc)",
+   "role": "key bits 14-15",
+   "bits": [
+    14,
+    2
+   ],
+   "path": "title.car_model.car_model_head.lod1_key_lo_live"
+  },
+  {
+   "name": "lod1_max_dist",
+   "at": 2166,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007ACD8 -> 8007AE04 via 80067354: drawn while t17 < ((key>>14)^2), t17 = squared distance in 1/4 m scaled by view+0x78; view+0x78 = ((max(w,h)/2) << 12) / H written only by 8007B284; race views (80010088) are 320 wide; H 277/216/190 for the player cameras (80010298, save +0xB2), TV 74..32767, fly-by 160..921; only cars other than the watched one are tested (800140A4 DrawInfo+0); the mirror and menus force the LOD",
+   "role": "LOD 1 switch distance: v x H / 160 m in race views (default H 216: LOD 0 < 6.75 m, LOD 1 < 20.3 m, LOD 2 < 405 m, beyond: not drawn)",
+   "unit": "m at H = 160 (race view: v x H / 160 m)",
+   "path": "title.car_model.car_model_head.lod1_max_dist"
+  },
+  {
+   "name": "lod1_offset",
+   "at": 2168,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "overwritten by 80060F2C with a pointer derived from the counts",
+   "role": "file offset of the LOD block"
+  },
+  {
+   "name": "lod2_key_lo",
+   "at": 2172,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "8007ACD8 squares key_u32 >> 14: bits 0-13 dropped",
+   "role": "key low bits",
+   "bits": [
+    0,
+    14
+   ]
+  },
+  {
+   "name": "lod2_key_lo_live",
+   "at": 2172,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007ACD8: (key_u32 >> 14)^2, so bits 14-15 enter the key (0 on disc)",
+   "role": "key bits 14-15",
+   "bits": [
+    14,
+    2
+   ],
+   "path": "title.car_model.car_model_head.lod2_key_lo_live"
+  },
+  {
+   "name": "lod2_max_dist",
+   "at": 2174,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007ACD8 -> 8007AE04 via 80067354: drawn while t17 < ((key>>14)^2), t17 = squared distance in 1/4 m scaled by view+0x78; view+0x78 = ((max(w,h)/2) << 12) / H written only by 8007B284; race views (80010088) are 320 wide; H 277/216/190 for the player cameras (80010298, save +0xB2), TV 74..32767, fly-by 160..921; only cars other than the watched one are tested (800140A4 DrawInfo+0); the mirror and menus force the LOD",
+   "role": "LOD 2 switch distance: v x H / 160 m in race views (default H 216: LOD 0 < 6.75 m, LOD 1 < 20.3 m, LOD 2 < 405 m, beyond: not drawn)",
+   "unit": "m at H = 160 (race view: v x H / 160 m)",
+   "path": "title.car_model.car_model_head.lod2_max_dist"
+  },
+  {
+   "name": "lod2_offset",
+   "at": 2176,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "overwritten by 80060F2C with a pointer derived from the counts",
+   "role": "file offset of the LOD block"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "TexIconImage",
+ "size": 32768,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexIconImage",
+ "fields": [
+  {
+   "name": "pixels",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl4 80020EB8 (slot D_80052968[language].+2; usa 204): LoadImage (704, 0, 64 x 256) (rule 2); the language byte D_801C9340[0] is written by the title state 800172A4 (8006CED4 choice of 7)",
+   "role": "menu icon and button art with their CLUTs (raw VRAM block)",
+   "len": 32768,
+   "path": "title.texture.tex_icon_image.pixels"
+  }
+ ]
+}

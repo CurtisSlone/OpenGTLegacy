@@ -1,0 +1,42 @@
+{
+ "title": "gt3",
+ "name": "Gt3GcfSectionRef",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GcfSectionRef",
+ "fields": [
+  {
+   "name": "type",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section type (3, 7, 9 only in demoplay.gcf: skipped by GT3)",
+   "unit": "",
+   "evidence": "GcfSectionRef.type",
+   "path": "title.gameconf.gcf_section_ref.type",
+   "enum": {
+    "0": "general",
+    "3": "type3 (skipped)",
+    "4": "events",
+    "6": "table_06",
+    "7": "type7 (skipped)",
+    "8": "courses",
+    "9": "type9 (skipped)",
+    "10": "services",
+    "12": "demos",
+    "13": "card_demos",
+    "14": "cars",
+    "15": "prizes"
+   }
+  },
+  {
+   "name": "data",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the section from the file start",
+   "unit": "bytes",
+   "evidence": "",
+   "path": "title.gameconf.gcf_section_ref.data"
+  }
+ ]
+}

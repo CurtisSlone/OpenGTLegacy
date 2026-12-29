@@ -1,0 +1,28 @@
+{
+ "title": "gt3",
+ "name": "Gt3GcfHeader",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GcfHeader",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "sections",
+   "unit": "",
+   "evidence": "gcf_relocate_header (gt3-decomp T435..T445 gameconf/product.gcf (gcf_internal.h))",
+   "path": "title.gameconf.gcf_header.count"
+  },
+  {
+   "name": "sections",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the section refs",
+   "unit": "bytes",
+   "evidence": "",
+   "path": "title.gameconf.gcf_header.sections"
+  }
+ ]
+}

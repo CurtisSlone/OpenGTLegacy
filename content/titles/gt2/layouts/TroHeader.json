@@ -1,0 +1,1039 @@
+{
+ "title": "gt2",
+ "name": "TroHeader",
+ "size": 412,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroHeader",
+ "fields": [
+  {
+   "name": "tag_0",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8002714C reads 0x10..0x20 and 0x118 only; constant in 125/125",
+   "role": "@(#)GT-PS (u32 0)"
+  },
+  {
+   "name": "tag_1",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8002714C reads 0x10..0x20 and 0x118 only; constant in 125/125",
+   "role": "@(#)GT-PS (u32 1)"
+  },
+  {
+   "name": "tag_2",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8002714C reads 0x10..0x20 and 0x118 only; constant in 125/125",
+   "role": "@(#)GT-PS (u32 2)"
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader; 0x001F0000 in 125/125; static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "constant"
+  },
+  {
+   "name": "sections_ptr",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8002009C, 80028768 and 20 more",
+   "role": "file offset (relocated)",
+   "path": "title.course.tro_header.sections_ptr"
+  },
+  {
+   "name": "lod_table_ptr",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C -> 80027000; 8001F784",
+   "role": "file offset (relocated)",
+   "path": "title.course.tro_header.lod_table_ptr"
+  },
+  {
+   "name": "model_list_ptr",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C -> 80027088",
+   "role": "file offset (relocated)",
+   "path": "title.course.tro_header.model_list_ptr"
+  },
+  {
+   "name": "cameras_ptr",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C -> 80027110; 800109FC",
+   "role": "file offset (relocated)",
+   "path": "title.course.tro_header.cameras_ptr"
+  },
+  {
+   "name": "ai_ptr",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C -> 80038D4C",
+   "role": "file offset (relocated)",
+   "path": "title.course.tro_header.ai_ptr"
+  },
+  {
+   "name": "split_count",
+   "at": 36,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80033330, 80038FEC, 8003C6B8, 8003CF40, 8003D2C0, 8003D36C",
+   "role": "sector splits used (0..8)",
+   "path": "title.course.tro_header.split_count"
+  },
+  {
+   "name": "split0",
+   "at": 40,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80033330, 8003C6B8, 80038FEC (last used = finish on point-to-point)",
+   "role": "split 0 track distance (0 = unused)",
+   "unit": "track distance units",
+   "path": "title.course.tro_header.split0"
+  },
+  {
+   "name": "split1",
+   "at": 44,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80033330, 8003C6B8, 80038FEC (last used = finish on point-to-point)",
+   "role": "split 1 track distance (0 = unused)",
+   "unit": "track distance units",
+   "path": "title.course.tro_header.split1"
+  },
+  {
+   "name": "split2",
+   "at": 48,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80033330, 8003C6B8, 80038FEC (last used = finish on point-to-point)",
+   "role": "split 2 track distance (0 = unused)",
+   "unit": "track distance units",
+   "path": "title.course.tro_header.split2"
+  },
+  {
+   "name": "split3",
+   "at": 52,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80033330, 8003C6B8, 80038FEC (last used = finish on point-to-point)",
+   "role": "split 3 track distance (0 = unused)",
+   "unit": "track distance units",
+   "path": "title.course.tro_header.split3"
+  },
+  {
+   "name": "split4",
+   "at": 56,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80033330, 8003C6B8, 80038FEC (last used = finish on point-to-point)",
+   "role": "split 4 track distance (0 = unused)",
+   "unit": "track distance units",
+   "path": "title.course.tro_header.split4"
+  },
+  {
+   "name": "split5",
+   "at": 60,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80033330, 8003C6B8, 80038FEC (last used = finish on point-to-point)",
+   "role": "split 5 track distance (0 = unused)",
+   "unit": "track distance units",
+   "path": "title.course.tro_header.split5"
+  },
+  {
+   "name": "split6",
+   "at": 64,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80033330, 8003C6B8, 80038FEC (last used = finish on point-to-point)",
+   "role": "split 6 track distance (0 = unused)",
+   "unit": "track distance units",
+   "path": "title.course.tro_header.split6"
+  },
+  {
+   "name": "split7",
+   "at": 68,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80033330, 8003C6B8, 80038FEC (last used = finish on point-to-point)",
+   "role": "split 7 track distance (0 = unused)",
+   "unit": "track distance units",
+   "path": "title.course.tro_header.split7"
+  },
+  {
+   "name": "start_point_x",
+   "at": 72,
+   "ty": "i32",
+   "status": "unread",
+   "evidence": "no reader of 0x48..0x53 (all base readers listed in GT2.md); 0.1..25 m from the nearest start plane; static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "start/finish point (data only)",
+   "unit": "m",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "start_point_y",
+   "at": 76,
+   "ty": "i32",
+   "status": "unread",
+   "evidence": "no reader of 0x48..0x53 (all base readers listed in GT2.md); 0.1..25 m from the nearest start plane; static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "start/finish point (data only)",
+   "unit": "m",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "start_point_z",
+   "at": 80,
+   "ty": "i32",
+   "status": "unread",
+   "evidence": "no reader of 0x48..0x53 (all base readers listed in GT2.md); 0.1..25 m from the nearest start plane; static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "start/finish point (data only)",
+   "unit": "m",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid_heading",
+   "at": 84,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (g->w54, 8007B05C)",
+   "role": "grid heading",
+   "unit": "4096 = turn",
+   "path": "physics.grid_heading_raw"
+  },
+  {
+   "name": "grid0_x",
+   "at": 88,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 0 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid0_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid0_y",
+   "at": 92,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 0 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid0_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid0_z",
+   "at": 96,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 0 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid0_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid1_x",
+   "at": 100,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 1 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid1_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid1_y",
+   "at": 104,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 1 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid1_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid1_z",
+   "at": 108,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 1 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid1_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid2_x",
+   "at": 112,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 2 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid2_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid2_y",
+   "at": 116,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 2 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid2_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid2_z",
+   "at": 120,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 2 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid2_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid3_x",
+   "at": 124,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 3 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid3_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid3_y",
+   "at": 128,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 3 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid3_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid3_z",
+   "at": 132,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 3 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid3_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid4_x",
+   "at": 136,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 4 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid4_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid4_y",
+   "at": 140,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 4 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid4_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid4_z",
+   "at": 144,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 4 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid4_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid5_x",
+   "at": 148,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 5 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid5_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid5_y",
+   "at": 152,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 5 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid5_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid5_z",
+   "at": 156,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 5 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid5_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid6_x",
+   "at": 160,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 6 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid6_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid6_y",
+   "at": 164,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 6 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid6_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid6_z",
+   "at": 168,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 6 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid6_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid7_x",
+   "at": 172,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 7 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid7_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid7_y",
+   "at": 176,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 7 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid7_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid7_z",
+   "at": 180,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 7 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid7_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid8_x",
+   "at": 184,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 8 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid8_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid8_y",
+   "at": 188,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 8 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid8_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid8_z",
+   "at": 192,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 8 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid8_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid9_x",
+   "at": 196,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 9 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid9_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid9_y",
+   "at": 200,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 9 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid9_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid9_z",
+   "at": 204,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 9 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid9_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid10_x",
+   "at": 208,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 10 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid10_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid10_y",
+   "at": 212,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 10 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid10_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid10_z",
+   "at": 216,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 10 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid10_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid11_x",
+   "at": 220,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 11 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid11_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid11_y",
+   "at": 224,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 11 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid11_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid11_z",
+   "at": 228,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 11 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid11_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid12_x",
+   "at": 232,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 12 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid12_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid12_y",
+   "at": 236,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 12 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid12_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid12_z",
+   "at": 240,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 12 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid12_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid13_x",
+   "at": 244,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 13 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid13_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid13_y",
+   "at": 248,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 13 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid13_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid13_z",
+   "at": 252,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 13 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid13_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid14_x",
+   "at": 256,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 14 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid14_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid14_y",
+   "at": 260,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 14 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid14_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid14_z",
+   "at": 264,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 14 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid14_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid15_x",
+   "at": 268,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 15 x (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid15_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid15_y",
+   "at": 272,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 15 y (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid15_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "grid15_z",
+   "at": 276,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80012CD4 (slot = entrant +0x8D; car at (x>>4, -z>>4)); 80038D4C (slot 0)",
+   "role": "grid slot 15 z (0,0,0 = unused)",
+   "unit": "m",
+   "path": "title.course.tro_header.grid15_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "group0_ptr",
+   "at": 280,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 0",
+   "path": "title.course.tro_header.group0_ptr"
+  },
+  {
+   "name": "group1_ptr",
+   "at": 284,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 1",
+   "path": "title.course.tro_header.group1_ptr"
+  },
+  {
+   "name": "group2_ptr",
+   "at": 288,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 2",
+   "path": "title.course.tro_header.group2_ptr"
+  },
+  {
+   "name": "group3_ptr",
+   "at": 292,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 3",
+   "path": "title.course.tro_header.group3_ptr"
+  },
+  {
+   "name": "group4_ptr",
+   "at": 296,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 4",
+   "path": "title.course.tro_header.group4_ptr"
+  },
+  {
+   "name": "group5_ptr",
+   "at": 300,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 5",
+   "path": "title.course.tro_header.group5_ptr"
+  },
+  {
+   "name": "group6_ptr",
+   "at": 304,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 6",
+   "path": "title.course.tro_header.group6_ptr"
+  },
+  {
+   "name": "group7_ptr",
+   "at": 308,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 7",
+   "path": "title.course.tro_header.group7_ptr"
+  },
+  {
+   "name": "group8_ptr",
+   "at": 312,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 8",
+   "path": "title.course.tro_header.group8_ptr"
+  },
+  {
+   "name": "group9_ptr",
+   "at": 316,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 9",
+   "path": "title.course.tro_header.group9_ptr"
+  },
+  {
+   "name": "group10_ptr",
+   "at": 320,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 10",
+   "path": "title.course.tro_header.group10_ptr"
+  },
+  {
+   "name": "group11_ptr",
+   "at": 324,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 11",
+   "path": "title.course.tro_header.group11_ptr"
+  },
+  {
+   "name": "group12_ptr",
+   "at": 328,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 12",
+   "path": "title.course.tro_header.group12_ptr"
+  },
+  {
+   "name": "group13_ptr",
+   "at": 332,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 13",
+   "path": "title.course.tro_header.group13_ptr"
+  },
+  {
+   "name": "group14_ptr",
+   "at": 336,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 14",
+   "path": "title.course.tro_header.group14_ptr"
+  },
+  {
+   "name": "group15_ptr",
+   "at": 340,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 15",
+   "path": "title.course.tro_header.group15_ptr"
+  },
+  {
+   "name": "group16_ptr",
+   "at": 344,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 16",
+   "path": "title.course.tro_header.group16_ptr"
+  },
+  {
+   "name": "group17_ptr",
+   "at": 348,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 17",
+   "path": "title.course.tro_header.group17_ptr"
+  },
+  {
+   "name": "group18_ptr",
+   "at": 352,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 18",
+   "path": "title.course.tro_header.group18_ptr"
+  },
+  {
+   "name": "group19_ptr",
+   "at": 356,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 19",
+   "path": "title.course.tro_header.group19_ptr"
+  },
+  {
+   "name": "group20_ptr",
+   "at": 360,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 20",
+   "path": "title.course.tro_header.group20_ptr"
+  },
+  {
+   "name": "group21_ptr",
+   "at": 364,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 21",
+   "path": "title.course.tro_header.group21_ptr"
+  },
+  {
+   "name": "group22_ptr",
+   "at": 368,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 22",
+   "path": "title.course.tro_header.group22_ptr"
+  },
+  {
+   "name": "group23_ptr",
+   "at": 372,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 23",
+   "path": "title.course.tro_header.group23_ptr"
+  },
+  {
+   "name": "group24_ptr",
+   "at": 376,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 24",
+   "path": "title.course.tro_header.group24_ptr"
+  },
+  {
+   "name": "group25_ptr",
+   "at": 380,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 25",
+   "path": "title.course.tro_header.group25_ptr"
+  },
+  {
+   "name": "group26_ptr",
+   "at": 384,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 26",
+   "path": "title.course.tro_header.group26_ptr"
+  },
+  {
+   "name": "group27_ptr",
+   "at": 388,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 27",
+   "path": "title.course.tro_header.group27_ptr"
+  },
+  {
+   "name": "group28_ptr",
+   "at": 392,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 28",
+   "path": "title.course.tro_header.group28_ptr"
+  },
+  {
+   "name": "group29_ptr",
+   "at": 396,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 29",
+   "path": "title.course.tro_header.group29_ptr"
+  },
+  {
+   "name": "group30_ptr",
+   "at": 400,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 30",
+   "path": "title.course.tro_header.group30_ptr"
+  },
+  {
+   "name": "group31_ptr",
+   "at": 404,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 31",
+   "path": "title.course.tro_header.group31_ptr"
+  },
+  {
+   "name": "group32_ptr",
+   "at": 408,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002714C; 8001FFB8 (groups 0..31 by mask, 32 always)",
+   "role": "instance group 32",
+   "path": "title.course.tro_header.group32_ptr"
+  }
+ ]
+}

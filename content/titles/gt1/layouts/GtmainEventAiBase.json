@@ -1,0 +1,18 @@
+{
+ "title": "gt1",
+ "name": "GtmainEventAiBase",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/GtmainEventAiBase",
+ "fields": [
+  {
+   "name": "base",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "GTMAIN 8001F698: the AI qualifying times are this plus random steps of 250..1249 per car; compared with times in ms elsewhere (unit P: no print or timer link traced)",
+   "role": "AI qualifying time base of one race",
+   "unit": "ms (P)",
+   "path": "title.gt1.events.gtmain_event_ai_base.base"
+  }
+ ]
+}

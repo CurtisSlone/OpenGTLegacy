@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuCourseMapInfoHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCourseMapInfoHead",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80013BC8 loads slot 27 whole (80013620) and hands it to 80017B60 (map object +4); its only readers are 80017B60, 80017CB8 and 80017CFC (no other user of the map object +4 in ovl2); 80017B60 loop bound (names to hash) and 80017CB8 loop bound (search)",
+   "role": "courses",
+   "path": "title.menu.menu_course_map_info_head.count"
+  }
+ ]
+}

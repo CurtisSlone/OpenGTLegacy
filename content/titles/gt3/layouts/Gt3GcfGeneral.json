@@ -1,0 +1,28 @@
+{
+ "title": "gt3",
+ "name": "Gt3GcfGeneral",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GcfGeneral",
+ "fields": [
+  {
+   "name": "idle_seconds",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "title page idle time",
+   "unit": "s",
+   "evidence": "GtmodeControl::runRootPage",
+   "path": "title.gameconf.gcf_general.idle_seconds"
+  },
+  {
+   "name": "demo_time_limit",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "attract demo time limit",
+   "unit": "s",
+   "evidence": "RaceInformation::timeLimit",
+   "path": "title.gameconf.gcf_general.demo_time_limit"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "title": "gt2",
+ "name": "ProgSpuReverbPreset",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgSpuReverbPreset",
+ "fields": [
+  {
+   "name": "dapf1",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 0); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register dAPF1",
+   "path": "title.program.prog_spu_reverb_preset.dapf1"
+  },
+  {
+   "name": "dapf2",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 1); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register dAPF2",
+   "path": "title.program.prog_spu_reverb_preset.dapf2"
+  },
+  {
+   "name": "viir",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 2); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register vIIR",
+   "path": "title.program.prog_spu_reverb_preset.viir"
+  },
+  {
+   "name": "vcomb1",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 3); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register vCOMB1",
+   "path": "title.program.prog_spu_reverb_preset.vcomb1"
+  },
+  {
+   "name": "vcomb2",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 4); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register vCOMB2",
+   "path": "title.program.prog_spu_reverb_preset.vcomb2"
+  },
+  {
+   "name": "vcomb3",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 5); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register vCOMB3",
+   "path": "title.program.prog_spu_reverb_preset.vcomb3"
+  },
+  {
+   "name": "vcomb4",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 6); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register vCOMB4",
+   "path": "title.program.prog_spu_reverb_preset.vcomb4"
+  },
+  {
+   "name": "vwall",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 7); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register vWALL",
+   "path": "title.program.prog_spu_reverb_preset.vwall"
+  },
+  {
+   "name": "vapf1",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 8); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register vAPF1",
+   "path": "title.program.prog_spu_reverb_preset.vapf1"
+  },
+  {
+   "name": "vapf2",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 9); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register vAPF2",
+   "path": "title.program.prog_spu_reverb_preset.vapf2"
+  },
+  {
+   "name": "mlsame",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 10); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mLSAME",
+   "path": "title.program.prog_spu_reverb_preset.mlsame"
+  },
+  {
+   "name": "mrsame",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 11); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mRSAME",
+   "path": "title.program.prog_spu_reverb_preset.mrsame"
+  },
+  {
+   "name": "mlcomb1",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 12); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mLCOMB1",
+   "path": "title.program.prog_spu_reverb_preset.mlcomb1"
+  },
+  {
+   "name": "mrcomb1",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 13); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mRCOMB1",
+   "path": "title.program.prog_spu_reverb_preset.mrcomb1"
+  },
+  {
+   "name": "mlcomb2",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 14); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mLCOMB2",
+   "path": "title.program.prog_spu_reverb_preset.mlcomb2"
+  },
+  {
+   "name": "mrcomb2",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 15); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mRCOMB2",
+   "path": "title.program.prog_spu_reverb_preset.mrcomb2"
+  },
+  {
+   "name": "dlsame",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 16); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register dLSAME",
+   "path": "title.program.prog_spu_reverb_preset.dlsame"
+  },
+  {
+   "name": "drsame",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 17); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register dRSAME",
+   "path": "title.program.prog_spu_reverb_preset.drsame"
+  },
+  {
+   "name": "mldiff",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 18); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mLDIFF",
+   "path": "title.program.prog_spu_reverb_preset.mldiff"
+  },
+  {
+   "name": "mrdiff",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 19); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mRDIFF",
+   "path": "title.program.prog_spu_reverb_preset.mrdiff"
+  },
+  {
+   "name": "mlcomb3",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 20); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mLCOMB3",
+   "path": "title.program.prog_spu_reverb_preset.mlcomb3"
+  },
+  {
+   "name": "mrcomb3",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 21); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mRCOMB3",
+   "path": "title.program.prog_spu_reverb_preset.mrcomb3"
+  },
+  {
+   "name": "mlcomb4",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 22); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mLCOMB4",
+   "path": "title.program.prog_spu_reverb_preset.mlcomb4"
+  },
+  {
+   "name": "mrcomb4",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 23); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mRCOMB4",
+   "path": "title.program.prog_spu_reverb_preset.mrcomb4"
+  },
+  {
+   "name": "dldiff",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 24); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register dLDIFF",
+   "path": "title.program.prog_spu_reverb_preset.dldiff"
+  },
+  {
+   "name": "drdiff",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 25); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register dRDIFF",
+   "path": "title.program.prog_spu_reverb_preset.drdiff"
+  },
+  {
+   "name": "mlapf1",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 26); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mLAPF1",
+   "path": "title.program.prog_spu_reverb_preset.mlapf1"
+  },
+  {
+   "name": "mrapf1",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 27); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mRAPF1",
+   "path": "title.program.prog_spu_reverb_preset.mrapf1"
+  },
+  {
+   "name": "mlapf2",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 28); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mLAPF2",
+   "path": "title.program.prog_spu_reverb_preset.mlapf2"
+  },
+  {
+   "name": "mrapf2",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 29); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register mRAPF2",
+   "path": "title.program.prog_spu_reverb_preset.mrapf2"
+  },
+  {
+   "name": "vlin",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 30); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register vLIN",
+   "path": "title.program.prog_spu_reverb_preset.vlin"
+  },
+  {
+   "name": "vrin",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B9C[m] (64-byte rows): 80079E08 writes the 32 halfwords to the SPU reverb registers 0x1F801DC0 + 2k in order (k = 31); modes 7 and 8 rewrite +0x14..+0x3A at run time from the delay argument",
+   "role": "SPU reverb register vRIN",
+   "path": "title.program.prog_spu_reverb_preset.vrin"
+  }
+ ]
+}

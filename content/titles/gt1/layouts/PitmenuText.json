@@ -1,0 +1,158 @@
+{
+ "title": "gt1",
+ "name": "PitmenuText",
+ "size": 3054,
+ "samples": "$GTL_SAMPLES/gt1/samples/PitmenuText",
+ "fields": [
+  {
+   "name": "text_0000",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003A120, GTMAIN 80044578 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"ENTRY LIST\" (lang 0)",
+   "len": 18,
+   "path": "title.text.pitmenu_text.text_0000"
+  },
+  {
+   "name": "text_0012",
+   "at": 18,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800444E8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"STARTING LINE-UP\" (lang 0)",
+   "len": 20,
+   "path": "title.text.pitmenu_text.text_0012"
+  },
+  {
+   "name": "text_0026",
+   "at": 38,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004456C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"QUALIFY/FREE SESSION\" (lang 0)",
+   "len": 29,
+   "path": "title.text.pitmenu_text.text_0026"
+  },
+  {
+   "name": "text_0043",
+   "at": 67,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 800444E4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60; holds up to 25 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"RACE/FREE SESSION\" (lang 0)",
+   "len": 670,
+   "path": "title.text.pitmenu_text.text_0043"
+  },
+  {
+   "name": "text_02e1",
+   "at": 737,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003EEE4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"DELETE SETTINGS\" (lang 0)",
+   "len": 23,
+   "path": "title.text.pitmenu_text.text_02e1"
+  },
+  {
+   "name": "text_02f8",
+   "at": 760,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003EEA4, GTMAIN 80040194 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"SAVE SETTINGS\" (lang 0)",
+   "len": 24,
+   "path": "title.text.pitmenu_text.text_02f8"
+  },
+  {
+   "name": "text_0310",
+   "at": 784,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80040320 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60; holds up to 7 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"LOAD SETTINGS\" (lang 0)",
+   "len": 144,
+   "path": "title.text.pitmenu_text.text_0310"
+  },
+  {
+   "name": "text_03a0",
+   "at": 928,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800445B8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"Qualify\" (lang 0)",
+   "len": 16,
+   "path": "title.text.pitmenu_text.text_03a0"
+  },
+  {
+   "name": "text_03b0",
+   "at": 944,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 8004454C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Race\" (lang 0)",
+   "len": 73,
+   "path": "title.text.pitmenu_text.text_03b0"
+  },
+  {
+   "name": "text_03f9",
+   "at": 1017,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800445AC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"End Qualify\" (lang 0)",
+   "len": 27,
+   "path": "title.text.pitmenu_text.text_03f9"
+  },
+  {
+   "name": "text_0414",
+   "at": 1044,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80044538 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"End Race\" (lang 0)",
+   "len": 20,
+   "path": "title.text.pitmenu_text.text_0414"
+  },
+  {
+   "name": "text_0428",
+   "at": 1064,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800445C0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"Check the List of Entries\" (lang 0)",
+   "len": 26,
+   "path": "title.text.pitmenu_text.text_0428"
+  },
+  {
+   "name": "text_0442",
+   "at": 1090,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004455C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"Check the Starting Line-up\" (lang 0)",
+   "len": 31,
+   "path": "title.text.pitmenu_text.text_0442"
+  },
+  {
+   "name": "text_0461",
+   "at": 1121,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80045844 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60",
+   "role": "text slot: \"Check Equipped Parts\" (lang 0)",
+   "len": 31,
+   "path": "title.text.pitmenu_text.text_0461"
+  },
+  {
+   "name": "text_0480",
+   "at": 1152,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80045254 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8003A130 loads PITMENU lang + 24 to 800BDE60; holds up to 61 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Check Current Parts Settings\" (lang 0)",
+   "len": 1902,
+   "path": "title.text.pitmenu_text.text_0480"
+  }
+ ]
+}

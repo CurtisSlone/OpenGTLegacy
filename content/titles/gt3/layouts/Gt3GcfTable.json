@@ -1,0 +1,28 @@
+{
+ "title": "gt3",
+ "name": "Gt3GcfTable",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GcfTable",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "entries",
+   "unit": "",
+   "evidence": "gcf_relocate_*",
+   "path": "title.gameconf.gcf_table.count"
+  },
+  {
+   "name": "list",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the entry offsets, from this table",
+   "unit": "bytes",
+   "evidence": "",
+   "path": "title.gameconf.gcf_table.list"
+  }
+ ]
+}

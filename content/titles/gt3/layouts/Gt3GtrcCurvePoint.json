@@ -1,0 +1,28 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrcCurvePoint",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrcCurvePoint",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "course distance (ascending)",
+   "unit": "m",
+   "evidence": "gt3-decomp T172 CourseCameraRecord, interpolate_table 0x001A3EA8 (InterpTable / InterpPoint); PAL GT3.md P4.1",
+   "path": "title.course.gtrc_curve_point.x"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "value at x (camera / look-at coordinate in m, or zoom)",
+   "unit": "",
+   "evidence": "gt3-decomp T172 CourseCameraRecord, interpolate_table 0x001A3EA8 (InterpTable / InterpPoint); PAL GT3.md P4.1",
+   "path": "title.course.gtrc_curve_point.y"
+  }
+ ]
+}

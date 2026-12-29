@@ -1,0 +1,19 @@
+{
+ "title": "gt4",
+ "name": "CrsOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset from the section start (0 none): an entry of an offset table",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_offset.offset"
+  }
+ ],
+ "note": "offset tables of course sections: CRSS channel emitters, Vls0 cells, GTFX / BLBd per-model lists, Mot1 track channels"
+}

@@ -1,0 +1,245 @@
+{
+ "title": "gt4",
+ "name": "GtrcRecord",
+ "size": 128,
+ "samples": "$GTL_SAMPLES/gt4/samples/GtrcRecord",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "kind (0x420 a car-frame record on start.cam, 0x21 on attach.cam)",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.gtrc_record.kind"
+  },
+  {
+   "name": "from",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "distance from",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "m",
+   "path": "title.gt4.misc.gtrc_record.from"
+  },
+  {
+   "name": "to",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "distance to",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "m",
+   "path": "title.gt4.misc.gtrc_record.to"
+  },
+  {
+   "name": "duration",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "duration (0 by distance)",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "s",
+   "path": "title.gt4.misc.gtrc_record.duration"
+  },
+  {
+   "name": "word_10",
+   "at": 16,
+   "ty": "f32",
+   "status": "p",
+   "role": "effect / blend value",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.gtrc_record.word_10"
+  },
+  {
+   "name": "word_14",
+   "at": 20,
+   "ty": "f32",
+   "status": "p",
+   "role": "effect / blend value",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.gtrc_record.word_14"
+  },
+  {
+   "name": "mount",
+   "at": 24,
+   "ty": "u32",
+   "status": "p",
+   "role": "on-board mount word (stale values on disc)",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.gtrc_record.mount"
+  },
+  {
+   "name": "heat_haze",
+   "at": 28,
+   "ty": "f32",
+   "status": "p",
+   "role": "effect 0 (heat haze)",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.gtrc_record.heat_haze"
+  },
+  {
+   "name": "effect_1",
+   "at": 32,
+   "ty": "f32",
+   "status": "p",
+   "role": "effect 1",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.gtrc_record.effect_1"
+  },
+  {
+   "name": "effect_2",
+   "at": 36,
+   "ty": "f32",
+   "status": "p",
+   "role": "effect 2",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.gtrc_record.effect_2"
+  },
+  {
+   "name": "zoom_min",
+   "at": 40,
+   "ty": "f32",
+   "status": "p",
+   "role": "zoom lower clamp",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.gtrc_record.zoom_min"
+  },
+  {
+   "name": "zoom_max",
+   "at": 44,
+   "ty": "f32",
+   "status": "p",
+   "role": "zoom upper clamp",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.gtrc_record.zoom_max"
+  },
+  {
+   "name": "zero_30",
+   "at": 48,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "curve_zoom",
+   "at": 52,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: zoom",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtrc_record.curve_zoom"
+  },
+  {
+   "name": "curve_c1",
+   "at": 56,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: c1",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtrc_record.curve_c1"
+  },
+  {
+   "name": "curve_c2",
+   "at": 60,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: c2",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtrc_record.curve_c2"
+  },
+  {
+   "name": "curve_x",
+   "at": 64,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: x",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtrc_record.curve_x"
+  },
+  {
+   "name": "curve_y",
+   "at": 68,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: y",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtrc_record.curve_y"
+  },
+  {
+   "name": "curve_z",
+   "at": 72,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: z",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtrc_record.curve_z"
+  },
+  {
+   "name": "zero_4c",
+   "at": 76,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census",
+   "len": 12
+  },
+  {
+   "name": "look_x",
+   "at": 88,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a look-at curve: x",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtrc_record.look_x"
+  },
+  {
+   "name": "look_y",
+   "at": 92,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a look-at curve: y",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtrc_record.look_y"
+  },
+  {
+   "name": "look_z",
+   "at": 96,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a look-at curve: z",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtrc_record.look_z"
+  },
+  {
+   "name": "dissolve",
+   "at": 100,
+   "ty": "f32",
+   "status": "p",
+   "role": "dissolve at the shot end",
+   "evidence": "GT3 Revisited course.md:26, 70, 617 (GTRC, the GT3 course slot 34 layout) and our GT3 layouts Gt3GtrcHeader / Record / Zone; GT4 Revisited camera.md:578-585: GT4 has no reader (no cameras/ path string in CORE.GT4, pass 8 scan); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "s",
+   "path": "title.gt4.misc.gtrc_record.dissolve"
+  },
+  {
+   "name": "zero_68",
+   "at": 104,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census",
+   "len": 24
+  }
+ ]
+}

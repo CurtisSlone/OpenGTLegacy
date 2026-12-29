@@ -1,0 +1,372 @@
+{
+ "title": "gt1",
+ "name": "CarModelHeader",
+ "size": 128,
+ "samples": "$GTL_SAMPLES/gt1/samples/CarModelHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no program holds \"GT-CAR\" or compares the header words (strings and lui scans of GTMAIN, GTMENU, GTOS, GTEND); the readers of the model base (loader 80071388, 8006EA24, 80070810, wheels 8007144C, 8001FCA0, 8001D4DC) load +0x10..+0x36, +0x3C and the LOD table only; \"@(#)GT-CAR\" + NUL + \"m\" on all 688",
+   "role": "file tag (unread)",
+   "len": 12
+  },
+  {
+   "name": "b0c",
+   "at": 12,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "as tag; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "b0d",
+   "at": 13,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "as tag; 0, or \"o\" on pairs 100 / 444 (the 3-quad shadow bodies)",
+   "role": "unread"
+  },
+  {
+   "name": "w0e",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "as tag; 8 on all",
+   "role": "unread"
+  },
+  {
+   "name": "wheel_fl_x",
+   "at": 16,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel FL point x (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.0.x"
+  },
+  {
+   "name": "wheel_fl_y",
+   "at": 18,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel FL point y (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.0.y"
+  },
+  {
+   "name": "wheel_fl_z",
+   "at": 20,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel FL point z (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.0.z"
+  },
+  {
+   "name": "wheel_fl_w",
+   "at": 22,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "8007144C reads +0, +2, +4 of each point only; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "wheel_fr_x",
+   "at": 24,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel FR point x (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.1.x"
+  },
+  {
+   "name": "wheel_fr_y",
+   "at": 26,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel FR point y (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.1.y"
+  },
+  {
+   "name": "wheel_fr_z",
+   "at": 28,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel FR point z (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.1.z"
+  },
+  {
+   "name": "wheel_fr_w",
+   "at": 30,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "8007144C reads +0, +2, +4 of each point only; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "wheel_rl_x",
+   "at": 32,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel RL point x (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.2.x"
+  },
+  {
+   "name": "wheel_rl_y",
+   "at": 34,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel RL point y (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.2.y"
+  },
+  {
+   "name": "wheel_rl_z",
+   "at": 36,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel RL point z (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.2.z"
+  },
+  {
+   "name": "wheel_rl_w",
+   "at": 38,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "8007144C reads +0, +2, +4 of each point only; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "wheel_rr_x",
+   "at": 40,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel RR point x (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.3.x"
+  },
+  {
+   "name": "wheel_rr_y",
+   "at": 42,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel RR point y (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.3.y"
+  },
+  {
+   "name": "wheel_rr_z",
+   "at": 44,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0/+2/+4 of wheel point k (k = 0..3), x moved w/2 inboard (8006D22C), the wheel drawn there at scale r; unit 1/4096 m from the census (SPEC wheelbase vs the points, CAR-FORMAT.md 2.2 / 2.5), not from a formula",
+   "role": "wheel RR point z (the tire's outer face)",
+   "unit": "1/4096 m",
+   "path": "title.car_model.wheels.3.z"
+  },
+  {
+   "name": "wheel_rr_w",
+   "at": 46,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "8007144C reads +0, +2, +4 of each point only; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "tire_width_front",
+   "at": 48,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0x30 / +0x32 (wheels 0, 1), +0x34 / +0x36 (wheels 2, 3); the z column scaled by (w << 12) / r, the model drawn at scale r << 4 (8006D2A4); unit as the wheel points (census: the most common pair 839 / 1,252 = 205 mm / 306 mm; CAR-FORMAT.md 2.2 checks the Accord against SPEC)",
+   "role": "front tire width",
+   "unit": "1/4096 m",
+   "path": "title.car_model.tire_width_front"
+  },
+  {
+   "name": "tire_radius_front",
+   "at": 50,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0x30 / +0x32 (wheels 0, 1), +0x34 / +0x36 (wheels 2, 3); the z column scaled by (w << 12) / r, the model drawn at scale r << 4 (8006D2A4); unit as the wheel points (census: the most common pair 839 / 1,252 = 205 mm / 306 mm; CAR-FORMAT.md 2.2 checks the Accord against SPEC)",
+   "role": "front tire radius",
+   "unit": "1/4096 m",
+   "path": "title.car_model.tire_radius_front"
+  },
+  {
+   "name": "tire_width_rear",
+   "at": 52,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0x30 / +0x32 (wheels 0, 1), +0x34 / +0x36 (wheels 2, 3); the z column scaled by (w << 12) / r, the model drawn at scale r << 4 (8006D2A4); unit as the wheel points (census: the most common pair 839 / 1,252 = 205 mm / 306 mm; CAR-FORMAT.md 2.2 checks the Accord against SPEC)",
+   "role": "rear tire width",
+   "unit": "1/4096 m",
+   "path": "title.car_model.tire_width_rear"
+  },
+  {
+   "name": "tire_radius_rear",
+   "at": 54,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "GTMAIN wheels 8007144C: lh +0x30 / +0x32 (wheels 0, 1), +0x34 / +0x36 (wheels 2, 3); the z column scaled by (w << 12) / r, the model drawn at scale r << 4 (8006D2A4); unit as the wheel points (census: the most common pair 839 / 1,252 = 205 mm / 306 mm; CAR-FORMAT.md 2.2 checks the Accord against SPEC)",
+   "role": "rear tire radius",
+   "unit": "1/4096 m",
+   "path": "title.car_model.tire_radius_rear"
+  },
+  {
+   "name": "shadow_slot",
+   "at": 56,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "loader 80071388 stores the shadow block address here (sw +0x38) before any read; 0 on all",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "lod_count",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN model loader 80071388 / LOD loader 80071284 (GTMENU 80036E1C / 80036D18, GTOS 8002CD9C / 8002CC98) (lhu +0x3C); 8006EA24 and the LOD pick 80070810 loop over it; 3 on all",
+   "role": "LOD count",
+   "path": "title.car_model.lod_count"
+  },
+  {
+   "name": "w3e",
+   "at": 62,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the readers load +0x3C as a u16 (lhu) only; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "lod0_low",
+   "at": 64,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8006EA24 reads the word at +0x40 + 8i and keeps (word >> 14)^2; bits 0..13 drop out; 0 on all",
+   "role": "unread",
+   "bits": [
+    0,
+    14
+   ]
+  },
+  {
+   "name": "lod0_switch",
+   "at": 64,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "8006EA24: (word >> 14)^2 stored back; the LOD pick 80070810 takes the first LOD whose stored value exceeds (camera distance >> 14)^2 x 4096 / camera +0x1C, so the u16 at +0x42 + 8i is a switch distance in m when camera +0x1C = 4096 (camera value not traced); 5 / 15 / 300 on all",
+   "role": "LOD 0 switch distance",
+   "bits": [
+    14,
+    18
+   ],
+   "scale": 0.25,
+   "unit": "m (camera +0x1C = 4096)",
+   "path": "title.car_model.lods.0.switch_distance"
+  },
+  {
+   "name": "lod0_slot",
+   "at": 68,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "loader 80071388 stores the LOD record address (sw +0x44 + 8i); the body draw, 8001FCA0 and 8001D4DC read the stored pointer; 0 on all",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "lod1_low",
+   "at": 72,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8006EA24 reads the word at +0x40 + 8i and keeps (word >> 14)^2; bits 0..13 drop out; 0 on all",
+   "role": "unread",
+   "bits": [
+    0,
+    14
+   ]
+  },
+  {
+   "name": "lod1_switch",
+   "at": 72,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "8006EA24: (word >> 14)^2 stored back; the LOD pick 80070810 takes the first LOD whose stored value exceeds (camera distance >> 14)^2 x 4096 / camera +0x1C, so the u16 at +0x42 + 8i is a switch distance in m when camera +0x1C = 4096 (camera value not traced); 5 / 15 / 300 on all",
+   "role": "LOD 1 switch distance",
+   "bits": [
+    14,
+    18
+   ],
+   "scale": 0.25,
+   "unit": "m (camera +0x1C = 4096)",
+   "path": "title.car_model.lods.1.switch_distance"
+  },
+  {
+   "name": "lod1_slot",
+   "at": 76,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "loader 80071388 stores the LOD record address (sw +0x44 + 8i); the body draw, 8001FCA0 and 8001D4DC read the stored pointer; 0 on all",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "lod2_low",
+   "at": 80,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8006EA24 reads the word at +0x40 + 8i and keeps (word >> 14)^2; bits 0..13 drop out; 0 on all",
+   "role": "unread",
+   "bits": [
+    0,
+    14
+   ]
+  },
+  {
+   "name": "lod2_switch",
+   "at": 80,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "8006EA24: (word >> 14)^2 stored back; the LOD pick 80070810 takes the first LOD whose stored value exceeds (camera distance >> 14)^2 x 4096 / camera +0x1C, so the u16 at +0x42 + 8i is a switch distance in m when camera +0x1C = 4096 (camera value not traced); 5 / 15 / 300 on all",
+   "role": "LOD 2 switch distance",
+   "bits": [
+    14,
+    18
+   ],
+   "scale": 0.25,
+   "unit": "m (camera +0x1C = 4096)",
+   "path": "title.car_model.lods.2.switch_distance"
+  },
+  {
+   "name": "lod2_slot",
+   "at": 84,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "loader 80071388 stores the LOD record address (sw +0x44 + 8i); the body draw, 8001FCA0 and 8001D4DC read the stored pointer; 0 on all",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "lod0_slots",
+   "at": 88,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "LOD 0's 40-byte pointer slots (as CarLodSlots): 80071284 writes all ten words before any read; 0 on all",
+   "role": "pointer slots (unread)",
+   "len": 40
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "title": "gt3",
+ "name": "Gt3MblPageOld",
+ "size": 140,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3MblPageOld",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "role": "page name",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_page_old.name",
+   "len": 32
+  },
+  {
+   "name": "pmb",
+   "at": 32,
+   "ty": "i16",
+   "status": "p",
+   "role": "pmb number",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_page_old.pmb"
+  },
+  {
+   "name": "flags",
+   "at": 34,
+   "ty": "u16",
+   "status": "p",
+   "role": "page flags",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_page_old.flags"
+  },
+  {
+   "name": "import",
+   "at": 36,
+   "ty": "bytes",
+   "status": "p",
+   "role": "page drawn with this one",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_page_old.import",
+   "len": 32
+  },
+  {
+   "name": "back",
+   "at": 68,
+   "ty": "bytes",
+   "status": "p",
+   "role": "page to return to on cancel",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_page_old.back",
+   "len": 32
+  },
+  {
+   "name": "back_action",
+   "at": 100,
+   "ty": "bytes",
+   "status": "p",
+   "role": "command run on cancel",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_page_old.back_action",
+   "len": 32
+  },
+  {
+   "name": "item_count",
+   "at": 132,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "items",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_page_old.item_count"
+  },
+  {
+   "name": "items",
+   "at": 136,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "item offset table",
+   "unit": "bytes",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_page_old.items"
+  }
+ ]
+}

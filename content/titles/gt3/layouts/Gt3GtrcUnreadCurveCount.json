@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrcUnreadCurveCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrcUnreadCurveCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "i32",
+   "status": "unread",
+   "role": "points of a table no reader uses",
+   "unit": "",
+   "evidence": "gt3-decomp T172 CourseCameraRecord, interpolate_table 0x001A3EA8 (InterpTable / InterpPoint); PAL GT3.md P4.1: reached only through the record pointers +0x30, +0x38, +0x3C, +0x4C..+0x54, which are only relocated (P3.7)",
+   "path": ""
+  }
+ ]
+}

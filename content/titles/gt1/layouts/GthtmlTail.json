@@ -1,0 +1,35 @@
+{
+ "title": "gt1",
+ "name": "GthtmlTail",
+ "size": 3,
+ "samples": "$GTL_SAMPLES/gt1/samples/GthtmlTail",
+ "fields": [
+  {
+   "name": "end_map",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU 80026240: 0xAF = MAP (0x2F) | 0x80, clears flag 0x1000 of 800A7A6C",
+   "role": "end MAP",
+   "path": "title.menu.gthtml_tail.end_map"
+  },
+  {
+   "name": "end_body",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80025760 bit-7 branch: 0x8D = BODY | 0x80",
+   "role": "end BODY",
+   "path": "title.menu.gthtml_tail.end_body"
+  },
+  {
+   "name": "end",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8001C044 stops the page loop on 0",
+   "role": "end of page",
+   "path": "title.menu.gthtml_tail.end"
+  }
+ ]
+}

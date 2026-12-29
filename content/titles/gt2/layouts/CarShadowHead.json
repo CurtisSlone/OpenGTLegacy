@@ -1,0 +1,94 @@
+{
+ "title": "gt2",
+ "name": "CarShadowHead",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt2/samples/CarShadowHead",
+ "fields": [
+  {
+   "name": "n_vertices",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8006791C (0 = no shadow)",
+   "role": "vertex count",
+   "path": "title.car_model.car_shadow_head.n_vertices"
+  },
+  {
+   "name": "n_tris",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8006791C",
+   "role": "triangle count",
+   "path": "title.car_model.car_shadow_head.n_tris"
+  },
+  {
+   "name": "n_quads",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8006791C",
+   "role": "quad count",
+   "path": "title.car_model.car_shadow_head.n_quads"
+  },
+  {
+   "name": "pad",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader; 0; still unread: 8006791C loads +0, +2, +4 and the data from +0x1C; its caller 80067F14 reads +0x18, +0x1A",
+   "role": "pad"
+  },
+  {
+   "name": "bounds_0",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of S+0x08..0x17 (80067F14, 8006791C, clipper 8007BBE0 from scratch); still unread: 8006791C loads +0, +2, +4 and the data from +0x1C; its caller 80067F14 reads +0x18, +0x1A",
+   "role": "box (data only) (u32 0)"
+  },
+  {
+   "name": "bounds_1",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of S+0x08..0x17 (80067F14, 8006791C, clipper 8007BBE0 from scratch); still unread: 8006791C loads +0, +2, +4 and the data from +0x1C; its caller 80067F14 reads +0x18, +0x1A",
+   "role": "box (data only) (u32 1)"
+  },
+  {
+   "name": "bounds_2",
+   "at": 16,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of S+0x08..0x17 (80067F14, 8006791C, clipper 8007BBE0 from scratch); still unread: 8006791C loads +0, +2, +4 and the data from +0x1C; its caller 80067F14 reads +0x18, +0x1A",
+   "role": "box (data only) (u32 2)"
+  },
+  {
+   "name": "bounds_3",
+   "at": 20,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of S+0x08..0x17 (80067F14, 8006791C, clipper 8007BBE0 from scratch); still unread: 8006791C loads +0, +2, +4 and the data from +0x1C; its caller 80067F14 reads +0x18, +0x1A",
+   "role": "box (data only) (u32 3)"
+  },
+  {
+   "name": "scale",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80067F14 -> 8007B7B0",
+   "role": "vertex scale exponent",
+   "path": "title.car_model.car_shadow_head.scale"
+  },
+  {
+   "name": "bound_radius",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80067F14 -> 8007B7B0 (GTE headroom); within 0.45% of the farthest vertex",
+   "role": "bounding radius",
+   "unit": "shadow vertex units",
+   "path": "title.car_model.car_shadow_head.bound_radius"
+  }
+ ]
+}

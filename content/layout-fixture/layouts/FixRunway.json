@@ -1,0 +1,6 @@
+{"title": "fixture", "name": "FixRunway", "size": 4, "samples": "../samples/FixRunway", "root": "course",
+ "fields": [
+  {"name": "lamps_at", "at": 0, "ty": "u16", "status": "decoded", "role": "byte offset of the lamp table", "link": {"to": "FixLamp", "at": true, "count": "lamps * 2 / 2", "list": true, "base": "course.lighting.lamps", "none": [0]}},
+  {"name": "lamps", "at": 2, "ty": "u8", "status": "decoded", "role": "lamp count"},
+  {"name": "pad", "at": 3, "ty": "u8", "status": "unread", "role": "padding"}
+ ]}

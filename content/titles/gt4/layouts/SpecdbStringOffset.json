@@ -1,0 +1,18 @@
+{
+ "title": "gt4",
+ "name": "SpecdbStringOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbStringOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the string from the text area (0x10 + 4 x count)",
+   "evidence": "the earlier port's SPECDB.md 1 (labels / strings); every entry of the 79 .idi / 10 .sdb resolves to a length-prefixed, NUL-ended text",
+   "unit": "byte offset",
+   "path": "title.gt4.specdb.specdb_string_offset.offset"
+  }
+ ]
+}

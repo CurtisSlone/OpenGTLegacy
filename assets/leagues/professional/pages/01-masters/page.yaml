@@ -1,0 +1,5 @@
+version: 1
+name: "Masters"
+values:
+  pays: [9000, 5400, 3600, 2500, 1800, 1100]
+  title_bonus: 30000

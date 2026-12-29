@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "ProgSinEntry",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgSinEntry",
+ "fields": [
+  {
+   "name": "v",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "D_80092E48 (10,240 bytes, 5,120 entries): sine table, 4096 = 1.0 and 4096 steps per turn (+0x200 = cosine offset in S_80092E48); read by 28 functions (ovl0 8001F784, 80039F74, 8003898C ...)",
+   "role": "sin(k x 2 pi / 4096) x 4096",
+   "path": "title.program.prog_sin_entry.v"
+  }
+ ]
+}

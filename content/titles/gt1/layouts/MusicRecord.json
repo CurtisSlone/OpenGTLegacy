@@ -1,0 +1,26 @@
+{
+ "title": "gt1",
+ "name": "MusicRecord",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/MusicRecord",
+ "fields": [
+  {
+   "name": "start_sector",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 8007005C",
+   "role": "first sector in MUSIC.DAT.xa",
+   "path": "title.gt1.music_record.start_sector"
+  },
+  {
+   "name": "span",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "span << 11 = the read",
+   "role": "sector span",
+   "path": "title.gt1.music_record.span"
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "title": "gt1",
+ "name": "CtexHead",
+ "size": 96,
+ "samples": "$GTL_SAMPLES/gt1/samples/CtexHead",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "loader checks",
+   "role": "\"@(#)GT-CTEX\" + NUL",
+   "len": 12,
+   "path": "title.gt1.ctex_head.tag"
+  },
+  {
+   "name": "version",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "2 in every file",
+   "role": "version",
+   "path": "title.gt1.ctex_head.version"
+  },
+  {
+   "name": "paint_count",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "size = 0x60 + 0x8000 + 512n on all 688",
+   "role": "paints",
+   "path": "title.gt1.ctex_head.paints"
+  },
+  {
+   "name": "paint_codes",
+   "at": 16,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "SYSTEM.DAT +0x28 paint lists use the same codes",
+   "role": "one color code per paint",
+   "len": 16,
+   "path": "title.gt1.ctex_head.paint_codes"
+  },
+  {
+   "name": "light_keep_mask_00",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 0 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 0: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.0"
+  },
+  {
+   "name": "light_keep_mask_01",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 1 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 1: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.1"
+  },
+  {
+   "name": "light_keep_mask_02",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 2 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 2: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.2"
+  },
+  {
+   "name": "light_keep_mask_03",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 3 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 3: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.3"
+  },
+  {
+   "name": "light_keep_mask_04",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 4 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 4: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.4"
+  },
+  {
+   "name": "light_keep_mask_05",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 5 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 5: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.5"
+  },
+  {
+   "name": "light_keep_mask_06",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 6 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 6: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.6"
+  },
+  {
+   "name": "light_keep_mask_07",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 7 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 7: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.7"
+  },
+  {
+   "name": "light_keep_mask_08",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 8 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 8: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.8"
+  },
+  {
+   "name": "light_keep_mask_09",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 9 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 9: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.9"
+  },
+  {
+   "name": "light_keep_mask_10",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 10 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 10: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.10"
+  },
+  {
+   "name": "light_keep_mask_11",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 11 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 11: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.11"
+  },
+  {
+   "name": "light_keep_mask_12",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 12 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 12: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.12"
+  },
+  {
+   "name": "light_keep_mask_13",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 13 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 13: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.13"
+  },
+  {
+   "name": "light_keep_mask_14",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 14 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 14: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.14"
+  },
+  {
+   "name": "light_keep_mask_15",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006E604 copies +0x20..+0x5F to the car slot +0x0C; 800222E0 (called 3x by 80022438, one per SYSTEM.DAT car lighting row) skips tinting color i of sub-palette 15 when bit i is set; GT2 resident 80067870 is the same rule",
+   "role": "sub-palette 15: colors kept out of the course car-light tint",
+   "path": "title.gt1.ctex_head.light_keep.15"
+  },
+  {
+   "name": "mask_b_00",
+   "at": 64,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_01",
+   "at": 66,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_02",
+   "at": 68,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_03",
+   "at": 70,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_04",
+   "at": 72,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_05",
+   "at": 74,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_06",
+   "at": 76,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_07",
+   "at": 78,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_08",
+   "at": 80,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_09",
+   "at": 82,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_10",
+   "at": 84,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_11",
+   "at": 86,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_12",
+   "at": 88,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_13",
+   "at": 90,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_14",
+   "at": 92,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  },
+  {
+   "name": "mask_b_15",
+   "at": 94,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied to car slot +0x2C (8006E644, GTMENU 80032C40) but no reader of slot +0x2C..+0x4B in GTMAIN or GTMENU (76-byte slot stride scan); GT2 .cdp keeps an unread 32-byte block in the same place",
+   "role": "second mask set (unread)"
+  }
+ ]
+}

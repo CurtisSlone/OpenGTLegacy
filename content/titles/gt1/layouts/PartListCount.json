@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "PartListCount",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartListCount",
+ "fields": [
+  {
+   "name": "strings",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C210 / GTMENU 8003200C (trailer relocate) passes it to the skipper 8006C1D8 / 80031FD4",
+   "role": "strings in the list",
+   "path": "title.part_list_count.trailer.list.count"
+  }
+ ]
+}

@@ -1,0 +1,1588 @@
+{
+ "title": "gt1",
+ "name": "ArcadeUiText",
+ "size": 5350,
+ "samples": "$GTL_SAMPLES/gt1/samples/ArcadeUiText",
+ "fields": [
+  {
+   "name": "text_0000",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 800124C4, GTOS 80012D70, GTOS 80013348, GTMAIN 8002BEE8 ... (6 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Off\" (lang 0)",
+   "len": 5,
+   "path": "title.text.arcade_ui_text.text_0000"
+  },
+  {
+   "name": "text_0005",
+   "at": 5,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8002D2F4, GTMAIN 80036698 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"On\" (lang 0)",
+   "len": 5,
+   "path": "title.text.arcade_ui_text.text_0005"
+  },
+  {
+   "name": "text_000a",
+   "at": 10,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80015980, GTOS 80015ADC, GTOS 80017420, GTMAIN 8003E77C ... (6 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Save Replay\" (lang 0)",
+   "len": 20,
+   "path": "title.text.arcade_ui_text.text_000a"
+  },
+  {
+   "name": "text_001e",
+   "at": 30,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80015958, GTOS 800159E4, GTOS 80015ACC, GTOS 80017410 ... (8 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Delete Replay\" (lang 0)",
+   "len": 18,
+   "path": "title.text.arcade_ui_text.text_001e"
+  },
+  {
+   "name": "text_0030",
+   "at": 48,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80015934, GTOS 80015ABC, GTOS 80017400, GTMAIN 8003E730 ... (6 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Edit Replay Title\" (lang 0)",
+   "len": 25,
+   "path": "title.text.arcade_ui_text.text_0030"
+  },
+  {
+   "name": "text_0049",
+   "at": 73,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80015910, GTOS 80015AAC, GTOS 800174F4, GTMAIN 8003E70C ... (6 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Load Replay\" (lang 0)",
+   "len": 16,
+   "path": "title.text.arcade_ui_text.text_0049"
+  },
+  {
+   "name": "text_0059",
+   "at": 89,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 800158EC, GTOS 80015A9C, GTOS 800174C4, GTMAIN 8003E6E8 ... (6 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 7 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Load Ghost\" (lang 0)",
+   "len": 83,
+   "path": "title.text.arcade_ui_text.text_0059"
+  },
+  {
+   "name": "text_00ac",
+   "at": 172,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80012028, GTOS 80017178, GTMAIN 8003FF74 (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Memory Card 1\" (lang 0)",
+   "len": 21,
+   "path": "title.text.arcade_ui_text.text_00ac"
+  },
+  {
+   "name": "text_00c1",
+   "at": 193,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001716C, GTMAIN 8003FF68 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Memory Card 2\" (lang 0)",
+   "len": 21,
+   "path": "title.text.arcade_ui_text.text_00c1"
+  },
+  {
+   "name": "text_00d6",
+   "at": 214,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80016914, GTMAIN 8003F710 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 4 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Choose Slot\" (lang 0)",
+   "len": 101,
+   "path": "title.text.arcade_ui_text.text_00d6"
+  },
+  {
+   "name": "text_013b",
+   "at": 315,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80012074, GTOS 8001699C, GTMAIN 8003F798 (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Checking...\" (lang 0)",
+   "len": 22,
+   "path": "title.text.arcade_ui_text.text_013b"
+  },
+  {
+   "name": "text_0151",
+   "at": 337,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016A18, GTMAIN 8003F814 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Cannot Find Memory Card\" (lang 0)",
+   "len": 34,
+   "path": "title.text.arcade_ui_text.text_0151"
+  },
+  {
+   "name": "text_0173",
+   "at": 371,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 800169C0, GTMAIN 8003F7BC (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Memory Card Data is Corrupt\" (lang 0)",
+   "len": 29,
+   "path": "title.text.arcade_ui_text.text_0173"
+  },
+  {
+   "name": "text_0190",
+   "at": 400,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016C84, GTOS 80016CE4, GTMAIN 8003FA80, GTMAIN 8003FAE0 (4 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Memory Card is Unformatted\" (lang 0)",
+   "len": 37,
+   "path": "title.text.arcade_ui_text.text_0190"
+  },
+  {
+   "name": "text_01b5",
+   "at": 437,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016C88, GTMAIN 8003FA84 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Format Memory Card?\" (lang 0)",
+   "len": 28,
+   "path": "title.text.arcade_ui_text.text_01b5"
+  },
+  {
+   "name": "text_01d1",
+   "at": 465,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016C10, GTMAIN 8003FA0C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Formatting...\" (lang 0)",
+   "len": 23,
+   "path": "title.text.arcade_ui_text.text_01d1"
+  },
+  {
+   "name": "text_01e8",
+   "at": 488,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80016C2C, GTMAIN 8003FA28 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Formatting Failed\" (lang 0)",
+   "len": 40,
+   "path": "title.text.arcade_ui_text.text_01e8"
+  },
+  {
+   "name": "text_0210",
+   "at": 528,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016A34, GTMAIN 8003F830 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Not Enough Empty Blocks\" (lang 0)",
+   "len": 39,
+   "path": "title.text.arcade_ui_text.text_0210"
+  },
+  {
+   "name": "text_0237",
+   "at": 567,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80016AA4, GTMAIN 8003F8A0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Saving Data Failed\" (lang 0)",
+   "len": 65,
+   "path": "title.text.arcade_ui_text.text_0237"
+  },
+  {
+   "name": "text_0278",
+   "at": 632,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80016A50, GTMAIN 8003F84C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Game Data Already Exists\" (lang 0)",
+   "len": 55,
+   "path": "title.text.arcade_ui_text.text_0278"
+  },
+  {
+   "name": "text_02af",
+   "at": 687,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016A6C, GTOS 80016D00, GTOS 80016F78, GTMAIN 8003F868 ... (6 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Saving...\" (lang 0)",
+   "len": 27,
+   "path": "title.text.arcade_ui_text.text_02af"
+  },
+  {
+   "name": "text_02ca",
+   "at": 714,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016A88, GTOS 80016DB0, GTOS 8001706C, GTMAIN 8003F884 ... (6 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Saved\" (lang 0)",
+   "len": 24,
+   "path": "title.text.arcade_ui_text.text_02ca"
+  },
+  {
+   "name": "text_02e2",
+   "at": 738,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80017034, GTMAIN 8003FE30 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Changed\" (lang 0)",
+   "len": 25,
+   "path": "title.text.arcade_ui_text.text_02e2"
+  },
+  {
+   "name": "text_02fb",
+   "at": 763,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80017050, GTMAIN 8003FE4C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Deleted\" (lang 0)",
+   "len": 42,
+   "path": "title.text.arcade_ui_text.text_02fb"
+  },
+  {
+   "name": "text_0325",
+   "at": 805,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80016B18, GTMAIN 8003F914 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Load Data?\" (lang 0)",
+   "len": 30,
+   "path": "title.text.arcade_ui_text.text_0325"
+  },
+  {
+   "name": "text_0343",
+   "at": 835,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016AD4, GTMAIN 8003F8D0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Cannot Find Replay Data\" (lang 0)",
+   "len": 30,
+   "path": "title.text.arcade_ui_text.text_0343"
+  },
+  {
+   "name": "text_0361",
+   "at": 865,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016AE4, GTMAIN 8003F8E0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Cannot Find Settings Data\" (lang 0)",
+   "len": 34,
+   "path": "title.text.arcade_ui_text.text_0361"
+  },
+  {
+   "name": "text_0383",
+   "at": 899,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016AF4, GTMAIN 8003F8F0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Cannot Find Game Data\" (lang 0)",
+   "len": 27,
+   "path": "title.text.arcade_ui_text.text_0383"
+  },
+  {
+   "name": "text_039e",
+   "at": 926,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016B98, GTMAIN 8003F994 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Loading Data Failed\" (lang 0)",
+   "len": 32,
+   "path": "title.text.arcade_ui_text.text_039e"
+  },
+  {
+   "name": "text_03be",
+   "at": 958,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016BC8, GTMAIN 8003F9C4 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Incorrect Replay Data\" (lang 0)",
+   "len": 36,
+   "path": "title.text.arcade_ui_text.text_03be"
+  },
+  {
+   "name": "text_03e2",
+   "at": 994,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016BD8, GTMAIN 8003F9D4 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Incorrect Settings Data\" (lang 0)",
+   "len": 35,
+   "path": "title.text.arcade_ui_text.text_03e2"
+  },
+  {
+   "name": "text_0405",
+   "at": 1029,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016BE8, GTMAIN 8003F9E4 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Incorrect Game Data\" (lang 0)",
+   "len": 28,
+   "path": "title.text.arcade_ui_text.text_0405"
+  },
+  {
+   "name": "text_0421",
+   "at": 1057,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016BF4, GTMAIN 8003F9F0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Load Again?\" (lang 0)",
+   "len": 25,
+   "path": "title.text.arcade_ui_text.text_0421"
+  },
+  {
+   "name": "text_043a",
+   "at": 1082,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016B48, GTOS 80016E70, GTMAIN 8003F944, GTMAIN 8003FC6C (4 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Loading...\" (lang 0)",
+   "len": 23,
+   "path": "title.text.arcade_ui_text.text_043a"
+  },
+  {
+   "name": "text_0451",
+   "at": 1105,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80016B7C, GTMAIN 8003F978 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Loaded\" (lang 0)",
+   "len": 43,
+   "path": "title.text.arcade_ui_text.text_0451"
+  },
+  {
+   "name": "text_047c",
+   "at": 1148,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016E54, GTMAIN 8003FC50 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Canceled\" (lang 0)",
+   "len": 12,
+   "path": "title.text.arcade_ui_text.text_047c"
+  },
+  {
+   "name": "text_0488",
+   "at": 1160,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016B60, GTMAIN 8003F95C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Checking Memory Card...\" (lang 0)",
+   "len": 32,
+   "path": "title.text.arcade_ui_text.text_0488"
+  },
+  {
+   "name": "text_04a8",
+   "at": 1192,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80016F7C, GTOS 80017144, GTMAIN 8003FD78, GTMAIN 8003FF40 (4 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Do Not Remove Memory Card\" (lang 0)",
+   "len": 41,
+   "path": "title.text.arcade_ui_text.text_04a8"
+  },
+  {
+   "name": "text_04d1",
+   "at": 1233,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016D1C, GTOS 80016E8C, GTMAIN 8003FB18, GTMAIN 8003FC88 (4 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Checking Data...\" (lang 0)",
+   "len": 23,
+   "path": "title.text.arcade_ui_text.text_04d1"
+  },
+  {
+   "name": "text_04e8",
+   "at": 1256,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016D68, GTMAIN 8003FB64 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Replay Data may be Corrupt\" (lang 0)",
+   "len": 27,
+   "path": "title.text.arcade_ui_text.text_04e8"
+  },
+  {
+   "name": "text_0503",
+   "at": 1283,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016D78, GTMAIN 8003FB74 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Settings Data may be Corrupt\" (lang 0)",
+   "len": 35,
+   "path": "title.text.arcade_ui_text.text_0503"
+  },
+  {
+   "name": "text_0526",
+   "at": 1318,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016D88, GTMAIN 8003FB84 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Game Data may be Corrupt\" (lang 0)",
+   "len": 28,
+   "path": "title.text.arcade_ui_text.text_0526"
+  },
+  {
+   "name": "text_0542",
+   "at": 1346,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80016D94, GTMAIN 8003FB90 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Check Again?\" (lang 0)",
+   "len": 48,
+   "path": "title.text.arcade_ui_text.text_0542"
+  },
+  {
+   "name": "text_0572",
+   "at": 1394,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016D38, GTMAIN 8003FB34 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Settings Data is Corrupt\" (lang 0)",
+   "len": 35,
+   "path": "title.text.arcade_ui_text.text_0572"
+  },
+  {
+   "name": "text_0595",
+   "at": 1429,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 800170D4, GTMAIN 8003FED0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Replay Data is Corrupt\" (lang 0)",
+   "len": 27,
+   "path": "title.text.arcade_ui_text.text_0595"
+  },
+  {
+   "name": "text_05b0",
+   "at": 1456,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 800170D8, GTMAIN 8003FED4 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Overwrite Using New Data?\" (lang 0)",
+   "len": 57,
+   "path": "title.text.arcade_ui_text.text_05b0"
+  },
+  {
+   "name": "text_05e9",
+   "at": 1513,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80017140, GTMAIN 8003FF3C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Deleting Corrupt Data\" (lang 0)",
+   "len": 36,
+   "path": "title.text.arcade_ui_text.text_05e9"
+  },
+  {
+   "name": "text_060d",
+   "at": 1549,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80016F60, GTMAIN 8003FD5C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Deleting...\" (lang 0)",
+   "len": 24,
+   "path": "title.text.arcade_ui_text.text_060d"
+  },
+  {
+   "name": "text_0625",
+   "at": 1573,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80016F44, GTMAIN 8003FD40 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Changing...\" (lang 0)",
+   "len": 61,
+   "path": "title.text.arcade_ui_text.text_0625"
+  },
+  {
+   "name": "text_0662",
+   "at": 1634,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 800292A0, GTOS 800294B8, GTMAIN 8003C980, GTMAIN 8003CB98 (4 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"END\" (lang 0)",
+   "len": 39,
+   "path": "title.text.arcade_ui_text.text_0662"
+  },
+  {
+   "name": "text_0689",
+   "at": 1673,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 8001D454 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 4 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"2 Player Battle\" (lang 0)",
+   "len": 58,
+   "path": "title.text.arcade_ui_text.text_0689"
+  },
+  {
+   "name": "text_06c3",
+   "at": 1731,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80032D7C, GTMAIN 800335C8 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Results\" (lang 0)",
+   "len": 10,
+   "path": "title.text.arcade_ui_text.text_06c3"
+  },
+  {
+   "name": "text_06cd",
+   "at": 1741,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80032D8C, GTMAIN 800335E8 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"New Record!\" (lang 0)",
+   "len": 46,
+   "path": "title.text.arcade_ui_text.text_06cd"
+  },
+  {
+   "name": "text_06fb",
+   "at": 1787,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80032AB0, GTMAIN 80033058, GTMAIN 8003767C (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Total Time\" (lang 0)",
+   "len": 13,
+   "path": "title.text.arcade_ui_text.text_06fb"
+  },
+  {
+   "name": "text_0708",
+   "at": 1800,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80032AF4, GTMAIN 800376AC (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Lap Time\" (lang 0)",
+   "len": 17,
+   "path": "title.text.arcade_ui_text.text_0708"
+  },
+  {
+   "name": "text_0719",
+   "at": 1817,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 800322B0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Lap\" (lang 0)",
+   "len": 17,
+   "path": "title.text.arcade_ui_text.text_0719"
+  },
+  {
+   "name": "text_072a",
+   "at": 1834,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80032228 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"New Record!\" (lang 0)",
+   "len": 40,
+   "path": "title.text.arcade_ui_text.text_072a"
+  },
+  {
+   "name": "text_0752",
+   "at": 1874,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80033158 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Player 2 WINS!\" (lang 0)",
+   "len": 24,
+   "path": "title.text.arcade_ui_text.text_0752"
+  },
+  {
+   "name": "text_076a",
+   "at": 1898,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003312C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Draw\" (lang 0)",
+   "len": 14,
+   "path": "title.text.arcade_ui_text.text_076a"
+  },
+  {
+   "name": "text_0778",
+   "at": 1912,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003CD70 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Bonus Item Acquired!\" (lang 0)",
+   "len": 27,
+   "path": "title.text.arcade_ui_text.text_0778"
+  },
+  {
+   "name": "text_0793",
+   "at": 1939,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003CD74 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"\" (lang 0)",
+   "len": 1,
+   "path": "title.text.arcade_ui_text.text_0793"
+  },
+  {
+   "name": "text_0794",
+   "at": 1940,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80044D64 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 9 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Start\" (lang 0)",
+   "len": 161,
+   "path": "title.text.arcade_ui_text.text_0794"
+  },
+  {
+   "name": "text_0835",
+   "at": 2101,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80026000, GTOS 80027DF8 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 4 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Exit\" (lang 0)",
+   "len": 59,
+   "path": "title.text.arcade_ui_text.text_0835"
+  },
+  {
+   "name": "text_0870",
+   "at": 2160,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80040CE4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"- No Entry -\" (lang 0)",
+   "len": 28,
+   "path": "title.text.arcade_ui_text.text_0870"
+  },
+  {
+   "name": "text_088c",
+   "at": 2188,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80034D18 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"You Are The\" (lang 0)",
+   "len": 14,
+   "path": "title.text.arcade_ui_text.text_088c"
+  },
+  {
+   "name": "text_089a",
+   "at": 2202,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80034D68 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Series Champion!\" (lang 0)",
+   "len": 23,
+   "path": "title.text.arcade_ui_text.text_089a"
+  },
+  {
+   "name": "text_08b1",
+   "at": 2225,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800386B8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"GOLD PRIZE!\" (lang 0)",
+   "len": 24,
+   "path": "title.text.arcade_ui_text.text_08b1"
+  },
+  {
+   "name": "text_08c9",
+   "at": 2249,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800386A8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"SILVER PRIZE!\" (lang 0)",
+   "len": 26,
+   "path": "title.text.arcade_ui_text.text_08c9"
+  },
+  {
+   "name": "text_08e3",
+   "at": 2275,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80038698 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"BRONZE PRIZE!\" (lang 0)",
+   "len": 27,
+   "path": "title.text.arcade_ui_text.text_08e3"
+  },
+  {
+   "name": "text_08fe",
+   "at": 2302,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800386CC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"FAILED\" (lang 0)",
+   "len": 14,
+   "path": "title.text.arcade_ui_text.text_08fe"
+  },
+  {
+   "name": "text_090c",
+   "at": 2316,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 800349EC, GTMAIN 80034DD4, GTMAIN 80038540, GTMAIN 80038B50 ... (5 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 5 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Press Any Button\" (lang 0)",
+   "len": 127,
+   "path": "title.text.arcade_ui_text.text_090c"
+  },
+  {
+   "name": "text_098b",
+   "at": 2443,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800391D0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Try Session   \" (lang 0)",
+   "len": 20,
+   "path": "title.text.arcade_ui_text.text_098b"
+  },
+  {
+   "name": "text_099f",
+   "at": 2463,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80039260 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"%d\" (lang 0)",
+   "len": 3,
+   "path": "title.text.arcade_ui_text.text_099f"
+  },
+  {
+   "name": "text_09a2",
+   "at": 2466,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80039098, GTMAIN 80039630 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Session %d\" (lang 0)",
+   "len": 12,
+   "path": "title.text.arcade_ui_text.text_09a2"
+  },
+  {
+   "name": "text_09ae",
+   "at": 2478,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003CD3C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"You Have a New Car!\" (lang 0)",
+   "len": 28,
+   "path": "title.text.arcade_ui_text.text_09ae"
+  },
+  {
+   "name": "text_09ca",
+   "at": 2506,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003CD6C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Check Your Garage\" (lang 0)",
+   "len": 31,
+   "path": "title.text.arcade_ui_text.text_09ca"
+  },
+  {
+   "name": "text_09e9",
+   "at": 2537,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80034A54 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Bonus Credits\" (lang 0)",
+   "len": 24,
+   "path": "title.text.arcade_ui_text.text_09e9"
+  },
+  {
+   "name": "text_0a01",
+   "at": 2561,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80034988 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Total Credits\" (lang 0)",
+   "len": 15,
+   "path": "title.text.arcade_ui_text.text_0a01"
+  },
+  {
+   "name": "text_0a10",
+   "at": 2576,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80034930 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Pole Position\" (lang 0)",
+   "len": 38,
+   "path": "title.text.arcade_ui_text.text_0a10"
+  },
+  {
+   "name": "text_0a36",
+   "at": 2614,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003472C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Cr\" (lang 0)",
+   "len": 3,
+   "path": "title.text.arcade_ui_text.text_0a36"
+  },
+  {
+   "name": "text_0a39",
+   "at": 2617,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80034A94 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Championship Bonus\" (lang 0)",
+   "len": 28,
+   "path": "title.text.arcade_ui_text.text_0a39"
+  },
+  {
+   "name": "text_0a55",
+   "at": 2645,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80037FEC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"0-400m Challenge\" (lang 0)",
+   "len": 19,
+   "path": "title.text.arcade_ui_text.text_0a55"
+  },
+  {
+   "name": "text_0a68",
+   "at": 2664,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80038018 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"0-1000m Challenge\" (lang 0)",
+   "len": 20,
+   "path": "title.text.arcade_ui_text.text_0a68"
+  },
+  {
+   "name": "text_0a7c",
+   "at": 2684,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80038044 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Max Speed Challenge\" (lang 0)",
+   "len": 27,
+   "path": "title.text.arcade_ui_text.text_0a7c"
+  },
+  {
+   "name": "text_0a97",
+   "at": 2711,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80037FF8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"0-400m Records\" (lang 0)",
+   "len": 21,
+   "path": "title.text.arcade_ui_text.text_0a97"
+  },
+  {
+   "name": "text_0aac",
+   "at": 2732,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80038024 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"0-1000m Records\" (lang 0)",
+   "len": 22,
+   "path": "title.text.arcade_ui_text.text_0aac"
+  },
+  {
+   "name": "text_0ac2",
+   "at": 2754,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80038050 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Max Speed Records\" (lang 0)",
+   "len": 30,
+   "path": "title.text.arcade_ui_text.text_0ac2"
+  },
+  {
+   "name": "text_0ae0",
+   "at": 2784,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80033334 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Time\" (lang 0)",
+   "len": 7,
+   "path": "title.text.arcade_ui_text.text_0ae0"
+  },
+  {
+   "name": "text_0ae7",
+   "at": 2791,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80032A5C, GTMAIN 80033498 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Ranking\" (lang 0)",
+   "len": 11,
+   "path": "title.text.arcade_ui_text.text_0ae7"
+  },
+  {
+   "name": "text_0af2",
+   "at": 2802,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003336C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Max Speed\" (lang 0)",
+   "len": 22,
+   "path": "title.text.arcade_ui_text.text_0af2"
+  },
+  {
+   "name": "text_0b08",
+   "at": 2824,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80032964, GTMAIN 800333F0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Out of Rankings\" (lang 0)",
+   "len": 25,
+   "path": "title.text.arcade_ui_text.text_0b08"
+  },
+  {
+   "name": "text_0b21",
+   "at": 2849,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8003293C, GTMAIN 800333C4 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"%dth\" (lang 0)",
+   "len": 5,
+   "path": "title.text.arcade_ui_text.text_0b21"
+  },
+  {
+   "name": "text_0b26",
+   "at": 2854,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80033660, GTMAIN 80040DD0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 8 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"%dmph\" (lang 0)",
+   "len": 100,
+   "path": "title.text.arcade_ui_text.text_0b26"
+  },
+  {
+   "name": "text_0b8a",
+   "at": 2954,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80044584 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Start Qualify?\" (lang 0)",
+   "len": 28,
+   "path": "title.text.arcade_ui_text.text_0b8a"
+  },
+  {
+   "name": "text_0ba6",
+   "at": 2982,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 800444F8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Start Race?\" (lang 0)",
+   "len": 31,
+   "path": "title.text.arcade_ui_text.text_0ba6"
+  },
+  {
+   "name": "text_0bc5",
+   "at": 3013,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004458C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Skip Qualify?\" (lang 0)",
+   "len": 28,
+   "path": "title.text.arcade_ui_text.text_0bc5"
+  },
+  {
+   "name": "text_0be1",
+   "at": 3041,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 8004450C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 6 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Exit Championship?\" (lang 0)",
+   "len": 61,
+   "path": "title.text.arcade_ui_text.text_0be1"
+  },
+  {
+   "name": "text_0c1e",
+   "at": 3102,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 800193A0, GTMAIN 80044930, GTMAIN 8004D0AC (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"HP\" (lang 0)",
+   "len": 3,
+   "path": "title.text.arcade_ui_text.text_0c1e"
+  },
+  {
+   "name": "text_0c21",
+   "at": 3105,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800449BC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"lb\" (lang 0)",
+   "len": 3,
+   "path": "title.text.arcade_ui_text.text_0c21"
+  },
+  {
+   "name": "text_0c24",
+   "at": 3108,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80044890, GTMAIN 80044928, GTMAIN 800449B4 (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"%dpts\" (lang 0)",
+   "len": 8,
+   "path": "title.text.arcade_ui_text.text_0c24"
+  },
+  {
+   "name": "text_0c2c",
+   "at": 3116,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004C64C, GTMAIN 8004CEC8 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"RPM\" (lang 0)",
+   "len": 4,
+   "path": "title.text.arcade_ui_text.text_0c2c"
+  },
+  {
+   "name": "text_0c30",
+   "at": 3120,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004C67C, GTMAIN 8004CC1C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"mph\" (lang 0)",
+   "len": 5,
+   "path": "title.text.arcade_ui_text.text_0c30"
+  },
+  {
+   "name": "text_0c35",
+   "at": 3125,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004CCDC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"%drpm\" (lang 0)",
+   "len": 6,
+   "path": "title.text.arcade_ui_text.text_0c35"
+  },
+  {
+   "name": "text_0c3b",
+   "at": 3131,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004D0F0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"*1000rpm\" (lang 0)",
+   "len": 9,
+   "path": "title.text.arcade_ui_text.text_0c3b"
+  },
+  {
+   "name": "text_0c44",
+   "at": 3140,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004D0D4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"lb-ft\" (lang 0)",
+   "len": 6,
+   "path": "title.text.arcade_ui_text.text_0c44"
+  },
+  {
+   "name": "text_0c4a",
+   "at": 3146,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004D6F4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"lb-ft/\" (lang 0)",
+   "len": 7,
+   "path": "title.text.arcade_ui_text.text_0c4a"
+  },
+  {
+   "name": "text_0c51",
+   "at": 3153,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004D630 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"HP/\" (lang 0)",
+   "len": 4,
+   "path": "title.text.arcade_ui_text.text_0c51"
+  },
+  {
+   "name": "text_0c55",
+   "at": 3157,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004D650 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Max Power\" (lang 0)",
+   "len": 16,
+   "path": "title.text.arcade_ui_text.text_0c55"
+  },
+  {
+   "name": "text_0c65",
+   "at": 3173,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 8004D704 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 5 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Max Torque\" (lang 0)",
+   "len": 26,
+   "path": "title.text.arcade_ui_text.text_0c65"
+  },
+  {
+   "name": "text_0c7f",
+   "at": 3199,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80020938, GTMAIN 8004819C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"%d/%d Free\" (lang 0)",
+   "len": 66,
+   "path": "title.text.arcade_ui_text.text_0c7f"
+  },
+  {
+   "name": "text_0cc1",
+   "at": 3265,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80044594 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Start Qualify\" (lang 0)",
+   "len": 26,
+   "path": "title.text.arcade_ui_text.text_0cc1"
+  },
+  {
+   "name": "text_0cdb",
+   "at": 3291,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80044520 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Start Race\" (lang 0)",
+   "len": 41,
+   "path": "title.text.arcade_ui_text.text_0cdb"
+  },
+  {
+   "name": "text_0d04",
+   "at": 3332,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800445A0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Entry List..\" (lang 0)",
+   "len": 21,
+   "path": "title.text.arcade_ui_text.text_0d04"
+  },
+  {
+   "name": "text_0d19",
+   "at": 3353,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 8004452C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 5 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Starting Line-up...\" (lang 0)",
+   "len": 127,
+   "path": "title.text.arcade_ui_text.text_0d19"
+  },
+  {
+   "name": "text_0d98",
+   "at": 3480,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80044D48 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 14 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Return\" (lang 0)",
+   "len": 177,
+   "path": "title.text.arcade_ui_text.text_0d98"
+  },
+  {
+   "name": "text_0e49",
+   "at": 3657,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80027D80 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 20 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Brakes\" (lang 0)",
+   "len": 311,
+   "path": "title.text.arcade_ui_text.text_0e49"
+  },
+  {
+   "name": "text_0f80",
+   "at": 3968,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8004313C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"1st\" (lang 0)",
+   "len": 4,
+   "path": "title.text.arcade_ui_text.text_0f80"
+  },
+  {
+   "name": "text_0f84",
+   "at": 3972,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80043174 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"2nd\" (lang 0)",
+   "len": 4,
+   "path": "title.text.arcade_ui_text.text_0f84"
+  },
+  {
+   "name": "text_0f88",
+   "at": 3976,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800431A4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"3rd\" (lang 0)",
+   "len": 4,
+   "path": "title.text.arcade_ui_text.text_0f88"
+  },
+  {
+   "name": "text_0f8c",
+   "at": 3980,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800431D4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"4th\" (lang 0)",
+   "len": 4,
+   "path": "title.text.arcade_ui_text.text_0f8c"
+  },
+  {
+   "name": "text_0f90",
+   "at": 3984,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80043204 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"5th\" (lang 0)",
+   "len": 4,
+   "path": "title.text.arcade_ui_text.text_0f90"
+  },
+  {
+   "name": "text_0f94",
+   "at": 3988,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80043234 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"6th\" (lang 0)",
+   "len": 4,
+   "path": "title.text.arcade_ui_text.text_0f94"
+  },
+  {
+   "name": "text_0f98",
+   "at": 3992,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80043264 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"7th\" (lang 0)",
+   "len": 4,
+   "path": "title.text.arcade_ui_text.text_0f98"
+  },
+  {
+   "name": "text_0f9c",
+   "at": 3996,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80042064, GTMAIN 800432A0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 4 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Final\" (lang 0)",
+   "len": 57,
+   "path": "title.text.arcade_ui_text.text_0f9c"
+  },
+  {
+   "name": "text_0fd5",
+   "at": 4053,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80045BF8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Normal\" (lang 0)",
+   "len": 8,
+   "path": "title.text.arcade_ui_text.text_0fd5"
+  },
+  {
+   "name": "text_0fdd",
+   "at": 4061,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80045C70 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"F:%s\" (lang 0)",
+   "len": 6,
+   "path": "title.text.arcade_ui_text.text_0fdd"
+  },
+  {
+   "name": "text_0fe3",
+   "at": 4067,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80045C38 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 13 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"R:%s\" (lang 0)",
+   "len": 189,
+   "path": "title.text.arcade_ui_text.text_0fe3"
+  },
+  {
+   "name": "text_10a0",
+   "at": 4256,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80045C20, GTMAIN 80045C64 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Soft\" (lang 0)",
+   "len": 15,
+   "path": "title.text.arcade_ui_text.text_10a0"
+  },
+  {
+   "name": "text_10af",
+   "at": 4271,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 80045C30, GTMAIN 80045C68 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 15 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Hard\" (lang 0)",
+   "len": 154,
+   "path": "title.text.arcade_ui_text.text_10af"
+  },
+  {
+   "name": "text_1149",
+   "at": 4425,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80017450, GTMAIN 8004024C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Save Game\" (lang 0)",
+   "len": 19,
+   "path": "title.text.arcade_ui_text.text_1149"
+  },
+  {
+   "name": "text_115c",
+   "at": 4444,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80017550, GTMAIN 8004034C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Load Game\" (lang 0)",
+   "len": 17,
+   "path": "title.text.arcade_ui_text.text_115c"
+  },
+  {
+   "name": "text_116d",
+   "at": 4461,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001FC90, GTOS 80021428, GTMAIN 800474F4, GTMAIN 80048C8C (4 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"- New File -\" (lang 0)",
+   "len": 20,
+   "path": "title.text.arcade_ui_text.text_116d"
+  },
+  {
+   "name": "text_1181",
+   "at": 4481,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001FC80, GTOS 80021438, GTMAIN 800474E4, GTMAIN 80048C9C (4 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"- Exit -\" (lang 0)",
+   "len": 12,
+   "path": "title.text.arcade_ui_text.text_1181"
+  },
+  {
+   "name": "text_118d",
+   "at": 4493,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80021418, GTMAIN 80048C7C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"- Ok -\" (lang 0)",
+   "len": 8,
+   "path": "title.text.arcade_ui_text.text_118d"
+  },
+  {
+   "name": "text_1195",
+   "at": 4501,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 800215CC, GTMAIN 80048E30 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Time Trial\" (lang 0)",
+   "len": 20,
+   "path": "title.text.arcade_ui_text.text_1195"
+  },
+  {
+   "name": "text_11a9",
+   "at": 4521,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80021574, GTMAIN 80048DD8 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"0-400\" (lang 0)",
+   "len": 6,
+   "path": "title.text.arcade_ui_text.text_11a9"
+  },
+  {
+   "name": "text_11af",
+   "at": 4527,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80021584, GTMAIN 80048DE8 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"0-1000\" (lang 0)",
+   "len": 7,
+   "path": "title.text.arcade_ui_text.text_11af"
+  },
+  {
+   "name": "text_11b6",
+   "at": 4534,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80021594, GTMAIN 80048DF8 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"MAX SPEED\" (lang 0)",
+   "len": 36,
+   "path": "title.text.arcade_ui_text.text_11b6"
+  },
+  {
+   "name": "text_11da",
+   "at": 4570,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8002159C, GTMAIN 80044070, GTMAIN 80048E00 (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"TEST COURSE\" (lang 0)",
+   "len": 19,
+   "path": "title.text.arcade_ui_text.text_11da"
+  },
+  {
+   "name": "text_11ed",
+   "at": 4589,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8002154C, GTMAIN 80048DB0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"LICENSE\" (lang 0)",
+   "len": 9,
+   "path": "title.text.arcade_ui_text.text_11ed"
+  },
+  {
+   "name": "text_11f6",
+   "at": 4598,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80021518, GTMAIN 80048D7C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"LICENSE B-%d\" (lang 0)",
+   "len": 14,
+   "path": "title.text.arcade_ui_text.text_11f6"
+  },
+  {
+   "name": "text_1204",
+   "at": 4612,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80021528, GTMAIN 80048D8C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"LICENSE A-%d\" (lang 0)",
+   "len": 14,
+   "path": "title.text.arcade_ui_text.text_1204"
+  },
+  {
+   "name": "text_1212",
+   "at": 4626,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80021538, GTMAIN 80048D9C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"LICENSE IA-%d\" (lang 0)",
+   "len": 15,
+   "path": "title.text.arcade_ui_text.text_1212"
+  },
+  {
+   "name": "text_1221",
+   "at": 4641,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001FA8C, GTMAIN 800472F0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Settings not for this Car\" (lang 0)",
+   "len": 37,
+   "path": "title.text.arcade_ui_text.text_1221"
+  },
+  {
+   "name": "text_1246",
+   "at": 4678,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001FA7C, GTMAIN 800472E0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Missing Parts\" (lang 0)",
+   "len": 28,
+   "path": "title.text.arcade_ui_text.text_1246"
+  },
+  {
+   "name": "text_1262",
+   "at": 4706,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001FA9C, GTMAIN 80047300 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Load\" (lang 0)",
+   "len": 20,
+   "path": "title.text.arcade_ui_text.text_1262"
+  },
+  {
+   "name": "text_1276",
+   "at": 4726,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001FAB4, GTMAIN 80047318 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Overwrite\" (lang 0)",
+   "len": 15,
+   "path": "title.text.arcade_ui_text.text_1276"
+  },
+  {
+   "name": "text_1285",
+   "at": 4741,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001FACC, GTMAIN 80047330 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Cancel\" (lang 0)",
+   "len": 8,
+   "path": "title.text.arcade_ui_text.text_1285"
+  },
+  {
+   "name": "text_128d",
+   "at": 4749,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 8001FAE4, GTMAIN 80047348 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 7 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"New File\" (lang 0)",
+   "len": 146,
+   "path": "title.text.arcade_ui_text.text_128d"
+  },
+  {
+   "name": "text_131f",
+   "at": 4895,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80022178, GTMAIN 800499DC (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Create Replay Data\" (lang 0)",
+   "len": 27,
+   "path": "title.text.arcade_ui_text.text_131f"
+  },
+  {
+   "name": "text_133a",
+   "at": 4922,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8002217C, GTMAIN 800499E0 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Choose Number of Blocks\" (lang 0)",
+   "len": 34,
+   "path": "title.text.arcade_ui_text.text_133a"
+  },
+  {
+   "name": "text_135c",
+   "at": 4956,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 800208C0, GTOS 80021DE0, GTMAIN 80048124, GTMAIN 80049644 (4 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Press L1+R1 for Delete Mode\" (lang 0)",
+   "len": 31,
+   "path": "title.text.arcade_ui_text.text_135c"
+  },
+  {
+   "name": "text_137b",
+   "at": 4987,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 800208FC, GTOS 80021F80, GTMAIN 80048160, GTMAIN 800497E4 (4 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Press L+R for Delete Mode\" (lang 0)",
+   "len": 28,
+   "path": "title.text.arcade_ui_text.text_137b"
+  },
+  {
+   "name": "text_1397",
+   "at": 5015,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80020EA0, GTMAIN 80048704 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"need %d sector\" (lang 0)",
+   "len": 26,
+   "path": "title.text.arcade_ui_text.text_1397"
+  },
+  {
+   "name": "text_13b1",
+   "at": 5041,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80020EDC, GTMAIN 80048740 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"%d files  %d/%d sector free\" (lang 0)",
+   "len": 39,
+   "path": "title.text.arcade_ui_text.text_13b1"
+  },
+  {
+   "name": "text_13d8",
+   "at": 5080,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80021894, GTMAIN 800490F8 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"sector\" (lang 0)",
+   "len": 8,
+   "path": "title.text.arcade_ui_text.text_13d8"
+  },
+  {
+   "name": "text_13e0",
+   "at": 5088,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 8001FCF4, GTMAIN 80047558 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330; holds up to 19 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"No.%d\" (lang 0)",
+   "len": 253,
+   "path": "title.text.arcade_ui_text.text_13e0"
+  },
+  {
+   "name": "text_14dd",
+   "at": 5341,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800366D4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D74 loads ARCADE.DAT entry 92 + 2 lang (ARCADE2 11 + 2 lang, 80013334) to 80076F80, GTMAIN 8002BEF8 MESSAGES lang + 6 to 800BC330",
+   "role": "text slot: \"Ghost\" (lang 0)",
+   "len": 9,
+   "path": "title.text.arcade_ui_text.text_14dd"
+  }
+ ]
+}

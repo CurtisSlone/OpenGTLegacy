@@ -1,0 +1,112 @@
+{
+ "title": "gt1",
+ "name": "ReplayInputButtons",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayInputButtons",
+ "fields": [
+  {
+   "name": "steer_left",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x50 low byte (the high byte is not recorded); GTMAIN 80020BDC turns the 4 values back into the control record C: C+0 = flags, C+2 steer, C+4 brake, C+6 throttle, C+8 shift, C+9 reverse, C+0xA handbrake (80065488 applies them: car+0xE steer, car+0x10 throttle, car+0x14 brake, car+0x69C handbrake); the mapper 80028C10 sets bit k from the controller set-up row byte; bit 0: digital steer +2 (80020C9C; GT2 FORMULAS \"Analog input record\": +2 = left)",
+   "role": "steer left (digital)",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.replay.replay_input_buttons.steer_left"
+  },
+  {
+   "name": "steer_right",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x50 low byte (the high byte is not recorded); GTMAIN 80020BDC turns the 4 values back into the control record C: C+0 = flags, C+2 steer, C+4 brake, C+6 throttle, C+8 shift, C+9 reverse, C+0xA handbrake (80065488 applies them: car+0xE steer, car+0x10 throttle, car+0x14 brake, car+0x69C handbrake); the mapper 80028C10 sets bit k from the controller set-up row byte; bit 1: digital steer -2",
+   "role": "steer right (digital)",
+   "bits": [
+    1,
+    1
+   ],
+   "path": "title.replay.replay_input_buttons.steer_right"
+  },
+  {
+   "name": "throttle",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x50 low byte (the high byte is not recorded); GTMAIN 80020BDC turns the 4 values back into the control record C: C+0 = flags, C+2 steer, C+4 brake, C+6 throttle, C+8 shift, C+9 reverse, C+0xA handbrake (80065488 applies them: car+0xE steer, car+0x10 throttle, car+0x14 brake, car+0x69C handbrake); the mapper 80028C10 sets bit k from the controller set-up row byte; bit 2: C+6 = 1 when the throttle is digital (80020CDC); C+6 -> car+0x10, the throttle ramp the engine torque 80067570 reads (car+0x12)",
+   "role": "throttle (digital)",
+   "bits": [
+    2,
+    1
+   ],
+   "path": "title.replay.replay_input_buttons.throttle"
+  },
+  {
+   "name": "brake",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x50 low byte (the high byte is not recorded); GTMAIN 80020BDC turns the 4 values back into the control record C: C+0 = flags, C+2 steer, C+4 brake, C+6 throttle, C+8 shift, C+9 reverse, C+0xA handbrake (80065488 applies them: car+0xE steer, car+0x10 throttle, car+0x14 brake, car+0x69C handbrake); the mapper 80028C10 sets bit k from the controller set-up row byte; bit 3: C+4 (80020D14) -> car+0x14 brake ramp",
+   "role": "brake (digital)",
+   "bits": [
+    3,
+    1
+   ],
+   "path": "title.replay.replay_input_buttons.brake"
+  },
+  {
+   "name": "reverse",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x50 low byte (the high byte is not recorded); GTMAIN 80020BDC turns the 4 values back into the control record C: C+0 = flags, C+2 steer, C+4 brake, C+6 throttle, C+8 shift, C+9 reverse, C+0xA handbrake (80065488 applies them: car+0xE steer, car+0x10 throttle, car+0x14 brake, car+0x69C handbrake); the mapper 80028C10 sets bit k from the controller set-up row byte; bit 4: C+9 (80020C68); 80065888 sets the per-car flag 1F8001FC + 4i and ramps the throttle; the gear picker 800678A4 then selects reverse (-(gear == 0))",
+   "role": "reverse",
+   "bits": [
+    4,
+    1
+   ],
+   "path": "title.replay.replay_input_buttons.reverse"
+  },
+  {
+   "name": "shift_up",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x50 low byte (the high byte is not recorded); GTMAIN 80020BDC turns the 4 values back into the control record C: C+0 = flags, C+2 steer, C+4 brake, C+6 throttle, C+8 shift, C+9 reverse, C+0xA handbrake (80065488 applies them: car+0xE steer, car+0x10 throttle, car+0x14 brake, car+0x69C handbrake); the mapper 80028C10 sets bit k from the controller set-up row byte; bit 5: C+8 = bit 5 - bit 6 (80020C88) -> 1F8001FE + 4i, the shift request",
+   "role": "shift up",
+   "bits": [
+    5,
+    1
+   ],
+   "path": "title.replay.replay_input_buttons.shift_up"
+  },
+  {
+   "name": "shift_down",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x50 low byte (the high byte is not recorded); GTMAIN 80020BDC turns the 4 values back into the control record C: C+0 = flags, C+2 steer, C+4 brake, C+6 throttle, C+8 shift, C+9 reverse, C+0xA handbrake (80065488 applies them: car+0xE steer, car+0x10 throttle, car+0x14 brake, car+0x69C handbrake); the mapper 80028C10 sets bit k from the controller set-up row byte; bit 6: C+8 -1",
+   "role": "shift down",
+   "bits": [
+    6,
+    1
+   ],
+   "path": "title.replay.replay_input_buttons.shift_down"
+  },
+  {
+   "name": "handbrake",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x50 low byte (the high byte is not recorded); GTMAIN 80020BDC turns the 4 values back into the control record C: C+0 = flags, C+2 steer, C+4 brake, C+6 throttle, C+8 shift, C+9 reverse, C+0xA handbrake (80065488 applies them: car+0xE steer, car+0x10 throttle, car+0x14 brake, car+0x69C handbrake); the mapper 80028C10 sets bit k from the controller set-up row byte; bit 7: C+0xA (80020C74); 80065AA8 ramps car+0x69C to 4096 while set (the handbrake ramp, GT2 \"Throttle, brake and handbrake ramps\")",
+   "role": "handbrake",
+   "bits": [
+    7,
+    1
+   ],
+   "path": "title.replay.replay_input_buttons.handbrake"
+  }
+ ]
+}

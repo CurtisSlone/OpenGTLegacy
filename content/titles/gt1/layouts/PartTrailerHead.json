@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "PartTrailerHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartTrailerHead",
+ "fields": [
+  {
+   "name": "lists",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C210 / GTMENU 8003200C (trailer relocate) reads it as the list count (0, 2 or 16)",
+   "role": "string list count",
+   "path": "title.part_trailer_head.trailer.lists"
+  }
+ ]
+}

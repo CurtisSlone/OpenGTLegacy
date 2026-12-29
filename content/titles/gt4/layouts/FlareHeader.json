@@ -1,0 +1,58 @@
+{
+ "title": "gt4",
+ "name": "FlareHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/FlareHeader",
+ "fields": [
+  {
+   "name": "zero_00",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "zero_04",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "half_08",
+   "at": 8,
+   "ty": "u16",
+   "status": "open",
+   "role": "not identified (0)",
+   "evidence": "GT3 Revisited course.md:556 (race/flare.bin: mesh table; the meshes are VIF packets, excluded geometry)"
+  },
+  {
+   "name": "meshes",
+   "at": 10,
+   "ty": "u16",
+   "status": "p",
+   "role": "mesh count",
+   "evidence": "GT3 Revisited course.md:556 (race/flare.bin: mesh table; the meshes are VIF packets, excluded geometry)",
+   "path": "title.gt4.misc.flare_header.meshes"
+  },
+  {
+   "name": "half_0c",
+   "at": 12,
+   "ty": "u16",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "GT3 Revisited course.md:556 (race/flare.bin: mesh table; the meshes are VIF packets, excluded geometry)"
+  },
+  {
+   "name": "half_0e",
+   "at": 14,
+   "ty": "u16",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "GT3 Revisited course.md:556 (race/flare.bin: mesh table; the meshes are VIF packets, excluded geometry)"
+  }
+ ],
+ "note": "race/flare.bin head; then meshes x FlareMesh, then the meshes (excluded)"
+}

@@ -1,0 +1,43 @@
+{
+ "title": "gt4",
+ "name": "CrsMot1Channel",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsMot1Channel",
+ "fields": [
+  {
+   "name": "one",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "curve count k (1 on the course sets; 2 or 3 on pit scene channels, whose k - 1 further curve offsets follow this record as CrsOffset)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3; pass 8: framed on the pit scenes",
+   "path": "title.gt4.course.crs_mot1_channel.one"
+  },
+  {
+   "name": "zero_04",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "zero_08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "curve",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the first curve",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_mot1_channel.curve"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "title": "gt4",
+ "name": "MdlsBatch",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/MdlsBatch",
+ "fields": [
+  {
+   "name": "data",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the batch VIF data in the shape (relocated; the DMA ref address)",
+   "evidence": "00498AE0 (relocates +0x10 + 8 i); 0049D328 (shape draw) 0x49D46C (lw +0, & 0x0FFFFFFF)",
+   "unit": "byte offset from the shape",
+   "path": "title.gt4.model.mdls_batch.data"
+  },
+  {
+   "name": "qwords",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "batch size in 16-byte quadwords (the DMA ref tag QWC)",
+   "evidence": "0049D328 (shape draw) 0x49D458 (lhu +4 | 0x30000000)",
+   "unit": "16 bytes",
+   "path": "title.gt4.model.mdls_batch.qwords"
+  },
+  {
+   "name": "texture",
+   "at": 6,
+   "ty": "u16",
+   "status": "p",
+   "role": "texture word: bits 0..8 the texture, 1-based in the selected set, 0 none (legacy); handed whole to the texture callback when nonzero",
+   "evidence": "0049D328 (shape draw) 0x49D4AC / 0x49D4C8 (lhu +6 -> jalr SPR +0x21C); legacy CAR-FORMAT.md 3.1",
+   "path": "title.gt4.model.mdls_batch.texture"
+  }
+ ],
+ "note": "per batch of a ModelSet2 shape"
+}

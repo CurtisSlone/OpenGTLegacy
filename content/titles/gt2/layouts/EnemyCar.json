@@ -1,0 +1,576 @@
+{
+ "title": "gt2",
+ "name": "EnemyCar",
+ "size": 96,
+ "samples": "$GTL_SAMPLES/gt2/samples/EnemyCar",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076ED0 / 80076E6C (set-up car entry +0)",
+   "role": "car code",
+   "path": "title.events.enemy_car.code"
+  },
+  {
+   "name": "part_brake",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "brake index",
+   "path": "title.events.enemy_car.part_brake"
+  },
+  {
+   "name": "part_brake_controller",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "brake_controller index",
+   "path": "title.events.enemy_car.part_brake_controller"
+  },
+  {
+   "name": "part_steer",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "steer index",
+   "path": "title.events.enemy_car.part_steer"
+  },
+  {
+   "name": "part_chassis",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "chassis index",
+   "path": "title.events.enemy_car.part_chassis"
+  },
+  {
+   "name": "part_lightweight",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "lightweight index",
+   "path": "title.events.enemy_car.part_lightweight"
+  },
+  {
+   "name": "part_racing_modify",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "racing_modify index",
+   "path": "title.events.enemy_car.part_racing_modify"
+  },
+  {
+   "name": "part_engine",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "engine index",
+   "path": "title.events.enemy_car.part_engine"
+  },
+  {
+   "name": "part_port_polish",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "port_polish index",
+   "path": "title.events.enemy_car.part_port_polish"
+  },
+  {
+   "name": "part_engine_balance",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "engine_balance index",
+   "path": "title.events.enemy_car.part_engine_balance"
+  },
+  {
+   "name": "part_displacement",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "displacement index",
+   "path": "title.events.enemy_car.part_displacement"
+  },
+  {
+   "name": "part_computer",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "computer index",
+   "path": "title.events.enemy_car.part_computer"
+  },
+  {
+   "name": "part_na_tune",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "na_tune index",
+   "path": "title.events.enemy_car.part_na_tune"
+  },
+  {
+   "name": "part_turbo_kit",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "turbo_kit index",
+   "path": "title.events.enemy_car.part_turbo_kit"
+  },
+  {
+   "name": "part_drivetrain",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "drivetrain index",
+   "path": "title.events.enemy_car.part_drivetrain"
+  },
+  {
+   "name": "part_flywheel",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "flywheel index",
+   "path": "title.events.enemy_car.part_flywheel"
+  },
+  {
+   "name": "part_clutch",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "clutch index",
+   "path": "title.events.enemy_car.part_clutch"
+  },
+  {
+   "name": "part_propeller_shaft",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "propeller_shaft index",
+   "path": "title.events.enemy_car.part_propeller_shaft"
+  },
+  {
+   "name": "part_lsd",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "lsd index",
+   "path": "title.events.enemy_car.part_lsd"
+  },
+  {
+   "name": "part_gear",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "gear index",
+   "path": "title.events.enemy_car.part_gear"
+  },
+  {
+   "name": "part_suspension",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "suspension index",
+   "path": "title.events.enemy_car.part_suspension"
+  },
+  {
+   "name": "part_intercooler",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "intercooler index",
+   "path": "title.events.enemy_car.part_intercooler"
+  },
+  {
+   "name": "part_muffler",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "muffler index",
+   "path": "title.events.enemy_car.part_muffler"
+  },
+  {
+   "name": "part_tires_front",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "tires_front index",
+   "path": "title.events.enemy_car.part_tires_front"
+  },
+  {
+   "name": "part_tires_rear",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "tires_rear index",
+   "path": "title.events.enemy_car.part_tires_rear"
+  },
+  {
+   "name": "part_asc",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "asc index",
+   "path": "title.events.enemy_car.part_asc"
+  },
+  {
+   "name": "part_tcs",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "tcs index",
+   "path": "title.events.enemy_car.part_tcs"
+  },
+  {
+   "name": "part_wheel",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076ED0 descriptor 0x800928AC",
+   "role": "wheel index",
+   "path": "title.events.enemy_car.part_wheel"
+  },
+  {
+   "name": "final",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up 0x4C, u16]; NOTE 80076ED0 (GT mode) also copies byte +0x3A to set-up +0x79 as the maker (the final drive low byte)",
+   "role": "final drive x1000",
+   "unit": "ratio",
+   "scale": 0.001,
+   "path": "title.events.enemy_car.final"
+  },
+  {
+   "name": "auto_level",
+   "at": 60,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x4E] (80076E6C)",
+   "role": "set-up byte +0x4E",
+   "path": "title.events.enemy_car.auto_level"
+  },
+  {
+   "name": "lsd_init_f",
+   "at": 61,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x6E] (80076E6C)",
+   "role": "set-up byte +0x6E",
+   "path": "title.events.enemy_car.lsd_init_f"
+  },
+  {
+   "name": "lsd_accel_f",
+   "at": 62,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x70] (80076E6C)",
+   "role": "set-up byte +0x70",
+   "path": "title.events.enemy_car.lsd_accel_f"
+  },
+  {
+   "name": "lsd_decel_f",
+   "at": 63,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x72] (80076E6C)",
+   "role": "set-up byte +0x72",
+   "path": "title.events.enemy_car.lsd_decel_f"
+  },
+  {
+   "name": "lsd_init_r",
+   "at": 64,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x6F] (80076E6C)",
+   "role": "set-up byte +0x6F",
+   "path": "title.events.enemy_car.lsd_init_r"
+  },
+  {
+   "name": "lsd_accel_r",
+   "at": 65,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x71] (80076E6C)",
+   "role": "set-up byte +0x71",
+   "path": "title.events.enemy_car.lsd_accel_r"
+  },
+  {
+   "name": "lsd_decel_r",
+   "at": 66,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x73] (80076E6C)",
+   "role": "set-up byte +0x73",
+   "path": "title.events.enemy_car.lsd_decel_r"
+  },
+  {
+   "name": "cl_f",
+   "at": 67,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x52] (80076E6C)",
+   "role": "set-up byte +0x52",
+   "path": "title.events.enemy_car.cl_f"
+  },
+  {
+   "name": "cl_r",
+   "at": 68,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x53] (80076E6C)",
+   "role": "set-up byte +0x53",
+   "path": "title.events.enemy_car.cl_r"
+  },
+  {
+   "name": "camber_f",
+   "at": 69,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x5A] (80076E6C)",
+   "role": "set-up byte +0x5A",
+   "path": "title.events.enemy_car.camber_f"
+  },
+  {
+   "name": "camber_r",
+   "at": 70,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x5B] (80076E6C)",
+   "role": "set-up byte +0x5B",
+   "path": "title.events.enemy_car.camber_r"
+  },
+  {
+   "name": "toe_f",
+   "at": 71,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x5E] (80076E6C); positive = toe-in on both axles: set-up +0x5E/5F -> spec+0x18E/18F -> 80031954 car+0x398 = v - 128 -> 8003E070 wheels 0/2 -= toe, 1/3 += toe; a positive yaw points a wheel toward -S (80039D94, 80039F74); wheels 0/2 sit on -S (8004315C)",
+   "role": "set-up byte +0x5E",
+   "unit": "1/4096 turn per wheel, offset -128",
+   "path": "title.events.enemy_car.toe_f"
+  },
+  {
+   "name": "toe_r",
+   "at": 72,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x5F] (80076E6C); positive = toe-in on both axles: set-up +0x5E/5F -> spec+0x18E/18F -> 80031954 car+0x398 = v - 128 -> 8003E070 wheels 0/2 -= toe, 1/3 += toe; a positive yaw points a wheel toward -S (80039D94, 80039F74); wheels 0/2 sit on -S (8004315C)",
+   "role": "set-up byte +0x5F",
+   "unit": "1/4096 turn per wheel, offset -128",
+   "path": "title.events.enemy_car.toe_r"
+  },
+  {
+   "name": "ride_f",
+   "at": 73,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x5C] (80076E6C)",
+   "role": "set-up byte +0x5C",
+   "path": "title.events.enemy_car.ride_f"
+  },
+  {
+   "name": "ride_r",
+   "at": 74,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x5D] (80076E6C)",
+   "role": "set-up byte +0x5D",
+   "path": "title.events.enemy_car.ride_r"
+  },
+  {
+   "name": "spring_f",
+   "at": 75,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x60] (80076E6C)",
+   "role": "set-up byte +0x60",
+   "path": "title.events.enemy_car.spring_f"
+  },
+  {
+   "name": "spring_r",
+   "at": 76,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x61] (80076E6C)",
+   "role": "set-up byte +0x61",
+   "path": "title.events.enemy_car.spring_r"
+  },
+  {
+   "name": "damper0",
+   "at": 77,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x64] (80076E6C)",
+   "role": "set-up byte +0x64",
+   "path": "title.events.enemy_car.damper0"
+  },
+  {
+   "name": "damper1",
+   "at": 78,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x65] (80076E6C)",
+   "role": "set-up byte +0x65",
+   "path": "title.events.enemy_car.damper1"
+  },
+  {
+   "name": "damper2",
+   "at": 79,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x66] (80076E6C)",
+   "role": "set-up byte +0x66",
+   "path": "title.events.enemy_car.damper2"
+  },
+  {
+   "name": "damper3",
+   "at": 80,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x67] (80076E6C)",
+   "role": "set-up byte +0x67",
+   "path": "title.events.enemy_car.damper3"
+  },
+  {
+   "name": "damper4",
+   "at": 81,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x68] (80076E6C)",
+   "role": "set-up byte +0x68",
+   "path": "title.events.enemy_car.damper4"
+  },
+  {
+   "name": "damper5",
+   "at": 82,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x69] (80076E6C)",
+   "role": "set-up byte +0x69",
+   "path": "title.events.enemy_car.damper5"
+  },
+  {
+   "name": "damper6",
+   "at": 83,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x6A] (80076E6C)",
+   "role": "set-up byte +0x6A",
+   "path": "title.events.enemy_car.damper6"
+  },
+  {
+   "name": "damper7",
+   "at": 84,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x6B] (80076E6C)",
+   "role": "set-up byte +0x6B",
+   "path": "title.events.enemy_car.damper7"
+  },
+  {
+   "name": "stab_f",
+   "at": 85,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x6C] (80076E6C)",
+   "role": "set-up byte +0x6C",
+   "path": "title.events.enemy_car.stab_f"
+  },
+  {
+   "name": "stab_r",
+   "at": 86,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x6D] (80076E6C)",
+   "role": "set-up byte +0x6D",
+   "path": "title.events.enemy_car.stab_r"
+  },
+  {
+   "name": "asc",
+   "at": 87,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x74] (80076E6C)",
+   "role": "set-up byte +0x74",
+   "path": "title.events.enemy_car.asc"
+  },
+  {
+   "name": "tcs",
+   "at": 88,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up +0x75] (80076E6C)",
+   "role": "set-up byte +0x75",
+   "path": "title.events.enemy_car.tcs"
+  },
+  {
+   "name": "unread_59",
+   "at": 89,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader: every enemy record goes through 800767D0 -> 80076E6C / 80076ED0, whose descriptors stop at +0x58 and resume at +0x5C",
+   "role": "unread"
+  },
+  {
+   "name": "unread_5a",
+   "at": 90,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "as +0x59",
+   "role": "unread"
+  },
+  {
+   "name": "unread_5b",
+   "at": 91,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "as +0x59",
+   "role": "unread"
+  },
+  {
+   "name": "power_mult",
+   "at": 92,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x8009291C [set-up 0x3A <- 0x5C, u16]",
+   "role": "opponent power multiplier",
+   "unit": "%",
+   "path": "title.events.enemy_car.power_mult"
+  },
+  {
+   "name": "w5e",
+   "at": 94,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "as +0x59; 1..3 in data",
+   "role": "unread"
+  }
+ ]
+}

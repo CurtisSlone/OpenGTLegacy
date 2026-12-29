@@ -1,0 +1,217 @@
+# GT4's insert facts, keyed by content ID. The GT4 installer applies them as the last step of each
+# car or course, on every install. They are never disc bytes. Each applied value is marked in the item's Origin
+# record (step "ovol-install insert": the field and value, then "insert" and "<this file>:<line>").
+#
+# Sections (schema: content/assets/src/insert.rs), each a map by content ID: makers (a car's maker, a maker id
+# of makers.yaml), notes (free text; "not in game" = a car file GT4 does not offer), data_from (the content ID
+# of the car whose description, spec and rows this car file shows), layouts (a course's CourseLine.layout:
+# circuit, point-to-point, oval, test); maker_spellings: maker names to the maker id, beyond the makers' own
+# ids in words.
+
+version: 1
+
+# Makers the SpecDB does not give
+makers:
+  gt4-org-0002: nissan  # SpecDB maker id 0
+  gt4-rov10001: mg-rover  # no SpecDB row
+
+# Car files with no SpecDB row and no linked car with their body: name, maker and spec stay blank
+notes:
+  gt4-chry0003: not in game
+  gt4-mazd0002: not in game
+  gt4-mazd0019: not in game
+  gt4-mazd0052: not in game
+  gt4-niss0025: not in game
+  gt4-rov10001: not in game
+  gt4-toyt0035: not in game
+  gt4-toyt0038: not in game
+
+# Car files with no SpecDB row shown as the linked car with the same body (the rule `data::same_body`: the level 0
+# box within 1.5 mm, the same maker first, then the nearest number). Found once by the rule and written here; every
+# install checks the rule still finds the same car (an `N` line when not).
+data_from:
+  gt4-hond0020: gt4-acra0013
+  gt4-hond0022: gt4-hond0085
+  gt4-hond0034: gt4-acra0008
+  gt4-hond0047: gt4-hond0048
+  gt4-hond0050: gt4-hond0051
+  gt4-hond0053: gt4-hond0054
+  gt4-hond0056: gt4-hond0054
+  gt4-hydi0001: gt4-hydi0003
+  gt4-mazd0004: gt4-mazd0036
+  gt4-mazd0005: gt4-mazd0084
+  gt4-mazd0010: gt4-mazd0039
+  gt4-mazd0014: gt4-mazd0059
+  gt4-mazd0016: gt4-mazd0063
+  gt4-mazd0018: gt4-mazd0064
+  gt4-mazd0020: gt4-mazd0056
+  gt4-mazd0022: gt4-mazd0061
+  gt4-mazd0026: gt4-mazd0065
+  gt4-mazd0030: gt4-mazd0041
+  gt4-mazd0031: gt4-mazd0039
+  gt4-mazd0032: gt4-mazd0045
+  gt4-mazd0033: gt4-mazd0045
+  gt4-mazd0034: gt4-mazd0041
+  gt4-mazd0035: gt4-mazd0041
+  gt4-mazd0037: gt4-mazd0058
+  gt4-mazd0066: gt4-mazd0076
+  gt4-mazd0067: gt4-mazd0076
+  gt4-mazd0068: gt4-mazd0074
+  gt4-mazd0069: gt4-mazd0074
+  gt4-mazd0070: gt4-mazd0074
+  gt4-mazd0071: gt4-mazd0074
+  gt4-mazd0072: gt4-mazd0074
+  gt4-mazd0073: gt4-mazd0074
+  gt4-mazd0085: gt4-mazd0087
+  gt4-mazd0088: gt4-mazd0087
+  gt4-mits0003: gt4-mits0060
+  gt4-mits0047: gt4-mits0057
+  gt4-mits0048: gt4-mits0061
+  gt4-mits0049: gt4-mits0061
+  gt4-mits0050: gt4-mits0057
+  gt4-mits0051: gt4-mits0066
+  gt4-mits0052: gt4-mits0066
+  gt4-mits0053: gt4-mits0066
+  gt4-niss0001: gt4-niss0031
+  gt4-niss0002: gt4-niss0103
+  gt4-niss0006: gt4-niss0107
+  gt4-niss0008: gt4-niss0011
+  gt4-niss0009: gt4-niss0117
+  gt4-niss0014: gt4-infi0004
+  gt4-niss0022: gt4-infi0002
+  gt4-niss0023: gt4-niss0119
+  gt4-niss0043: gt4-niss0063
+  gt4-niss0094: gt4-niss0095
+  gt4-niss0096: gt4-niss0003
+  gt4-niss0097: gt4-niss0098
+  gt4-peug0002: gt4-peug0012
+  gt4-re--0010: gt4-re--0001
+  gt4-re--0011: gt4-re--0005
+  gt4-re--0012: gt4-re--0009
+  gt4-re--0013: gt4-re--0006
+  gt4-toyt0018: gt4-toyt0063
+  gt4-toyt0019: gt4-lxus0006
+  gt4-toyt0020: gt4-lxus0008
+  gt4-toyt0021: gt4-sion0002
+  gt4-toyt0024: gt4-sion0001
+  gt4-toyt0031: gt4-toyt0070
+  gt4-toyt0041: gt4-lxus0008
+  gt4-toyt0052: gt4-toyt0071
+  gt4-toyt0057: gt4-lxus0009
+  gt4-toyt0059: gt4-lxus0010
+  gt4-toyt0060: gt4-lxus0003
+  gt4-toyt0061: gt4-lxus0010
+  gt4-vxhl0002: gt4-opel0003
+  gt4-vxhl0003: gt4-opel0005
+  gt4-vxhl0004: gt4-opel0001
+  gt4-vxhl0005: gt4-opel0006
+  gt4-vxhl0006: gt4-opel0007
+  gt4-vxhl0007: gt4-opel0004
+
+# Course layouts. Two disc marks agree on every course: the runway's goal V (RNW4 +0x1C,
+# RaceCourse::getGoalVCoord; 0 = the start line) and the HUD map's ribbon (GTCM +0x2C/+0x30: the last pair repeats
+# the first on a closed course, NaN on a course without a lap). The 15 photo stages (gt4-ss-*) have neither and get
+# no entry (layout stays None). The license distances on the test course are sub-courses picked by the event, not
+# the course file's layout.
+layouts:
+  gt4-20r60r: circuit  # goal V 0.0, lap 731.2 m, map ribbon closed
+  gt4-akasaka: circuit  # goal V 0.0, lap 5120.9 m, map ribbon closed
+  gt4-apricot: circuit  # goal V 0.0, lap 3865.4 m, map ribbon closed
+  gt4-assisi: circuit  # goal V 0.0, lap 3399.0 m, map ribbon closed
+  gt4-autumn: circuit  # goal V 0.0, lap 3035.9 m, map ribbon closed
+  gt4-capri: circuit  # goal V 0.0, lap 4065.9 m, map ribbon closed
+  gt4-deepforest: circuit  # goal V 0.0, lap 3576.6 m, map ribbon closed
+  gt4-fisco: circuit  # goal V 0.0, lap 4459.2 m, map ribbon closed
+  gt4-fisco-old: circuit  # goal V 0.0, lap 4447.8 m, map ribbon closed
+  gt4-fisco-slalom: point-to-point  # goal V 425.7, lap 1416.2 m, map ribbon NaN
+  gt4-grandcanyon: circuit  # goal V 0.0, lap 3528.5 m, map ribbon closed; circuit by the disc marks
+  gt4-grandvalley: circuit  # goal V 0.0, lap 4963.2 m, map ribbon closed
+  gt4-grandvalley-east: circuit  # goal V 0.0, lap 3009.3 m, map ribbon closed
+  gt4-gymkhana: point-to-point  # goal V 202.3, lap 228.8 m, map ribbon NaN
+  gt4-gymkhana-free: point-to-point  # goal V 202.3, lap 228.8 m, map ribbon NaN
+  gt4-gymkhana-maze: point-to-point  # goal V 202.3, lap 228.8 m, map ribbon NaN
+  gt4-gymkhana-spiral-r: point-to-point  # goal V 202.3, lap 228.8 m, map ribbon NaN
+  gt4-gymkhana-spral: point-to-point  # goal V 26.5, lap 228.8 m, map ribbon NaN
+  gt4-gymkhana-super: point-to-point  # goal V 202.3, lap 228.8 m, map ribbon NaN
+  gt4-highspeedring: circuit  # goal V 0.0, lap 3996.3 m, map ribbon closed
+  gt4-hongkong: circuit  # goal V 0.0, lap 2870.0 m, map ribbon closed
+  gt4-icerace: circuit  # goal V 0.0, lap 1098.9 m, map ribbon closed; circuit by the disc marks; 50-pair ribbon, no start mark
+  gt4-infineon: circuit  # goal V 0.0, lap 4112.0 m, map ribbon closed
+  gt4-infineon-nascar: circuit  # goal V 0.0, lap 3189.1 m, map ribbon closed
+  gt4-kashiwa: circuit  # goal V 0.0, lap 1344.3 m, map ribbon closed
+  gt4-laguna: circuit  # goal V 0.0, lap 3767.4 m, map ribbon closed
+  gt4-lasvegas: point-to-point  # goal V 399.7, lap 817.1 m, map ribbon NaN
+  gt4-midfield: circuit  # goal V 0.0, lap 3598.1 m, map ribbon closed
+  gt4-mini: circuit  # goal V 0.0, lap 1338.2 m, map ribbon closed
+  gt4-montecarlo: circuit  # goal V 0.0, lap 3363.0 m, map ribbon closed
+  gt4-motegi: circuit  # goal V 0.0, lap 5012.1 m, map ribbon closed
+  gt4-motegi-east: circuit  # goal V 0.0, lap 3541.3 m, map ribbon closed
+  gt4-motegi-west: circuit  # goal V 0.0, lap 1558.2 m, map ribbon closed
+  gt4-new-fisco: circuit  # goal V 0.0, lap 4944.9 m, map ribbon closed
+  gt4-new-fisco-gt: circuit  # goal V 0.0, lap 4944.9 m, map ribbon closed
+  gt4-newyork: circuit  # goal V 0.0, lap 4112.4 m, map ribbon closed
+  gt4-nurburgring: circuit  # goal V 0.0, lap 20750.0 m, map ribbon closed
+  gt4-nursnow: circuit  # goal V 0.0, lap 3232.4 m, map ribbon closed
+  gt4-oval: circuit  # goal V 0.0, lap 2424.9 m, map ribbon closed
+  gt4-paris-rally: circuit  # goal V 0.0, lap 2459.1 m, map ribbon closed
+  gt4-paris-tarmac: circuit  # goal V 0.0, lap 2906.7 m, map ribbon closed
+  gt4-r-20r60r: circuit  # goal V 0.0, lap 731.2 m, map ribbon closed
+  gt4-r-akasaka: circuit  # goal V 0.0, lap 5120.9 m, map ribbon closed
+  gt4-r-apricot: circuit  # goal V 0.0, lap 3865.4 m, map ribbon closed
+  gt4-r-assisi: circuit  # goal V 0.0, lap 3399.0 m, map ribbon closed
+  gt4-r-autumn: circuit  # goal V 0.0, lap 3035.9 m, map ribbon closed
+  gt4-r-capri: circuit  # goal V 0.0, lap 4065.9 m, map ribbon closed
+  gt4-r-deepforest: circuit  # goal V 0.0, lap 3576.6 m, map ribbon closed
+  gt4-r-grandcanyon: circuit  # goal V 0.0, lap 3528.5 m, map ribbon closed; circuit by the disc marks
+  gt4-r-grandvalley: circuit  # goal V 0.0, lap 4963.2 m, map ribbon closed
+  gt4-r-grandvalley-east: circuit  # goal V 0.0, lap 3009.3 m, map ribbon closed
+  gt4-r-highspeedring: circuit  # goal V 0.0, lap 3996.3 m, map ribbon closed
+  gt4-r-hongkong: circuit  # goal V 0.0, lap 2870.0 m, map ribbon closed
+  gt4-r-icerace: circuit  # goal V 0.0, lap 1098.9 m, map ribbon closed
+  gt4-r-kashiwa: circuit  # goal V 0.0, lap 1344.3 m, map ribbon closed
+  gt4-r-midfield: circuit  # goal V 0.0, lap 3598.1 m, map ribbon closed
+  gt4-r-mini: circuit  # goal V 0.0, lap 1338.2 m, map ribbon closed
+  gt4-r-newyork: circuit  # goal V 0.0, lap 4112.4 m, map ribbon closed
+  gt4-r-nursnow: circuit  # goal V 0.0, lap 3232.4 m, map ribbon closed
+  gt4-r-paris-rally: circuit  # goal V 0.0, lap 2459.1 m, map ribbon closed
+  gt4-r-paris-tarmac: circuit  # goal V 0.0, lap 2906.7 m, map ribbon closed
+  gt4-r-route5: circuit  # goal V 0.0, lap 3773.2 m, map ribbon closed
+  gt4-r-route5-club: circuit  # goal V 0.0, lap 2445.0 m, map ribbon closed
+  gt4-r-seattle: circuit  # goal V 0.0, lap 3863.2 m, map ribbon closed
+  gt4-r-seoul: circuit  # goal V 0.0, lap 2986.8 m, map ribbon closed
+  gt4-r-smtsouth: circuit  # goal V 0.0, lap 3268.6 m, map ribbon closed
+  gt4-r-tahiti-maze: circuit  # goal V 0.0, lap 3652.5 m, map ribbon closed
+  gt4-r-trialmt: circuit  # goal V 0.0, lap 3922.0 m, map ribbon closed
+  gt4-r-yosemite: circuit  # goal V 0.0, lap 4873.0 m, map ribbon closed
+  gt4-r-yosemite-dirt: circuit  # goal V 0.0, lap 3484.4 m, map ribbon closed
+  gt4-r-yosemite-dirt-short: circuit  # goal V 0.0, lap 1910.9 m, map ribbon closed
+  gt4-route5: circuit  # goal V 0.0, lap 3773.2 m, map ribbon closed
+  gt4-route5-club: circuit  # goal V 0.0, lap 2445.0 m, map ribbon closed
+  gt4-sarthe: circuit  # goal V 0.0, lap 13633.6 m, map ribbon closed; circuit by the disc marks; road gap 567 m on sparse 235 m sections, ribbon closed
+  gt4-sarthe-old: circuit  # goal V 0.0, lap 13633.6 m, map ribbon closed
+  gt4-sarthe-old24: circuit  # goal V 0.0, lap 13633.6 m, map ribbon closed
+  gt4-sarthe24: circuit  # goal V 0.0, lap 13633.6 m, map ribbon closed
+  gt4-seattle: circuit  # goal V 0.0, lap 3863.2 m, map ribbon closed
+  gt4-seoul: circuit  # goal V 0.0, lap 2986.8 m, map ribbon closed
+  gt4-smtsouth: circuit  # goal V 0.0, lap 3268.6 m, map ribbon closed
+  gt4-suzuka: circuit  # goal V 0.0, lap 5905.5 m, map ribbon closed
+  gt4-suzuka-east: circuit  # goal V 0.0, lap 2311.7 m, map ribbon closed
+  gt4-suzuka-west: circuit  # goal V 0.0, lap 3548.6 m, map ribbon closed
+  gt4-tahiti-maze: circuit  # goal V 0.0, lap 3652.5 m, map ribbon closed; circuit by the disc marks
+  gt4-testcourse: circuit  # goal V 0.0, lap 10342.3 m, map ribbon closed
+  gt4-testcourse-1000m: circuit  # goal V 0.0, lap 10342.3 m, map ribbon closed
+  gt4-testcourse-100m: circuit  # goal V 0.0, lap 10342.3 m, map ribbon closed
+  gt4-testcourse-200m: circuit  # goal V 0.0, lap 10342.3 m, map ribbon closed
+  gt4-testcourse-500m: circuit  # goal V 0.0, lap 10342.3 m, map ribbon closed
+  gt4-trialmt: circuit  # goal V 0.0, lap 3922.0 m, map ribbon closed
+  gt4-tsukuba: circuit  # goal V 0.0, lap 2115.1 m, map ribbon closed
+  gt4-tsukuba-wet: circuit  # goal V 0.0, lap 2115.1 m, map ribbon closed
+  gt4-yosemite: circuit  # goal V 0.0, lap 4873.0 m, map ribbon closed
+  gt4-yosemite-dirt: circuit  # goal V 0.0, lap 3484.4 m, map ribbon closed; circuit by the disc marks
+  gt4-yosemite-dirt-short: circuit  # goal V 0.0, lap 1910.9 m, map ribbon closed; circuit by the disc marks
+
+# Makers no GT4 maker id names, by how a car's US English name starts (lowercase): a car whose maker id names no
+# maker (0: alpr0001, alpr0002) gets the maker its name starts with, followed by a space: a maker with a GT4 id
+# by its id in words (`aston-martin` as `aston martin`), or one of these.
+maker_spellings:
+  alpine: alpine

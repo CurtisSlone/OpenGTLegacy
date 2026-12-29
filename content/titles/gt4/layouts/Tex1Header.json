@@ -1,0 +1,134 @@
+{
+ "title": "gt4",
+ "name": "Tex1Header",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt4/samples/Tex1Header",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Tex1",
+   "evidence": "census",
+   "path": "title.gt4.texture.tex1_header.magic"
+  },
+  {
+   "name": "base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load address (0 on disc)",
+   "evidence": "00498B28 (Tex1 relocation)",
+   "path": "title.gt4.texture.tex1_header.base"
+  },
+  {
+   "name": "ptr_08",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset relocated when nonzero",
+   "evidence": "00498B28 (Tex1 relocation)",
+   "path": "title.gt4.texture.tex1_header.ptr_08"
+  },
+  {
+   "name": "size",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "set bytes",
+   "evidence": "census",
+   "path": "title.gt4.texture.tex1_header.size"
+  },
+  {
+   "name": "vram_base",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "VRAM block base of the set, 0 on disc (filled when placed); added to every CLUT base when a palette list is applied",
+   "evidence": "00498CA0 (lhu +0x10, daddu into TEX0 CBP); census 0",
+   "path": "title.gt4.texture.tex1_header.vram_base"
+  },
+  {
+   "name": "vram_blocks",
+   "at": 18,
+   "ty": "u16",
+   "status": "p",
+   "role": "VRAM the set needs (x 64 at allocation; 0 = no upload)",
+   "evidence": "00499728 (lhu +0x12, sll 6, allocator call)",
+   "path": "title.gt4.texture.tex1_header.vram_blocks"
+  },
+  {
+   "name": "textures",
+   "at": 20,
+   "ty": "u16",
+   "status": "p",
+   "role": "texture record count (records end at +0x1C on the census)",
+   "evidence": "census",
+   "path": "title.gt4.texture.tex1_header.textures"
+  },
+  {
+   "name": "blocks",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "block record count (12 bytes each, word 0 relocated)",
+   "evidence": "00498B28 (Tex1 relocation)",
+   "path": "title.gt4.texture.tex1_header.blocks"
+  },
+  {
+   "name": "texture_table",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "texture records offset (0x28 bytes each)",
+   "evidence": "00498B28 (Tex1 relocation)",
+   "path": "title.gt4.texture.tex1_header.texture_table"
+  },
+  {
+   "name": "block_table",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "block records offset",
+   "evidence": "00498B28 (Tex1 relocation)",
+   "path": "title.gt4.texture.tex1_header.block_table"
+  },
+  {
+   "name": "list_20",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the palette lists: {u32 n + 1, n offsets}; list k = {u32 count + 1, words: bits 23.. texture index, 19..22 CPSM, 5..18 CBP, 0..4 CSA}",
+   "evidence": "00498B28 (Tex1 relocation); 00498CA0 patches TEX0 CBP / CPSM / CSA of the named textures",
+   "path": "title.gt4.texture.tex1_header.list_20"
+  },
+  {
+   "name": "ptr_24",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset handed to 00499418",
+   "evidence": "00498B28 (Tex1 relocation)",
+   "path": "title.gt4.texture.tex1_header.ptr_24"
+  },
+  {
+   "name": "list_28",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of {u16 n, .., +0x0C offset of n offsets}; 0 on every set",
+   "evidence": "00498B28 (Tex1 relocation)",
+   "path": "title.gt4.texture.tex1_header.list_28"
+  },
+  {
+   "name": "zero_2c",
+   "at": 44,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every set",
+   "evidence": "census (constant on every instance)",
+   "len": 4
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtseEntry",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtseEntry",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "effect name offset (the id the game asks for)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T469 sound effects (the se.inf codes index the INST zones; T468 SoundProgram); Rev sound.md \"GTSE\"",
+   "path": "title.sound.gtse_entry.name"
+  },
+  {
+   "name": "last",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "last zone (first == last: keyed twice, hard left and right)",
+   "unit": "",
+   "evidence": "gt3-decomp T469 sound effects (the se.inf codes index the INST zones; T468 SoundProgram); Rev sound.md \"GTSE\"",
+   "path": "title.sound.gtse_entry.last",
+   "bits": [
+    0,
+    12
+   ]
+  },
+  {
+   "name": "first",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "first zone",
+   "unit": "",
+   "evidence": "gt3-decomp T469 sound effects (the se.inf codes index the INST zones; T468 SoundProgram); Rev sound.md \"GTSE\"",
+   "path": "title.sound.gtse_entry.first",
+   "bits": [
+    12,
+    12
+   ]
+  },
+  {
+   "name": "bank",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "bank: 0 gt3sys.ins, 1 gt3se01.ins, 2 gt3se02.ins",
+   "unit": "",
+   "evidence": "gt3-decomp T469 sound effects (the se.inf codes index the INST zones; T468 SoundProgram); Rev sound.md \"GTSE\"",
+   "path": "title.sound.gtse_entry.bank",
+   "bits": [
+    24,
+    8
+   ]
+  }
+ ]
+}

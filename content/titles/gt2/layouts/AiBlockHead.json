@@ -1,0 +1,96 @@
+{
+ "title": "gt2",
+ "name": "AiBlockHead",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt2/samples/AiBlockHead",
+ "fields": [
+  {
+   "name": "size",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80038D4C: sign test, then negated as a done mark",
+   "role": "bytes to the end of the file",
+   "path": "title.ai.ai_block_head.size"
+  },
+  {
+   "name": "sentinel",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader; 7 (6 on maxspeed, which has 5 lines)",
+   "role": "unread"
+  },
+  {
+   "name": "off0",
+   "at": 8,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80038D4C, 8003588C, line testers",
+   "role": "line kind 0 offset (0 = none)",
+   "path": "title.ai.ai_block_head.off0"
+  },
+  {
+   "name": "off1",
+   "at": 12,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80038D4C, 8003588C, line testers",
+   "role": "line kind 1 offset (0 = none)",
+   "path": "title.ai.ai_block_head.off1"
+  },
+  {
+   "name": "off2",
+   "at": 16,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80038D4C, 8003588C, line testers",
+   "role": "line kind 2 offset (0 = none)",
+   "path": "title.ai.ai_block_head.off2"
+  },
+  {
+   "name": "off3",
+   "at": 20,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80038D4C, 8003588C, line testers",
+   "role": "line kind 3 offset (0 = none)",
+   "path": "title.ai.ai_block_head.off3"
+  },
+  {
+   "name": "off4",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80038D4C, 8003588C, line testers",
+   "role": "line kind 4 offset (0 = none)",
+   "path": "title.ai.ai_block_head.off4"
+  },
+  {
+   "name": "off5",
+   "at": 28,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80038D4C, 8003588C, line testers",
+   "role": "line kind 5 offset (0 = none)",
+   "path": "title.ai.ai_block_head.off5"
+  },
+  {
+   "name": "off6",
+   "at": 32,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80038D4C, 8003588C, line testers",
+   "role": "line kind 6 offset (0 = none)",
+   "path": "title.ai.ai_block_head.off6"
+  },
+  {
+   "name": "w24",
+   "at": 36,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader; 0",
+   "role": "unread"
+  }
+ ]
+}

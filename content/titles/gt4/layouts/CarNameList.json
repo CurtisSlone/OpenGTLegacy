@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "CarNameList",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarNameList",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "entries (8 on every car)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_name_list.count"
+  }
+ ]
+}

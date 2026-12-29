@@ -1,0 +1,36 @@
+{
+ "title": "gt1",
+ "name": "ReplayInputPedals",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayInputPedals",
+ "fields": [
+  {
+   "name": "throttle_step",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x54; 80020CE8: with flags bit 1, C+6 = table 8008F3F0[v & 15] = {0, 273, ..., 4096} (v x 4096 / 15, the same table as GT2 D_8002F480); 0 on all 29",
+   "role": "analog throttle step",
+   "bits": [
+    0,
+    4
+   ],
+   "unit": "1/15 of full",
+   "path": "title.replay.replay_input_pedals.throttle_step"
+  },
+  {
+   "name": "brake_step",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x55; 80020D20: with flags bit 2, C+4 = table 8008F3F0[v]",
+   "role": "analog brake step",
+   "bits": [
+    4,
+    4
+   ],
+   "unit": "1/15 of full",
+   "path": "title.replay.replay_input_pedals.brake_step"
+  }
+ ]
+}

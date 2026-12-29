@@ -1,0 +1,36 @@
+{
+ "title": "gt3",
+ "name": "Gt3BlbdPart",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BlbdPart",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "sprites in the part",
+   "unit": "",
+   "evidence": "gt3-decomp T454 SpriteModel.parts / SpritePart, spriteset_draw_part 0x00226EE8; Rev course.md \"BLBd\" (one list per visibility cell)",
+   "path": "title.course.blbd_part.count",
+   "link": {
+    "to": "Gt3BlbdSprite",
+    "at": true,
+    "after": true,
+    "count": "count",
+    "list": true,
+    "base": "title.course.blbd.sprites"
+   }
+  },
+  {
+   "name": "unk_02",
+   "at": 2,
+   "ty": "u16",
+   "status": "unread",
+   "role": "zero on all 13,913 PAL parts",
+   "unit": "",
+   "evidence": "gt3-decomp T454 SpriteModel.parts / SpritePart, spriteset_draw_part 0x00226EE8; Rev course.md \"BLBd\" (one list per visibility cell) unk_02: no access",
+   "path": ""
+  }
+ ]
+}

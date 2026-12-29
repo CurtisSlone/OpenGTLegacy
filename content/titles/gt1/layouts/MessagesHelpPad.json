@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "MessagesHelpPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/MessagesHelpPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "zero bytes after a help record up to the next index offset (0..3; the reader stops at the last word)",
+   "role": "alignment"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+version: 1
+id: master
+name: "Master League"
+physics: master

@@ -1,0 +1,26 @@
+[package]
+name = "screens"
+description = "The content tools as game screens: the Showroom (every installed car) and CourseRunner (every installed course) as engine-ui Tools, and the host that shows a tool as a screen under a game's top bar (made once, kept; one renderer lent from a mark). Their own binaries (apps/showroom, apps/courserunner) are thin."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[features]
+default = ["window"]
+# The tools' window parts (engine-ui's winit loop).
+window = ["engine-ui/window"]
+
+[dependencies]
+input.workspace = true
+engine-ui.workspace = true
+content-library.workspace = true
+catalog.workspace = true
+ovol.workspace = true
+draw.workspace = true
+camera.workspace = true
+engine-render.workspace = true
+egui.workspace = true
+
+[lints]
+workspace = true

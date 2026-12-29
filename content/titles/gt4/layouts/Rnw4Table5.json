@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "Rnw4Table5",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4Table5",
+ "fields": [
+  {
+   "name": "lamp",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table-4 lamp number; lists of +0x50 entries, one per road vertex (vertex +12)",
+   "evidence": "003E6C60 (hit -> triangle +0 vertex -> vertex +12 -> table 5); 0038E7C8 (car lighting from course lamps; the env pointer is its $17) 0x38E994 (lh, x 32 into table 4)",
+   "path": "title.gt4.runway.rnw4_table5.lamp"
+  }
+ ]
+}

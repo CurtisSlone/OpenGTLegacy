@@ -1,0 +1,20 @@
+[package]
+name = "course"
+description = "The course as the race reads it: GT2's typed course and its queries integer for integer (the GT2 exact and whole-course lookups), the Track interface over a loaded course, GT2's course block as a course, and the presenter that makes an imported course's OVol Physics record into GT2's course"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+classic-core.workspace = true
+ovol.workspace = true
+# The rules' sines and arcs: plain Rust, so an install on Windows and one on Linux store the same lines.
+libm.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+# The legacy comparison's hashes (tests/legacy.rs; legacy-ref writes the same).
+sha2.workspace = true

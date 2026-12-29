@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3PmbOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3PmbOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset from the file start: a page / list entry, or the widget class pointer word",
+   "unit": "bytes",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_offset.offset"
+  }
+ ]
+}

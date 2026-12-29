@@ -1,0 +1,246 @@
+{
+ "title": "gt1",
+ "name": "PartBalance",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartBalance",
+ "tables": [
+  "BALANCE"
+ ],
+ "fields": [
+  {
+   "name": "torque_00",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 0 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.0"
+  },
+  {
+   "name": "torque_01",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 1 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.1"
+  },
+  {
+   "name": "torque_02",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 2 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.2"
+  },
+  {
+   "name": "torque_03",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 3 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.3"
+  },
+  {
+   "name": "torque_04",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 4 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.4"
+  },
+  {
+   "name": "torque_05",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 5 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.5"
+  },
+  {
+   "name": "torque_06",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 6 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.6"
+  },
+  {
+   "name": "torque_07",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 7 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.7"
+  },
+  {
+   "name": "torque_08",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 8 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.8"
+  },
+  {
+   "name": "torque_09",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 9 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.9"
+  },
+  {
+   "name": "torque_10",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 10 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.10"
+  },
+  {
+   "name": "torque_11",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 11 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.11"
+  },
+  {
+   "name": "torque_12",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 12 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.12"
+  },
+  {
+   "name": "torque_13",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 13 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.13"
+  },
+  {
+   "name": "torque_14",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 14 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.14"
+  },
+  {
+   "name": "torque_15",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 800940C4 (shape 1, op 2) -> spec+0x13E..+0x15C",
+   "role": "torque point 15 multiplier",
+   "unit": "%",
+   "path": "title.part_balance.torque_pct.15"
+  },
+  {
+   "name": "rpm_add",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BBAC adds it to spec+0x34..+0x43, +0x31, +0x32 (all x100 rpm)",
+   "role": "rpm points, redline and rev limit raised by",
+   "unit": "rpm",
+   "scale": 100.0,
+   "path": "title.part_balance.rpm_add"
+  },
+  {
+   "name": "pad13",
+   "at": 19,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no load of +0x13 in the BALANCE readers (8006BAB4, head tables, 80012F78, 80015424, 80011294)",
+   "role": "zero (unread)"
+  },
+  {
+   "name": "car",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C038 lh at table 800941B9[block]; GTMENU part list 80011294 compares it with the garage car + 1",
+   "role": "car (SPEC record + 1)",
+   "path": "title.part_balance.head.car"
+  },
+  {
+   "name": "price",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU value sum 80012F78 and part price 80015424 (lw)",
+   "role": "price",
+   "unit": "Cr",
+   "scale": 0.01,
+   "path": "title.part_balance.head.price_cr"
+  },
+  {
+   "name": "name_index",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; GTMAIN 8006C0D4 returns the word address",
+   "role": "model name (string index)",
+   "path": "title.part_balance.head.name"
+  },
+  {
+   "name": "name_list",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 0 on all",
+   "role": "trailer list of the name (0)",
+   "path": "title.part_balance.head.name_list"
+  },
+  {
+   "name": "grade_index",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string (second word)",
+   "role": "grade name (string index)",
+   "path": "title.part_balance.head.grade"
+  },
+  {
+   "name": "grade_list",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 1 on all",
+   "role": "trailer list of the grade (1)",
+   "path": "title.part_balance.head.grade_list"
+  }
+ ]
+}

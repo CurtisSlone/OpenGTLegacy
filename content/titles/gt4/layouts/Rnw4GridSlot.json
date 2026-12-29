@@ -1,0 +1,49 @@
+{
+ "title": "gt4",
+ "name": "Rnw4GridSlot",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4GridSlot",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "grid slot position x",
+   "evidence": "003952C0 (16-byte entry)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_grid_slot.x"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "y",
+   "evidence": "003952C0",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_grid_slot.y"
+  },
+  {
+   "name": "z",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "z",
+   "evidence": "003952C0",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_grid_slot.z"
+  },
+  {
+   "name": "heading",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "heading; the car faces raw + pi",
+   "evidence": "00395228 returns +0xC + pi",
+   "unit": "rad",
+   "path": "title.gt4.runway.rnw4_grid_slot.heading"
+  }
+ ],
+ "note": "RNW4 table 1 and sub-course +0x18 lists"
+}

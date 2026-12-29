@@ -1,0 +1,26 @@
+{
+ "title": "gt2",
+ "name": "SndSeqPan",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndSeqPan",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80079654 (per tick and track) reads the event stream; code byte 0..31 (bits 5-7 clear): switch on the code; code 5",
+   "role": "pan (5)",
+   "path": "title.sound.snd_seq_pan.code"
+  },
+  {
+   "name": "pan",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80079654 (per tick and track) reads the event stream; code byte 0..31 (bits 5-7 clear): switch on the code; channel +16; 80079370 pan = channel + program pan + tone pan - 128, clamped 0..127",
+   "role": "channel pan (64 = center)",
+   "path": "title.sound.snd_seq_pan.pan"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "title": "gt2",
+ "name": "MenuCourseMapEntry",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCourseMapEntry",
+ "fields": [
+  {
+   "name": "w0",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl2 80013BC8 loads slot 27 whole (80013620) and hands it to 80017B60 (map object +4); its only readers are 80017B60, 80017CB8 and 80017CFC (no other user of the map object +4 in ovl2); none reads file + 4 + 16i: 80017B60 reads +12 (name), 80017CFC +4 / +8 (file + 16i + 8 / + 12); the TIM position comes from the map object (+0 = 22, 80017B60), not this word; values 0, 8, 16, 24",
+   "role": "unknown (writer value)"
+  },
+  {
+   "name": "size",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80013BC8 loads slot 27 whole (80013620) and hands it to 80017B60 (map object +4); its only readers are 80017B60, 80017CB8 and 80017CFC (no other user of the map object +4 in ovl2); 80017CFC: file + 16i + 8 = bytes to read (80015824 -> 8007CEEC)",
+   "role": "packed map size",
+   "unit": "bytes",
+   "path": "title.menu.menu_course_map_entry.size"
+  },
+  {
+   "name": "sector",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80013BC8 loads slot 27 whole (80013620) and hands it to 80017B60 (map object +4); its only readers are 80017B60, 80017CB8 and 80017CFC (no other user of the map object +4 in ovl2); 80017CFC: file + 16i + 12, added to the VOL start (D_801C8E48) and course_map's first sector (8005D688(26))",
+   "role": "packed map first sector (relative to course_map)",
+   "unit": "2048-byte sectors",
+   "path": "title.menu.menu_course_map_entry.sector"
+  },
+  {
+   "name": "name",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80013BC8 loads slot 27 whole (80013620) and hands it to 80017B60 (map object +4); its only readers are 80017B60, 80017CB8 and 80017CFC (no other user of the map object +4 in ovl2); 80017B60: map object +32 + 4i = 80082F14(file + this): the name's hash; 80017CB8 returns the i whose hash equals the requested key (map object +20), else 0",
+   "role": "course name offset (file relative)",
+   "unit": "bytes",
+   "path": "title.menu.menu_course_map_entry.name"
+  }
+ ]
+}

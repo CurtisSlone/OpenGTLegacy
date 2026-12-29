@@ -1,0 +1,143 @@
+{
+ "title": "gt4",
+ "name": "AdNode",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt4/samples/AdNode",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "0 straight, else arc (1 r>0, 2 r<0 at load)",
+   "evidence": "0046A510",
+   "path": "title.gt4.ai.ad_node.kind"
+  },
+  {
+   "name": "brake_adjust",
+   "at": 1,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "braking distance x max(0.1, 1 + raw/100)",
+   "evidence": "AI driver 0x463C00 at 0x46443C (asm)",
+   "unit": "%",
+   "path": "title.gt4.ai.ad_node.brake_adjust"
+  },
+  {
+   "name": "speed_adjust",
+   "at": 2,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "corner speed target + raw / 3.6 m/s; -128 = skip this node (followers take the next)",
+   "evidence": "00467470 at 0x4678F8 (x 0.2778); 004679C0, 00467AA8",
+   "unit": "km/h",
+   "path": "title.gt4.ai.ad_node.speed_adjust"
+  },
+  {
+   "name": "zero_3",
+   "at": 3,
+   "ty": "u8",
+   "status": "unread",
+   "role": "0 on all 16,925 nodes",
+   "evidence": "census"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "-course x",
+   "evidence": "0046B248 negates",
+   "unit": "m",
+   "path": "title.gt4.ai.ad_node.x"
+  },
+  {
+   "name": "z",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "course z (negated at load)",
+   "evidence": "0046B248",
+   "unit": "m",
+   "path": "title.gt4.ai.ad_node.z"
+  },
+  {
+   "name": "height_fill",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "filled at load",
+   "evidence": "0046A510",
+   "unit": "m",
+   "path": "title.gt4.ai.ad_node.height_fill"
+  },
+  {
+   "name": "hint",
+   "at": 16,
+   "ty": "i16",
+   "status": "p",
+   "role": "-1 on 16,921 nodes; 0, 1, 8, 9 once",
+   "evidence": "0046A510 reads recordId",
+   "path": "title.gt4.ai.ad_node.hint"
+  },
+  {
+   "name": "fill_12",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "filled at load (bytes a, b)",
+   "evidence": "0046A510",
+   "path": "title.gt4.ai.ad_node.fill_12"
+  },
+  {
+   "name": "distance_fill",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "V, filled at load",
+   "evidence": "0046A510",
+   "path": "title.gt4.ai.ad_node.distance_fill"
+  },
+  {
+   "name": "radius",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "signed arc radius, 0 straight",
+   "evidence": "COURSE-FORMAT.md 8",
+   "unit": "m",
+   "path": "title.gt4.ai.ad_node.radius"
+  },
+  {
+   "name": "fill_1c",
+   "at": 28,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "filled at load (c, d)",
+   "evidence": "0046A510",
+   "len": 8,
+   "path": "title.gt4.ai.ad_node.fill_1c"
+  },
+  {
+   "name": "heading",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "heading; pi added at load",
+   "evidence": "0046B248",
+   "unit": "rad",
+   "path": "title.gt4.ai.ad_node.heading"
+  },
+  {
+   "name": "fill_28",
+   "at": 40,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "filled at load (flags, length, delta, slope)",
+   "evidence": "0046A510",
+   "len": 24,
+   "path": "title.gt4.ai.ad_node.fill_28"
+  }
+ ],
+ "note": "ADLN files only (93); 17 files use the fixed-point line form (0046BCB0)"
+}

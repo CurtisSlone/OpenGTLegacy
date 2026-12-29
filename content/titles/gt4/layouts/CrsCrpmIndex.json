@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "CrsCrpmIndex",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsCrpmIndex",
+ "fields": [
+  {
+   "name": "shape",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "role": "a car shape index (CrsCrpmShape)",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_crpm_index.shape"
+  }
+ ]
+}

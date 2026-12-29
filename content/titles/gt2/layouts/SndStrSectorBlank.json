@@ -1,0 +1,88 @@
+{
+ "title": "gt2",
+ "name": "SndStrSectorBlank",
+ "size": 2336,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndStrSectorBlank",
+ "fields": [
+  {
+   "name": "file",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "data sectors of a movie stream reach the CPU through the controller (hardware); GT2 reads only the user data (8007CEE4)",
+   "role": "CD-XA file number",
+   "path": "title.sound.snd_str_sector_blank.file"
+  },
+  {
+   "name": "channel",
+   "at": 1,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "data sectors of a movie stream reach the CPU through the controller (hardware); GT2 reads only the user data (8007CEE4)",
+   "role": "CD-XA channel",
+   "path": "title.sound.snd_str_sector_blank.channel"
+  },
+  {
+   "name": "submode",
+   "at": 2,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "CD controller (hardware): audio bit 2 sends the sector to the XA decoder, form bit 5 picks the 2324 / 2048-byte payload; other bits not settled",
+   "role": "CD-XA submode",
+   "path": "title.sound.snd_str_sector_blank.submode"
+  },
+  {
+   "name": "coding",
+   "at": 3,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "XA ADPCM decoder (hardware): 1 = stereo, 37.8 kHz, 4 bit; 0 on data sectors",
+   "role": "CD-XA coding info",
+   "path": "title.sound.snd_str_sector_blank.coding"
+  },
+  {
+   "name": "subheader_copy",
+   "at": 4,
+   "ty": "bytes",
+   "status": "open",
+   "evidence": "the drive's use of the second copy not settled",
+   "role": "subheader copy",
+   "len": 4
+  },
+  {
+   "name": "magic",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800106EC: not 0x0160 (0 here), so the sector is dropped",
+   "role": "STR sector tag",
+   "path": "title.sound.snd_str_sector_blank.magic"
+  },
+  {
+   "name": "rest",
+   "at": 10,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "800106EC returns before any other read; zero in every sector",
+   "role": "blank user data",
+   "len": 2046
+  },
+  {
+   "name": "edc",
+   "at": 2056,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "form 1 EDC; drive use not settled",
+   "role": "error detection code"
+  },
+  {
+   "name": "ecc",
+   "at": 2060,
+   "ty": "bytes",
+   "status": "open",
+   "evidence": "form 1 ECC; drive use not settled",
+   "role": "error correction code",
+   "len": 276
+  }
+ ]
+}

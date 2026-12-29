@@ -1,0 +1,26 @@
+{
+ "title": "gt1",
+ "name": "SystemPaint",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/SystemPaint",
+ "fields": [
+  {
+   "name": "ctex_paint",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 2.5: {u8 CTEX paint, u8 color code}",
+   "role": "CTEX paint index",
+   "path": "title.gt1.system.system_paint.ctex_paint"
+  },
+  {
+   "name": "color_code",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 2.5; the code character SPEC / USEDCAR colors name",
+   "role": "color code (ASCII)",
+   "path": "title.gt1.system.system_paint.color_code"
+  }
+ ]
+}

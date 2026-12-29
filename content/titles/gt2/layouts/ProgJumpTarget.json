@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "ProgJumpTarget",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgJumpTarget",
+ "fields": [
+  {
+   "name": "target",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "jtbl_<address> symbols of the decomp's split: switch jump tables (the jr after the bounds check reads them); code addresses",
+   "role": "code address",
+   "path": "title.program.prog_jump_target.target"
+  }
+ ]
+}

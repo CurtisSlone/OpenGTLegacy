@@ -1,0 +1,63 @@
+{
+ "title": "gt1",
+ "name": "MenuImgSlideClut",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/MenuImgSlideClut",
+ "fields": [
+  {
+   "name": "r",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "PS1 GPU 15-bit CLUT color; the slide is drawn as 4-bit tiles through this 16-color CLUT (legacy RENDER-PIPELINE.md 5.5; gt1-format test every_menu_img_entry_decodes decodes all 6 x 1,043 entries); GTMENU upload site not cited",
+   "role": "red",
+   "bits": [
+    0,
+    5
+   ],
+   "unit": "1/31",
+   "path": "title.menu_img.slide_clut.r"
+  },
+  {
+   "name": "g",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "PS1 GPU 15-bit CLUT color; the slide is drawn as 4-bit tiles through this 16-color CLUT (legacy RENDER-PIPELINE.md 5.5; gt1-format test every_menu_img_entry_decodes decodes all 6 x 1,043 entries)",
+   "role": "green",
+   "bits": [
+    5,
+    5
+   ],
+   "unit": "1/31",
+   "path": "title.menu_img.slide_clut.g"
+  },
+  {
+   "name": "b",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "PS1 GPU 15-bit CLUT color; the slide is drawn as 4-bit tiles through this 16-color CLUT (legacy RENDER-PIPELINE.md 5.5; gt1-format test every_menu_img_entry_decodes decodes all 6 x 1,043 entries)",
+   "role": "blue",
+   "bits": [
+    10,
+    5
+   ],
+   "unit": "1/31",
+   "path": "title.menu_img.slide_clut.b"
+  },
+  {
+   "name": "stp",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "PS1 GPU 15-bit CLUT color; the slide is drawn as 4-bit tiles through this 16-color CLUT (legacy RENDER-PIPELINE.md 5.5; gt1-format test every_menu_img_entry_decodes decodes all 6 x 1,043 entries): the semi-transparency / mask bit (0x8000 = opaque black)",
+   "role": "STP bit",
+   "bits": [
+    15,
+    1
+   ],
+   "path": "title.menu_img.slide_clut.stp"
+  }
+ ]
+}

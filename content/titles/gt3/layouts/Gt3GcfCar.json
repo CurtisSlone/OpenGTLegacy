@@ -1,0 +1,58 @@
+{
+ "title": "gt3",
+ "name": "Gt3GcfCar",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GcfCar",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the car code",
+   "unit": "bytes",
+   "evidence": "GcfCar",
+   "path": "title.gameconf.gcf_car.code"
+  },
+  {
+   "name": "race",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of a race code",
+   "unit": "bytes",
+   "evidence": "ArcadeControl::raceCode",
+   "path": "title.gameconf.gcf_car.race"
+  },
+  {
+   "name": "selectable",
+   "at": 8,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "1: can be chosen",
+   "unit": "",
+   "evidence": "",
+   "path": "title.gameconf.gcf_car.selectable"
+  },
+  {
+   "name": "level",
+   "at": 10,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "arcade level needed",
+   "unit": "",
+   "evidence": "isArcadeLevelOpen",
+   "path": "title.gameconf.gcf_car.level"
+  },
+  {
+   "name": "race_step",
+   "at": 12,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "added to the last character of the arcade race code",
+   "unit": "",
+   "evidence": "ArcadeControl::raceCode",
+   "path": "title.gameconf.gcf_car.race_step"
+  }
+ ]
+}

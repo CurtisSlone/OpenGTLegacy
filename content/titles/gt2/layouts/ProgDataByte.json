@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "ProgDataByte",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgDataByte",
+ "fields": [
+  {
+   "name": "byte",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "the decomp's data split (splat directive per data symbol, D_<address> names; the build matches the image byte for byte, but the width is splat's guess and the C's access width, not proved per symbol)",
+   "role": "data byte",
+   "path": "title.program.prog_data_byte.byte"
+  }
+ ]
+}

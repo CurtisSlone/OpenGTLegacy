@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-open-hothatch
+name: "Hot Hatch Cup"
+entry:
+  tags: [hothatch]
+  power_hp: { max: 220 }
+opponents:
+  pace_s: [105, 116]
+races:
+  - laps: 2
+    courses: [gt4-infineon, gt2-laguna, gt3-laguna, gt1-autumn]
+  - laps: 2
+    courses: [gt4-autumn, gt2-autumn, gt1-autumn, gt3-deepforest]
+  - laps: 2
+    courses: [gt4-hongkong, gt2-seatt_s, gt3-seattle, gt1-highway]
+  - laps: 3
+    courses: [gt1-rev-shortway, gt2-rshortway, gt4-r-route5-club, gt3-r-deepforest]
+  - laps: 2
+    courses: [gt3-r-rome, gt2-rev_roma, gt1-rev-circuit, gt4-r-seoul]
+pays: [2500, 1500, 1000, 700, 500, 300]
+title_bonus: 10000
+prize:
+  cars: [gt4-vw--0001, gt2-gv4gn, gt3-vw0020]

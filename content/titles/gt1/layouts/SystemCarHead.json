@@ -1,0 +1,136 @@
+{
+ "title": "gt1",
+ "name": "SystemCarHead",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt1/samples/SystemCarHead",
+ "fields": [
+  {
+   "name": "v00",
+   "at": 0,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v01",
+   "at": 2,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v02",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v03",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v04",
+   "at": 8,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v05",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v06",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v07",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v08",
+   "at": 16,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v09",
+   "at": 18,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v10",
+   "at": 20,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v11",
+   "at": 22,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v12",
+   "at": 24,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v13",
+   "at": 26,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v14",
+   "at": 28,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  },
+  {
+   "name": "v15",
+   "at": 30,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader of +0x24 adds 0x20 first: GTMAIN 8006B648, GTMENU 800368A8, GTOS 80030440; GTEND never reads +0x24",
+   "role": "build-tool leftover"
+  }
+ ]
+}

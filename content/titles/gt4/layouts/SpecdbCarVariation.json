@@ -1,0 +1,37 @@
+{
+ "title": "gt4",
+ "name": "SpecdbCarVariation",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbCarVariation",
+ "fields": [
+  {
+   "name": "variation_row",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "VARIATION row",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_car_variation.variation_row"
+  },
+  {
+   "name": "table",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "42",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_car_variation.table"
+  }
+ ],
+ "tables": [
+  "CAR_VARIATION_american",
+  "CAR_VARIATION_big5",
+  "CAR_VARIATION_british",
+  "CAR_VARIATION_french",
+  "CAR_VARIATION_german",
+  "CAR_VARIATION_italian",
+  "CAR_VARIATION_japanese",
+  "CAR_VARIATION_korean",
+  "CAR_VARIATION_spanish"
+ ]
+}

@@ -1,0 +1,4 @@
+version: 1
+name: "Leagues"
+values:
+  pays: [10000, 6000, 4000, 2800, 2000, 1200]

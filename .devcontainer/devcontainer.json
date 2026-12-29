@@ -1,0 +1,31 @@
+{
+  "name": "Grand Tour Legacy",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "workspaceFolder": "/workspace",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "remoteUser": "dev",
+  "mounts": [
+    "source=gtl-cargo-registry,target=/usr/local/cargo/registry,type=volume",
+    "source=gtl-target,target=/cargo-target,type=volume",
+    "source=gtl-target-windows,target=/cargo-target-windows,type=volume"
+  ],
+  "containerEnv": {
+    "GTL_RENDER_ADAPTER": "software"
+  },
+  "postCreateCommand": "sudo chown dev:dev /usr/local/cargo/registry /cargo-target /cargo-target-windows && rustup show active-toolchain",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "rust-lang.rust-analyzer",
+        "tamasfe.even-better-toml",
+        "vadimcn.vscode-lldb"
+      ],
+      "settings": {
+        "rust-analyzer.check.command": "clippy"
+      }
+    }
+  }
+}

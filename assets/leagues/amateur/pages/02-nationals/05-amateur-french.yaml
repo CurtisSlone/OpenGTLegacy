@@ -1,0 +1,21 @@
+version: 1
+id: gtl-event-amateur-french
+name: "French Nationals"
+entry:
+  countries: [FR]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [100, 110]
+races:
+  - laps: 3
+    courses: [gt4-paris-tarmac, gt2-roma_short, gt3-rome, gt1-short]
+  - laps: 3
+    courses: [gt4-montecarlo, gt3-montecarlo, gt2-tahiti_t, gt1-mountain]
+  - laps: 3
+    courses: [gt2-new_parmas, gt3-apricot, gt4-apricot, gt1-test-in2]
+  - laps: 3
+    courses: [gt3-r-seattle, gt2-seattle_r, gt4-r-seattle, gt1-rev-highway]
+  - laps: 2
+    courses: [gt3-r-grandvalley, gt1-rev-circuit, gt2-rev_circuit, gt4-r-grandvalley]
+prize:
+  cars: [gt4-alpr0001, gt2-fv30n, gt3-re0011]

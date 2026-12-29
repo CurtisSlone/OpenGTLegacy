@@ -1,0 +1,108 @@
+{
+ "title": "gt4",
+ "name": "Tex1Block",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt4/samples/Tex1Block",
+ "fields": [
+  {
+   "name": "data",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the block data (the DMA source of the upload)",
+   "evidence": "00498B28 (Tex1 relocation); 00499508",
+   "path": "title.gt4.texture.tex1_block.data"
+  },
+  {
+   "name": "dbp",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "destination base, 64-word blocks (BITBLTBUF DBP)",
+   "evidence": "00499508 (upload chain) -> 004A4CA8: +4 word into BITBLTBUF (GS register 0x50) bits 32..63, +8 / +10 into TRXREG (0x52)",
+   "path": "title.gt4.texture.tex1_block.dbp"
+  },
+  {
+   "name": "dbw",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "destination buffer width, 64 pixels (BITBLTBUF DBW)",
+   "evidence": "00499508 (upload chain) -> 004A4CA8: +4 word into BITBLTBUF (GS register 0x50) bits 32..63, +8 / +10 into TRXREG (0x52)",
+   "bits": [
+    0,
+    6
+   ],
+   "path": "title.gt4.texture.tex1_block.dbw"
+  },
+  {
+   "name": "dbw_r",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "role": "bits 6, 7: 0",
+   "evidence": "00499508 (upload chain) -> 004A4CA8: +4 word into BITBLTBUF (GS register 0x50) bits 32..63, +8 / +10 into TRXREG (0x52); census",
+   "bits": [
+    6,
+    2
+   ]
+  },
+  {
+   "name": "dpsm",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "destination pixel format (BITBLTBUF DPSM; 004A4CF0 sizes the transfer by it)",
+   "evidence": "00499508 (upload chain) -> 004A4CA8: +4 word into BITBLTBUF (GS register 0x50) bits 32..63, +8 / +10 into TRXREG (0x52)",
+   "bits": [
+    8,
+    6
+   ],
+   "enum": {
+    "0": "ct32",
+    "1": "ct24",
+    "2": "ct16",
+    "10": "ct16s",
+    "19": "t8",
+    "20": "t4",
+    "27": "t8h",
+    "36": "t4hl",
+    "44": "t4hh"
+   },
+   "path": "title.gt4.texture.tex1_block.dpsm"
+  },
+  {
+   "name": "dpsm_r",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "role": "bits 14, 15: 0",
+   "evidence": "00499508 (upload chain) -> 004A4CA8: +4 word into BITBLTBUF (GS register 0x50) bits 32..63, +8 / +10 into TRXREG (0x52); census",
+   "bits": [
+    14,
+    2
+   ]
+  },
+  {
+   "name": "width",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "transfer width (TRXREG RRW)",
+   "evidence": "00499508 (upload chain) -> 004A4CA8: +4 word into BITBLTBUF (GS register 0x50) bits 32..63, +8 / +10 into TRXREG (0x52)",
+   "unit": "px",
+   "path": "title.gt4.texture.tex1_block.width"
+  },
+  {
+   "name": "height",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "transfer height (TRXREG RRH)",
+   "evidence": "00499508 (upload chain) -> 004A4CA8: +4 word into BITBLTBUF (GS register 0x50) bits 32..63, +8 / +10 into TRXREG (0x52)",
+   "unit": "px",
+   "path": "title.gt4.texture.tex1_block.height"
+  }
+ ],
+ "note": "one GS image upload (BITBLTBUF + TRXREG)"
+}

@@ -1,0 +1,28 @@
+{
+ "title": "gt4",
+ "name": "Gpb1Entry",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/Gpb1Entry",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the entry name (NUL-terminated; bsearch key)",
+   "evidence": "0048F008 (gpb1 relocate: +4 base subtracted, +0xC entries of 8 bytes, 0048EFD8 per entry); 0048F0B8 (gpb1 lookup: bsearch over +0xC entries of 8 bytes by name, returns entry +4)",
+   "unit": "byte offset from the pack",
+   "path": "title.gt4.misc.gpb1_entry.name"
+  },
+  {
+   "name": "data",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the entry data (Tex1, STRB, MDLS, Mot1 or a deflated item)",
+   "evidence": "0048F008 (gpb1 relocate: +4 base subtracted, +0xC entries of 8 bytes, 0048EFD8 per entry); 0048F0B8 (gpb1 lookup: bsearch over +0xC entries of 8 bytes by name, returns entry +4)",
+   "unit": "byte offset from the pack",
+   "path": "title.gt4.misc.gpb1_entry.data"
+  }
+ ]
+}

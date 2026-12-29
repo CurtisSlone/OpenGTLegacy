@@ -1,0 +1,17 @@
+version: 1
+id: gtl-event-master-dirt
+name: "World Rally: Dirt"
+entry:
+  tires: dirt
+  tags: [rally]
+races:
+  - laps: 3
+    courses: [gt4-grandcanyon, gt2-nn_dirt_3, gt3-tahitimaze]
+  - laps: 5
+    courses: [gt3-smtnorth, gt2-no_name_dirt, gt4-yosemite-dirt]
+  - laps: 5
+    courses: [gt2-tahiti_d_new, gt3-tahitidirt, gt4-r-grandcanyon]
+  - laps: 5
+    courses: [gt3-r-smtsouth, gt2-nn_dirt_2_rev, gt4-r-smtsouth]
+prize:
+  cars: [gt4-suzk0005, gt2-x2esr, gt3-sz0013]

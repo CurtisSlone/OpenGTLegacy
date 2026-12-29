@@ -1,0 +1,7 @@
+# The course groups the events share.
+# snow: an event that asks for snow tires and gets none of these courses asks for dirt tires.
+# wet: an event with `needs: [wet]` is listed only when a race of it is on one of these.
+version: 1
+groups:
+  snow: [gt4-icerace, gt4-r-icerace, gt4-nursnow, gt4-r-nursnow]
+  wet: [gt3-route5, gt3-r-route5, gt4-tsukuba-wet]

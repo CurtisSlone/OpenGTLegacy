@@ -1,0 +1,21 @@
+{
+ "title": "gt4",
+ "name": "SpecdbEnemyCars",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbEnemyCars",
+ "fields": [
+  {
+   "name": "refs",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "{GENERIC_CAR,0} {DEFAULT_PARTS,36} {DEFAULT_PARAM,37} or none",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "len": 24,
+   "path": "title.gt4.specdb.specdb_enemy_cars.refs"
+  }
+ ],
+ "tables": [
+  "ENEMY_CARS"
+ ]
+}

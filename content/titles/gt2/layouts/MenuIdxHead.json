@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuIdxHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuIdxHead",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80020D7C loads /gtmenu/commonpic.idx (slot 177) and the language's gtmenudat.idx (D_80052968[lang] +6); it reserves count x 4 + 8 bytes for each (the count word and count + 1 offsets)",
+   "role": "members",
+   "path": "title.menu.menu_idx_head.count"
+  }
+ ]
+}

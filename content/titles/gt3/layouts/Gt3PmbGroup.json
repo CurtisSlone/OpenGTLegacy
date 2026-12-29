@@ -1,0 +1,59 @@
+{
+ "title": "gt3",
+ "name": "Gt3PmbGroup",
+ "size": 80,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3PmbGroup",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "page or layer name",
+   "unit": "",
+   "evidence": "Rev menu.md (facts only)",
+   "path": "title.menu.pmb_group.name",
+   "len": 64
+  },
+  {
+   "name": "count_a",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "items / elements",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_group.count_a"
+  },
+  {
+   "name": "list_a",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_group.list_a"
+  },
+  {
+   "name": "count_b",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "layers / widgets",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_group.count_b"
+  },
+  {
+   "name": "list_b",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_group.list_b"
+  }
+ ]
+}

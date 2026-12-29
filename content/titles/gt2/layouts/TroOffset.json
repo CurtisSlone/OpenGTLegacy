@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "TroOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "a table of file offsets (relocated at load by 80026D98 / 8002714C): section table, LOD table, model list, camera table",
+   "role": "file offset",
+   "path": "title.course.tro_offset.offset"
+  }
+ ]
+}

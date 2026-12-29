@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "TextLength8",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/TextLength8",
+ "fields": [
+  {
+   "name": "length",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "MESSAGES.DAT help word: u8 size including the NUL, then the text (GTMAIN 80029134 paragraph loop; every size checked: the byte at +size is 0)",
+   "role": "word size, NUL included",
+   "path": "title.gt1.text.text_length8.length"
+  }
+ ]
+}

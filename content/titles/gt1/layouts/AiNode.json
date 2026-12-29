@@ -1,0 +1,106 @@
+{
+ "title": "gt1",
+ "name": "AiNode",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt1/samples/AiNode",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "legacy: 0 straight, 1 arc; the AI step reader not traced in this pass",
+   "role": "node kind"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): (x << 4, 0, z << 4) is the course point for the section search 80023D9C / track distance 80023F74",
+   "role": "x",
+   "unit": "course units / 16"
+  },
+  {
+   "name": "z",
+   "at": 8,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "as x",
+   "role": "z",
+   "unit": "course units / 16"
+  },
+  {
+   "name": "height_slot",
+   "at": 12,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): 800535E8 fills +0x0C (else 0) at load",
+   "role": "load-time slot: road height"
+  },
+  {
+   "name": "h10",
+   "at": 16,
+   "ty": "i16",
+   "status": "open",
+   "evidence": "0 on all; no writer or reader found in the AI init",
+   "role": "unknown"
+  },
+  {
+   "name": "b12",
+   "at": 18,
+   "ty": "u8",
+   "status": "open",
+   "evidence": "0 on all",
+   "role": "unknown"
+  },
+  {
+   "name": "b13",
+   "at": 19,
+   "ty": "u8",
+   "status": "open",
+   "evidence": "0 on all",
+   "role": "unknown"
+  },
+  {
+   "name": "distance_slot",
+   "at": 20,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): the track distance 80023F74 of (x, z) is stored at +0x14 (80053990); line 4 adds the lap length below half a lap",
+   "role": "load-time slot: track distance"
+  },
+  {
+   "name": "radius",
+   "at": 24,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "legacy: arc radius; the AI step reader not traced",
+   "role": "arc radius"
+  },
+  {
+   "name": "pitch_slot",
+   "at": 28,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): 800535E8 fills +0x1C (else 0)",
+   "role": "load-time slot"
+  },
+  {
+   "name": "bank_slot",
+   "at": 32,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): 800535E8 fills +0x20 (else 0)",
+   "role": "load-time slot"
+  },
+  {
+   "name": "heading",
+   "at": 36,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): passed to 800535E8 with (x, z); legacy 4096 = a turn",
+   "role": "heading"
+  }
+ ]
+}

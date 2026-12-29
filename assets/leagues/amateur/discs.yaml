@@ -1,0 +1,17 @@
+# The league of each disc event: by the license it asks for, by its ID, or by its kind.
+version: 1
+# GT3's rallies all ask for the rally license: a set's three races rise in prize money
+licenses: [a, ic, r]
+events:
+  - id: "gt4-event-uk-aston-*"
+    reason: "faster than most of Amateur"
+  - id: "gt3-event-gvitz-h-0500"
+    reason: "Vitz"
+  - id: "gt4-event-eureuro-classic-0500"
+    reason: "classic cars"
+  - id: "gt4-event-pr-classic-0500"
+    reason: "classic cars"
+  - id: "gt4-event-pr-compact-0500"
+    reason: "compact cars"
+  - id: "gt4-event-fr-peugeot-206-*"
+    reason: "Peugeot 206"

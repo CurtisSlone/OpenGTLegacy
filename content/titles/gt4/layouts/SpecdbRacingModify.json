@@ -1,0 +1,260 @@
+{
+ "title": "gt4",
+ "name": "SpecdbRacingModify",
+ "size": 29,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbRacingModify",
+ "fields": [
+  {
+   "name": "mass_factor",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "mass x raw / 1000",
+   "evidence": "00442800",
+   "scale": 0.001,
+   "path": "title.gt4.specdb.specdb_racing_modify.mass_factor"
+  },
+  {
+   "name": "track_front",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "track",
+   "evidence": "00442800 -> spec +0x1C",
+   "unit": "m",
+   "path": "car.spec.body.track_m.0",
+   "scale": 0.001
+  },
+  {
+   "name": "track_rear",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "track",
+   "evidence": "00442800 -> spec +0x1E",
+   "unit": "m",
+   "path": "car.spec.body.track_m.1",
+   "scale": 0.001
+  },
+  {
+   "name": "width",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "body width (shown by the garage; not read by the race reader)",
+   "evidence": "00445DF0 (getRow at 0x445E04, lhu +6) <- MCarGarage.getWidth / getCatWidth; legacy SPECDB.md (published figures / data)",
+   "unit": "m",
+   "path": "car.spec.body.width_m",
+   "scale": 0.001
+  },
+  {
+   "name": "width_2",
+   "at": 8,
+   "ty": "u16",
+   "status": "p",
+   "role": "catalog width (0 on some rows); read beside +6 by getCatWidth, as CHASSIS +8 is the catalog length",
+   "evidence": "00446098 (getRow at 0x4460AC, lhu +8) <- MCarGarage.getCatWidth only",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_racing_modify.width_2"
+  },
+  {
+   "name": "racing_flag",
+   "at": 10,
+   "ty": "u8",
+   "status": "p",
+   "role": "1 on race cars (115 rows); returned as this part kind's stage byte",
+   "evidence": "004464A0 (lbu +10) <- 0043F4C8 case 7 <- MCarGarage.getEquipedParts, isTurbo",
+   "path": "title.gt4.specdb.specdb_racing_modify.racing_flag"
+  },
+  {
+   "name": "body_flag_b",
+   "at": 11,
+   "ty": "u8",
+   "status": "open",
+   "role": "race body flag (59 rows 1)",
+   "evidence": "not read by 00442800"
+  },
+  {
+   "name": "cd",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "drag coefficient; F = 0.5 rho A Cd v^2",
+   "evidence": "00442800 -> spec +0x42 -> 00361908",
+   "scale": 0.01,
+   "path": "car.spec.aero.cd"
+  },
+  {
+   "name": "cl_front_min",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front Cl (min, max, default); race takes the garage value",
+   "evidence": "garage range; 00361908 x0.01",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_racing_modify.cl_front_min"
+  },
+  {
+   "name": "cl_front_max",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front Cl (min, max, default); race takes the garage value",
+   "evidence": "garage range; 00361908 x0.01",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_racing_modify.cl_front_max"
+  },
+  {
+   "name": "cl_front_default",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front Cl (min, max, default); race takes the garage value",
+   "evidence": "garage range; 00361908 x0.01",
+   "scale": 0.01,
+   "path": "car.spec.aero.cl.0"
+  },
+  {
+   "name": "cl_rear_min",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear Cl (min, max, default)",
+   "evidence": "garage range",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_racing_modify.cl_rear_min"
+  },
+  {
+   "name": "cl_rear_max",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear Cl (min, max, default)",
+   "evidence": "garage range",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_racing_modify.cl_rear_max"
+  },
+  {
+   "name": "cl_rear_default",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear Cl (min, max, default)",
+   "evidence": "garage range",
+   "scale": 0.01,
+   "path": "car.spec.aero.cl.1"
+  },
+  {
+   "name": "track_inset_front",
+   "at": 19,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "half track = (track - 2 raw)/2",
+   "evidence": "00442800 -> spec +0x96 -> 00361908",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_racing_modify.track_inset_front"
+  },
+  {
+   "name": "track_inset_rear",
+   "at": 20,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "00442800 -> spec +0x97",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_racing_modify.track_inset_rear"
+  },
+  {
+   "name": "swing_radius_front",
+   "at": 21,
+   "ty": "u8",
+   "status": "p",
+   "role": "arc radius of the wheel's lateral motion: x = half track - r (1 - cos atan2(travel, r))",
+   "evidence": "00442800 -> spec +0x98 -> car +0xFFC (x0.01) -> 0036A690, travel = wheel +0x94",
+   "scale": 0.01,
+   "unit": "m",
+   "path": "title.gt4.specdb.specdb_racing_modify.swing_radius_front"
+  },
+  {
+   "name": "swing_radius_rear",
+   "at": 22,
+   "ty": "u8",
+   "status": "p",
+   "role": "as front",
+   "evidence": "00442800 -> spec +0x99",
+   "scale": 0.01,
+   "unit": "m",
+   "path": "title.gt4.specdb.specdb_racing_modify.swing_radius_rear"
+  },
+  {
+   "name": "yaw_inertia_factor",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "scales CHASSIS yaw inertia",
+   "evidence": "00442800 (x/100)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_racing_modify.yaw_inertia_factor"
+  },
+  {
+   "name": "aero_device_mode",
+   "at": 24,
+   "ty": "u8",
+   "status": "p",
+   "role": "speed-switched aero device",
+   "evidence": "00442800 -> spec +0x4C -> car +0x1077; 003F27E8, 003F86E8, 003F28B8 (asm)",
+   "enum": {
+    "0": "none",
+    "1": "on above speed_hi",
+    "2": "linear speed_lo..speed_hi",
+    "3": "mode 3 (no row)",
+    "4": "on above speed_hi while brake >= 0.5 (off below speed_lo or brake < 0.1); second output by lateral g",
+    "5": "on above speed_hi while brake >= 0.5",
+    "6": "air brake: raised at speed, braking position while brake >= 0.5",
+    "7": "fan force (Chaparral 2J)"
+   },
+   "path": "title.gt4.specdb.specdb_racing_modify.aero_device_mode"
+  },
+  {
+   "name": "aero_speed_lo",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "device speed low",
+   "evidence": "00361908 m4D / 3.6 -> m/s; 003F2798",
+   "unit": "km/h",
+   "path": "title.gt4.specdb.specdb_racing_modify.aero_speed_lo"
+  },
+  {
+   "name": "aero_speed_hi",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "device speed high",
+   "evidence": "00361908 m4E / 3.6",
+   "unit": "km/h",
+   "path": "title.gt4.specdb.specdb_racing_modify.aero_speed_hi"
+  },
+  {
+   "name": "aero_rate",
+   "at": 27,
+   "ty": "u8",
+   "status": "p",
+   "role": "car +0x1080 = 10 / raw (300 when 0)",
+   "evidence": "00361908",
+   "path": "title.gt4.specdb.specdb_racing_modify.aero_rate"
+  },
+  {
+   "name": "aero_force",
+   "at": 28,
+   "ty": "u8",
+   "status": "p",
+   "role": "Cl x100 of the device; mode 7: force raw x 98 N (dropped when ride heights differ > 0.03 m)",
+   "evidence": "00361908 m50",
+   "path": "title.gt4.specdb.specdb_racing_modify.aero_force"
+  }
+ ],
+ "tables": [
+  "RACINGMODIFY"
+ ]
+}

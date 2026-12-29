@@ -1,0 +1,16 @@
+[package]
+name = "profile-classic-model"
+description = "The Classic physics profile as the game drives it: Classic's world and frame runner behind the physics contract (PhysicsModel), a driver's input as GT2's pad record, and the cars and the race read back in real units"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+physics.workspace = true
+profile-classic.workspace = true
+race.workspace = true
+classic-core.workspace = true
+
+[lints]
+workspace = true

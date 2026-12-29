@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuCarInfoCode",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCarInfoCode",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80060908 loads slot 1 (/.carinfoa) to D_801C8E38; body +2n+i: 80060BA0 matches it case-folded (A-Z to a-z) against a paint code; the same letters as the .cdp paint codes",
+   "role": "paint code i (ASCII)",
+   "path": "title.menu.menu_car_info_code.code"
+  }
+ ]
+}

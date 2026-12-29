@@ -1,0 +1,1054 @@
+{
+ "title": "gt1",
+ "name": "CourseHeader",
+ "size": 404,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseHeader",
+ "root": "physics",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "course loader 80024D18 hands the inflated entry to the resolver 80024B14 with no tag check; no header holders: the resolver 80024B14 keeps the file address at 800BC1E0; its readers (every load of 800BC1E0 in GTMAIN: 80023C4C, 80023C60, 80023C70, 80024430, 80029B00, 8002F320, 8002F77C, 8002F7A8, 80057880, 80057E14, 80057EF4) reads +0x00..+0x0F",
+   "role": "\"@(#)GT-PS\"",
+   "len": 9
+  },
+  {
+   "name": "pad09",
+   "at": 9,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "as tag; 0 on all 63",
+   "role": "zero",
+   "len": 3
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "as tag; 0x001C0000 on all 63",
+   "role": "build-tool word (not read)"
+  },
+  {
+   "name": "section_table_slot",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resolver 80024B14 stores the section table address (the end of the groups, 8002452C) here and at 800BC1D8; 0 in the file",
+   "role": "pointer slot: section table"
+  },
+  {
+   "name": "object_table_slot",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resolver stores the object LOD table address (800246D4 return); read by the instance placer 8002F330",
+   "role": "pointer slot: object LOD table"
+  },
+  {
+   "name": "camera_table_slot",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resolver stores the camera table address (after the models, 80024950); read 8002443C",
+   "role": "pointer slot: camera table"
+  },
+  {
+   "name": "split_count",
+   "at": 28,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80057E1C / 80057EFC loop over count + 1 split records (800B5400 / 800B54E0 / 800B5500); 0 on the circuits without splits",
+   "role": "sector split count",
+   "path": "title.course_model.header.split_count",
+   "also": [
+    {
+     "path": "physics.timing.0.kind",
+     "fill": "0"
+    },
+    {
+     "path": "physics.timing.0.raw",
+     "fill": "0"
+    }
+   ]
+  },
+  {
+   "name": "split_0",
+   "at": 32,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80057878: header + 0x20 + 4 x car+0x3B compared with the car's track distance car+0x70C; GTMAIN 80029B00 passes splits 0 and 1 to 80056E10 for license runs",
+   "role": "sector split 0: track distance (course units)",
+   "path": "physics.timing.1.raw",
+   "unit": "course units",
+   "when": "split_count > 0",
+   "also": [
+    {
+     "path": "physics.timing.1.kind",
+     "fill": "1"
+    }
+   ]
+  },
+  {
+   "name": "split_1",
+   "at": 36,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80057878: header + 0x20 + 4 x car+0x3B compared with the car's track distance car+0x70C; GTMAIN 80029B00 passes splits 0 and 1 to 80056E10 for license runs",
+   "role": "sector split 1: track distance (course units)",
+   "path": "physics.timing.2.raw",
+   "unit": "course units",
+   "when": "split_count > 1",
+   "also": [
+    {
+     "path": "physics.timing.2.kind",
+     "fill": "1"
+    }
+   ]
+  },
+  {
+   "name": "split_2",
+   "at": 40,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80057878: header + 0x20 + 4 x car+0x3B compared with the car's track distance car+0x70C; GTMAIN 80029B00 passes splits 0 and 1 to 80056E10 for license runs",
+   "role": "sector split 2: track distance (course units)",
+   "path": "physics.timing.3.raw",
+   "unit": "course units",
+   "when": "split_count > 2",
+   "also": [
+    {
+     "path": "physics.timing.3.kind",
+     "fill": "1"
+    }
+   ]
+  },
+  {
+   "name": "split_3",
+   "at": 44,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80057878: header + 0x20 + 4 x car+0x3B compared with the car's track distance car+0x70C; GTMAIN 80029B00 passes splits 0 and 1 to 80056E10 for license runs",
+   "role": "sector split 3: track distance (course units)",
+   "path": "physics.timing.4.raw",
+   "unit": "course units",
+   "when": "split_count > 3",
+   "also": [
+    {
+     "path": "physics.timing.4.kind",
+     "fill": "1"
+    }
+   ]
+  },
+  {
+   "name": "split_4",
+   "at": 48,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80057878: header + 0x20 + 4 x car+0x3B compared with the car's track distance car+0x70C; GTMAIN 80029B00 passes splits 0 and 1 to 80056E10 for license runs",
+   "role": "sector split 4: track distance (course units)",
+   "path": "physics.timing.5.raw",
+   "unit": "course units",
+   "when": "split_count > 4",
+   "also": [
+    {
+     "path": "physics.timing.5.kind",
+     "fill": "1"
+    }
+   ]
+  },
+  {
+   "name": "split_5",
+   "at": 52,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80057878: header + 0x20 + 4 x car+0x3B compared with the car's track distance car+0x70C; GTMAIN 80029B00 passes splits 0 and 1 to 80056E10 for license runs",
+   "role": "sector split 5: track distance (course units)",
+   "path": "physics.timing.6.raw",
+   "unit": "course units",
+   "when": "split_count > 5",
+   "also": [
+    {
+     "path": "physics.timing.6.kind",
+     "fill": "1"
+    }
+   ]
+  },
+  {
+   "name": "split_6",
+   "at": 56,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80057878: header + 0x20 + 4 x car+0x3B compared with the car's track distance car+0x70C; GTMAIN 80029B00 passes splits 0 and 1 to 80056E10 for license runs",
+   "role": "sector split 6: track distance (course units)",
+   "path": "physics.timing.7.raw",
+   "unit": "course units",
+   "when": "split_count > 6",
+   "also": [
+    {
+     "path": "physics.timing.7.kind",
+     "fill": "1"
+    }
+   ]
+  },
+  {
+   "name": "split_7",
+   "at": 60,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80057878: header + 0x20 + 4 x car+0x3B compared with the car's track distance car+0x70C; GTMAIN 80029B00 passes splits 0 and 1 to 80056E10 for license runs",
+   "role": "sector split 7: track distance (course units)",
+   "path": "physics.timing.8.raw",
+   "unit": "course units",
+   "when": "split_count > 7",
+   "also": [
+    {
+     "path": "physics.timing.8.kind",
+     "fill": "1"
+    }
+   ]
+  },
+  {
+   "name": "start_x",
+   "at": 64,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C5C returns header + 0x40; 80023C14 hands it to the nearest-section search 80023CB8 (squared distance to each section center >> 16)",
+   "role": "start / finish point x",
+   "path": "title.course_model.header.start_x",
+   "unit": "course units"
+  },
+  {
+   "name": "start_y",
+   "at": 68,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C5C returns header + 0x40; 80023C14 hands it to the nearest-section search 80023CB8 (squared distance to each section center >> 16)",
+   "role": "start / finish point y",
+   "path": "title.course_model.header.start_y",
+   "unit": "course units"
+  },
+  {
+   "name": "start_z",
+   "at": 72,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C5C returns header + 0x40; 80023C14 hands it to the nearest-section search 80023CB8 (squared distance to each section center >> 16)",
+   "role": "start / finish point z",
+   "path": "title.course_model.header.start_z",
+   "unit": "course units"
+  },
+  {
+   "name": "grid_heading",
+   "at": 76,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80023C6C lh +0x4C; the car placer 8001FD50 stores it as the car heading car+0x8C2 and indexes the sine tables 80094280 / 80094A80 with & 0xFFF (4,096 = a turn)",
+   "role": "grid heading",
+   "unit": "4096 = a turn",
+   "path": "physics.grid_heading_raw"
+  },
+  {
+   "name": "grid_heading_hi",
+   "at": 78,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the only reader of +0x4C is the lh at 80023C78 (16 bits); 0 on all 63, 0xFFFF on 5 (the sign of an i32 in the build tool: the heading read as i16 has the same sign)",
+   "role": "high half (not read)"
+  },
+  {
+   "name": "grid00_x",
+   "at": 80,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 0 position x",
+   "path": "physics.grid.0.0",
+   "unit": "course units",
+   "when": "abs(raw(grid00_x)) + abs(raw(grid00_y)) + abs(raw(grid00_z)) != 0"
+  },
+  {
+   "name": "grid00_y",
+   "at": 84,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 0 position y",
+   "path": "physics.grid.0.1",
+   "unit": "course units",
+   "when": "abs(raw(grid00_x)) + abs(raw(grid00_y)) + abs(raw(grid00_z)) != 0"
+  },
+  {
+   "name": "grid00_z",
+   "at": 88,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 0 position z",
+   "path": "physics.grid.0.2",
+   "unit": "course units",
+   "when": "abs(raw(grid00_x)) + abs(raw(grid00_y)) + abs(raw(grid00_z)) != 0"
+  },
+  {
+   "name": "grid01_x",
+   "at": 92,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 1 position x",
+   "path": "physics.grid.1.0",
+   "unit": "course units",
+   "when": "abs(raw(grid01_x)) + abs(raw(grid01_y)) + abs(raw(grid01_z)) != 0"
+  },
+  {
+   "name": "grid01_y",
+   "at": 96,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 1 position y",
+   "path": "physics.grid.1.1",
+   "unit": "course units",
+   "when": "abs(raw(grid01_x)) + abs(raw(grid01_y)) + abs(raw(grid01_z)) != 0"
+  },
+  {
+   "name": "grid01_z",
+   "at": 100,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 1 position z",
+   "path": "physics.grid.1.2",
+   "unit": "course units",
+   "when": "abs(raw(grid01_x)) + abs(raw(grid01_y)) + abs(raw(grid01_z)) != 0"
+  },
+  {
+   "name": "grid02_x",
+   "at": 104,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 2 position x",
+   "path": "physics.grid.2.0",
+   "unit": "course units",
+   "when": "abs(raw(grid02_x)) + abs(raw(grid02_y)) + abs(raw(grid02_z)) != 0"
+  },
+  {
+   "name": "grid02_y",
+   "at": 108,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 2 position y",
+   "path": "physics.grid.2.1",
+   "unit": "course units",
+   "when": "abs(raw(grid02_x)) + abs(raw(grid02_y)) + abs(raw(grid02_z)) != 0"
+  },
+  {
+   "name": "grid02_z",
+   "at": 112,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 2 position z",
+   "path": "physics.grid.2.2",
+   "unit": "course units",
+   "when": "abs(raw(grid02_x)) + abs(raw(grid02_y)) + abs(raw(grid02_z)) != 0"
+  },
+  {
+   "name": "grid03_x",
+   "at": 116,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 3 position x",
+   "path": "physics.grid.3.0",
+   "unit": "course units",
+   "when": "abs(raw(grid03_x)) + abs(raw(grid03_y)) + abs(raw(grid03_z)) != 0"
+  },
+  {
+   "name": "grid03_y",
+   "at": 120,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 3 position y",
+   "path": "physics.grid.3.1",
+   "unit": "course units",
+   "when": "abs(raw(grid03_x)) + abs(raw(grid03_y)) + abs(raw(grid03_z)) != 0"
+  },
+  {
+   "name": "grid03_z",
+   "at": 124,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 3 position z",
+   "path": "physics.grid.3.2",
+   "unit": "course units",
+   "when": "abs(raw(grid03_x)) + abs(raw(grid03_y)) + abs(raw(grid03_z)) != 0"
+  },
+  {
+   "name": "grid04_x",
+   "at": 128,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 4 position x",
+   "path": "physics.grid.4.0",
+   "unit": "course units",
+   "when": "abs(raw(grid04_x)) + abs(raw(grid04_y)) + abs(raw(grid04_z)) != 0"
+  },
+  {
+   "name": "grid04_y",
+   "at": 132,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 4 position y",
+   "path": "physics.grid.4.1",
+   "unit": "course units",
+   "when": "abs(raw(grid04_x)) + abs(raw(grid04_y)) + abs(raw(grid04_z)) != 0"
+  },
+  {
+   "name": "grid04_z",
+   "at": 136,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 4 position z",
+   "path": "physics.grid.4.2",
+   "unit": "course units",
+   "when": "abs(raw(grid04_x)) + abs(raw(grid04_y)) + abs(raw(grid04_z)) != 0"
+  },
+  {
+   "name": "grid05_x",
+   "at": 140,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 5 position x",
+   "path": "physics.grid.5.0",
+   "unit": "course units",
+   "when": "abs(raw(grid05_x)) + abs(raw(grid05_y)) + abs(raw(grid05_z)) != 0"
+  },
+  {
+   "name": "grid05_y",
+   "at": 144,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 5 position y",
+   "path": "physics.grid.5.1",
+   "unit": "course units",
+   "when": "abs(raw(grid05_x)) + abs(raw(grid05_y)) + abs(raw(grid05_z)) != 0"
+  },
+  {
+   "name": "grid05_z",
+   "at": 148,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 5 position z",
+   "path": "physics.grid.5.2",
+   "unit": "course units",
+   "when": "abs(raw(grid05_x)) + abs(raw(grid05_y)) + abs(raw(grid05_z)) != 0"
+  },
+  {
+   "name": "grid06_x",
+   "at": 152,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 6 position x",
+   "path": "physics.grid.6.0",
+   "unit": "course units",
+   "when": "abs(raw(grid06_x)) + abs(raw(grid06_y)) + abs(raw(grid06_z)) != 0"
+  },
+  {
+   "name": "grid06_y",
+   "at": 156,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 6 position y",
+   "path": "physics.grid.6.1",
+   "unit": "course units",
+   "when": "abs(raw(grid06_x)) + abs(raw(grid06_y)) + abs(raw(grid06_z)) != 0"
+  },
+  {
+   "name": "grid06_z",
+   "at": 160,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 6 position z",
+   "path": "physics.grid.6.2",
+   "unit": "course units",
+   "when": "abs(raw(grid06_x)) + abs(raw(grid06_y)) + abs(raw(grid06_z)) != 0"
+  },
+  {
+   "name": "grid07_x",
+   "at": 164,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 7 position x",
+   "path": "physics.grid.7.0",
+   "unit": "course units",
+   "when": "abs(raw(grid07_x)) + abs(raw(grid07_y)) + abs(raw(grid07_z)) != 0"
+  },
+  {
+   "name": "grid07_y",
+   "at": 168,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 7 position y",
+   "path": "physics.grid.7.1",
+   "unit": "course units",
+   "when": "abs(raw(grid07_x)) + abs(raw(grid07_y)) + abs(raw(grid07_z)) != 0"
+  },
+  {
+   "name": "grid07_z",
+   "at": 172,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 7 position z",
+   "path": "physics.grid.7.2",
+   "unit": "course units",
+   "when": "abs(raw(grid07_x)) + abs(raw(grid07_y)) + abs(raw(grid07_z)) != 0"
+  },
+  {
+   "name": "grid08_x",
+   "at": 176,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 8 position x",
+   "path": "physics.grid.8.0",
+   "unit": "course units",
+   "when": "abs(raw(grid08_x)) + abs(raw(grid08_y)) + abs(raw(grid08_z)) != 0"
+  },
+  {
+   "name": "grid08_y",
+   "at": 180,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 8 position y",
+   "path": "physics.grid.8.1",
+   "unit": "course units",
+   "when": "abs(raw(grid08_x)) + abs(raw(grid08_y)) + abs(raw(grid08_z)) != 0"
+  },
+  {
+   "name": "grid08_z",
+   "at": 184,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 8 position z",
+   "path": "physics.grid.8.2",
+   "unit": "course units",
+   "when": "abs(raw(grid08_x)) + abs(raw(grid08_y)) + abs(raw(grid08_z)) != 0"
+  },
+  {
+   "name": "grid09_x",
+   "at": 188,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 9 position x",
+   "path": "physics.grid.9.0",
+   "unit": "course units",
+   "when": "abs(raw(grid09_x)) + abs(raw(grid09_y)) + abs(raw(grid09_z)) != 0"
+  },
+  {
+   "name": "grid09_y",
+   "at": 192,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 9 position y",
+   "path": "physics.grid.9.1",
+   "unit": "course units",
+   "when": "abs(raw(grid09_x)) + abs(raw(grid09_y)) + abs(raw(grid09_z)) != 0"
+  },
+  {
+   "name": "grid09_z",
+   "at": 196,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 9 position z",
+   "path": "physics.grid.9.2",
+   "unit": "course units",
+   "when": "abs(raw(grid09_x)) + abs(raw(grid09_y)) + abs(raw(grid09_z)) != 0"
+  },
+  {
+   "name": "grid10_x",
+   "at": 200,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 10 position x",
+   "path": "physics.grid.10.0",
+   "unit": "course units",
+   "when": "abs(raw(grid10_x)) + abs(raw(grid10_y)) + abs(raw(grid10_z)) != 0"
+  },
+  {
+   "name": "grid10_y",
+   "at": 204,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 10 position y",
+   "path": "physics.grid.10.1",
+   "unit": "course units",
+   "when": "abs(raw(grid10_x)) + abs(raw(grid10_y)) + abs(raw(grid10_z)) != 0"
+  },
+  {
+   "name": "grid10_z",
+   "at": 208,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 10 position z",
+   "path": "physics.grid.10.2",
+   "unit": "course units",
+   "when": "abs(raw(grid10_x)) + abs(raw(grid10_y)) + abs(raw(grid10_z)) != 0"
+  },
+  {
+   "name": "grid11_x",
+   "at": 212,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 11 position x",
+   "path": "physics.grid.11.0",
+   "unit": "course units",
+   "when": "abs(raw(grid11_x)) + abs(raw(grid11_y)) + abs(raw(grid11_z)) != 0"
+  },
+  {
+   "name": "grid11_y",
+   "at": 216,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 11 position y",
+   "path": "physics.grid.11.1",
+   "unit": "course units",
+   "when": "abs(raw(grid11_x)) + abs(raw(grid11_y)) + abs(raw(grid11_z)) != 0"
+  },
+  {
+   "name": "grid11_z",
+   "at": 220,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 11 position z",
+   "path": "physics.grid.11.2",
+   "unit": "course units",
+   "when": "abs(raw(grid11_x)) + abs(raw(grid11_y)) + abs(raw(grid11_z)) != 0"
+  },
+  {
+   "name": "grid12_x",
+   "at": 224,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 12 position x",
+   "path": "physics.grid.12.0",
+   "unit": "course units",
+   "when": "abs(raw(grid12_x)) + abs(raw(grid12_y)) + abs(raw(grid12_z)) != 0"
+  },
+  {
+   "name": "grid12_y",
+   "at": 228,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 12 position y",
+   "path": "physics.grid.12.1",
+   "unit": "course units",
+   "when": "abs(raw(grid12_x)) + abs(raw(grid12_y)) + abs(raw(grid12_z)) != 0"
+  },
+  {
+   "name": "grid12_z",
+   "at": 232,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 12 position z",
+   "path": "physics.grid.12.2",
+   "unit": "course units",
+   "when": "abs(raw(grid12_x)) + abs(raw(grid12_y)) + abs(raw(grid12_z)) != 0"
+  },
+  {
+   "name": "grid13_x",
+   "at": 236,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 13 position x",
+   "path": "physics.grid.13.0",
+   "unit": "course units",
+   "when": "abs(raw(grid13_x)) + abs(raw(grid13_y)) + abs(raw(grid13_z)) != 0"
+  },
+  {
+   "name": "grid13_y",
+   "at": 240,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 13 position y",
+   "path": "physics.grid.13.1",
+   "unit": "course units",
+   "when": "abs(raw(grid13_x)) + abs(raw(grid13_y)) + abs(raw(grid13_z)) != 0"
+  },
+  {
+   "name": "grid13_z",
+   "at": 244,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 13 position z",
+   "path": "physics.grid.13.2",
+   "unit": "course units",
+   "when": "abs(raw(grid13_x)) + abs(raw(grid13_y)) + abs(raw(grid13_z)) != 0"
+  },
+  {
+   "name": "grid14_x",
+   "at": 248,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 14 position x",
+   "path": "physics.grid.14.0",
+   "unit": "course units",
+   "when": "abs(raw(grid14_x)) + abs(raw(grid14_y)) + abs(raw(grid14_z)) != 0"
+  },
+  {
+   "name": "grid14_y",
+   "at": 252,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 14 position y",
+   "path": "physics.grid.14.1",
+   "unit": "course units",
+   "when": "abs(raw(grid14_x)) + abs(raw(grid14_y)) + abs(raw(grid14_z)) != 0"
+  },
+  {
+   "name": "grid14_z",
+   "at": 256,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 14 position z",
+   "path": "physics.grid.14.2",
+   "unit": "course units",
+   "when": "abs(raw(grid14_x)) + abs(raw(grid14_y)) + abs(raw(grid14_z)) != 0"
+  },
+  {
+   "name": "grid15_x",
+   "at": 260,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 15 position x",
+   "path": "physics.grid.15.0",
+   "unit": "course units",
+   "when": "abs(raw(grid15_x)) + abs(raw(grid15_y)) + abs(raw(grid15_z)) != 0"
+  },
+  {
+   "name": "grid15_y",
+   "at": 264,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 15 position y",
+   "path": "physics.grid.15.1",
+   "unit": "course units",
+   "when": "abs(raw(grid15_x)) + abs(raw(grid15_y)) + abs(raw(grid15_z)) != 0"
+  },
+  {
+   "name": "grid15_z",
+   "at": 268,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80023C3C returns header + 0x50 + 12n; the car placer 8001FD34 copies it to the car position car+0x8B4..+0x8BC",
+   "role": "grid slot 15 position z",
+   "path": "physics.grid.15.2",
+   "unit": "course units",
+   "when": "abs(raw(grid15_x)) + abs(raw(grid15_y)) + abs(raw(grid15_z)) != 0"
+  },
+  {
+   "name": "group_slot_00",
+   "at": 272,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 0"
+  },
+  {
+   "name": "group_slot_01",
+   "at": 276,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 1"
+  },
+  {
+   "name": "group_slot_02",
+   "at": 280,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 2"
+  },
+  {
+   "name": "group_slot_03",
+   "at": 284,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 3"
+  },
+  {
+   "name": "group_slot_04",
+   "at": 288,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 4"
+  },
+  {
+   "name": "group_slot_05",
+   "at": 292,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 5"
+  },
+  {
+   "name": "group_slot_06",
+   "at": 296,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 6"
+  },
+  {
+   "name": "group_slot_07",
+   "at": 300,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 7"
+  },
+  {
+   "name": "group_slot_08",
+   "at": 304,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 8"
+  },
+  {
+   "name": "group_slot_09",
+   "at": 308,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 9"
+  },
+  {
+   "name": "group_slot_10",
+   "at": 312,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 10"
+  },
+  {
+   "name": "group_slot_11",
+   "at": 316,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 11"
+  },
+  {
+   "name": "group_slot_12",
+   "at": 320,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 12"
+  },
+  {
+   "name": "group_slot_13",
+   "at": 324,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 13"
+  },
+  {
+   "name": "group_slot_14",
+   "at": 328,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 14"
+  },
+  {
+   "name": "group_slot_15",
+   "at": 332,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 15"
+  },
+  {
+   "name": "group_slot_16",
+   "at": 336,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 16"
+  },
+  {
+   "name": "group_slot_17",
+   "at": 340,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 17"
+  },
+  {
+   "name": "group_slot_18",
+   "at": 344,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 18"
+  },
+  {
+   "name": "group_slot_19",
+   "at": 348,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 19"
+  },
+  {
+   "name": "group_slot_20",
+   "at": 352,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 20"
+  },
+  {
+   "name": "group_slot_21",
+   "at": 356,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 21"
+  },
+  {
+   "name": "group_slot_22",
+   "at": 360,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 22"
+  },
+  {
+   "name": "group_slot_23",
+   "at": 364,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 23"
+  },
+  {
+   "name": "group_slot_24",
+   "at": 368,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 24"
+  },
+  {
+   "name": "group_slot_25",
+   "at": 372,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 25"
+  },
+  {
+   "name": "group_slot_26",
+   "at": 376,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 26"
+  },
+  {
+   "name": "group_slot_27",
+   "at": 380,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 27"
+  },
+  {
+   "name": "group_slot_28",
+   "at": 384,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 28"
+  },
+  {
+   "name": "group_slot_29",
+   "at": 388,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 29"
+  },
+  {
+   "name": "group_slot_30",
+   "at": 392,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 30"
+  },
+  {
+   "name": "group_slot_31",
+   "at": 396,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 31"
+  },
+  {
+   "name": "group_slot_32",
+   "at": 400,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "groups 8002452C store group i's address here; 8002F77C draws group i < 32 when bit i of the visible sections' masks is set, 8002F7A8 always draws group 32; 0 in the file",
+   "role": "pointer slot: instance group 32"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3StdbSize",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3StdbSize",
+ "fields": [
+  {
+   "name": "size",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "string bytes",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase getStringSize 0x00231758",
+   "path": "title.database.stdb_size.size"
+  }
+ ]
+}

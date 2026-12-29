@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3FontKern",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3FontKern",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "kerning profile: one byte per row",
+   "unit": "px",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc (FontGlyph.left / right)",
+   "path": "title.font.font_kern.offset"
+  }
+ ]
+}

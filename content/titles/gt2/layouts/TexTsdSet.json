@@ -1,0 +1,1862 @@
+{
+ "title": "gt2",
+ "name": "TexTsdSet",
+ "size": 376,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexTsdSet",
+ "fields": [
+  {
+   "name": "name_0",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 0)",
+   "path": "title.texture.tex_tsd_set.name_0"
+  },
+  {
+   "name": "name_1",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 1)",
+   "path": "title.texture.tex_tsd_set.name_1"
+  },
+  {
+   "name": "name_2",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 2)",
+   "path": "title.texture.tex_tsd_set.name_2"
+  },
+  {
+   "name": "name_3",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 3)",
+   "path": "title.texture.tex_tsd_set.name_3"
+  },
+  {
+   "name": "name_4",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 4)",
+   "path": "title.texture.tex_tsd_set.name_4"
+  },
+  {
+   "name": "name_5",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 5)",
+   "path": "title.texture.tex_tsd_set.name_5"
+  },
+  {
+   "name": "name_6",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 6)",
+   "path": "title.texture.tex_tsd_set.name_6"
+  },
+  {
+   "name": "name_7",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 7)",
+   "path": "title.texture.tex_tsd_set.name_7"
+  },
+  {
+   "name": "name_8",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 8)",
+   "path": "title.texture.tex_tsd_set.name_8"
+  },
+  {
+   "name": "name_9",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 9)",
+   "path": "title.texture.tex_tsd_set.name_9"
+  },
+  {
+   "name": "name_10",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 10)",
+   "path": "title.texture.tex_tsd_set.name_10"
+  },
+  {
+   "name": "name_11",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 11)",
+   "path": "title.texture.tex_tsd_set.name_11"
+  },
+  {
+   "name": "name_12",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 12)",
+   "path": "title.texture.tex_tsd_set.name_12"
+  },
+  {
+   "name": "name_13",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 13)",
+   "path": "title.texture.tex_tsd_set.name_13"
+  },
+  {
+   "name": "name_14",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 14)",
+   "path": "title.texture.tex_tsd_set.name_14"
+  },
+  {
+   "name": "name_15",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 8008CE10 compares it with the set-up board set name (save +0xBF7C+0x4A, or D_8002F164 when +0xBF85 is 0); bytes after the NUL are not compared",
+   "role": "board set name, NUL-terminated (u8 15)",
+   "path": "title.texture.tex_tsd_set.name_15"
+  },
+  {
+   "name": "chance0",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 0: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance0"
+  },
+  {
+   "name": "board0",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 0: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board0"
+  },
+  {
+   "name": "chance1",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 1: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance1"
+  },
+  {
+   "name": "board1",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 1: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board1"
+  },
+  {
+   "name": "chance2",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 2: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance2"
+  },
+  {
+   "name": "board2",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 2: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board2"
+  },
+  {
+   "name": "chance3",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 3: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance3"
+  },
+  {
+   "name": "board3",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 3: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board3"
+  },
+  {
+   "name": "chance4",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 4: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance4"
+  },
+  {
+   "name": "board4",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 4: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board4"
+  },
+  {
+   "name": "chance5",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 5: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance5"
+  },
+  {
+   "name": "board5",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 5: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board5"
+  },
+  {
+   "name": "chance6",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 6: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance6"
+  },
+  {
+   "name": "board6",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 6: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board6"
+  },
+  {
+   "name": "chance7",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 7: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance7"
+  },
+  {
+   "name": "board7",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 7: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board7"
+  },
+  {
+   "name": "chance8",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 8: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance8"
+  },
+  {
+   "name": "board8",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 8: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board8"
+  },
+  {
+   "name": "chance9",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 9: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance9"
+  },
+  {
+   "name": "board9",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 9: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board9"
+  },
+  {
+   "name": "chance10",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 10: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance10"
+  },
+  {
+   "name": "board10",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 10: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board10"
+  },
+  {
+   "name": "chance11",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 11: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance11"
+  },
+  {
+   "name": "board11",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 11: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board11"
+  },
+  {
+   "name": "chance12",
+   "at": 64,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 12: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance12"
+  },
+  {
+   "name": "board12",
+   "at": 66,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 12: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board12"
+  },
+  {
+   "name": "chance13",
+   "at": 68,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 13: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance13"
+  },
+  {
+   "name": "board13",
+   "at": 70,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 13: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board13"
+  },
+  {
+   "name": "chance14",
+   "at": 72,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 14: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance14"
+  },
+  {
+   "name": "board14",
+   "at": 74,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 14: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board14"
+  },
+  {
+   "name": "chance15",
+   "at": 76,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 15: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance15"
+  },
+  {
+   "name": "board15",
+   "at": 78,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 15: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board15"
+  },
+  {
+   "name": "chance16",
+   "at": 80,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 16: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance16"
+  },
+  {
+   "name": "board16",
+   "at": 82,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 16: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board16"
+  },
+  {
+   "name": "chance17",
+   "at": 84,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 17: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance17"
+  },
+  {
+   "name": "board17",
+   "at": 86,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 17: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board17"
+  },
+  {
+   "name": "chance18",
+   "at": 88,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 18: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance18"
+  },
+  {
+   "name": "board18",
+   "at": 90,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 18: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board18"
+  },
+  {
+   "name": "chance19",
+   "at": 92,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 19: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance19"
+  },
+  {
+   "name": "board19",
+   "at": 94,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 19: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board19"
+  },
+  {
+   "name": "chance20",
+   "at": 96,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 20: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance20"
+  },
+  {
+   "name": "board20",
+   "at": 98,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 20: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board20"
+  },
+  {
+   "name": "chance21",
+   "at": 100,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 21: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance21"
+  },
+  {
+   "name": "board21",
+   "at": 102,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 21: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board21"
+  },
+  {
+   "name": "chance22",
+   "at": 104,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 22: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance22"
+  },
+  {
+   "name": "board22",
+   "at": 106,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 22: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board22"
+  },
+  {
+   "name": "chance23",
+   "at": 108,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 23: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance23"
+  },
+  {
+   "name": "board23",
+   "at": 110,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 23: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board23"
+  },
+  {
+   "name": "chance24",
+   "at": 112,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 24: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance24"
+  },
+  {
+   "name": "board24",
+   "at": 114,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 24: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board24"
+  },
+  {
+   "name": "chance25",
+   "at": 116,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 25: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance25"
+  },
+  {
+   "name": "board25",
+   "at": 118,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 25: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board25"
+  },
+  {
+   "name": "chance26",
+   "at": 120,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 26: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance26"
+  },
+  {
+   "name": "board26",
+   "at": 122,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 26: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board26"
+  },
+  {
+   "name": "chance27",
+   "at": 124,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 27: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance27"
+  },
+  {
+   "name": "board27",
+   "at": 126,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 27: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board27"
+  },
+  {
+   "name": "chance28",
+   "at": 128,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 28: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance28"
+  },
+  {
+   "name": "board28",
+   "at": 130,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 28: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board28"
+  },
+  {
+   "name": "chance29",
+   "at": 132,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 29: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance29"
+  },
+  {
+   "name": "board29",
+   "at": 134,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 29: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board29"
+  },
+  {
+   "name": "chance30",
+   "at": 136,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 30: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance30"
+  },
+  {
+   "name": "board30",
+   "at": 138,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 30: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board30"
+  },
+  {
+   "name": "chance31",
+   "at": 140,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 31: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance31"
+  },
+  {
+   "name": "board31",
+   "at": 142,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 31: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board31"
+  },
+  {
+   "name": "chance32",
+   "at": 144,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 32: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance32"
+  },
+  {
+   "name": "board32",
+   "at": 146,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 32: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board32"
+  },
+  {
+   "name": "chance33",
+   "at": 148,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 33: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance33"
+  },
+  {
+   "name": "board33",
+   "at": 150,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 33: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board33"
+  },
+  {
+   "name": "chance34",
+   "at": 152,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 34: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance34"
+  },
+  {
+   "name": "board34",
+   "at": 154,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 34: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board34"
+  },
+  {
+   "name": "chance35",
+   "at": 156,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 35: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance35"
+  },
+  {
+   "name": "board35",
+   "at": 158,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 35: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board35"
+  },
+  {
+   "name": "chance36",
+   "at": 160,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 36: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance36"
+  },
+  {
+   "name": "board36",
+   "at": 162,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 36: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board36"
+  },
+  {
+   "name": "chance37",
+   "at": 164,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 37: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance37"
+  },
+  {
+   "name": "board37",
+   "at": 166,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 37: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board37"
+  },
+  {
+   "name": "chance38",
+   "at": 168,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 38: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance38"
+  },
+  {
+   "name": "board38",
+   "at": 170,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 38: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board38"
+  },
+  {
+   "name": "chance39",
+   "at": 172,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 39: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance39"
+  },
+  {
+   "name": "board39",
+   "at": 174,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 39: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board39"
+  },
+  {
+   "name": "chance40",
+   "at": 176,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 40: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance40"
+  },
+  {
+   "name": "board40",
+   "at": 178,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 40: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board40"
+  },
+  {
+   "name": "chance41",
+   "at": 180,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 41: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance41"
+  },
+  {
+   "name": "board41",
+   "at": 182,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 41: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board41"
+  },
+  {
+   "name": "chance42",
+   "at": 184,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 42: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance42"
+  },
+  {
+   "name": "board42",
+   "at": 186,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 42: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board42"
+  },
+  {
+   "name": "chance43",
+   "at": 188,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 43: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance43"
+  },
+  {
+   "name": "board43",
+   "at": 190,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 43: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board43"
+  },
+  {
+   "name": "chance44",
+   "at": 192,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 44: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance44"
+  },
+  {
+   "name": "board44",
+   "at": 194,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 44: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board44"
+  },
+  {
+   "name": "chance45",
+   "at": 196,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 45: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance45"
+  },
+  {
+   "name": "board45",
+   "at": 198,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 45: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board45"
+  },
+  {
+   "name": "chance46",
+   "at": 200,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 46: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance46"
+  },
+  {
+   "name": "board46",
+   "at": 202,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 46: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board46"
+  },
+  {
+   "name": "chance47",
+   "at": 204,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 47: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance47"
+  },
+  {
+   "name": "board47",
+   "at": 206,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 47: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board47"
+  },
+  {
+   "name": "chance48",
+   "at": 208,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 48: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance48"
+  },
+  {
+   "name": "board48",
+   "at": 210,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 48: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board48"
+  },
+  {
+   "name": "chance49",
+   "at": 212,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 49: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance49"
+  },
+  {
+   "name": "board49",
+   "at": 214,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 49: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board49"
+  },
+  {
+   "name": "chance50",
+   "at": 216,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 50: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance50"
+  },
+  {
+   "name": "board50",
+   "at": 218,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 50: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board50"
+  },
+  {
+   "name": "chance51",
+   "at": 220,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 51: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance51"
+  },
+  {
+   "name": "board51",
+   "at": 222,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 51: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board51"
+  },
+  {
+   "name": "chance52",
+   "at": 224,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 52: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance52"
+  },
+  {
+   "name": "board52",
+   "at": 226,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 52: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board52"
+  },
+  {
+   "name": "chance53",
+   "at": 228,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 53: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance53"
+  },
+  {
+   "name": "board53",
+   "at": 230,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 53: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board53"
+  },
+  {
+   "name": "chance54",
+   "at": 232,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 54: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance54"
+  },
+  {
+   "name": "board54",
+   "at": 234,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 54: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board54"
+  },
+  {
+   "name": "chance55",
+   "at": 236,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 55: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance55"
+  },
+  {
+   "name": "board55",
+   "at": 238,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 55: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board55"
+  },
+  {
+   "name": "chance56",
+   "at": 240,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 56: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance56"
+  },
+  {
+   "name": "board56",
+   "at": 242,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 56: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board56"
+  },
+  {
+   "name": "chance57",
+   "at": 244,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 57: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance57"
+  },
+  {
+   "name": "board57",
+   "at": 246,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 57: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board57"
+  },
+  {
+   "name": "chance58",
+   "at": 248,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 58: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance58"
+  },
+  {
+   "name": "board58",
+   "at": 250,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 58: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board58"
+  },
+  {
+   "name": "chance59",
+   "at": 252,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 59: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance59"
+  },
+  {
+   "name": "board59",
+   "at": 254,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 59: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board59"
+  },
+  {
+   "name": "chance60",
+   "at": 256,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 60: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance60"
+  },
+  {
+   "name": "board60",
+   "at": 258,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 60: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board60"
+  },
+  {
+   "name": "chance61",
+   "at": 260,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 61: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance61"
+  },
+  {
+   "name": "board61",
+   "at": 262,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 61: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board61"
+  },
+  {
+   "name": "chance62",
+   "at": 264,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 62: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance62"
+  },
+  {
+   "name": "board62",
+   "at": 266,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 62: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board62"
+  },
+  {
+   "name": "chance63",
+   "at": 268,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 63: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance63"
+  },
+  {
+   "name": "board63",
+   "at": 270,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 63: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board63"
+  },
+  {
+   "name": "chance64",
+   "at": 272,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 64: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance64"
+  },
+  {
+   "name": "board64",
+   "at": 274,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 64: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board64"
+  },
+  {
+   "name": "chance65",
+   "at": 276,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 65: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance65"
+  },
+  {
+   "name": "board65",
+   "at": 278,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 65: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board65"
+  },
+  {
+   "name": "chance66",
+   "at": 280,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 66: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance66"
+  },
+  {
+   "name": "board66",
+   "at": 282,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 66: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board66"
+  },
+  {
+   "name": "chance67",
+   "at": 284,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 67: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance67"
+  },
+  {
+   "name": "board67",
+   "at": 286,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 67: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board67"
+  },
+  {
+   "name": "chance68",
+   "at": 288,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 68: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance68"
+  },
+  {
+   "name": "board68",
+   "at": 290,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 68: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board68"
+  },
+  {
+   "name": "chance69",
+   "at": 292,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 69: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance69"
+  },
+  {
+   "name": "board69",
+   "at": 294,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 69: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board69"
+  },
+  {
+   "name": "chance70",
+   "at": 296,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 70: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance70"
+  },
+  {
+   "name": "board70",
+   "at": 298,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 70: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board70"
+  },
+  {
+   "name": "chance71",
+   "at": 300,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 71: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance71"
+  },
+  {
+   "name": "board71",
+   "at": 302,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 71: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board71"
+  },
+  {
+   "name": "chance72",
+   "at": 304,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 72: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance72"
+  },
+  {
+   "name": "board72",
+   "at": 306,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 72: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board72"
+  },
+  {
+   "name": "chance73",
+   "at": 308,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 73: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance73"
+  },
+  {
+   "name": "board73",
+   "at": 310,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 73: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board73"
+  },
+  {
+   "name": "chance74",
+   "at": 312,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 74: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance74"
+  },
+  {
+   "name": "board74",
+   "at": 314,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 74: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board74"
+  },
+  {
+   "name": "chance75",
+   "at": 316,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 75: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance75"
+  },
+  {
+   "name": "board75",
+   "at": 318,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 75: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board75"
+  },
+  {
+   "name": "chance76",
+   "at": 320,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 76: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance76"
+  },
+  {
+   "name": "board76",
+   "at": 322,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 76: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board76"
+  },
+  {
+   "name": "chance77",
+   "at": 324,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 77: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance77"
+  },
+  {
+   "name": "board77",
+   "at": 326,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 77: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board77"
+  },
+  {
+   "name": "chance78",
+   "at": 328,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 78: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance78"
+  },
+  {
+   "name": "board78",
+   "at": 330,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 78: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board78"
+  },
+  {
+   "name": "chance79",
+   "at": 332,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 79: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance79"
+  },
+  {
+   "name": "board79",
+   "at": 334,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 79: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board79"
+  },
+  {
+   "name": "chance80",
+   "at": 336,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 80: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance80"
+  },
+  {
+   "name": "board80",
+   "at": 338,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 80: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board80"
+  },
+  {
+   "name": "chance81",
+   "at": 340,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 81: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance81"
+  },
+  {
+   "name": "board81",
+   "at": 342,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 81: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board81"
+  },
+  {
+   "name": "chance82",
+   "at": 344,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 82: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance82"
+  },
+  {
+   "name": "board82",
+   "at": 346,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 82: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board82"
+  },
+  {
+   "name": "chance83",
+   "at": 348,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 83: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance83"
+  },
+  {
+   "name": "board83",
+   "at": 350,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 83: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board83"
+  },
+  {
+   "name": "chance84",
+   "at": 352,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 84: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance84"
+  },
+  {
+   "name": "board84",
+   "at": 354,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 84: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board84"
+  },
+  {
+   "name": "chance85",
+   "at": 356,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 85: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance85"
+  },
+  {
+   "name": "board85",
+   "at": 358,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 85: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board85"
+  },
+  {
+   "name": "chance86",
+   "at": 360,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 86: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance86"
+  },
+  {
+   "name": "board86",
+   "at": 362,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 86: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board86"
+  },
+  {
+   "name": "chance87",
+   "at": 364,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 87: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance87"
+  },
+  {
+   "name": "board87",
+   "at": 366,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 87: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board87"
+  },
+  {
+   "name": "chance88",
+   "at": 368,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 88: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance88"
+  },
+  {
+   "name": "board88",
+   "at": 370,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 88: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board88"
+  },
+  {
+   "name": "chance89",
+   "at": 372,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): placed when (rand & 0xFFF) <= chance (800839F0)",
+   "role": "board 89: placement chance",
+   "unit": "1/4096",
+   "path": "title.texture.tex_tsd_set.chance89"
+  },
+  {
+   "name": "board89",
+   "at": 374,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): 19 = never placed (compared only with 19); pass 3: 80027574 reads the id only as ib != 19; the picture placed comes from the shuffled slot list (buf[j] into D_8002F550[t]), never from the id, so 19 = slot left empty and any other value = slot used (ids 0..81 in data are the writer's numbering, no effect)",
+   "role": "board 89: id (19 = skip)",
+   "path": "title.texture.tex_tsd_set.board89"
+  }
+ ]
+}

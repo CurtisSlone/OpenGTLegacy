@@ -1,0 +1,53 @@
+{
+ "title": "gt2",
+ "name": "TexLogoTim",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexLogoTim",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of TIM +0: ovl4 8001AC20 (GT Mode: /carlogo entry = car table +6) and ovl2 80016CA4 (Arcade: the streamed /carlogo entry +6 + 1 via 80016FB4, or an arc_carlogo member): 8007BB2C(tim, rect) then 8007BB68(tim, rect)",
+   "role": "TIM id (0x10 in every file)"
+  },
+  {
+   "name": "pmode",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 0-2 (8007BB2C, 8007BB68 and the custom loaders test bit 3 only; the header never reaches the GPU): ovl4 8001AC20 (GT Mode: /carlogo entry = car table +6) and ovl2 80016CA4 (Arcade: the streamed /carlogo entry +6 + 1 via 80016FB4, or an arc_carlogo member): 8007BB2C(tim, rect) then 8007BB68(tim, rect)",
+   "role": "TIM pixel mode",
+   "bits": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "has_clut",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 8001AC20 (GT Mode: /carlogo entry = car table +6) and ovl2 80016CA4 (Arcade: the streamed /carlogo entry +6 + 1 via 80016FB4, or an arc_carlogo member): 8007BB2C(tim, rect) then 8007BB68(tim, rect); both test bit 3",
+   "role": "TIM flag: a CLUT block follows the header",
+   "bits": [
+    3,
+    1
+   ],
+   "path": "title.texture.tex_logo_tim.has_clut"
+  },
+  {
+   "name": "flags_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 4-31: ovl4 8001AC20 (GT Mode: /carlogo entry = car table +6) and ovl2 80016CA4 (Arcade: the streamed /carlogo entry +6 + 1 via 80016FB4, or an arc_carlogo member): 8007BB2C(tim, rect) then 8007BB68(tim, rect)",
+   "role": "TIM flags, unused bits",
+   "bits": [
+    4,
+    28
+   ]
+  }
+ ]
+}

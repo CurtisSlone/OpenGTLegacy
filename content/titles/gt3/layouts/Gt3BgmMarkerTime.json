@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3BgmMarkerTime",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BgmMarkerTime",
+ "fields": [
+  {
+   "name": "time",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "marker time in samples",
+   "unit": "samples",
+   "evidence": "T130: / rate = seconds",
+   "path": "title.bgm.bgm_marker_time.time"
+  }
+ ]
+}

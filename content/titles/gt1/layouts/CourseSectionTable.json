@@ -1,0 +1,43 @@
+{
+ "title": "gt1",
+ "name": "CourseSectionTable",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseSectionTable",
+ "root": "physics",
+ "fields": [
+  {
+   "name": "track_length",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "section table +0 (800BC1D8): the lap wrap of the track distance (800240E8 .. 8002417C subtract or add it; 80051B9C, 80053890, 80055080 load it)",
+   "role": "lap length (course units)",
+   "unit": "course units",
+   "path": "physics.length_raw"
+  },
+  {
+   "name": "sections",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "sections 800246D4 lhu +4: section count; the nearest-section search 80023CD8",
+   "role": "section count"
+  },
+  {
+   "name": "textures",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800246D4 lhu +6: texture entries (32 B) after the sections",
+   "role": "texture count"
+  },
+  {
+   "name": "texture_slot",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "800246D4 stores the texture table address at +8 (0 in the file); the draw reads it as context +0x3B0",
+   "role": "pointer slot: texture table"
+  }
+ ]
+}

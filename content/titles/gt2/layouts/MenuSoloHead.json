@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuSoloHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuSoloHead",
+ "fields": [
+  {
+   "name": "aliases",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80020E38 loads the language's solodata (D_80052968[lang] +4) and sets D_800529A0 = file, D_800529A4 = file + 4 + 2 x round_up_even(count); size of the alias table (80020E38); 50 in all",
+   "role": "page aliases",
+   "path": "title.menu.menu_solo_head.aliases"
+  }
+ ]
+}

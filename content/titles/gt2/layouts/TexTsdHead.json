@@ -1,0 +1,86 @@
+{
+ "title": "gt2",
+ "name": "TexTsdHead",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexTsdHead",
+ "fields": [
+  {
+   "name": "words",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): set stride = words * 4 + 16",
+   "role": "board entries per set (90)",
+   "unit": "entries",
+   "path": "title.texture.tex_tsd_head.words"
+  },
+  {
+   "name": "n_sets",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): loop bound of the name search",
+   "role": "number of board sets (10)",
+   "unit": "sets",
+   "path": "title.texture.tex_tsd_head.n_sets"
+  },
+  {
+   "name": "count0",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): boards of type 0 (D_8002F550[0]: stride, slots)",
+   "role": "board TIMs of type 0",
+   "unit": "TIMs",
+   "path": "title.texture.tex_tsd_head.count0"
+  },
+  {
+   "name": "count1",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): boards of type 1 (D_8002F550[1]: stride, slots)",
+   "role": "board TIMs of type 1",
+   "unit": "TIMs",
+   "path": "title.texture.tex_tsd_head.count1"
+  },
+  {
+   "name": "count2",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): boards of type 2 (D_8002F550[2]: stride, slots)",
+   "role": "board TIMs of type 2",
+   "unit": "TIMs",
+   "path": "title.texture.tex_tsd_head.count2"
+  },
+  {
+   "name": "count3",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): boards of type 3 (D_8002F550[3]: stride, slots)",
+   "role": "board TIMs of type 3",
+   "unit": "TIMs",
+   "path": "title.texture.tex_tsd_head.count3"
+  },
+  {
+   "name": "count4",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40): boards of type 4 (D_8002F550[4]: stride, slots)",
+   "role": "board TIMs of type 4",
+   "unit": "TIMs",
+   "path": "title.texture.tex_tsd_head.count4"
+  },
+  {
+   "name": "count5",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl0 80027574 (slot 7, inflated to scratch ctx+0xE5700; skipped when .crsinfo flag 0x40) loops types 0..4 only (t < 5)",
+   "role": "type 5 count (0)"
+  }
+ ]
+}

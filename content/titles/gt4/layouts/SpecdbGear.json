@@ -1,0 +1,302 @@
+{
+ "title": "gt4",
+ "name": "SpecdbGear",
+ "size": 45,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbGear",
+ "fields": [
+  {
+   "name": "ratio_0",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.0",
+   "when": "min(forward_gears - 0, raw(ratio_0)) > 0"
+  },
+  {
+   "name": "ratio_1",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.1",
+   "when": "min(forward_gears - 1, raw(ratio_1)) > 0"
+  },
+  {
+   "name": "ratio_2",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.2",
+   "when": "min(forward_gears - 2, raw(ratio_2)) > 0"
+  },
+  {
+   "name": "ratio_3",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.3",
+   "when": "min(forward_gears - 3, raw(ratio_3)) > 0"
+  },
+  {
+   "name": "ratio_4",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.4",
+   "when": "min(forward_gears - 4, raw(ratio_4)) > 0"
+  },
+  {
+   "name": "ratio_5",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.5",
+   "when": "min(forward_gears - 5, raw(ratio_5)) > 0"
+  },
+  {
+   "name": "ratio_6",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.6",
+   "when": "min(forward_gears - 6, raw(ratio_6)) > 0"
+  },
+  {
+   "name": "ratio_7",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.7",
+   "when": "min(forward_gears - 7, raw(ratio_7)) > 0"
+  },
+  {
+   "name": "ratio_8",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.8",
+   "when": "min(forward_gears - 8, raw(ratio_8)) > 0"
+  },
+  {
+   "name": "ratio_9",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.9",
+   "when": "min(forward_gears - 9, raw(ratio_9)) > 0"
+  },
+  {
+   "name": "ratio_10",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "forward gear ratio, 0 none",
+   "evidence": "garage -> car +0x110 -> spec +0x138",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.ratios.10",
+   "when": "min(forward_gears - 10, raw(ratio_10)) > 0"
+  },
+  {
+   "name": "reverse",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "reverse ratio",
+   "evidence": "00444A88",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.reverse"
+  },
+  {
+   "name": "final_min",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "final range",
+   "evidence": "00444A88 clamp",
+   "scale": 0.001,
+   "path": "title.gt4.specdb.specdb_gear.final_min"
+  },
+  {
+   "name": "final_max",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "final range",
+   "evidence": "00444A88",
+   "scale": 0.001,
+   "path": "title.gt4.specdb.specdb_gear.final_max"
+  },
+  {
+   "name": "final_default",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "final default -> car +0x128",
+   "evidence": "00444A88",
+   "scale": 0.001,
+   "path": "car.spec.gearbox.final_drive"
+  },
+  {
+   "name": "extra_final",
+   "at": 30,
+   "ty": "u16",
+   "status": "p",
+   "role": "hub extra final -> spec +0x152 (0034ACA8 override >= 500)",
+   "evidence": "00441E78",
+   "scale": 0.001,
+   "path": "title.gt4.specdb.specdb_gear.extra_final"
+  },
+  {
+   "name": "price",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_gear.price"
+  },
+  {
+   "name": "stage",
+   "at": 34,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "a stock b close c super close d custom",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_gear.stage"
+  },
+  {
+   "name": "gear_type",
+   "at": 35,
+   "ty": "u8",
+   "status": "p",
+   "role": "hub gear type -> spec +0x158",
+   "evidence": "00441E78, 0034ACA8 switch",
+   "path": "title.gt4.specdb.specdb_gear.gear_type"
+  },
+  {
+   "name": "forward_gears",
+   "at": 36,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "gear count -> spec +0x155",
+   "evidence": "00441E78",
+   "path": "title.gt4.specdb.specdb_gear.forward_gears",
+   "also": [
+    {
+     "path": "car.facts.gear_count"
+    }
+   ]
+  },
+  {
+   "name": "ratios_from_top_speed",
+   "at": 37,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "1 = garage builds ratios from the top speed",
+   "evidence": "00443240 -> 00354FF8",
+   "path": "car.spec.gearbox.adjustable"
+  },
+  {
+   "name": "top_speed_min",
+   "at": 38,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "top speed setting range",
+   "evidence": "00444A88 clamp; 00354FF8 (x10 /3.6 m/s)",
+   "scale": 10.0,
+   "unit": "km/h",
+   "path": "car.spec.gearbox.top_speed_kmh.0"
+  },
+  {
+   "name": "top_speed_max",
+   "at": 39,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "as min",
+   "evidence": "00444A88",
+   "scale": 10.0,
+   "unit": "km/h",
+   "path": "car.spec.gearbox.top_speed_kmh.1"
+  },
+  {
+   "name": "top_speed_default",
+   "at": 40,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default -> car +0x12A",
+   "evidence": "00444A88",
+   "scale": 10.0,
+   "unit": "km/h",
+   "path": "car.spec.gearbox.top_speed_kmh.2"
+  },
+  {
+   "name": "extra_final_usage",
+   "at": 41,
+   "ty": "u8",
+   "status": "p",
+   "role": "hub; spec +0x154 (mode of the ratio override in 0034ACA8)",
+   "evidence": "00441E78",
+   "path": "title.gt4.specdb.specdb_gear.extra_final_usage"
+  },
+  {
+   "name": "low_gear_position",
+   "at": 42,
+   "ty": "u8",
+   "status": "p",
+   "role": "hub name",
+   "evidence": "no race reader",
+   "path": "title.gt4.specdb.specdb_gear.low_gear_position"
+  },
+  {
+   "name": "reverse_position",
+   "at": 43,
+   "ty": "u8",
+   "status": "p",
+   "role": "hub name",
+   "evidence": "no race reader",
+   "path": "title.gt4.specdb.specdb_gear.reverse_position"
+  },
+  {
+   "name": "gear_pattern",
+   "at": 44,
+   "ty": "u8",
+   "status": "p",
+   "role": "hub name",
+   "evidence": "no race reader",
+   "path": "title.gt4.specdb.specdb_gear.gear_pattern"
+  }
+ ],
+ "tables": [
+  "GEAR"
+ ]
+}

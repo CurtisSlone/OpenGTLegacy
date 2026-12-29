@@ -1,0 +1,120 @@
+{
+ "title": "gt2",
+ "name": "SndEngnHead",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndEngnHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "80078F88 returns 0 (no relocation) unless the word is ENGN (0x4E474E45)",
+   "role": "file tag",
+   "len": 4,
+   "path": "title.sound.snd_engn_head.magic"
+  },
+  {
+   "name": "self",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078F88: delta = header address - self, then self = header address; 0 in every file",
+   "role": "relocation base of the offsets",
+   "unit": "bytes",
+   "path": "title.sound.snd_engn_head.self"
+  },
+  {
+   "name": "header_bytes_copy",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "equals header_bytes in every file; the bank header pointer is held only by 80067FB0 (stream step: +0x10, +0x14 of the first sector), 800786DC (+0x10), 80078884 / 80078F88 (relocation), 800787F4 (+0x1C), 80078E20 (+0x18 / +0x1C), 80079370 (sequencer: +0x1C, +0x24); the slot users ovl0 800180C4 / 800145F4, boot 80011CE4, ovl0 80018734 / 800187B8, ovl4 80022700 / 80022780 and ovl2 8002566C pass the pointer on to these only; none reads +8",
+   "role": "header size (copy)"
+  },
+  {
+   "name": "sample_base",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078F88 (80067FB0 passes the slot's sound RAM address, never 0): every sample address += (load address - sample_base) (INST: tone start += that / 8); 0 in every file",
+   "role": "sound RAM address the sample offsets are relative to",
+   "unit": "bytes",
+   "path": "title.sound.snd_engn_head.sample_base"
+  },
+  {
+   "name": "sample_bytes",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80067FB0 (stream block +0x1C: this many bytes after the header go to sound RAM by DMA, 8007C178 / 8007C230); 800786DC: upload cursor D_80092B6C += (v + 31) & ~15; header_bytes + sample_bytes = file size in every file",
+   "role": "ADPCM sample data size",
+   "unit": "bytes",
+   "path": "title.sound.snd_engn_head.sample_bytes"
+  },
+  {
+   "name": "header_bytes",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80067FB0 (stream block +0x0C / +0x10: bytes copied to the header buffer before the relocation); 8006821C returns it (80078750 header heap advance; ovl4 80022700 / ovl2 8002566C put the song after it); 80078F88 turns it into a pointer that nothing reads",
+   "role": "header size (the sample data starts here)",
+   "unit": "bytes",
+   "path": "title.sound.snd_engn_head.header_bytes"
+  },
+  {
+   "name": "n_samples",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078F88: address relocation loop count (u32); 80078E20 copies the low byte to layer+4 (ovl0 800180C4 asks table 0 only), the pick loop count of 80078B98",
+   "role": "sample entry count (table 0)",
+   "path": "title.sound.snd_engn_head.n_samples"
+  },
+  {
+   "name": "samples_offset",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078F88 relocates it (+= load address - self); 80078E20 -> layer+0 (the entry table 80078B98 / 80078964 / 80078A10 walk)",
+   "role": "offset of the sample entries",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_engn_head.samples_offset"
+  },
+  {
+   "name": "n_samples2",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078F88 relocates the addresses of this many entries of table 1; nothing plays table 1 (800180C4 calls 80078E20 with table 0 only); 0 in every file",
+   "role": "sample entry count (table 1, never played)",
+   "path": "title.sound.snd_engn_head.n_samples2"
+  },
+  {
+   "name": "samples2_offset",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078F88 relocates it when nonzero; 0 in every file",
+   "role": "offset of table 1",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_engn_head.samples2_offset"
+  },
+  {
+   "name": "w28",
+   "at": 40,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "127 in every file; the bank header pointer is held only by 80067FB0 (stream step: +0x10, +0x14 of the first sector), 800786DC (+0x10), 80078884 / 80078F88 (relocation), 800787F4 (+0x1C), 80078E20 (+0x18 / +0x1C), 80079370 (sequencer: +0x1C, +0x24); the slot users ovl0 800180C4 / 800145F4, boot 80011CE4, ovl0 80018734 / 800187B8, ovl4 80022700 / 80022780 and ovl2 8002566C pass the pointer on to these only; the highest offset read is +0x24 (80078F88)",
+   "role": "unused word"
+  },
+  {
+   "name": "w2c",
+   "at": 44,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "127 in every file; the bank header pointer is held only by 80067FB0 (stream step: +0x10, +0x14 of the first sector), 800786DC (+0x10), 80078884 / 80078F88 (relocation), 800787F4 (+0x1C), 80078E20 (+0x18 / +0x1C), 80079370 (sequencer: +0x1C, +0x24); the slot users ovl0 800180C4 / 800145F4, boot 80011CE4, ovl0 80018734 / 800187B8, ovl4 80022700 / 80022780 and ovl2 8002566C pass the pointer on to these only; the highest offset read is +0x24 (80078F88)",
+   "role": "unused word"
+  }
+ ]
+}

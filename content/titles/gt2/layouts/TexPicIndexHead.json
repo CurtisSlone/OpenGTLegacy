@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "TexPicIndexHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexPicIndexHead",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80020D7C: index size = count * 4 + 8 (places the next index)",
+   "role": "number of pictures (455)",
+   "unit": "pictures",
+   "path": "title.texture.tex_pic_index_head.count"
+  }
+ ]
+}

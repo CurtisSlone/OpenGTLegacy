@@ -1,0 +1,53 @@
+{
+ "title": "gt2",
+ "name": "ProgFontDesc",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgFontDesc",
+ "fields": [
+  {
+   "name": "glyphs",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "D_80092E1C + 12 k (k = 0..2): resident 8007D990 copies the 12 bytes into a text object (the arc fonts' objects D_801C8B70..B90 have the same shape: ovl0 80047DC0 sets +0 glyph table, +4 kerning table, +8 a size byte, +9 = 0); the font's glyph table (MenuArcFontGlyph x 256, then image descriptors), read by 8007DC4C",
+   "role": "glyph table address",
+   "path": "title.program.prog_font_desc.glyphs"
+  },
+  {
+   "name": "kerning",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "D_80092E1C + 12 k (k = 0..2): resident 8007D990 copies the 12 bytes into a text object (the arc fonts' objects D_801C8B70..B90 have the same shape: ovl0 80047DC0 sets +0 glyph table, +4 kerning table, +8 a size byte, +9 = 0); the font's kerning table (MenuArcFontKernHead), read by 8007DB88",
+   "role": "kerning table address",
+   "path": "title.program.prog_font_desc.kerning"
+  },
+  {
+   "name": "size",
+   "at": 8,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "D_80092E1C + 12 k (k = 0..2): resident 8007D990 copies the 12 bytes into a text object (the arc fonts' objects D_801C8B70..B90 have the same shape: ovl0 80047DC0 sets +0 glyph table, +4 kerning table, +8 a size byte, +9 = 0); 8, 12, 24 (the arc fonts: 12, 7, 5, 4)",
+   "role": "font size byte",
+   "path": "title.program.prog_font_desc.size"
+  },
+  {
+   "name": "b9",
+   "at": 9,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "D_80092E1C + 12 k (k = 0..2): resident 8007D990 copies the 12 bytes into a text object (the arc fonts' objects D_801C8B70..B90 have the same shape: ovl0 80047DC0 sets +0 glyph table, +4 kerning table, +8 a size byte, +9 = 0); 1, 2, 3 (the arc fonts: 0)",
+   "role": "font byte +9",
+   "path": "title.program.prog_font_desc.b9"
+  },
+  {
+   "name": "h10",
+   "at": 10,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "D_80092E1C + 12 k (k = 0..2): resident 8007D990 copies the 12 bytes into a text object (the arc fonts' objects D_801C8B70..B90 have the same shape: ovl0 80047DC0 sets +0 glyph table, +4 kerning table, +8 a size byte, +9 = 0); 7, 10, 20",
+   "role": "font value +10",
+   "path": "title.program.prog_font_desc.h10"
+  }
+ ]
+}

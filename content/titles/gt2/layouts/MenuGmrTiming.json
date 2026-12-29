@@ -1,0 +1,23 @@
+{
+ "title": "gt2",
+ "name": "MenuGmrTiming",
+ "size": 252,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGmrTiming",
+ "fields": [
+  {
+   "name": "timing",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; copied to the car block timing (save + 50600 + 17688 i) after 8005E20C clears it (roles as ProgLicenceDemo b0_timing)",
+   "role": "car timing block",
+   "len": 252,
+   "elem": [
+    {
+     "to": "RaceTiming"
+    }
+   ],
+   "path": "title.menu.menu_gmr_timing.timing"
+  }
+ ]
+}

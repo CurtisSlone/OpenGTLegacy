@@ -1,0 +1,21 @@
+[package]
+name = "profiles"
+description = "The set of physics profiles: one function that makes the chosen profile's model at race load, and each level's recorded choice per level set. The game, the measuring tool and the physics tests pick a profile here and name no profile crate"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+physics.workspace = true
+profile-classic.workspace = true
+profile-classic-model.workspace = true
+modern-host.workspace = true
+profile-amateur.workspace = true
+profile-professional.workspace = true
+profile-master.workspace = true
+classic-core.workspace = true
+modern-core.workspace = true
+
+[lints]
+workspace = true

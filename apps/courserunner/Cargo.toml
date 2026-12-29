@@ -1,0 +1,26 @@
+[package]
+name = "courserunner"
+description = "CourseRunner's own window: a thin binary over the CourseRunner screen (systems/screens): every installed course of GT1-GT4 with overlays from the Course and Physics records. A window (engine-ui) or headless shots, scripted window frames and the install sweep."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "courserunner"
+path = "src/main.rs"
+
+[features]
+default = ["window"]
+# The window (engine-ui's winit loop). Off: headless only.
+window = ["engine-ui/window"]
+
+[dependencies]
+screens.workspace = true
+engine-ui.workspace = true
+content-library.workspace = true
+engine-render.workspace = true
+draw.workspace = true
+
+[lints]
+workspace = true

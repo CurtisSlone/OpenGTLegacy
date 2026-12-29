@@ -1,0 +1,49 @@
+{
+ "title": "gt2",
+ "name": "ProgVolHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgVolHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no reader: boot 800102DC copies 0xC000 bytes of entry 0 to D_801E3020; its readers index only +0x10 + 4i (resident 8005D70C, 8005D7B8; ovl4 800210E4, 80021064, 80021168) and +0x14 (800102DC); \"GTFS\"",
+   "role": "archive tag",
+   "len": 4
+  },
+  {
+   "name": "w04",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader: boot 800102DC copies 0xC000 bytes of entry 0 to D_801E3020; its readers index only +0x10 + 4i (resident 8005D70C, 8005D7B8; ovl4 800210E4, 80021064, 80021168) and +0x14 (800102DC); 0",
+   "role": "zero"
+  },
+  {
+   "name": "index_words",
+   "at": 8,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: boot 800102DC copies 0xC000 bytes of entry 0 to D_801E3020; its readers index only +0x10 + 4i (resident 8005D70C, 8005D7B8; ovl4 800210E4, 80021064, 80021168) and +0x14 (800102DC); = index word count (N + 1)",
+   "role": "index word count"
+  },
+  {
+   "name": "dir_records",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: boot 800102DC copies 0xC000 bytes of entry 0 to D_801E3020; its readers index only +0x10 + 4i (resident 8005D70C, 8005D7B8; ovl4 800210E4, 80021064, 80021168) and +0x14 (800102DC); = directory record count",
+   "role": "directory record count"
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader: boot 800102DC copies 0xC000 bytes of entry 0 to D_801E3020; its readers index only +0x10 + 4i (resident 8005D70C, 8005D7B8; ovl4 800210E4, 80021064, 80021168) and +0x14 (800102DC); 0",
+   "role": "zero"
+  }
+ ]
+}

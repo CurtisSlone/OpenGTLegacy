@@ -1,0 +1,105 @@
+{
+ "title": "gt4",
+ "name": "AdFixedHeader",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt4/samples/AdFixedHeader",
+ "fields": [
+  {
+   "name": "word_00",
+   "at": 0,
+   "ty": "u32",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files"
+  },
+  {
+   "name": "word_04",
+   "at": 4,
+   "ty": "u32",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files"
+  },
+  {
+   "name": "list_0",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of line list 0 from the block (0 none)",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_fixed_header.list_0"
+  },
+  {
+   "name": "list_1",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of line list 1 from the block (0 none)",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_fixed_header.list_1"
+  },
+  {
+   "name": "list_2",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of line list 2 from the block (0 none)",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_fixed_header.list_2"
+  },
+  {
+   "name": "list_3",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of line list 3 from the block (0 none)",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_fixed_header.list_3"
+  },
+  {
+   "name": "list_4",
+   "at": 24,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of line list 4 from the block (0 none)",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_fixed_header.list_4"
+  },
+  {
+   "name": "list_5",
+   "at": 28,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of line list 5 from the block (0 none)",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_fixed_header.list_5"
+  },
+  {
+   "name": "list_6",
+   "at": 32,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of line list 6 from the block (0 none)",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_fixed_header.list_6"
+  },
+  {
+   "name": "list_7",
+   "at": 36,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of line list 7 from the block (0 none)",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_fixed_header.list_7"
+  }
+ ],
+ "note": ".ad fixed-line block (17 courses): this head, then per list {u32 count (AdCount), count x AdLineFixed}"
+}

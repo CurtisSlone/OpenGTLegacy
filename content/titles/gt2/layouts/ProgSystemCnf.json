@@ -1,0 +1,48 @@
+{
+ "title": "gt2",
+ "name": "ProgSystemCnf",
+ "size": 68,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgSystemCnf",
+ "fields": [
+  {
+   "name": "boot",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by the console BIOS at boot (not GT2 code); text with CR LF line ends; same line lengths on both discs; \"BOOT = cdrom:\\SCUS_944.88;1\" (Arcade: SCUS_944.55)",
+   "role": "boot file line",
+   "len": 29,
+   "path": "title.program.prog_system_cnf.boot"
+  },
+  {
+   "name": "tcb",
+   "at": 29,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by the console BIOS at boot (not GT2 code); text with CR LF line ends; same line lengths on both discs; \"TCB = 4\"",
+   "role": "thread control blocks line",
+   "len": 9,
+   "path": "title.program.prog_system_cnf.tcb"
+  },
+  {
+   "name": "event",
+   "at": 38,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by the console BIOS at boot (not GT2 code); text with CR LF line ends; same line lengths on both discs; \"EVENT = 10\"",
+   "role": "event blocks line",
+   "len": 12,
+   "path": "title.program.prog_system_cnf.event"
+  },
+  {
+   "name": "stack",
+   "at": 50,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by the console BIOS at boot (not GT2 code); text with CR LF line ends; same line lengths on both discs; \"STACK = 801fff00\"",
+   "role": "stack top line",
+   "len": 18,
+   "path": "title.program.prog_system_cnf.stack"
+  }
+ ]
+}

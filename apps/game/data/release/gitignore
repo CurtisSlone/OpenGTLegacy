@@ -1,0 +1,16 @@
+
+/ROMS/*
+/content/*
+/saves/*
+/music/*
+!/ROMS/PUT-DISCS-HERE.txt
+!/content/ABOUT.txt
+!/content/game/
+!/saves/ABOUT.txt
+/recordings/
+/logs/
+/screenshots/
+/shots/
+/sounds/
+/*.log
+/game-error.txt

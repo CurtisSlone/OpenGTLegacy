@@ -1,0 +1,159 @@
+{
+ "title": "gt3",
+ "name": "Gt3CameraMount",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CameraMount",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "camera point",
+   "unit": "m",
+   "evidence": "CameraMount",
+   "path": "title.car_model.camera_mount.x"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.car_model.camera_mount.y"
+  },
+  {
+   "name": "z",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.car_model.camera_mount.z"
+  },
+  {
+   "name": "rot_x",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "deg",
+   "evidence": "",
+   "path": "title.car_model.camera_mount.rot_x"
+  },
+  {
+   "name": "rot_y",
+   "at": 16,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "deg",
+   "evidence": "",
+   "path": "title.car_model.camera_mount.rot_y"
+  },
+  {
+   "name": "rot_z",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "deg",
+   "evidence": "",
+   "path": "title.car_model.camera_mount.rot_z"
+  },
+  {
+   "name": "zoom",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "1 / tan(half fov)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_model.camera_mount.zoom"
+  },
+  {
+   "name": "auto_pick",
+   "at": 28,
+   "ty": "u32",
+   "status": "p",
+   "role": "offered to the replay camera random picks (with bit 1)",
+   "unit": "",
+   "evidence": "findMountsByDirection any = 1 (GT3.md 4.2)",
+   "path": "title.car_model.camera_mount.auto_pick",
+   "bits": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "outside",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "outside view (car drawn)",
+   "unit": "",
+   "evidence": "MOUNT_DRAW_INSIDE",
+   "path": "title.car_model.camera_mount.outside",
+   "bits": [
+    1,
+    1
+   ]
+  },
+  {
+   "name": "no_shake",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "MOUNT_NO_SHAKE",
+   "path": "title.car_model.camera_mount.no_shake",
+   "bits": [
+    2,
+    1
+   ]
+  },
+  {
+   "name": "selectable",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offered by the mount buttons",
+   "unit": "",
+   "evidence": "MOUNT_SELECTABLE",
+   "path": "title.car_model.camera_mount.selectable",
+   "bits": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "flags_hi",
+   "at": 28,
+   "ty": "u32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "",
+   "path": "",
+   "bits": [
+    4,
+    28
+   ]
+  },
+  {
+   "name": "unused_20",
+   "at": 32,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "CameraMount.unk_20",
+   "path": "",
+   "len": 32
+  }
+ ]
+}

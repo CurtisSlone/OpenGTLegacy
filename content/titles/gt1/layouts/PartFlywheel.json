@@ -1,0 +1,125 @@
+{
+ "title": "gt1",
+ "name": "PartFlywheel",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartFlywheel",
+ "tables": [
+  "FLYWHEL"
+ ],
+ "fields": [
+  {
+   "name": "engine_inertia",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 80093FAC -> spec+0x2B",
+   "role": "engine inertia multiplier",
+   "unit": "%",
+   "path": "title.part_flywheel.pct.engine_inertia"
+  },
+  {
+   "name": "engine_drag",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 80093FAC -> spec+0x2C",
+   "role": "engine drag multiplier",
+   "unit": "%",
+   "path": "title.part_flywheel.pct.engine_drag"
+  },
+  {
+   "name": "axle_inertia_front",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 80093FAC -> spec+0x64",
+   "role": "front axle inertia multiplier",
+   "unit": "%",
+   "path": "title.part_flywheel.pct.axle_front"
+  },
+  {
+   "name": "axle_inertia_rear",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5); descriptor 80093FAC -> spec+0x65",
+   "role": "rear axle inertia multiplier",
+   "unit": "%",
+   "path": "title.part_flywheel.pct.axle_rear"
+  },
+  {
+   "name": "car",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C038 lh at table 800941B9[block]; GTMENU part list 80011294 compares it with the garage car + 1",
+   "role": "car (SPEC record + 1)",
+   "path": "title.part_flywheel.head.car"
+  },
+  {
+   "name": "stage",
+   "at": 6,
+   "ty": "i8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C098 lb at table 800941D1[block] (part check 8004AEF4, settings 80041B38); GTMENU part list 80011294 skips -1",
+   "role": "shop stage (-1 stock)",
+   "path": "title.part_flywheel.head.stage"
+  },
+  {
+   "name": "shop_name",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part name 80014DC0: indexes the shop-name pointer table 80058584 (lbu +0x07)",
+   "role": "shop name variant (index in the kind's name table)",
+   "path": "title.part_flywheel.head.shop_name"
+  },
+  {
+   "name": "price",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU value sum 80012F78 and part price 80015424 (lw)",
+   "role": "price",
+   "unit": "Cr",
+   "scale": 0.01,
+   "path": "title.part_flywheel.head.price_cr"
+  },
+  {
+   "name": "name_index",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; GTMAIN 8006C0D4 returns the word address",
+   "role": "model name (string index)",
+   "path": "title.part_flywheel.head.name"
+  },
+  {
+   "name": "name_list",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 0 on all",
+   "role": "trailer list of the name (0)",
+   "path": "title.part_flywheel.head.name_list"
+  },
+  {
+   "name": "grade_index",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string (second word)",
+   "role": "grade name (string index)",
+   "path": "title.part_flywheel.head.grade"
+  },
+  {
+   "name": "grade_list",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 1 on all",
+   "role": "trailer list of the grade (1)",
+   "path": "title.part_flywheel.head.grade_list"
+  }
+ ]
+}

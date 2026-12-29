@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "SoundArcPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/SoundArcPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "every SOUND.DAT entry starts on a 2,048-byte sector (offset % 2048 = 0 on all 249); the bank loader GTMAIN 80070DB8 (= GT2 800786DC) reads [offset, offset + stored) of one entry; 0 on all",
+   "role": "sector alignment (unread)"
+  }
+ ]
+}

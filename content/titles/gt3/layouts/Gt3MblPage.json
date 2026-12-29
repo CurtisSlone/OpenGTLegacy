@@ -1,0 +1,92 @@
+{
+ "title": "gt3",
+ "name": "Gt3MblPage",
+ "size": 268,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3MblPage",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "Rev menu.md (facts only)",
+   "path": "title.menu.mbl_page.name",
+   "len": 64
+  },
+  {
+   "name": "pmb",
+   "at": 64,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "pmb number",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.mbl_page.pmb"
+  },
+  {
+   "name": "flags",
+   "at": 66,
+   "ty": "u16",
+   "status": "p",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.mbl_page.flags"
+  },
+  {
+   "name": "import",
+   "at": 68,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.mbl_page.import",
+   "len": 64
+  },
+  {
+   "name": "back",
+   "at": 132,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.mbl_page.back",
+   "len": 64
+  },
+  {
+   "name": "back_action",
+   "at": 196,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.mbl_page.back_action",
+   "len": 64
+  },
+  {
+   "name": "item_count",
+   "at": 260,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.mbl_page.item_count"
+  },
+  {
+   "name": "items",
+   "at": 264,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.mbl_page.items"
+  }
+ ]
+}

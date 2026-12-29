@@ -1,0 +1,58 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrwVertex",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrwVertex",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtrw_vertex.x"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtrw_vertex.y"
+  },
+  {
+   "name": "z",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtrw_vertex.z"
+  },
+  {
+   "name": "attr_a",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "day: direct-sun mask; point-light courses: nearest lamp (0xFFFF = -1)",
+   "unit": "/ 65535",
+   "evidence": "runway_tri_values",
+   "path": "title.course.gtrw_vertex.attr_a"
+  },
+  {
+   "name": "attr_b",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "day: open-sky mask; lamps: A + 1",
+   "unit": "/ 65535",
+   "evidence": "",
+   "path": "title.course.gtrw_vertex.attr_b"
+  }
+ ]
+}

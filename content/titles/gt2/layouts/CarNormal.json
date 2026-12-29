@@ -1,0 +1,59 @@
+{
+ "title": "gt2",
+ "name": "CarNormal",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/CarNormal",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "dropped by the shifts in 800615D4; 0 in all",
+   "role": "pad",
+   "bits": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "nx",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "800615D4 (MVMVA; rotated x, y = sphere-map UV)",
+   "role": "normal x, 500 = 1.0",
+   "bits": [
+    2,
+    10
+   ],
+   "path": "title.car_model.car_normal.nx"
+  },
+  {
+   "name": "ny",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "800615D4",
+   "role": "normal y, 500 = 1.0",
+   "bits": [
+    12,
+    10
+   ],
+   "path": "title.car_model.car_normal.ny"
+  },
+  {
+   "name": "nz",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "800615D4",
+   "role": "normal z, 500 = 1.0",
+   "bits": [
+    22,
+    10
+   ],
+   "path": "title.car_model.car_normal.nz"
+  }
+ ]
+}

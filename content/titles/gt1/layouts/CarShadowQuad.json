@@ -1,0 +1,160 @@
+{
+ "title": "gt1",
+ "name": "CarShadowQuad",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt1/samples/CarShadowQuad",
+ "fields": [
+  {
+   "name": "c0_x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 0 x",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.0.x"
+  },
+  {
+   "name": "c0_y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 0 y",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.0.y"
+  },
+  {
+   "name": "c0_z",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 0 z",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.0.z"
+  },
+  {
+   "name": "c0_w",
+   "at": 6,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "loaded as two words into a GTE vector (lwc2 VXY / VZ): the GTE takes VZ from the low half only; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "c1_x",
+   "at": 8,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 1 x",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.1.x"
+  },
+  {
+   "name": "c1_y",
+   "at": 10,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 1 y",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.1.y"
+  },
+  {
+   "name": "c1_z",
+   "at": 12,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 1 z",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.1.z"
+  },
+  {
+   "name": "c1_w",
+   "at": 14,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "loaded as two words into a GTE vector (lwc2 VXY / VZ): the GTE takes VZ from the low half only; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "c2_x",
+   "at": 16,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 2 x",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.2.x"
+  },
+  {
+   "name": "c2_y",
+   "at": 18,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 2 y",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.2.y"
+  },
+  {
+   "name": "c2_z",
+   "at": 20,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 2 z",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.2.z"
+  },
+  {
+   "name": "c2_w",
+   "at": 22,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "loaded as two words into a GTE vector (lwc2 VXY / VZ): the GTE takes VZ from the low half only; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "c3_x",
+   "at": 24,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 3 x",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.3.x"
+  },
+  {
+   "name": "c3_y",
+   "at": 26,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 3 y",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.3.y"
+  },
+  {
+   "name": "c3_z",
+   "at": 28,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): corners to the GTE (lw pairs), sent as 0, 1, 3, 2 in a black F4 (0x28); y = 0 on all",
+   "role": "corner 3 z",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.quad.3.z"
+  },
+  {
+   "name": "c3_w",
+   "at": 30,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "loaded as two words into a GTE vector (lwc2 VXY / VZ): the GTE takes VZ from the low half only; 0 on all",
+   "role": "unread"
+  }
+ ]
+}

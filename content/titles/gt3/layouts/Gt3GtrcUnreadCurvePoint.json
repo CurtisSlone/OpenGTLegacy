@@ -1,0 +1,28 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrcUnreadCurvePoint",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrcUnreadCurvePoint",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "f32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp T172 CourseCameraRecord, interpolate_table 0x001A3EA8 (InterpTable / InterpPoint); PAL GT3.md P4.1: reached only through the record pointers +0x30, +0x38, +0x3C, +0x4C..+0x54, which are only relocated (P3.7)",
+   "path": ""
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "f32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp T172 CourseCameraRecord, interpolate_table 0x001A3EA8 (InterpTable / InterpPoint); PAL GT3.md P4.1: reached only through the record pointers +0x30, +0x38, +0x3C, +0x4C..+0x54, which are only relocated (P3.7)",
+   "path": ""
+  }
+ ]
+}

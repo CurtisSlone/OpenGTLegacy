@@ -1,0 +1,62 @@
+{
+ "title": "gt2",
+ "name": "RaceLapRecord",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt2/samples/RaceLapRecord",
+ "fields": [
+  {
+   "name": "time",
+   "at": 0,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "timing block lap record (20 bytes): 8005DCD8 resets it (+0 = -1, +4..+16 = -1 as words, then u16 +16 = 0); 8005E2D4 reads +0..+16 as words; the decomp census reads u16 at record +16 (D_801C9340 + 50824) and +12; units not proved (the licence result time is ms, 8003D764); ",
+   "role": "time (-1 = none)",
+   "path": "title.race.race_lap_record.time"
+  },
+  {
+   "name": "split_0",
+   "at": 4,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "timing block lap record (20 bytes): 8005DCD8 resets it (+0 = -1, +4..+16 = -1 as words, then u16 +16 = 0); 8005E2D4 reads +0..+16 as words; the decomp census reads u16 at record +16 (D_801C9340 + 50824) and +12; units not proved (the licence result time is ms, 8003D764); ",
+   "role": "split time 0",
+   "path": "title.race.race_lap_record.split_0"
+  },
+  {
+   "name": "split_1",
+   "at": 8,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "timing block lap record (20 bytes): 8005DCD8 resets it (+0 = -1, +4..+16 = -1 as words, then u16 +16 = 0); 8005E2D4 reads +0..+16 as words; the decomp census reads u16 at record +16 (D_801C9340 + 50824) and +12; units not proved (the licence result time is ms, 8003D764); ",
+   "role": "split time 1",
+   "path": "title.race.race_lap_record.split_1"
+  },
+  {
+   "name": "split_2",
+   "at": 12,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "timing block lap record (20 bytes): 8005DCD8 resets it (+0 = -1, +4..+16 = -1 as words, then u16 +16 = 0); 8005E2D4 reads +0..+16 as words; the decomp census reads u16 at record +16 (D_801C9340 + 50824) and +12; units not proved (the licence result time is ms, 8003D764); ",
+   "role": "split time 2",
+   "path": "title.race.race_lap_record.split_2"
+  },
+  {
+   "name": "count",
+   "at": 16,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "timing block lap record (20 bytes): 8005DCD8 resets it (+0 = -1, +4..+16 = -1 as words, then u16 +16 = 0); 8005E2D4 reads +0..+16 as words; the decomp census reads u16 at record +16 (D_801C9340 + 50824) and +12; units not proved (the licence result time is ms, 8003D764); ",
+   "role": "value +16 (0 after reset)",
+   "path": "title.race.race_lap_record.count"
+  },
+  {
+   "name": "w18",
+   "at": 18,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "timing block lap record (20 bytes): 8005DCD8 resets it (+0 = -1, +4..+16 = -1 as words, then u16 +16 = 0); 8005E2D4 reads +0..+16 as words; the decomp census reads u16 at record +16 (D_801C9340 + 50824) and +12; units not proved (the licence result time is ms, 8003D764); ",
+   "role": "value +18 (-1 after reset)",
+   "path": "title.race.race_lap_record.w18"
+  }
+ ]
+}

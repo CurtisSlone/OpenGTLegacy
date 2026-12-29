@@ -1,0 +1,71 @@
+{
+ "title": "gt1",
+ "name": "GtmainEvent",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt1/samples/GtmainEvent",
+ "fields": [
+  {
+   "name": "courses",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN event table 8008F544 (22 x 24 B, index 800CB828; 800226E4 sltiu 0x16): 80022A70 loads courses[race 800CB829] for the session; 80022A34 tests courses[race + 1] (another race follows); 80022AB4 stores courses[1] == 0 at 800B3954 (single race)",
+   "role": "RAM address of a 0-terminated char * list: the course of race 1..n",
+   "path": "title.gt1.events.gtmain_event.courses"
+  },
+  {
+   "name": "money",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN event table 8008F544 (22 x 24 B, index 800CB828; 800226E4 sltiu 0x16): 80022D30 / 80022E1C load it: GtmainEventMoney",
+   "role": "RAM address of the money table",
+   "path": "title.gt1.events.gtmain_event.money"
+  },
+  {
+   "name": "ai_qualify",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN event table 8008F544 (22 x 24 B, index 800CB828; 800226E4 sltiu 0x16): 800229F4 returns ai_qualify[race]; 80022FD8 passes it to 8001F698 when the session byte 800CB826 = 0 (the run before the race), which gives each AI car (800B6880 + 0x344 k, flag bit 0 clear) car+0x20 = base + rand % step, base += step, step = rand % 1000 + 250 (first step rand % 500)",
+   "role": "RAM address of u32[races]: the AI cars' qualifying time base per race",
+   "path": "title.gt1.events.gtmain_event.ai_qualify"
+  },
+  {
+   "name": "entrants",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN event table 8008F544 (22 x 24 B, index 800CB828; 800226E4 sltiu 0x16): 800229A0 passes the list to 8001F5C8 with 5 (the five opponents); 8001E8DC copies their EQUIP records (CAR-FORMAT.md 3.5)",
+   "role": "RAM address of a 0-terminated char * list of car codes",
+   "path": "title.gt1.events.gtmain_event.entrants"
+  },
+  {
+   "name": "prize_cars",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN event table 8008F544 (22 x 24 B, index 800CB828; 800226E4 sltiu 0x16): 80022E28 counts the list and draws one at random (8006C294 % n) when the event place byte is 0; 0 = no prize car",
+   "role": "RAM address of a 0-terminated char * list of prize car codes, or 0",
+   "path": "title.gt1.events.gtmain_event.prize_cars"
+  },
+  {
+   "name": "laps",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN event table 8008F544 (22 x 24 B, index 800CB828; 800226E4 sltiu 0x16): 80022B78 lhu +0x14 -> 800B637C (lap count) for the race session (mode 1); the run before it gets 1 lap (80022B64), mode 2 0",
+   "role": "laps of every race",
+   "unit": "laps",
+   "path": "title.gt1.events.gtmain_event.laps"
+  },
+  {
+   "name": "w16",
+   "at": 22,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "GTMAIN event table 8008F544 (22 x 24 B, index 800CB828; 800226E4 sltiu 0x16): no lhu / lw of +0x16 or of +0x14 as a word by the readers above; 0 on all 22",
+   "role": "unread"
+  }
+ ]
+}

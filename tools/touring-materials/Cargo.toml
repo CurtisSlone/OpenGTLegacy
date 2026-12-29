@@ -1,0 +1,21 @@
+[package]
+name = "touring-materials"
+description = "The touring map's material library: reads installed OVol courses (GT1 to GT4) and writes a catalog of course materials (class, surface, use counts, texture reference) plus contact sheets for review. Writes outside the OVol only."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "touring-materials"
+path = "src/main.rs"
+
+[dependencies]
+ovol.workspace = true
+serde_json.workspace = true
+png.workspace = true
+block_compression.workspace = true
+xxhash-rust.workspace = true
+
+[lints]
+workspace = true

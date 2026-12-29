@@ -1,0 +1,28 @@
+{
+ "title": "gt2",
+ "name": "CarShadowVertex",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/CarShadowVertex",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8006791C (VXY0 x, y = 0)",
+   "role": "x",
+   "unit": "shadow vertex units",
+   "path": "title.car_model.car_shadow_vertex.x"
+  },
+  {
+   "name": "z",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8006791C (VZ0)",
+   "role": "z",
+   "unit": "shadow vertex units",
+   "path": "title.car_model.car_shadow_vertex.z"
+  }
+ ]
+}

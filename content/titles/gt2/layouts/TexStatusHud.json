@@ -1,0 +1,106 @@
+{
+ "title": "gt2",
+ "name": "TexStatusHud",
+ "size": 29972,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexStatusHud",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of TIM +0: ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]) (TIM 0 path)",
+   "role": "TIM id (0x10 in every file)"
+  },
+  {
+   "name": "pmode",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 0-2 (8007BB2C, 8007BB68 and the custom loaders test bit 3 only; the header never reaches the GPU): ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]) (TIM 0 path)",
+   "role": "TIM pixel mode",
+   "bits": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "has_clut",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]) takes +8 as the image block without testing the flags",
+   "role": "TIM flag: a CLUT block follows the header",
+   "bits": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "flags_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 4-31: ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]) (TIM 0 path)",
+   "role": "TIM flags, unused bits",
+   "bits": [
+    4,
+    28
+   ]
+  },
+  {
+   "name": "img_len",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8007BAE4 return value discarded",
+   "role": "image block length in bytes (header + data)"
+  },
+  {
+   "name": "img_x",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 8002E33C uploads TIM 0 to (512, 0)",
+   "role": "image VRAM x"
+  },
+  {
+   "name": "img_y",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 8002E33C uploads TIM 0 to (512, 0)",
+   "role": "image VRAM y"
+  },
+  {
+   "name": "img_w",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002E33C copies +0x10/+0x12 into its rect (rule 2)",
+   "role": "image width",
+   "unit": "16-bit VRAM words",
+   "path": "title.texture.tex_status_hud.img_w"
+  },
+  {
+   "name": "img_h",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as w",
+   "role": "image height",
+   "unit": "lines",
+   "path": "title.texture.tex_status_hud.img_h"
+  },
+  {
+   "name": "pixels",
+   "at": 20,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "8007BAE4 LoadImage (512, 0) 64 x 234 words (rule 2)",
+   "role": "HUD art, 4-bit pixels (256 x 234; CLUTs in rows 228..233)",
+   "len": 29952,
+   "path": "title.texture.tex_status_hud.pixels"
+  }
+ ]
+}

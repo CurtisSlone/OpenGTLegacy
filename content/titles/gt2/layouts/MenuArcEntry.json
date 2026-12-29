@@ -1,0 +1,36 @@
+{
+ "title": "gt2",
+ "name": "MenuArcEntry",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcEntry",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80027460 loads slot 90 (/crstim.arc); entry 0 and entry 3 / 4 / 5 (by .crsinfo +8 bits 0-1) in 80027460, entries 1 and 2 in 8002EAB4: TIM at file + offset, uploaded by 8007BBB0",
+   "role": "TIM offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_arc_entry.offset"
+  },
+  {
+   "name": "size",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 loads slot 90 (/crstim.arc); no reader",
+   "role": "TIM size",
+   "unit": "bytes"
+  },
+  {
+   "name": "size2",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 loads slot 90 (/crstim.arc); no reader; equals size in all",
+   "role": "TIM size (copy)",
+   "unit": "bytes"
+  }
+ ]
+}

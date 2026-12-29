@@ -1,0 +1,9 @@
+{"title": "fixture", "name": "FixCar", "size": 8, "samples": "../samples/FixCar", "key": "id", "root": "car",
+ "fields": [
+  {"name": "id", "at": 0, "ty": "u16", "status": "decoded", "role": "row key"},
+  {"name": "mass", "at": 2, "ty": "u16", "scale": 1.0, "unit": "kg", "path": "car.spec.body.mass_kg", "status": "decoded", "role": "mass"},
+  {"name": "tire_front", "at": 4, "ty": "u8", "status": "decoded", "role": "front tire row", "link": {"to": "FixTire", "base": "car.spec.tires.0"}},
+  {"name": "tire_rear", "at": 5, "ty": "u8", "status": "decoded", "role": "rear tire row", "link": {"to": "FixTire", "base": "car.spec.tires.1", "none": [0]}},
+  {"name": "kind", "at": 6, "ty": "u8", "enum": {"0": "road", "1": "race"}, "path": "car.description.kind", "status": "decoded", "role": "road or race"},
+  {"name": "year_step", "at": 7, "ty": "u8", "path": "car.description.year", "fill": "1900 + year_step", "status": "decoded", "role": "model year - 1900"}
+ ]}

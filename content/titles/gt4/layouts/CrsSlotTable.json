@@ -1,0 +1,616 @@
+{
+ "title": "gt4",
+ "name": "CrsSlotTable",
+ "size": 256,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsSlotTable",
+ "fields": [
+  {
+   "name": "load_base",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load base: 0 on disc; the relocator subtracts it from the buffer address and stores the address",
+   "evidence": "00396298 (course slot relocator, asm) (lw/sw +0)",
+   "unit": "address",
+   "path": "title.gt4.course.crs_slot_table.load_base"
+  },
+  {
+   "name": "course_model",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "MDLS: the course model",
+   "evidence": "00396298 (course slot relocator, asm): 00454410 (MDLS relocate); CourseData__render_course",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.course_model"
+  },
+  {
+   "name": "vls_08",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid (course model)",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_08"
+  },
+  {
+   "name": "vls_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid (course model)",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_0c"
+  },
+  {
+   "name": "vls_10",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid (course model)",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_10"
+  },
+  {
+   "name": "model_14",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "role": "MDLS: reduced copy (cars' reflection map per legacy)",
+   "evidence": "00396298 (course slot relocator, asm): MDLS; legacy COURSE-FORMAT.md 11.8",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.model_14"
+  },
+  {
+   "name": "vls_18",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid (slot 0x14)",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_18"
+  },
+  {
+   "name": "vls_1c",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid (slot 0x14)",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_1c"
+  },
+  {
+   "name": "vls_20",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid (slot 0x14 / 0x24)",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_20"
+  },
+  {
+   "name": "mirror_scenery",
+   "at": 36,
+   "ty": "u32",
+   "status": "p",
+   "role": "MDLS: mirrored scenery of the road reflection (85 courses)",
+   "evidence": "00396298 (course slot relocator, asm); legacy COURSE-FORMAT.md 11.8 (RacePS2Base::render_reflection)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.mirror_scenery"
+  },
+  {
+   "name": "vls_28",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid (slot 0x24)",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_28"
+  },
+  {
+   "name": "unused_2c",
+   "at": 44,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "unused_30",
+   "at": 48,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "reflection_mask",
+   "at": 52,
+   "ty": "u32",
+   "status": "p",
+   "role": "MDLS: alpha mask model of the road reflection (99)",
+   "evidence": "00396298 (course slot relocator, asm); 00397130 reads +0x34 / +0x38 (legacy COURSE-FORMAT.md 11.8)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.reflection_mask"
+  },
+  {
+   "name": "vls_38",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid (slot 0x34)",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_38"
+  },
+  {
+   "name": "unused_3c",
+   "at": 60,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "unused_40",
+   "at": 64,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "model_44",
+   "at": 68,
+   "ty": "u32",
+   "status": "open",
+   "role": "MDLS (3 courses)",
+   "evidence": "00396298 (course slot relocator, asm): MDLS",
+   "unit": "byte offset from the section tag"
+  },
+  {
+   "name": "vls_48",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid (slot 0x44)",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_48"
+  },
+  {
+   "name": "vls_4c",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_4c"
+  },
+  {
+   "name": "vls_50",
+   "at": 80,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Vls0 visibility grid",
+   "evidence": "00396298 (course slot relocator, asm): 00458008 (Vls0 relocate); VisionList::getVoronoi",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.vls_50"
+  },
+  {
+   "name": "sky",
+   "at": 84,
+   "ty": "u32",
+   "status": "p",
+   "role": "MDLS: the sky",
+   "evidence": "00396298 (course slot relocator, asm): MDLS; legacy COURSE-FORMAT.md 2",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.sky"
+  },
+  {
+   "name": "model_58",
+   "at": 88,
+   "ty": "u32",
+   "status": "open",
+   "role": "MDLS (all 110)",
+   "evidence": "00396298 (course slot relocator, asm): MDLS",
+   "unit": "byte offset from the section tag"
+  },
+  {
+   "name": "model_5c",
+   "at": 92,
+   "ty": "u32",
+   "status": "open",
+   "role": "MDLS (all 110)",
+   "evidence": "00396298 (course slot relocator, asm): MDLS",
+   "unit": "byte offset from the section tag"
+  },
+  {
+   "name": "model_60",
+   "at": 96,
+   "ty": "u32",
+   "status": "open",
+   "role": "MDLS (all 110)",
+   "evidence": "00396298 (course slot relocator, asm): MDLS",
+   "unit": "byte offset from the section tag"
+  },
+  {
+   "name": "ptr_64",
+   "at": 100,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "plain pointer slot (0 on every course)",
+   "evidence": "00396298 (course slot relocator, asm): relocated without a callee; census 0",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.ptr_64"
+  },
+  {
+   "name": "tex_puffs",
+   "at": 104,
+   "ty": "u32",
+   "status": "p",
+   "role": "Tex1: smoke / dust puffs",
+   "evidence": "00396298 (course slot relocator, asm): 00498B28 (Tex1 relocate); legacy COURSE-FORMAT.md 13",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.tex_puffs"
+  },
+  {
+   "name": "driving_line",
+   "at": 108,
+   "ty": "u32",
+   "status": "p",
+   "role": "MDLS: the demonstration driving line (9 courses); NOT relocated by the course loader",
+   "evidence": "legacy COURSE-FORMAT.md 11.8; absent from 00396298",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.driving_line"
+  },
+  {
+   "name": "runtime_70",
+   "at": 112,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "runtime word, cleared at load",
+   "evidence": "00396298 (course slot relocator, asm): sw zero +0x70",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.runtime_70"
+  },
+  {
+   "name": "gtfx",
+   "at": 116,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "GTFX: lamp effects per course model",
+   "evidence": "00396298 (course slot relocator, asm): 00397A40",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.gtfx"
+  },
+  {
+   "name": "blbd",
+   "at": 120,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "BLBd: billboards",
+   "evidence": "00396298 (course slot relocator, asm): 0x450310",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.blbd"
+  },
+  {
+   "name": "runtime_7c",
+   "at": 124,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "pointer relocated unconditionally (0 on disc)",
+   "evidence": "00396298 (course slot relocator, asm)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.runtime_7c"
+  },
+  {
+   "name": "env0",
+   "at": 128,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Env0: environment (flat record, no pointers)",
+   "evidence": "00396298 (course slot relocator, asm): 00397C30 (empty)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.env0"
+  },
+  {
+   "name": "gtcm",
+   "at": 132,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "GTCM: HUD course map",
+   "evidence": "00396298 (course slot relocator, asm): 003BEB58",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.gtcm"
+  },
+  {
+   "name": "unused_88",
+   "at": 136,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "crss",
+   "at": 140,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "CRSS: course sound emitters",
+   "evidence": "00396298 (course slot relocator, asm): 00457E78",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.crss"
+  },
+  {
+   "name": "unused_90",
+   "at": 144,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "shape_94",
+   "at": 148,
+   "ty": "u32",
+   "status": "p",
+   "role": "one ModelSet2 shape (VIF packets of a small mesh); role not traced",
+   "evidence": "00396298 (course slot relocator, asm): 00498AE0 (shape relocate)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.shape_94"
+  },
+  {
+   "name": "tex_glare",
+   "at": 152,
+   "ty": "u32",
+   "status": "p",
+   "role": "Tex1: sun glare sprite (93)",
+   "evidence": "00396298 (course slot relocator, asm): Tex1; legacy COURSE-FORMAT.md 13",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.tex_glare"
+  },
+  {
+   "name": "tex_particles",
+   "at": 156,
+   "ty": "u32",
+   "status": "p",
+   "role": "Tex1: particles",
+   "evidence": "00396298 (course slot relocator, asm): Tex1; legacy COURSE-FORMAT.md 13",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.tex_particles"
+  },
+  {
+   "name": "tex_streak",
+   "at": 160,
+   "ty": "u32",
+   "status": "p",
+   "role": "Tex1: light streak",
+   "evidence": "00396298 (course slot relocator, asm): Tex1; legacy COURSE-FORMAT.md 13",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.tex_streak"
+  },
+  {
+   "name": "rep4_a4",
+   "at": 164,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "REP4 slot (0 on every course)",
+   "evidence": "00396298 (course slot relocator, asm): 003DDD70",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.rep4_a4"
+  },
+  {
+   "name": "tex_rally_plate",
+   "at": 168,
+   "ty": "u32",
+   "status": "p",
+   "role": "Tex1: rally plate (10)",
+   "evidence": "00396298 (course slot relocator, asm): Tex1; legacy COURSE-FORMAT.md 13",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.tex_rally_plate"
+  },
+  {
+   "name": "model_ac",
+   "at": 172,
+   "ty": "u32",
+   "status": "open",
+   "role": "MDLS (1 course)",
+   "evidence": "00396298 (course slot relocator, asm): MDLS",
+   "unit": "byte offset from the section tag"
+  },
+  {
+   "name": "rep4_race",
+   "at": 176,
+   "ty": "u32",
+   "status": "p",
+   "role": "REP4: the race replay camera script",
+   "evidence": "00396298 (course slot relocator, asm): 003DDD70; legacy COURSE-FORMAT.md 11.5",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.rep4_race"
+  },
+  {
+   "name": "rep4_b4",
+   "at": 180,
+   "ty": "u32",
+   "status": "p",
+   "role": "REP4: one-shot script",
+   "evidence": "00396298 (course slot relocator, asm): 003DDD70",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.rep4_b4"
+  },
+  {
+   "name": "rep4_b8",
+   "at": 184,
+   "ty": "u32",
+   "status": "p",
+   "role": "REP4: short script",
+   "evidence": "00396298 (course slot relocator, asm): 003DDD70",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.rep4_b8"
+  },
+  {
+   "name": "gdgt",
+   "at": 188,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "GDGT: gadget (movable object) types",
+   "evidence": "00396298 (course slot relocator, asm): 003BAD50; 00395B60 reads +0xBC",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.gdgt"
+  },
+  {
+   "name": "rep4_c0",
+   "at": 192,
+   "ty": "u32",
+   "status": "p",
+   "role": "REP4: short script",
+   "evidence": "00396298 (course slot relocator, asm): 003DDD70",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.rep4_c0"
+  },
+  {
+   "name": "tex_logo",
+   "at": 196,
+   "ty": "u32",
+   "status": "p",
+   "role": "Tex1: course logo (102)",
+   "evidence": "00396298 (course slot relocator, asm): Tex1; legacy COURSE-FORMAT.md 13",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.tex_logo"
+  },
+  {
+   "name": "mirror_sky",
+   "at": 200,
+   "ty": "u32",
+   "status": "p",
+   "role": "MDLS: mirrored sky of the road reflection (35)",
+   "evidence": "00396298 (course slot relocator, asm); legacy COURSE-FORMAT.md 11.8",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.mirror_sky"
+  },
+  {
+   "name": "crpm",
+   "at": 204,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "CRPM: photo-mode data (15 photo stages)",
+   "evidence": "00396298 (course slot relocator, asm): 003C65E8",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.crpm"
+  },
+  {
+   "name": "mot1_start",
+   "at": 208,
+   "ty": "u32",
+   "status": "p",
+   "role": "Mot1: race start motions",
+   "evidence": "00396298 (course slot relocator, asm): 00427698 (Mot1 relocate); legacy COURSE-FORMAT.md 13.3",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.mot1_start"
+  },
+  {
+   "name": "mot1_replay_start",
+   "at": 212,
+   "ty": "u32",
+   "status": "p",
+   "role": "Mot1: replay start motions",
+   "evidence": "00396298 (course slot relocator, asm): 00427698; legacy COURSE-FORMAT.md 13.3",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.mot1_replay_start"
+  },
+  {
+   "name": "model_d8",
+   "at": 216,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "MDLS slot (0 on every course)",
+   "evidence": "00396298 (course slot relocator, asm): MDLS",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.model_d8"
+  },
+  {
+   "name": "rnw4",
+   "at": 220,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "RNW4: road surface and collision",
+   "evidence": "00396298 (course slot relocator, asm): 003E5818; CourseData__getRunway returns +0xDC",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_slot_table.rnw4"
+  },
+  {
+   "name": "unused_e0",
+   "at": 224,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "unused_e4",
+   "at": 228,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "unused_e8",
+   "at": 232,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "unused_ec",
+   "at": 236,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "unused_f0",
+   "at": 240,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "unused_f4",
+   "at": 244,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "unused_f8",
+   "at": 248,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  },
+  {
+   "name": "unused_fc",
+   "at": 252,
+   "ty": "u32",
+   "status": "unread",
+   "role": "no section on any course",
+   "evidence": "not touched by 00396298 (course slot relocator, asm); census 0"
+  }
+ ],
+ "note": "course file header: 64 u32; sections 64-byte aligned, each to the next higher offset"
+}

@@ -1,0 +1,165 @@
+{
+ "title": "gt1",
+ "name": "PartBrakeController",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartBrakeController",
+ "tables": [
+  "BRKCTRL"
+ ],
+ "fields": [
+  {
+   "name": "front_default",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031B98 (step rule 80031B1C) and GTMAIN settings 800426A8 / 80042FF0 / 800436B0: -> EQUIP +0x40 -> spec+0x2E (8006BBF0)",
+   "role": "front brake balance default",
+   "path": "title.part_brake_controller.front.default"
+  },
+  {
+   "name": "rear_default",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031B98 (step rule 80031B1C) and GTMAIN settings 800426A8 / 80042FF0 / 800436B0: -> EQUIP +0x4D -> spec+0x2F",
+   "role": "rear brake balance default",
+   "path": "title.part_brake_controller.rear.default"
+  },
+  {
+   "name": "front_min",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031B98 (step rule 80031B1C) and GTMAIN settings 800426A8 / 80042FF0 / 800436B0",
+   "role": "front brake balance min",
+   "path": "title.part_brake_controller.front.min"
+  },
+  {
+   "name": "front_max",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031B98 (step rule 80031B1C) and GTMAIN settings 800426A8 / 80042FF0 / 800436B0",
+   "role": "front brake balance max",
+   "path": "title.part_brake_controller.front.max"
+  },
+  {
+   "name": "front_steps",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031B98 (step rule 80031B1C) and GTMAIN settings 800426A8 / 80042FF0 / 800436B0: -> EQUIP +0x4A",
+   "role": "front slider steps",
+   "path": "title.part_brake_controller.front.steps"
+  },
+  {
+   "name": "rear_min",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031B98 (step rule 80031B1C) and GTMAIN settings 800426A8 / 80042FF0 / 800436B0",
+   "role": "rear brake balance min",
+   "path": "title.part_brake_controller.rear.min"
+  },
+  {
+   "name": "rear_max",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031B98 (step rule 80031B1C) and GTMAIN settings 800426A8 / 80042FF0 / 800436B0",
+   "role": "rear brake balance max",
+   "path": "title.part_brake_controller.rear.max"
+  },
+  {
+   "name": "rear_steps",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031B98 (step rule 80031B1C) and GTMAIN settings 800426A8 / 80042FF0 / 800436B0: -> EQUIP +0x57",
+   "role": "rear slider steps",
+   "path": "title.part_brake_controller.rear.steps"
+  },
+  {
+   "name": "car",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C038 lh at table 800941B9[block]; GTMENU part list 80011294 compares it with the garage car + 1",
+   "role": "car (SPEC record + 1)",
+   "path": "title.part_brake_controller.head.car"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "i8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C098 lb at table 800941D1[block] (part check 8004AEF4, settings 80041B38); GTMENU part list 80011294 skips -1",
+   "role": "shop stage (-1 stock)",
+   "path": "title.part_brake_controller.head.stage"
+  },
+  {
+   "name": "price",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU value sum 80012F78 and part price 80015424 (lw)",
+   "role": "price",
+   "unit": "Cr",
+   "scale": 0.01,
+   "path": "title.part_brake_controller.head.price_cr"
+  },
+  {
+   "name": "name_index",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; GTMAIN 8006C0D4 returns the word address",
+   "role": "model name (string index)",
+   "path": "title.part_brake_controller.head.name"
+  },
+  {
+   "name": "name_list",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 0 on all",
+   "role": "trailer list of the name (0)",
+   "path": "title.part_brake_controller.head.name_list"
+  },
+  {
+   "name": "grade_index",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string (second word)",
+   "role": "grade name (string index)",
+   "path": "title.part_brake_controller.head.grade"
+  },
+  {
+   "name": "grade_list",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 1 on all",
+   "role": "trailer list of the grade (1)",
+   "path": "title.part_brake_controller.head.grade_list"
+  },
+  {
+   "name": "pad09",
+   "at": 9,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no load of +0x09 in the BRKCTRL readers (80014DC0 prints a fixed name for it)",
+   "role": "zero (unread)"
+  },
+  {
+   "name": "pad0c",
+   "at": 12,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no load of +0x0C..+0x0F in the BRKCTRL readers",
+   "role": "zero (unread)",
+   "len": 4
+  }
+ ]
+}

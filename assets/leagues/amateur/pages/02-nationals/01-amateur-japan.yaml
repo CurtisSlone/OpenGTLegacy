@@ -1,0 +1,21 @@
+version: 1
+id: gtl-event-amateur-japan
+name: "Japan Nationals"
+entry:
+  countries: [JP]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [99, 104]
+races:
+  - laps: 4
+    courses: [gt4-tsukuba, gt2-short, gt1-short, gt3-midfield]
+  - laps: 3
+    courses: [gt4-motegi-east, gt2-testline, gt1-testline, gt3-trialmt]
+  - laps: 2
+    courses: [gt3-akasaka, gt4-akasaka, gt2-circuit, gt1-circuit]
+  - laps: 3
+    courses: [gt1-test-in2, gt2-test_in2, gt3-deepforest, gt4-deepforest]
+  - laps: 3
+    courses: [gt2-rhighway, gt1-rev-highway, gt3-r-route5-dry, gt4-r-route5]
+prize:
+  cars: [gt2-n24vn, gt3-ni0137, gt4-niss0046]

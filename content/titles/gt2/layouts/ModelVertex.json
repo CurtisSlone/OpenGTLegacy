@@ -1,0 +1,43 @@
+{
+ "title": "gt2",
+ "name": "ModelVertex",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/ModelVertex",
+ "fields": [
+  {
+   "name": "a",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "renderers LWC2 VXY; 80027974; 80027BFC; 80027F50",
+   "role": "model space x, y, z",
+   "path": "title.course.model_vertex.a"
+  },
+  {
+   "name": "b",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "LWC2 VXY",
+   "role": "second coordinate",
+   "path": "title.course.model_vertex.b"
+  },
+  {
+   "name": "c",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "LWC2 VZ",
+   "role": "third coordinate",
+   "path": "title.course.model_vertex.c"
+  },
+  {
+   "name": "pad",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "VZ upper half: ignored by the GTE; 0 in all",
+   "role": "pad"
+  }
+ ]
+}

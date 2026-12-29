@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-master-supercar
+name: "Supercar Festival"
+entry:
+  car_kind: road
+  tags: [supercar]
+opponents:
+  pace_s: [87.5, 92.5]
+races:
+  - laps: 4
+    courses: [gt4-new-fisco, gt2-testline, gt1-testline, gt3-apricot]
+  - laps: 4
+    courses: [gt3-rome, gt2-roma, gt1-circuit, gt4-seoul]
+  - laps: 4
+    courses: [gt2-tahiti_t, gt1-mountain, gt3-trialmt, gt4-trialmt]
+  - laps: 3
+    courses: [gt1-outbahn, gt3-route11, gt2-sprint2, gt4-route5]
+  - laps: 4
+    courses: [gt4-infineon, gt2-laguna, gt3-laguna, gt1-autumn]
+pays: [15000, 9000, 6000, 4200, 3000, 1800]
+title_bonus: 60000
+prize:
+  cars: [gt4-pgni0001, gt2-uvw8n, gt3-pg0002]

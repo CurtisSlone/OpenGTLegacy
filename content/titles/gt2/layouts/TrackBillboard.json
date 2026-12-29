@@ -1,0 +1,71 @@
+{
+ "title": "gt2",
+ "name": "TrackBillboard",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt2/samples/TrackBillboard",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8002009C",
+   "role": "x",
+   "path": "title.course.track_billboard.x"
+  },
+  {
+   "name": "y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8002009C",
+   "role": "y",
+   "path": "title.course.track_billboard.y"
+  },
+  {
+   "name": "z",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8002009C (VZ0; VZ1/2 = z + height)",
+   "role": "z (base)",
+   "path": "title.course.track_billboard.z"
+  },
+  {
+   "name": "texture",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002009C: tx = tbl + idx*32, level 0",
+   "role": "texture-table index",
+   "path": "title.course.track_billboard.texture"
+  },
+  {
+   "name": "width",
+   "at": 8,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8002009C (half size by MVMVA)",
+   "role": "width",
+   "path": "title.course.track_billboard.width"
+  },
+  {
+   "name": "height",
+   "at": 10,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8002009C",
+   "role": "height",
+   "path": "title.course.track_billboard.height"
+  },
+  {
+   "name": "color",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GP0 command word (code 0x2C FT4 | BBGGRR) into the packet",
+   "role": "color word",
+   "path": "title.course.track_billboard.color"
+  }
+ ]
+}

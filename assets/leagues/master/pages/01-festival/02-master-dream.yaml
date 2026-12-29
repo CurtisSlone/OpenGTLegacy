@@ -1,0 +1,27 @@
+version: 1
+id: gtl-event-master-dream
+name: "Dream Car Championship"
+entry:
+  car_kind: road
+  not_tags: [racecar]
+opponents:
+  pace_s: [86.5, 90.5]
+races:
+  - laps: 3
+    courses: [gt4-suzuka, gt1-circuit, gt2-circuit, gt3-grandvalley]
+  - laps: 4
+    courses: [gt3-trialmt, gt1-mountain, gt2-mountain, gt4-trialmt]
+  - laps: 5
+    courses: [gt2-testline, gt1-testline, gt4-highspeedring, gt3-midfield]
+  - laps: 4
+    courses: [gt1-rev-autumn, gt2-rev_autumn, gt4-r-autumn, gt3-r-trialmt]
+  - laps: 4
+    courses: [gt4-laguna, gt2-laguna, gt3-laguna, gt1-short]
+  - laps: 3
+    courses: [gt3-akasaka, gt4-akasaka, gt2-seattle, gt1-highway]
+  - laps: 4
+    courses: [gt1-rev-test-in2, gt2-rev_test_in2, gt3-r-deepforest, gt4-r-deepforest]
+pays: [18000, 10800, 7200, 5000, 3600, 2200]
+title_bonus: 100000
+prize:
+  cars: [gt4-cadi0001, gt2-bucrn, gt3-tv0015]

@@ -1,0 +1,120 @@
+{
+ "title": "gt2",
+ "name": "TroInstance",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroInstance",
+ "fields": [
+  {
+   "name": "rx",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784 -> 80081284(mat, -ry, rx, rz)",
+   "role": "rotation x",
+   "unit": "4096 = turn",
+   "path": "title.course.tro_instance.rx"
+  },
+  {
+   "name": "ry",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784",
+   "role": "rotation y",
+   "unit": "4096 = turn",
+   "path": "title.course.tro_instance.ry"
+  },
+  {
+   "name": "rz",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784",
+   "role": "rotation z",
+   "unit": "4096 = turn",
+   "path": "title.course.tro_instance.rz"
+  },
+  {
+   "name": "object",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784 (index into the LOD table)",
+   "role": "object kind",
+   "path": "title.course.tro_instance.object"
+  },
+  {
+   "name": "sx",
+   "at": 8,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784 -> 8007B16C(mat, sx, sy, -sz)",
+   "role": "scale x",
+   "unit": "4096 = 1",
+   "path": "title.course.tro_instance.sx"
+  },
+  {
+   "name": "sy",
+   "at": 10,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B16C",
+   "role": "scale y",
+   "unit": "4096 = 1",
+   "path": "title.course.tro_instance.sy"
+  },
+  {
+   "name": "sz",
+   "at": 12,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B16C (negated)",
+   "role": "scale z",
+   "unit": "4096 = 1",
+   "path": "title.course.tro_instance.sz"
+  },
+  {
+   "name": "sc",
+   "at": 14,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784: LOD zoom (view+0x78<<12)/sc",
+   "role": "LOD distance scale",
+   "unit": "4096 = 1",
+   "path": "title.course.tro_instance.sc"
+  },
+  {
+   "name": "x",
+   "at": 16,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "8001F784 (scratch 0xB0)",
+   "role": "position x",
+   "unit": "m",
+   "path": "title.course.tro_instance.x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "y",
+   "at": 20,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "8001F784",
+   "role": "position y",
+   "unit": "m",
+   "path": "title.course.tro_instance.y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "z",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "8001F784",
+   "role": "position z",
+   "unit": "m",
+   "path": "title.course.tro_instance.z",
+   "scale": 1.52587890625e-05
+  }
+ ]
+}

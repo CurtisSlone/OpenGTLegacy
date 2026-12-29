@@ -1,0 +1,38 @@
+{
+ "title": "gt2",
+ "name": "SndInstProgram",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndInstProgram",
+ "fields": [
+  {
+   "name": "n_tones",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80079370: loop over the program's tones",
+   "role": "tone count",
+   "path": "title.sound.snd_inst_program.n_tones"
+  },
+  {
+   "name": "pan",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80079370 / 80079A74 (pan = channel + program + tone - 128)",
+   "role": "program pan offset",
+   "unit": "64 = none",
+   "path": "title.sound.snd_inst_program.pan"
+  },
+  {
+   "name": "level",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80079370 / 80079A74: channel level x level >> 14",
+   "role": "program level",
+   "unit": "1 (Q14)",
+   "scale": 6.103515625e-05,
+   "path": "title.sound.snd_inst_program.level"
+  }
+ ]
+}

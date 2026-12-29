@@ -1,0 +1,731 @@
+{
+ "title": "gt2",
+ "name": "DbSuspension",
+ "size": 76,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbSuspension",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "shop search 80076480 -> 80076658/80076728/80077D90",
+   "role": "owner car ID (key)",
+   "path": "title.cardb.db_suspension.owner"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076480 (UI price)",
+   "role": "price",
+   "unit": "credits",
+   "path": "title.cardb.db_suspension.price"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "shop search, ovl3 80011858, ovl4 800129B8",
+   "role": "stage",
+   "path": "title.cardb.db_suspension.stage"
+  },
+  {
+   "name": "camber_min_f",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI 8005FBAC",
+   "role": "camber min",
+   "unit": "0.1 deg",
+   "path": "title.cardb.db_suspension.camber_min_f"
+  },
+  {
+   "name": "camber_max_f",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "camber max",
+   "unit": "0.1 deg",
+   "path": "title.cardb.db_suspension.camber_max_f"
+  },
+  {
+   "name": "camber_f",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x5A/5B -> spec+0x6C/6D; car+0x394 = -(v<<12/360)/10",
+   "role": "camber default",
+   "unit": "rad",
+   "path": "car.spec.axles.0.camber_rad",
+   "scale": 0.0017453292519943296
+  },
+  {
+   "name": "camber_min_r",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI 8005FBAC",
+   "role": "camber min",
+   "unit": "0.1 deg",
+   "path": "title.cardb.db_suspension.camber_min_r"
+  },
+  {
+   "name": "camber_max_r",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "camber max",
+   "unit": "0.1 deg",
+   "path": "title.cardb.db_suspension.camber_max_r"
+  },
+  {
+   "name": "camber_r",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x5A/5B -> spec+0x6C/6D; car+0x394 = -(v<<12/360)/10",
+   "role": "camber default",
+   "unit": "rad",
+   "path": "car.spec.axles.1.camber_rad",
+   "scale": 0.0017453292519943296
+  },
+  {
+   "name": "toe_min_f",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI only (default 128 hard-coded in 80076ED0); positive = toe-in on both axles: set-up +0x5E/5F -> spec+0x18E/18F -> 80031954 car+0x398 = v - 128 -> 8003E070 wheels 0/2 -= toe, 1/3 += toe; a positive yaw points a wheel toward -S (80039D94, 80039F74); wheels 0/2 sit on -S (8004315C)",
+   "role": "toe range",
+   "path": "title.cardb.db_suspension.toe_min_f",
+   "unit": "1/4096 turn per wheel, offset -128"
+  },
+  {
+   "name": "toe_max_f",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI only (default 128 hard-coded in 80076ED0); positive = toe-in on both axles: set-up +0x5E/5F -> spec+0x18E/18F -> 80031954 car+0x398 = v - 128 -> 8003E070 wheels 0/2 -= toe, 1/3 += toe; a positive yaw points a wheel toward -S (80039D94, 80039F74); wheels 0/2 sit on -S (8004315C)",
+   "role": "toe range",
+   "path": "title.cardb.db_suspension.toe_max_f",
+   "unit": "1/4096 turn per wheel, offset -128"
+  },
+  {
+   "name": "toe_min_r",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI only (default 128 hard-coded in 80076ED0); positive = toe-in on both axles: set-up +0x5E/5F -> spec+0x18E/18F -> 80031954 car+0x398 = v - 128 -> 8003E070 wheels 0/2 -= toe, 1/3 += toe; a positive yaw points a wheel toward -S (80039D94, 80039F74); wheels 0/2 sit on -S (8004315C)",
+   "role": "toe range",
+   "path": "title.cardb.db_suspension.toe_min_r",
+   "unit": "1/4096 turn per wheel, offset -128"
+  },
+  {
+   "name": "toe_max_r",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI only (default 128 hard-coded in 80076ED0); positive = toe-in on both axles: set-up +0x5E/5F -> spec+0x18E/18F -> 80031954 car+0x398 = v - 128 -> 8003E070 wheels 0/2 -= toe, 1/3 += toe; a positive yaw points a wheel toward -S (80039D94, 80039F74); wheels 0/2 sit on -S (8004315C)",
+   "role": "toe range",
+   "path": "title.cardb.db_suspension.toe_max_r",
+   "unit": "1/4096 turn per wheel, offset -128"
+  },
+  {
+   "name": "ride_min_f",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "ride height min",
+   "unit": "mm",
+   "path": "title.cardb.db_suspension.ride_min_f"
+  },
+  {
+   "name": "ride_max_f",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "ride height max",
+   "unit": "mm",
+   "path": "title.cardb.db_suspension.ride_max_f"
+  },
+  {
+   "name": "ride_f",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x5C/5D -> spec+0x116/117",
+   "role": "ride height",
+   "unit": "m",
+   "path": "car.spec.body.ride_height_m.0",
+   "scale": 0.001
+  },
+  {
+   "name": "ride_min_r",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "ride height min",
+   "unit": "mm",
+   "path": "title.cardb.db_suspension.ride_min_r"
+  },
+  {
+   "name": "ride_max_r",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "ride height max",
+   "unit": "mm",
+   "path": "title.cardb.db_suspension.ride_max_r"
+  },
+  {
+   "name": "ride_r",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x5C/5D -> spec+0x116/117",
+   "role": "ride height",
+   "unit": "m",
+   "path": "car.spec.body.ride_height_m.1",
+   "scale": 0.001
+  },
+  {
+   "name": "bump_f",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x19E]; 800312A8",
+   "role": "bump travel F",
+   "unit": "m",
+   "path": "car.spec.axles.0.bump_travel_m",
+   "scale": 0.001
+  },
+  {
+   "name": "bump_r",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x19F]",
+   "role": "bump travel R",
+   "unit": "m",
+   "path": "car.spec.axles.1.bump_travel_m",
+   "scale": 0.001
+  },
+  {
+   "name": "droop_f",
+   "at": 27,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x1A0]",
+   "role": "droop travel F",
+   "unit": "m",
+   "path": "car.spec.axles.0.droop_travel_m",
+   "scale": 0.001
+  },
+  {
+   "name": "droop_r",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x1A1]",
+   "role": "droop travel R",
+   "unit": "m",
+   "path": "car.spec.axles.1.droop_travel_m",
+   "scale": 0.001
+  },
+  {
+   "name": "spring_min_f",
+   "at": 29,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "spring min",
+   "path": "title.cardb.db_suspension.spring_min_f"
+  },
+  {
+   "name": "spring_max_f",
+   "at": 30,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "spring max",
+   "path": "title.cardb.db_suspension.spring_max_f"
+  },
+  {
+   "name": "spring_f",
+   "at": 31,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x60/61 -> spec+0x6E/7A; 80030F40: k = 16 + (v-10)*69/245, x3920 (1/4 N per m)",
+   "role": "spring map position",
+   "unit": "map index (rate = 980*k N/m)",
+   "path": "car.spec.axles.0.spring_index",
+   "also": [
+    {
+     "path": "car.spec.axles.0.spring_npm",
+     "fill": "980 * (16 + floor((raw(spring_f) - 10) * 69 / 245))"
+    }
+   ]
+  },
+  {
+   "name": "spring_min_r",
+   "at": 32,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "spring min",
+   "path": "title.cardb.db_suspension.spring_min_r"
+  },
+  {
+   "name": "spring_max_r",
+   "at": 33,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "spring max",
+   "path": "title.cardb.db_suspension.spring_max_r"
+  },
+  {
+   "name": "spring_r",
+   "at": 34,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x60/61 -> spec+0x6E/7A; 80030F40: k = 16 + (v-10)*69/245, x3920 (1/4 N per m)",
+   "role": "spring map position",
+   "unit": "map index (rate = 980*k N/m)",
+   "path": "car.spec.axles.1.spring_index",
+   "also": [
+    {
+     "path": "car.spec.axles.1.spring_npm",
+     "fill": "980 * (16 + floor((raw(spring_r) - 10) * 69 / 245))"
+    }
+   ]
+  },
+  {
+   "name": "damper_speed_f",
+   "at": 35,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x62 -> spec+0x18C; 80030F40 r = 409600/v",
+   "role": "damper speed scale F",
+   "unit": "fraction",
+   "path": "car.spec.axles.0.damper_speed_scale",
+   "scale": 0.01
+  },
+  {
+   "name": "damper_speed_r",
+   "at": 36,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "spec+0x18D",
+   "role": "damper speed scale R",
+   "unit": "fraction",
+   "path": "car.spec.axles.1.damper_speed_scale",
+   "scale": 0.01
+  },
+  {
+   "name": "bump_rubber_f",
+   "at": 37,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x70]; 80030F40 axle+0x2C = 3920v",
+   "role": "bump rubber F",
+   "unit": "N/m^2",
+   "path": "car.spec.axles.0.bump_rubber_step",
+   "scale": 980.0,
+   "fill": "raw(bump_rubber_f)"
+  },
+  {
+   "name": "bump_rubber_r",
+   "at": 38,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x7C]",
+   "role": "bump rubber R",
+   "unit": "N/m^2",
+   "path": "car.spec.axles.1.bump_rubber_step",
+   "scale": 980.0,
+   "fill": "raw(bump_rubber_r)"
+  },
+  {
+   "name": "bound_f_steps",
+   "at": 39,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (interp steps); UI",
+   "role": "bound_f steps",
+   "path": "title.cardb.db_suspension.bound_f_steps"
+  },
+  {
+   "name": "bound_f_lo_min",
+   "at": 40,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (800778D4 lo)",
+   "role": "bound_f low-speed force min",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.bound_f_lo_min",
+   "scale": 49.0
+  },
+  {
+   "name": "bound_f_lo_max",
+   "at": 41,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (hi)",
+   "role": "bound_f low-speed force max",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.bound_f_lo_max",
+   "scale": 49.0
+  },
+  {
+   "name": "bound_f_lo_default",
+   "at": 42,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x64.. default step",
+   "role": "bound_f default step (low)",
+   "path": "title.cardb.db_suspension.bound_f_lo_default"
+  },
+  {
+   "name": "bound_f_hi_min",
+   "at": 43,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "bound_f high-speed force min",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.bound_f_hi_min",
+   "scale": 49.0
+  },
+  {
+   "name": "bound_f_hi_max",
+   "at": 44,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "bound_f high-speed force max",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.bound_f_hi_max",
+   "scale": 49.0
+  },
+  {
+   "name": "bound_f_hi_default",
+   "at": 45,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up default step",
+   "role": "bound_f default step (high)",
+   "path": "title.cardb.db_suspension.bound_f_hi_default"
+  },
+  {
+   "name": "rebound_f_steps",
+   "at": 46,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (interp steps); UI",
+   "role": "rebound_f steps",
+   "path": "title.cardb.db_suspension.rebound_f_steps"
+  },
+  {
+   "name": "rebound_f_lo_min",
+   "at": 47,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (800778D4 lo)",
+   "role": "rebound_f low-speed force min",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.rebound_f_lo_min",
+   "scale": 49.0
+  },
+  {
+   "name": "rebound_f_lo_max",
+   "at": 48,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (hi)",
+   "role": "rebound_f low-speed force max",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.rebound_f_lo_max",
+   "scale": 49.0
+  },
+  {
+   "name": "rebound_f_lo_default",
+   "at": 49,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x64.. default step",
+   "role": "rebound_f default step (low)",
+   "path": "title.cardb.db_suspension.rebound_f_lo_default"
+  },
+  {
+   "name": "rebound_f_hi_min",
+   "at": 50,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "rebound_f high-speed force min",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.rebound_f_hi_min",
+   "scale": 49.0
+  },
+  {
+   "name": "rebound_f_hi_max",
+   "at": 51,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "rebound_f high-speed force max",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.rebound_f_hi_max",
+   "scale": 49.0
+  },
+  {
+   "name": "rebound_f_hi_default",
+   "at": 52,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up default step",
+   "role": "rebound_f default step (high)",
+   "path": "title.cardb.db_suspension.rebound_f_hi_default"
+  },
+  {
+   "name": "bound_r_steps",
+   "at": 53,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (interp steps); UI",
+   "role": "bound_r steps",
+   "path": "title.cardb.db_suspension.bound_r_steps"
+  },
+  {
+   "name": "bound_r_lo_min",
+   "at": 54,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (800778D4 lo)",
+   "role": "bound_r low-speed force min",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.bound_r_lo_min",
+   "scale": 49.0
+  },
+  {
+   "name": "bound_r_lo_max",
+   "at": 55,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (hi)",
+   "role": "bound_r low-speed force max",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.bound_r_lo_max",
+   "scale": 49.0
+  },
+  {
+   "name": "bound_r_lo_default",
+   "at": 56,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x64.. default step",
+   "role": "bound_r default step (low)",
+   "path": "title.cardb.db_suspension.bound_r_lo_default"
+  },
+  {
+   "name": "bound_r_hi_min",
+   "at": 57,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "bound_r high-speed force min",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.bound_r_hi_min",
+   "scale": 49.0
+  },
+  {
+   "name": "bound_r_hi_max",
+   "at": 58,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "bound_r high-speed force max",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.bound_r_hi_max",
+   "scale": 49.0
+  },
+  {
+   "name": "bound_r_hi_default",
+   "at": 59,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up default step",
+   "role": "bound_r default step (high)",
+   "path": "title.cardb.db_suspension.bound_r_hi_default"
+  },
+  {
+   "name": "rebound_r_steps",
+   "at": 60,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (interp steps); UI",
+   "role": "rebound_r steps",
+   "path": "title.cardb.db_suspension.rebound_r_steps"
+  },
+  {
+   "name": "rebound_r_lo_min",
+   "at": 61,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (800778D4 lo)",
+   "role": "rebound_r low-speed force min",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.rebound_r_lo_min",
+   "scale": 49.0
+  },
+  {
+   "name": "rebound_r_lo_max",
+   "at": 62,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04 (hi)",
+   "role": "rebound_r low-speed force max",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.rebound_r_lo_max",
+   "scale": 49.0
+  },
+  {
+   "name": "rebound_r_lo_default",
+   "at": 63,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x64.. default step",
+   "role": "rebound_r default step (low)",
+   "path": "title.cardb.db_suspension.rebound_r_lo_default"
+  },
+  {
+   "name": "rebound_r_hi_min",
+   "at": 64,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "rebound_r high-speed force min",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.rebound_r_hi_min",
+   "scale": 49.0
+  },
+  {
+   "name": "rebound_r_hi_max",
+   "at": 65,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "rebound_r high-speed force max",
+   "unit": "N",
+   "path": "title.cardb.db_suspension.rebound_r_hi_max",
+   "scale": 49.0
+  },
+  {
+   "name": "rebound_r_hi_default",
+   "at": 66,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up default step",
+   "role": "rebound_r default step (high)",
+   "path": "title.cardb.db_suspension.rebound_r_hi_default"
+  },
+  {
+   "name": "stab_steps_f",
+   "at": 67,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04; UI",
+   "role": "stabilizer steps",
+   "path": "title.cardb.db_suspension.stab_steps_f"
+  },
+  {
+   "name": "stab_min_f",
+   "at": 68,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "stabilizer min",
+   "unit": "N/m^2",
+   "path": "title.cardb.db_suspension.stab_min_f",
+   "scale": 98.0
+  },
+  {
+   "name": "stab_max_f",
+   "at": 69,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "stabilizer max",
+   "unit": "N/m^2",
+   "path": "title.cardb.db_suspension.stab_max_f",
+   "scale": 98.0
+  },
+  {
+   "name": "stab_default_f",
+   "at": 70,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x6C/6D",
+   "role": "stabilizer default step",
+   "path": "title.cardb.db_suspension.stab_default_f"
+  },
+  {
+   "name": "stab_steps_r",
+   "at": 71,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04; UI",
+   "role": "stabilizer steps",
+   "path": "title.cardb.db_suspension.stab_steps_r"
+  },
+  {
+   "name": "stab_min_r",
+   "at": 72,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "stabilizer min",
+   "unit": "N/m^2",
+   "path": "title.cardb.db_suspension.stab_min_r",
+   "scale": 98.0
+  },
+  {
+   "name": "stab_max_r",
+   "at": 73,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077A04",
+   "role": "stabilizer max",
+   "unit": "N/m^2",
+   "path": "title.cardb.db_suspension.stab_max_r",
+   "scale": 98.0
+  },
+  {
+   "name": "stab_default_r",
+   "at": 74,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x6C/6D",
+   "role": "stabilizer default step",
+   "path": "title.cardb.db_suspension.stab_default_r"
+  },
+  {
+   "name": "ui_flag",
+   "at": 75,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "UI 8005F83C: nonzero hides settings row type 0 in ovl0 80055298 (row unresolved)",
+   "role": "settings row flag",
+   "path": "title.cardb.db_suspension.ui_flag"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3Vls0PartCount",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Vls0PartCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "visible nodes from the point",
+   "unit": "",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950); the race draws the list",
+   "path": "title.course.vls0_part_count.count"
+  }
+ ]
+}

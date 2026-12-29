@@ -1,0 +1,98 @@
+{
+ "title": "gt2",
+ "name": "ModelFaceWords",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/ModelFaceWords",
+ "fields": [
+  {
+   "name": "i0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80019AE4 / 8001C108 (MV0)",
+   "role": "vertex 0",
+   "bits": [
+    0,
+    10
+   ],
+   "path": "title.course.model_face_words.i0"
+  },
+  {
+   "name": "i1",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "MV1",
+   "role": "vertex 1",
+   "bits": [
+    10,
+    10
+   ],
+   "path": "title.course.model_face_words.i1"
+  },
+  {
+   "name": "i2",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "MV2",
+   "role": "vertex 2",
+   "bits": [
+    20,
+    10
+   ],
+   "path": "title.course.model_face_words.i2"
+  },
+  {
+   "name": "far",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "tri_slot / PICK: farthest corner + 0x60 slots",
+   "role": "sort far",
+   "bits": [
+    30,
+    1
+   ],
+   "path": "title.course.model_face_words.far"
+  },
+  {
+   "name": "cull",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "TRI_REJECT, quad_reject",
+   "role": "back faces culled",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.course.model_face_words.cull"
+  },
+  {
+   "name": "i3",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "quads: corner(3, w1 << 4); triangles: unread (362 nonzero)",
+   "role": "vertex 3",
+   "bits": [
+    0,
+    10
+   ],
+   "path": "title.course.model_face_words.i3"
+  },
+  {
+   "name": "w1_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader (draw_f3 (void)w1; quads & 0x3FF0); FOG_OFF reads scratch 0x3A4 only; 0 or 1 at bit 10; bit 10: 80019AE4 / 8001C108 AND w1 with 0x400 and overwrite the result (the same disabled fog test as the course faces' bit 27); bits 11-31 untouched",
+   "role": "unused (lead: old fog flag)",
+   "bits": [
+    10,
+    22
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrwCellMapHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrwCellMapHead",
+ "fields": [
+  {
+   "name": "cells",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "cell offset table",
+   "unit": "",
+   "evidence": "RunwayCellMap (T457)",
+   "path": "title.course.gtrw_cell_map_head.cells"
+  },
+  {
+   "name": "nx",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "x bounds",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_cell_map_head.nx"
+  },
+  {
+   "name": "nz",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "z bounds",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_cell_map_head.nz"
+  }
+ ]
+}

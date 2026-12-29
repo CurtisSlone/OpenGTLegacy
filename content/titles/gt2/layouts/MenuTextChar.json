@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuTextChar",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuTextChar",
+ "fields": [
+  {
+   "name": "char",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "text byte (ASCII / Shift-JIS lead or trail byte, NUL ends a string); the containing field names its reader",
+   "role": "character byte",
+   "path": "title.menu.menu_text_char.char"
+  }
+ ]
+}

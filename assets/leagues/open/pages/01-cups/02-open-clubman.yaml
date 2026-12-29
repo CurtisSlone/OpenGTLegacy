@@ -1,0 +1,22 @@
+version: 1
+id: gtl-event-open-clubman
+name: "Clubman Cup"
+entry:
+  power_hp: { max: 220 }
+opponents:
+  pace_s: [107, 115]
+races:
+  - laps: 3
+    courses: [gt4-autumn, gt2-autumn, gt1-autumn, gt3-midfield]
+  - laps: 2
+    courses: [gt3-deepforest, gt4-deepforest, gt2-test_in2, gt1-test-in2]
+  - laps: 2
+    courses: [gt4-apricot, gt3-apricot, gt2-laguna, gt1-mountain]
+  - laps: 2
+    courses: [gt1-rev-mountain, gt2-rev_mountain, gt3-r-trialmt, gt4-r-trialmt]
+  - laps: 3
+    courses: [gt2-seatt_s, gt1-highway, gt3-deepforest, gt4-hongkong]
+pays: [2500, 1500, 1000, 700, 500, 300]
+title_bonus: 10000
+prize:
+  cars: [gt2-ns23n, gt4-niss0037, gt3-ni0066]

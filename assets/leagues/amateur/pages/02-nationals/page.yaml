@@ -1,0 +1,4 @@
+version: 1
+name: "Nationals"
+values:
+  title_bonus: 15000

@@ -1,0 +1,16 @@
+{
+ "title": "gt2",
+ "name": "TroAlign",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroAlign",
+ "fields": [
+  {
+   "name": "byte",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "alignment byte after a 2-byte list (the next table starts on 4); no reader",
+   "role": "pad"
+  }
+ ]
+}

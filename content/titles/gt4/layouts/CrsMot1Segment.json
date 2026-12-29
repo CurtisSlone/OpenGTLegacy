@@ -1,0 +1,46 @@
+{
+ "title": "gt4",
+ "name": "CrsMot1Segment",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsMot1Segment",
+ "fields": [
+  {
+   "name": "c1",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "control 1",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3",
+   "path": "title.gt4.course.crs_mot1_segment.c1"
+  },
+  {
+   "name": "c2",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "control 2",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3",
+   "path": "title.gt4.course.crs_mot1_segment.c2"
+  },
+  {
+   "name": "t",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "end time",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3",
+   "unit": "s",
+   "path": "title.gt4.course.crs_mot1_segment.t"
+  },
+  {
+   "name": "v",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "end value",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3",
+   "path": "title.gt4.course.crs_mot1_segment.v"
+  }
+ ],
+ "note": "cubic segment of a Mot1 curve"
+}

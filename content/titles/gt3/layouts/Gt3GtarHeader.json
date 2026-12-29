@@ -1,0 +1,49 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtarHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtarHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "\"GTAR\": checkMagic is empty",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase CarDataBaseHeader.unk_00",
+   "path": "",
+   "len": 4
+  },
+  {
+   "name": "tables",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "tables (getNumOfFile)",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase",
+   "path": "title.database.gtar_header.tables"
+  },
+  {
+   "name": "index_size",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "bytes before the tables (getIndexSize)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase",
+   "path": "title.database.gtar_header.index_size"
+  },
+  {
+   "name": "align_mask",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "flag bits of the index entries (getAlignMask)",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase",
+   "path": "title.database.gtar_header.align_mask"
+  }
+ ]
+}

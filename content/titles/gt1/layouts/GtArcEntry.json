@@ -1,0 +1,38 @@
+{
+ "title": "gt1",
+ "name": "GtArcEntry",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt1/samples/GtArcEntry",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU 800174E8: offset >> 11 + the file start sector; course loader 80024D18",
+   "role": "byte offset of the entry",
+   "unit": "bytes",
+   "path": "title.gt1.gt_arc_entry.offset"
+  },
+  {
+   "name": "stored",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "bytes read",
+   "role": "stored size",
+   "unit": "bytes",
+   "path": "title.gt1.gt_arc_entry.stored"
+  },
+  {
+   "name": "size",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "inflated size (= stored when not LZ)",
+   "role": "size",
+   "unit": "bytes",
+   "path": "title.gt1.gt_arc_entry.size"
+  }
+ ]
+}

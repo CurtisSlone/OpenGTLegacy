@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "UsedCarCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/UsedCarCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU 800128B0 keeps MENU_RAW entry 4 (USEDCAR); 80012980 steps 4 + 4 n to the next list",
+   "role": "entries in this list (UsedCarEntry, 4 B each)",
+   "path": "title.gt1.menu.used_car_count.count"
+  }
+ ]
+}

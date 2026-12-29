@@ -1,0 +1,257 @@
+# The racing lines of every GT1, GT3 and GT4 course as raced, and what was done to the disc's: counts, meters and
+# checksums. Written by `mixed-cars record` from fresh installs, held by systems/course/tests/race_lines.rs; the
+# columns are explained at course::race_lines::row. Rules version 1.
+# gt1 disc: SCUS-94194
+# gt3 disc: SCES-50294#17b8b4a0
+# gt4 disc: SCUS-97328#c736743e
+course	record	from	lines	nodes	left_out	turned	moved	most_moved_m	added	hairpins	straightened	planes	crossings_before	crossings	opponents	pit_lane	pit_marks_moved	sum
+gt1-2p-autumn	ad2880d4074a73b3	disc	6	202	0	0	0	0.00	0	0	0	0	0	0	yes	own	0	cda5ebc50b2f5a2f
+gt1-2p-circuit	daf03850b00fc6aa	disc	6	229	0	0	0	0.00	0	0	0	0	0	0	yes	own	0	b78173ab09afb8f8
+gt1-2p-highway	024c4d214f9b6f36	disc	6	200	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	0	fc57363b7eff8a62
+gt1-2p-mini	253f46be971c0c03	disc	4	63	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	c96be9df28f437c8
+gt1-2p-mountain	c3564bc928167591	disc	6	203	0	0	0	0.00	0	0	0	0	0	0	yes	own	0	137b23b3c3db522d
+gt1-2p-outbahn	76c3cc9dd79bd7df	disc	6	292	0	0	0	0.00	1	0	0	0	0	0	yes	own	0	2aabdf7e07400112
+gt1-2p-short	dc0f51fef033f546	disc	6	167	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	0	c61a50237854c616
+gt1-2p-shortway	26ab27b08db34c02	disc	6	127	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	0	1edaf159ac40c68c
+gt1-2p-test-in2	53664bdf73405a1f	disc	6	187	0	0	0	0.00	0	0	0	0	0	0	yes	own	0	98d030f7096f7539
+gt1-2p-testline	90704ea4f34e410e	disc	6	102	0	0	0	0.00	0	0	0	0	0	0	yes	own	0	1bffc55b3ada973b
+gt1-arcade-autumn	14b7f5d5e0824e91	disc	4	138	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	75e437b5d9fcb42a
+gt1-arcade-circuit	4356c035f75ffb53	disc	4	167	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	00340ff9c1a79e5a
+gt1-arcade-highway	5109e0b427fa07e5	disc	4	140	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	2c19551484e03f19
+gt1-arcade-mini	6a278eb78eddd89f	disc	4	63	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	c96be9df28f437c8
+gt1-arcade-mountain	54409cb803326825	disc	4	143	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	165f2bc792933ecc
+gt1-arcade-outbahn	d41123fffb300f93	disc	4	225	0	0	0	0.00	1	0	0	0	0	0	yes	none	0	13f6a1713f3e9301
+gt1-arcade-rev-outbahn	ccd8d4e097eb5ff7	disc	4	276	0	0	1	3.77	8	0	0	0	0	0	yes	none	0	3968d3192a91daf5
+gt1-arcade-short	83281458876a2f7a	disc	4	101	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	f8c4939fc0c3e45e
+gt1-arcade-shortway	5c728209476010e1	disc	4	89	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	1b93f8de3018e59d
+gt1-arcade-test-in2	4d2c22310cb74455	disc	4	136	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	10fe910ada4f88e8
+gt1-arcade-testline	576be9fbfcc52482	disc	4	69	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	131a2234db44e72d
+gt1-autumn	f8c0902f491cff4b	disc	4	138	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	d3e4687188ebef49
+gt1-autumn-license	0e035e605d0291d6	disc	1	31	0	0	0	0.00	0	0	0	0	2	2	no	none	0	071de891b4dc1b89
+gt1-circuit	0fd00c7181de3adf	disc	6	229	0	0	0	0.00	0	0	0	0	0	0	yes	own	0	b78173ab09afb8f8
+gt1-df-lisence	5d5f948f32df1522	disc	1	39	0	0	1	3.75	3	0	0	0	8	5	no	none	0	215931d6032cb7ee
+gt1-df-lisence-2	8c08e5757ea80f7a	disc	1	36	3	0	1	2.25	0	0	0	0	20	6	no	none	0	04ac4f02adbc7b4a
+gt1-df-lisence-3	403f0f84ce978764	disc	1	36	3	0	0	0.00	0	0	0	0	12	3	no	none	0	a8f4102549e51f2a
+gt1-end	296d9831f18b6712	disc	4	36	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	3be42b57fa8d5bb7
+gt1-gv1-license	e066b5bbd1713908	disc	1	42	0	0	0	0.00	0	0	0	0	1	1	no	none	0	218b30130a274146
+gt1-gv2-license	56f7ab2b6f983763	disc	1	42	0	0	0	0.00	0	0	0	0	1	1	no	none	0	095c9aa3e8c61069
+gt1-gv3-license	d9926cc3a19a7506	disc	1	42	0	0	0	0.00	0	0	0	0	1	1	no	none	0	272acb36fe46e5d3
+gt1-gv4-license	a1b20cbea4c0cf17	disc	2	85	3	0	0	0.00	0	0	0	0	8	2	no	none	0	4bd1182745af4558
+gt1-hifi-highway	15d75a24ff639251	disc	4	154	0	0	0	0.00	2	0	0	0	0	0	yes	none	0	2e72bd11f17cf3e7
+gt1-hifi-outbahn	f88fe76662436c01	disc	4	256	0	0	0	0.00	1	0	0	0	0	0	no	none	0	93f12b23f5051a69
+gt1-hifi-shortway	646189c1468dc5ad	disc	4	102	0	0	0	0.00	2	0	0	0	0	0	yes	none	0	32e4cedf28137896
+gt1-highway	cd4975544fe4e1af	disc	6	200	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	0	fc57363b7eff8a62
+gt1-hsr-lisence	1b864590c6e8cdf1	disc	1	13	0	0	0	0.00	0	0	0	0	2	2	no	none	0	fa5e02e51ddaac25
+gt1-maxspeed	a321782301be0658	disc	4	18	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	13aacc66cffbaa54
+gt1-mini	16d8e5f1cc318fe2	disc	4	63	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	c96be9df28f437c8
+gt1-mountain	f2efea1fdc32db6b	disc	4	143	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	80a007f0f63f4d85
+gt1-outbahn	a8706c4e44aeeb8e	disc	6	292	0	0	0	0.00	1	0	0	0	0	0	yes	own	0	2aabdf7e07400112
+gt1-rev-autumn	cdff4a846cb09542	disc	4	130	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	61ffc7d814f0e60f
+gt1-rev-circuit	6a6320d798f3c745	disc	4	162	0	0	0	0.00	1	0	0	0	0	0	yes	none	0	e1df684c9cdc3655
+gt1-rev-highway	321a8c15262cb4d7	disc	4	145	0	0	0	0.00	1	0	0	0	0	0	yes	none	0	41bc6300e5a814b2
+gt1-rev-mini	28250fb22c87c0a0	disc	4	57	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	d7c64c33fbdf65bd
+gt1-rev-mountain	290bf77929685517	disc	4	115	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	a710b27928347372
+gt1-rev-outbahn	4311d80d176c46e5	disc	6	384	0	0	1	3.77	8	0	0	0	0	0	yes	with the racing line	0	611099d3b6929349
+gt1-rev-short	1f5df761fa0f6814	disc	4	93	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	18afce26ae91f6ee
+gt1-rev-shortway	4c81bff1f2ca49c0	disc	4	100	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	35258ee0ef217398
+gt1-rev-test-in2	d64182e570688f2f	disc	4	163	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	ffb6c91c1d417fa6
+gt1-rev-testline	d93466b196af3168	disc	4	68	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	60e33b1cad6c06c1
+gt1-rogotest	cf582281a26c52e9	disc	5	88	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	77b9c02ea859d082
+gt1-short	5603fca09b1d8646	disc	4	101	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	7787536c1852a907
+gt1-shortway	e99cd2019100af52	disc	6	127	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	0	4729cbcf4199c899
+gt1-special-stage-city	a9bad881a636e842	disc	5	440	0	3	1	3.77	9	0	0	0	0	0	yes	with the racing line	0	cd53843264e241bf
+gt1-speed	dce83c8ba72a64d9	disc	4	18	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	13aacc66cffbaa54
+gt1-tc-lisence	3b7c937c588d96aa	disc	1	4	0	0	0	0.00	0	0	0	0	2	2	no	none	0	0904ab625b020aa3
+gt1-test-in2	104cbf2d30b94bd1	disc	4	136	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	10fe910ada4f88e8
+gt1-testline	c663623db1e44ff3	disc	4	69	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	d2404d1f0773142e
+gt1-tmt-lisence	5caf84f741d393c6	disc	1	29	0	0	0	0.00	0	0	0	0	4	4	no	none	0	ddacc30f2b869a2c
+gt3-akasaka	94c109a47ba6e8e1	disc	6	272	0	0	1	3.50	5	0	1	0	0	0	yes	with the racing line	0	d85c89613a029705
+gt3-apricot	5155e71d218690a5	disc	6	243	0	0	0	0.00	0	0	0	0	0	0	yes	own	1	4c12ef472afdb3df
+gt3-deepforest	486cb4adaa87f6aa	disc	6	224	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	b465e22732c3dc9d
+gt3-grandvalley	1d92480492fb2727	disc	6	359	0	0	0	0.00	0	0	0	0	0	0	yes	own	1	be29f6214b22519d
+gt3-l-akasaka1	c5f3c2e9075b0ec5	disc	6	259	0	0	2	5.25	5	0	0	0	0	0	yes	with the racing line	0	842466d4cfcf93a0
+gt3-l-akasaka2	cdde461e196c4316	disc	4	178	0	0	3	6.50	5	0	0	0	1	0	yes	none	0	26a60deb5b763a2b
+gt3-l-apricot1	76cd8a5c9f70db88	disc	4	176	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	34f843fc5b424d4e
+gt3-l-apricot2	13acd34bc912dbe4	disc	4	176	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	1ffb8136e2977b7d
+gt3-l-circle100-dry1	244a6ef358ad96fd	disc	3	33	0	3	0	0.00	0	0	0	0	0	0	yes	none	0	18ab40a0e0c27415
+gt3-l-circle100-wet1	1b2ad04179163824	disc	3	33	0	3	0	0.00	0	0	0	0	0	0	yes	none	0	18ab40a0e0c27415
+gt3-l-circle60-dry1	7e9f129bac45ceb3	disc	1	9	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	22580bee2604b647
+gt3-l-circle60-wet1	3598d1fda342f753	disc	1	9	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	22580bee2604b647
+gt3-l-deepforest1	3a1977a869f7b69b	disc	4	160	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	9e6e025adb7a0e0c
+gt3-l-deepforest1a	0e1742cd160edc5b	disc	6	229	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	66f5c43add541cb0
+gt3-l-deepforest1b	1e6bdc9028e75787	disc	6	229	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	66f5c43add541cb0
+gt3-l-deepforest2	4c54efc2067461e3	disc	6	228	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	c92c837ed2e5ba84
+gt3-l-deepforest2a	fe283a346799ecd3	disc	6	228	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	c92c837ed2e5ba84
+gt3-l-deepforest2b	7bba1a1e1c285671	disc	6	228	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	c92c837ed2e5ba84
+gt3-l-grandvalley1	7894b5e005bddb29	disc	4	262	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	c2d810014f794885
+gt3-l-grandvalley2	5a91e492631185aa	disc	6	377	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	ef3869f1f7c23f5d
+gt3-l-grandvalley2a	13e97516db5b8e13	disc	6	363	0	0	0	0.00	0	0	0	0	0	0	yes	own	1	143b362f6627437e
+gt3-l-grandvalley2b	5e771f0c139f1236	disc	6	363	0	0	0	0.00	0	0	0	0	0	0	yes	own	1	143b362f6627437e
+gt3-l-grandvalley3	39480db04add4e35	disc	4	263	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	118e4e103d3ced47
+gt3-l-laguna1	fb434315498021f0	disc	4	194	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	522189cdefc5bec7
+gt3-l-laguna2	43def5a8123e3c78	disc	4	194	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	a9150b21885edd66
+gt3-l-midfield1	941b1b28607ed00a	disc	6	196	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	752eeb11066f6eef
+gt3-l-midfield2	a2715d244491cc42	disc	4	136	0	1	0	0.00	0	0	0	0	0	0	yes	none	0	75d3b5ed0b4ad7bf
+gt3-l-midfield3	0a5ad0a56d4b5ebd	disc	1	37	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	e009eebae04838a4
+gt3-l-rome1	fa6f3ec2e49c70c2	disc	4	168	0	0	0	0.00	1	0	0	0	0	0	yes	none	0	a197146fccd0b983
+gt3-l-seattle1	c80c208519085bd5	disc	4	230	0	0	1	0.75	7	0	0	0	0	0	yes	none	0	78855a11ded3a847
+gt3-l-seattle2	f1dcc6b8c379b797	disc	4	229	0	2	1	0.75	6	0	0	0	0	0	yes	none	0	2794a8343059c560
+gt3-l-seattle3	ff0cfa27ad2432f0	disc	1	65	0	0	1	0.75	2	0	0	0	0	0	yes	none	0	f60299a48f11c98d
+gt3-l-slalom80r1	6dac56f08a35f8c4	disc	1	167	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	554dcd859f8b369b
+gt3-l-slalom80r2	a802b2ee16d516ac	disc	1	179	0	1	1	1.50	20	0	0	0	4	2	no	none	0	3201b41fe36d60d1
+gt3-l-slalom80r3	3cc41eb8e1db0ecf	disc	1	158	0	1	0	0.00	0	0	0	0	0	0	yes	none	0	f4d0d59c5bfe61bd
+gt3-l-slalom80r4	53517dd3069b2b76	disc	1	158	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	51e78af28d655d20
+gt3-l-smtnorth1	7855933d6c6c0800	disc	3	119	0	0	5	8.75	4	0	0	0	6	0	yes	none	0	85ecdab168d740aa
+gt3-l-smtsouth1	b8c887c15499bf39	disc	4	165	0	0	5	5.00	4	0	0	0	4	0	yes	none	0	8fa61cc9edcf385f
+gt3-l-smtsouth2	775900fc19894c14	disc	4	165	0	0	5	5.00	4	0	0	0	4	0	yes	none	0	395336eb099a7689
+gt3-l-tahitidirt1	a7aaa30312369c2e	disc	4	191	0	0	0	0.00	0	0	4	0	0	0	yes	none	0	b9c4243771c361e1
+gt3-l-tahitidirt2	4c61ffff70efc131	disc	4	191	0	0	0	0.00	0	0	3	0	0	0	yes	none	0	59912cd51785ef57
+gt3-l-tahitimaze1	8163d67cd0e0b1c7	disc	3	270	0	0	9	18.19	6	0	2	0	9	0	yes	none	0	dbd740f86bde1d07
+gt3-l-tahitimaze2	5627fa1cbbd64994	disc	2	188	1	0	3	8.25	8	0	1	0	10	0	yes	none	0	60562bd60294ac40
+gt3-l-testcourse1	5ee209b397ac05ff	disc	1	23	0	0	0	0.00	13	0	0	0	0	2	no	none	0	15caf6319eb47d83
+gt3-l-testcourse2	53775d3c130568bf	disc	5	118	0	0	2	1.25	0	0	0	0	0	0	yes	own	0	14f601fc145de2fb
+gt3-l-testcourse3	678bf6dcfffc288b	disc	5	118	0	0	2	1.25	0	0	0	0	0	0	yes	own	0	14f601fc145de2fb
+gt3-l-trialmt1	42d8d170c7f6e53b	disc	4	177	0	0	0	0.00	3	0	0	0	0	0	yes	none	0	d99ffb57dc211b5f
+gt3-l-trialmt2	120f10a842360dfd	disc	4	177	0	0	0	0.00	3	0	0	0	0	0	yes	none	0	3622754bf5503a27
+gt3-laguna	9dc80968ca056026	disc	6	263	0	0	0	0.00	1	0	0	0	0	0	yes	own	2	099d6cdadc01b65c
+gt3-midfield	05aca4048d5a4286	disc	6	206	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	365f12bc7ad6e48c
+gt3-montecarlo	06476eef3adc2c87	disc	5	364	0	0	13	2.89	10	2	0	0	0	0	yes	with the racing line	1	d355b1bf7da80c81
+gt3-r-akasaka	5196e77bbba9e875	disc	6	280	0	0	0	0.00	6	0	0	0	0	0	yes	with the racing line	1	f737f49c0c71c72b
+gt3-r-apricot	b38de5e08647b7c3	disc	6	256	0	0	0	0.00	0	0	0	0	0	0	yes	own	1	ad7db0ea9a3ddd59
+gt3-r-deepforest	3d4d8216a53a0e7b	disc	6	223	0	0	0	0.00	0	0	0	0	0	0	yes	own	1	d9d7801e3b134ebb
+gt3-r-grandvalley	7c655fd0448c8f9e	disc	6	372	0	0	1	1.00	4	0	0	0	0	0	yes	own	0	2f002e2e70e4700a
+gt3-r-midfield	8c57f6fa1e34209d	disc	6	216	0	0	0	0.00	0	0	0	0	0	0	yes	own	1	ab1f35a9623945ff
+gt3-r-rome	5166a53abef7d2a5	disc	4	162	0	0	0	0.00	1	0	0	0	0	0	yes	none	0	feb98541b11267f1
+gt3-r-route11	cb8b61f30b5924c1	disc	6	363	0	0	0	0.00	0	0	0	0	0	0	yes	own	0	ec7ba57a7915edc7
+gt3-r-route5	002181dca89e6890	disc	6	274	0	0	0	0.00	1	0	1	0	2	0	yes	with the racing line	1	19ae9699574aa8b7
+gt3-r-route5-dry	8ee88813495fc08b	disc	6	272	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	5d67d378d9e3b8b6
+gt3-r-seattle	b2cbb305d7cca3c9	disc	5	277	0	0	0	0.00	10	0	0	0	0	0	yes	with the racing line	0	cf085747ec71ff56
+gt3-r-slalom80r	dcbb7f94ccca9e7a	disc	3	357	0	0	0	0.00	0	0	0	0	0	0	yes	with the racing line	1	c49ee28a95f083da
+gt3-r-smtnorth	9a91195e65885475	disc	3	120	0	0	1	6.50	0	0	0	0	0	0	yes	none	0	305a5d38755e412b
+gt3-r-smtsouth	4c966fb2478d4c1d	disc	3	150	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	eef129f64acf6405
+gt3-r-tahitidirt	ccdafabfa88adf5a	disc	1	54	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	99ef6c31594f8cff
+gt3-r-tahitimaze	7a9f4889ef651600	disc	3	255	0	0	0	0.00	1	0	0	0	0	0	yes	none	0	3e2669a3b0a1bc52
+gt3-r-trialmt	72867fb34bc0b3a7	disc	6	256	0	0	0	0.00	0	0	0	0	0	0	yes	own	0	81b3bd38def40a00
+gt3-rome	fff66741a2522b59	disc	6	238	0	0	0	0.00	1	0	0	0	0	0	yes	own	1	8b4f84dff9b01f33
+gt3-route11	b0933f58d9091787	disc	5	381	0	0	0	0.00	1	0	1	0	0	0	yes	with the racing line	1	8b7c00dff55c27b7
+gt3-route5	d7b94f6b41541b44	disc	5	215	0	0	1	7.25	2	0	0	0	0	0	yes	own	1	995a833cad88c7c5
+gt3-route5-dry	8e1fc41f8aa70f92	disc	5	215	0	0	3	7.50	2	0	0	0	2	0	yes	own	1	261d09efb6ec3d3e
+gt3-seattle	039f27895577c6db	disc	6	302	0	0	0	0.00	2	0	0	0	0	0	yes	with the racing line	2	5788c86afbfb05cc
+gt3-slalom80r	a912e8845c4e304d	disc	3	349	0	0	0	0.00	0	0	0	0	0	0	yes	own	0	3c14e69557b2100b
+gt3-smtnorth	f31cc87b0731f523	disc	3	110	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	aee8c85bba3d6c7a
+gt3-smtsouth	96c19a727dc86b44	disc	4	149	0	0	0	0.00	0	0	0	0	0	0	yes	none	0	b462f10d303a09e7
+gt3-super	a9e362b5cb2d798b	disc	6	91	0	0	0	0.00	0	0	0	0	0	0	yes	own	2	9962809c08d94a33
+gt3-tahitidirt	ca3f8e379a7a2a99	disc	4	201	0	0	0	0.00	2	0	0	0	0	0	yes	none	0	c0001f2c5d5803fd
+gt3-tahitimaze	68fc297f3723e5da	disc	3	267	0	0	0	0.00	0	0	1	0	0	0	yes	none	0	c951298d87be2edb
+gt3-testcourse	15f5191d72c1572a	disc	5	117	0	0	2	1.25	0	0	0	0	0	0	yes	own	0	c90be0c7a42ecea2
+gt3-trialmt	c424b97af48778d6	disc	6	246	0	0	0	0.00	0	0	0	0	0	0	yes	own	0	e465127e0a1e6ec9
+gt4-20r60r	fdf4408e2dc89f1b	disc	5	83	0	0	0	0.00	0	0	0	20	0	0	yes	own	1	ca9c147fc72a48d6
+gt4-akasaka	bc8657eb0ee356d8	disc	6	263	0	0	0	0.00	3	0	8	180	0	0	yes	with the racing line	0	636f5e55bf48c830
+gt4-apricot	0d986dba16d3ded7	disc	5	207	0	0	0	0.00	1	0	2	194	0	0	yes	own	1	2e83bb0e6522ec44
+gt4-assisi	79b39fce551d1a36	disc	1	74	0	0	0	0.00	0	0	0	57	0	0	yes	none	0	20e6abba1bd48aa1
+gt4-autumn	08a3d729240e33a1	disc	5	196	0	0	0	0.00	0	0	1	93	0	0	yes	own	2	0f1105a30da8e486
+gt4-capri	ea132c040560309e	disc	3	240	0	0	7	3.27	0	2	1	98	0	0	yes	none	0	c2bfb2710d87f4d9
+gt4-deepforest	b3e6a782865e4478	disc	5	196	0	0	0	0.00	0	0	1	118	0	0	yes	own	1	87c4882f6d73a8c6
+gt4-fisco	126708cbaf6be783	disc	5	204	0	0	0	0.00	0	0	0	55	0	0	yes	own	1	fb03317f6abadc7f
+gt4-fisco-old	77c06525f80b7fa3	disc	5	181	0	0	0	0.00	0	0	0	54	0	0	yes	own	1	6a4c4aa2704edc9f
+gt4-fisco-slalom	4ec2abc54fec1c42	disc	1	3	2	0	0	0.00	0	0	0	2	0	0	yes	none	0	1204ab18166f0c60
+gt4-grandcanyon	82b327432314f172	disc	1	97	0	0	8	7.22	0	3	0	103	0	0	yes	none	0	00461667553b7899
+gt4-grandvalley	2196feb95e7fccef	disc	5	269	0	0	0	0.00	1	0	0	166	0	0	yes	with the racing line	1	86f78cbc6edeb1a3
+gt4-grandvalley-east	135a653cb3c45a9e	disc	5	160	0	0	0	0.00	0	0	2	91	0	0	yes	own	1	87f773c9bca91e4a
+gt4-gymkhana	c2b2b8e74a48bd7d	disc	1	4	0	0	0	0.00	0	0	0	1	1	1	no	none	0	af01702dce93cd01
+gt4-gymkhana-free	adad79b86e3a97c3	disc	1	5	0	0	0	0.00	0	0	0	1	4	4	no	none	0	505eb50de8e795a2
+gt4-gymkhana-maze	95b03ebd9b5db93b	disc	1	10	0	0	1	2.75	5	0	0	1	11	8	no	none	0	89cf401c993f05c9
+gt4-gymkhana-spiral-r	21742fa5744c40e2	route	1	15	0	0	0	0.00	0	0	0	1	2	2	no	none	0	cb8773259fe5e3be
+gt4-gymkhana-spral	e7f6f7d5ca4b1744	route	1	15	0	0	0	0.00	0	0	0	1	2	2	no	none	0	ca11f37ce1a34128
+gt4-gymkhana-super	3f1fce06b8ee4f62	disc	1	6	0	0	0	0.00	0	0	1	1	4	4	no	none	0	86059ea499add27e
+gt4-highspeedring	94d37fc5bfce5c4f	disc	5	139	0	0	0	0.00	0	0	3	30	0	0	yes	own	0	d07ab7905b3590fd
+gt4-hongkong	63cb532f7da8ba0a	disc	3	164	0	0	0	0.00	0	0	0	52	0	0	yes	none	0	92e4093cbf016264
+gt4-icerace	c4e4202f8c236b4c	disc	3	101	0	0	0	0.00	2	0	3	46	0	0	yes	none	0	c1ebb3fb4119bbf7
+gt4-infineon	a8e284d3b44496be	disc	5	232	0	0	0	0.00	1	0	0	156	0	0	yes	own	2	9fcfeb4837195592
+gt4-infineon-nascar	b32d295468401677	disc	5	180	0	0	0	0.00	0	0	2	94	0	0	yes	with the racing line	2	f4e7a36b61f92526
+gt4-kashiwa	816dc7e68035826a	disc	5	119	0	0	0	0.00	0	0	0	82	0	0	yes	own	1	955e9f8fcd550ea6
+gt4-laguna	fac2da3c34e97b57	disc	5	215	0	0	0	0.00	0	0	2	48	0	0	yes	own	1	83108d220a9354e4
+gt4-lasvegas	9afeb79c62d598c3	disc	2	16	0	0	4	8.01	0	2	0	7	0	0	yes	none	0	8dbf5e9370f2ff24
+gt4-midfield	72b6212b02d2672c	disc	5	174	0	0	0	0.00	1	0	1	115	0	0	yes	own	1	1b4344c1c7ec1112
+gt4-mini	1229a54b6faa6388	disc	6	132	0	0	0	0.00	0	0	1	37	0	0	yes	own	1	a1622e73d0d70faf
+gt4-montecarlo	9a3d2e924fd1bf41	disc	5	276	0	0	3	3.93	4	1	1	252	0	0	yes	with the racing line	1	cb750f80188a7960
+gt4-motegi	fe3deb85e019b56e	disc	5	243	0	0	0	0.00	0	0	3	135	0	0	yes	own	2	04ecdf979ef6e2f5
+gt4-motegi-east	1efac1825ed15c79	disc	3	135	0	0	0	0.00	0	0	4	93	0	0	yes	none	0	f7686f18ee9c729a
+gt4-motegi-west	615705267ae1b753	disc	5	67	0	0	0	0.00	0	0	0	41	0	0	yes	own	1	7fdd48bb886f187f
+gt4-new-fisco	404e50961b21f4cd	disc	5	262	0	0	0	0.00	0	0	0	36	0	0	yes	own	1	f35d2801c7f0a744
+gt4-new-fisco-gt	95cff0a9e1a7f25f	disc	5	250	0	0	0	0.00	0	0	1	36	0	0	yes	with the racing line	1	246f65a12c10b212
+gt4-newyork	860ce20b44658875	disc	5	227	0	0	0	0.00	0	0	5	53	0	0	yes	own	0	8f97d3e0c8387334
+gt4-nurburgring	379ab163c8a0927a	disc	5	982	0	0	0	0.00	2	0	4	284	0	0	yes	own	3	ec2a98df2696c558
+gt4-nursnow	a421177657bb822e	disc	3	246	0	0	0	0.00	0	0	1	200	0	0	yes	none	0	ece632534cd2c280
+gt4-oval	1f69048124739834	disc	5	72	0	0	0	0.00	0	0	0	58	0	0	yes	own	2	6cb9c42a096a9832
+gt4-paris-rally	cd1911c3b2b7b6a7	disc	3	115	0	0	0	0.00	1	0	1	39	0	0	yes	none	0	df5d53a9d7360f55
+gt4-paris-tarmac	96efb05a3839cac2	disc	5	225	0	0	0	0.00	4	0	1	47	0	0	yes	own	2	52e83d7f26e48b71
+gt4-r-20r60r	88ad454399608dcc	disc	5	82	0	0	0	0.00	0	0	0	21	0	0	yes	own	1	b52d3f60dfc08333
+gt4-r-akasaka	4b16a646d1abeab9	disc	6	280	0	0	0	0.00	1	0	0	183	0	0	yes	own	1	2ba6b694bed7d2fc
+gt4-r-apricot	ff67f45087d119c3	disc	5	197	0	0	0	0.00	1	0	0	193	0	0	yes	with the racing line	1	e606eefbcf365997
+gt4-r-assisi	506e311fb4b1a68a	disc	3	230	0	0	0	0.00	0	0	0	56	0	0	yes	none	0	0dc09b922e3f5269
+gt4-r-autumn	a851be7cf8843a82	disc	5	209	0	0	0	0.00	0	0	1	89	0	0	yes	own	2	d7ddcded3989e68b
+gt4-r-capri	226682de9e6faee2	disc	3	234	0	0	14	1.40	10	3	1	100	0	0	yes	none	0	c6ae1a43de648f45
+gt4-r-deepforest	473dbd2172f09c99	disc	5	206	0	0	0	0.00	0	0	3	113	0	0	yes	own	1	174f317c261463da
+gt4-r-grandcanyon	3597b3559e0b542c	disc	1	88	0	0	5	3.71	2	2	0	106	0	0	yes	none	0	7512c2a3cad723c5
+gt4-r-grandvalley	1f2dc5652d81625c	disc	5	267	0	0	0	0.00	0	0	1	162	0	0	yes	own	1	5cf965d1ff6cf313
+gt4-r-grandvalley-east	0b9f763464ae2617	disc	5	165	0	0	0	0.00	0	0	1	87	0	0	yes	with the racing line	1	7490874f5e6c94f3
+gt4-r-highspeedring	e9dd8819cb2833c2	disc	5	132	0	0	0	0.00	0	0	2	31	0	0	yes	own	1	b5c6d7008d805d59
+gt4-r-hongkong	63481c089ac76ae8	disc	5	242	0	0	0	0.00	0	0	3	51	0	0	yes	own	1	c412e5fcae423282
+gt4-r-icerace	65b0568188765426	disc	3	98	0	0	0	0.00	2	0	0	44	0	0	yes	none	0	de8094de43aec7ea
+gt4-r-kashiwa	6adb69f2c293561c	disc	5	122	0	0	0	0.00	0	0	0	77	0	0	yes	own	1	d23ab17161c84ba0
+gt4-r-midfield	99f27be37087c929	disc	5	171	0	0	0	0.00	0	0	4	110	0	0	yes	own	1	f91672190b825bf8
+gt4-r-mini	f4e43d98ef95fce2	disc	5	106	0	0	0	0.00	0	0	0	39	0	0	yes	own	0	1b9f543c0d7251ff
+gt4-r-newyork	c807222ae12255eb	disc	5	235	0	0	0	0.00	3	0	3	56	0	0	yes	own	1	c92c81ae91cdfe67
+gt4-r-nursnow	f5b441f7aa152260	disc	3	239	0	0	0	0.00	2	0	2	200	0	0	yes	none	0	2f785de7612a1159
+gt4-r-paris-rally	e7cc496159a7ad4e	disc	3	174	0	0	0	0.00	0	0	2	37	0	0	yes	none	0	7bde0e5a7bceb51a
+gt4-r-paris-tarmac	fa0ff91c2f28c58e	disc	5	265	0	0	0	0.00	1	0	8	45	0	0	yes	own	3	4a81f6879ad147a6
+gt4-r-route5	1247fd65a57922d3	disc	3	137	0	0	0	0.00	2	0	0	129	0	0	yes	none	0	0e07dbb5f0292cdd
+gt4-r-route5-club	6265678bc0ba851c	disc	3	93	0	0	0	0.00	3	0	3	89	0	0	yes	none	0	446aad55aed3099e
+gt4-r-seattle	495e491270df3f08	disc	5	235	0	0	0	0.00	0	0	0	129	0	0	yes	own	1	c0639fbd57e92acb
+gt4-r-seoul	1644c7fb48af366b	disc	5	149	0	0	0	0.00	0	0	4	22	0	0	yes	own	0	647677cf5015ff8b
+gt4-r-smtsouth	8a9381911f203fec	disc	3	88	0	0	0	0.00	0	0	0	52	0	0	yes	none	0	ea52ea4d77dcfd1e
+gt4-r-tahiti-maze	9e74216c053df582	disc	3	205	0	0	0	0.00	1	0	3	176	0	0	yes	none	0	537086c1330ff5c8
+gt4-r-trialmt	5d1dcf6697563a1f	disc	5	247	0	0	0	0.00	0	0	2	174	0	0	yes	own	2	5e244ad14ef7c1d6
+gt4-r-yosemite	f78c1d783a9e07cd	disc	5	250	0	0	0	0.00	1	0	4	39	0	0	yes	own	0	c009101ad4adba73
+gt4-r-yosemite-dirt	42e1227405dacd86	disc	3	173	0	0	0	0.00	2	0	2	97	0	0	yes	none	0	f49eaef95a2ca9f9
+gt4-r-yosemite-dirt-short	509341f6840e4092	disc	3	102	0	0	0	0.00	0	0	0	62	0	0	yes	none	0	35c07272bf43d9aa
+gt4-route5	e0a847239f1e6ace	disc	5	218	0	0	2	0.75	1	0	0	130	0	0	yes	own	1	a691d5d3aaee6437
+gt4-route5-club	27320d73cf95d795	disc	5	146	0	0	1	0.75	3	0	2	86	0	0	yes	own	1	c553813b0a90ebf6
+gt4-sarthe	0c5fa020eb617e89	disc	5	416	0	0	0	0.00	0	0	6	53	0	0	yes	own	1	a50a5a6182332a7c
+gt4-sarthe-old	a64149cd5adc2b5c	disc	5	393	0	0	0	0.00	0	0	10	53	0	0	yes	own	1	cd52737c84f50124
+gt4-sarthe-old24	f9dab112d5f8fb71	disc	5	393	0	0	0	0.00	0	0	10	53	0	0	yes	own	1	cd52737c84f50124
+gt4-sarthe24	5783571cb91c71a9	disc	5	416	0	0	0	0.00	0	0	6	53	0	0	yes	own	1	a50a5a6182332a7c
+gt4-seattle	3856f9862bfb92cf	disc	5	226	0	0	0	0.00	0	0	1	120	0	0	yes	own	2	2e3c064a861e9318
+gt4-seoul	6306a54fa6f9a3c7	disc	3	88	0	0	0	0.00	1	0	4	20	0	0	yes	none	0	58e5ef8ff7ed952a
+gt4-smtsouth	a28944193d35aa6c	disc	4	127	0	0	0	0.00	0	0	0	52	0	0	yes	none	0	4860578df06aa7db
+gt4-ss-brooklyn	c8d4d81f306a4304	made	1	19	0	0	13	7.47	0	5	0	10	0	0	yes	none	0	2fde3fb32de12238
+gt4-ss-forum	c73ced8688d482d1	made	1	13	0	0	2	1.73	1	1	0	10	0	0	no	none	0	d76e4318caf5d8c0
+gt4-ss-fremont	5e88e03bf921e78d	made	1	45	0	0	15	6.38	0	4	0	10	0	0	yes	none	0	3a7c619f8e565eae
+gt4-ss-gion	445ed0f321be231d	route	1	69	0	0	28	3.39	0	0	0	53	4	4	no	none	0	e8e04473607c90f3
+gt4-ss-grandcanyon	fda065976ef67c27	route	1	39	0	0	3	8.57	4	0	0	10	0	0	no	none	0	effa7878d81a9122
+gt4-ss-louisburg	1ed8889a1c63efd2	made	1	32	0	0	5	5.71	0	2	0	1	0	0	yes	none	0	6eb49b479405cf63
+gt4-ss-nanzenji	98e6b7559b24154d	made	1	27	0	0	17	7.02	0	5	0	13	0	0	yes	none	0	cda5fb99beb3fd24
+gt4-ss-rialt	2fa5a23162bfff0b	made	1	50	0	0	28	9.32	0	10	0	9	0	0	yes	none	0	9e35f92952c6b435
+gt4-ss-sagano	076a6f6289c9a824	made	1	23	0	0	11	4.76	0	4	0	21	0	0	yes	none	0	25b2df3ef84b4fc7
+gt4-ss-sanmarco	52b36d63a87019a8	made	1	49	0	0	18	6.39	0	6	0	16	0	0	yes	none	0	2c336b6ed5a365e1
+gt4-ss-shibuya	83a3799a284d746e	made	1	13	0	0	9	4.12	0	3	0	9	0	0	no	none	0	972c4b3ff19fa550
+gt4-ss-snow	1094f49a13fd5007	made	1	140	0	0	16	6.71	0	6	0	40	0	0	yes	none	0	30e84808b3a16b55
+gt4-ss-times	3b5de84855999d73	made	1	173	0	0	16	4.31	0	4	0	9	0	0	yes	none	0	bf6e2f4b73e35a2b
+gt4-ss-tsukiji	40342450158486e4	made	1	21	0	0	4	0.79	0	1	0	29	0	0	yes	none	0	ce3fb4b5bb77ff02
+gt4-ss-tsumago	4a82fdc79e774fc0	route	1	69	0	0	1	0.29	0	0	0	16	0	0	yes	none	0	50046a0ca7ae899c
+gt4-suzuka	2f834d4f6c668a12	disc	5	290	0	0	0	0.00	0	0	1	81	0	0	yes	own	1	0c4c2fda831fad89
+gt4-suzuka-east	b278135228852c66	disc	5	137	0	0	0	0.00	0	0	1	28	0	0	yes	own	1	df99ddbaf4764271
+gt4-suzuka-west	789d8a1e61324bfc	disc	3	120	0	0	0	0.00	0	0	1	52	0	0	yes	none	0	45ad88a6fe6d6dcf
+gt4-tahiti-maze	63cce8c3c56311b8	disc	3	205	0	0	0	0.00	1	0	2	171	0	0	yes	none	0	c789db6b7fcd7b85
+gt4-testcourse	cffc4c8603d714c5	disc	5	247	0	0	0	0.00	0	0	0	100	0	0	yes	own	0	ea2a5a5d8150b234
+gt4-testcourse-1000m	f02e9ed2209e1e69	disc	5	245	0	1	0	0.00	0	0	0	100	0	0	yes	own	0	398d3b081afa1862
+gt4-testcourse-100m	2ec66bf30f2e21c6	route	1	516	0	0	0	0.00	0	0	0	100	0	0	yes	none	0	fc2ace0cf5f4e584
+gt4-testcourse-200m	abe8b9ec43f899e3	disc	5	245	0	1	0	0.00	0	0	0	100	0	0	yes	own	0	3f5b1827dd9cb514
+gt4-testcourse-500m	8015bd5de59c0478	disc	5	245	0	1	0	0.00	0	0	0	100	0	0	yes	own	0	38d48672dc67fa08
+gt4-trialmt	e3b951bdbc823078	disc	5	200	0	0	0	0.00	0	0	2	166	0	0	yes	own	0	2e8b748e8d3f7a46
+gt4-tsukuba	8ffd51e55868a49b	disc	5	147	0	0	0	0.00	0	0	1	58	0	0	yes	own	0	7ce325d932f2f58b
+gt4-tsukuba-wet	e77851684fee3b27	disc	5	147	0	0	0	0.00	0	0	1	58	0	0	yes	own	0	7ce325d932f2f58b
+gt4-yosemite	1834f2f95eed379d	disc	5	246	0	0	0	0.00	0	0	0	39	0	0	yes	own	0	67ef8c32ad358e42
+gt4-yosemite-dirt	b1b5b824d06182f9	disc	3	155	0	0	0	0.00	1	0	0	96	0	0	yes	none	0	bc46da9b781a8457
+gt4-yosemite-dirt-short	806d3eebafe3e14b	disc	3	101	0	0	0	0.00	2	0	0	64	0	0	yes	none	0	79a85c93e65c04a2

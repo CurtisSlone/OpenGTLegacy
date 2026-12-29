@@ -1,0 +1,49 @@
+{
+ "title": "gt1",
+ "name": "CarNormal",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/CarNormal",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): the corner normals (face words 1-2) go through MVMVA with the view light matrix for the reflection overlay UVs (CAR-FORMAT.md 2.8); stored length 3,992..4,007 (45 zero normals)",
+   "role": "normal x",
+   "scale": 0.000244140625,
+   "unit": "1 (Q12)",
+   "path": "title.car_lod.normal.x"
+  },
+  {
+   "name": "y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): the corner normals (face words 1-2) go through MVMVA with the view light matrix for the reflection overlay UVs (CAR-FORMAT.md 2.8); stored length 3,992..4,007 (45 zero normals)",
+   "role": "normal y",
+   "scale": 0.000244140625,
+   "unit": "1 (Q12)",
+   "path": "title.car_lod.normal.y"
+  },
+  {
+   "name": "z",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): the corner normals (face words 1-2) go through MVMVA with the view light matrix for the reflection overlay UVs (CAR-FORMAT.md 2.8); stored length 3,992..4,007 (45 zero normals)",
+   "role": "normal z",
+   "scale": 0.000244140625,
+   "unit": "1 (Q12)",
+   "path": "title.car_lod.normal.z"
+  },
+  {
+   "name": "w",
+   "at": 6,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "loaded as two words into a GTE vector (lwc2 VXY / VZ): the GTE takes VZ from the low half only; 0 on all",
+   "role": "unread"
+  }
+ ]
+}

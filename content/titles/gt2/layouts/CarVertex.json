@@ -1,0 +1,46 @@
+{
+ "title": "gt2",
+ "name": "CarVertex",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/CarVertex",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800616A8 / 80063E04 (LWC2 VXY0)",
+   "role": "x (+x right)",
+   "unit": "LOD vertex units",
+   "path": "title.car_model.car_vertex.x"
+  },
+  {
+   "name": "y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "LWC2 VXY0",
+   "role": "y (+y up)",
+   "unit": "LOD vertex units",
+   "path": "title.car_model.car_vertex.y"
+  },
+  {
+   "name": "z",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "LWC2 VZ0",
+   "role": "z (-z front)",
+   "unit": "LOD vertex units",
+   "path": "title.car_model.car_vertex.z"
+  },
+  {
+   "name": "pad",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "lands in VZ0 upper half (GTE ignores it); 0 in all",
+   "role": "pad"
+  }
+ ]
+}

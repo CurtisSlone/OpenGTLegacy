@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuColorNameEnd",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuColorNameEnd",
+ "fields": [
+  {
+   "name": "nul",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "color names (.cclatain slot 5, .ccjapanese slot 4): ovl4 8002239C returns file + offset[k]; 800223B0 copies the text to the caller's buffer until the terminator (D_800A8A7C picks bytes or 16-bit units); .cclatain terminator; 0",
+   "role": "NUL",
+   "path": "title.menu.menu_color_name_end.nul"
+  }
+ ]
+}

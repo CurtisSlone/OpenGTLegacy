@@ -1,0 +1,18 @@
+version: 1
+id: gtl-event-open-beetle
+name: "Beetle and Golf Trophy"
+entry:
+  tags: [vwsmall]
+opponents:
+  pace_s: [104, 124]
+races:
+  - laps: 2
+    courses: [gt4-hongkong, gt2-autumn, gt3-deepforest, gt1-autumn]
+  - laps: 2
+    courses: [gt2-testline, gt4-highspeedring, gt1-testline, gt3-midfield]
+  - laps: 2
+    courses: [gt3-r-route5-dry, gt1-rev-highway, gt2-rhighway, gt4-r-route5]
+  - laps: 2
+    courses: [gt2-rev_mountain, gt1-rev-mountain, gt3-r-trialmt, gt4-r-trialmt]
+prize:
+  cars: [gt3-vw0025, gt4-vw--0016, gt2-gvnbn]

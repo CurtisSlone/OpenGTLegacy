@@ -1,0 +1,39 @@
+{
+ "title": "gt3",
+ "name": "Gt3AdsInfHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3AdsInfHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "\"MADS\", 1 (AdsInf.unk_00; not checked)",
+   "unit": "",
+   "evidence": "AdsInf.unk_00[8]: no access",
+   "path": "",
+   "len": 8
+  },
+  {
+   "name": "base",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0 in the file)",
+   "unit": "",
+   "evidence": "ads_inf_relocate (gt3-decomp T466 / T467 (BgmTrack, BgmMarkers, AdsInf, MusicInf))",
+   "path": "title.bgm.ads_inf_header.base"
+  },
+  {
+   "name": "total",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "tracks of all groups (31)",
+   "unit": "",
+   "evidence": "AdsInf.total",
+   "path": "title.bgm.ads_inf_header.total"
+  }
+ ]
+}

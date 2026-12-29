@@ -1,0 +1,14 @@
+[package]
+name = "catalog"
+description = "The content catalog: every installed car and course of every OVol root, from each volume's Catalog record, with the makers' names and the insertion marks. Below menu, screens and game: the Dealerships, the Showroom, CourseRunner and Arcade read the same lists."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-core.workspace = true
+ovol.workspace = true
+
+[lints]
+workspace = true

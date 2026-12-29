@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuLicenceInfoText",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuLicenceInfoText",
+ "fields": [
+  {
+   "name": "byte",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; NUL-terminated strings at the offsets: Japanese (language 0) through resident 8006EBE8 (byte pairs to 8007F09C, Shift-JIS), others drawn with the arcade fonts (8004CDB4, 8004D00C, 8004D20C); every text byte is in a referenced string",
+   "role": "text byte (NUL ends a string)",
+   "path": "title.menu.menu_licence_info_text.byte"
+  }
+ ]
+}

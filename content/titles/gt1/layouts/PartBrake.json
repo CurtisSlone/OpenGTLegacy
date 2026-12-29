@@ -1,0 +1,127 @@
+{
+ "title": "gt1",
+ "name": "PartBrake",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartBrake",
+ "tables": [
+  "BRAKE"
+ ],
+ "fields": [
+  {
+   "name": "torque_front",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; descriptor 80093F80 -> spec+0x60",
+   "role": "front brake torque",
+   "unit": "N.m",
+   "scale": 98.0,
+   "path": "car.spec.brakes.torque_nm.0"
+  },
+  {
+   "name": "torque_rear",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; descriptor 80093F80 -> spec+0x61",
+   "role": "rear brake torque",
+   "unit": "N.m",
+   "scale": 98.0,
+   "path": "car.spec.brakes.torque_nm.1"
+  },
+  {
+   "name": "handbrake",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; descriptor 80093F80 -> spec+0x63",
+   "role": "handbrake torque",
+   "unit": "N.m",
+   "scale": 98.0,
+   "path": "car.spec.brakes.handbrake_nm"
+  },
+  {
+   "name": "car",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C038 lh at table 800941B9[block]; GTMENU part list 80011294 compares it with the garage car + 1",
+   "role": "car (SPEC record + 1)",
+   "path": "title.part_brake.head.car"
+  },
+  {
+   "name": "stage",
+   "at": 3,
+   "ty": "i8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C098 lb at table 800941D1[block] (part check 8004AEF4, settings 80041B38); GTMENU part list 80011294 skips -1",
+   "role": "shop stage (-1 stock)",
+   "path": "title.part_brake.head.stage"
+  },
+  {
+   "name": "price",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU value sum 80012F78 and part price 80015424 (lw)",
+   "role": "price",
+   "unit": "Cr",
+   "scale": 0.01,
+   "path": "title.part_brake.head.price_cr"
+  },
+  {
+   "name": "name_index",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; GTMAIN 8006C0D4 returns the word address",
+   "role": "model name (string index)",
+   "path": "title.part_brake.head.name"
+  },
+  {
+   "name": "name_list",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 0 on all",
+   "role": "trailer list of the name (0)",
+   "path": "title.part_brake.head.name_list"
+  },
+  {
+   "name": "grade_index",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string (second word)",
+   "role": "grade name (string index)",
+   "path": "title.part_brake.head.grade"
+  },
+  {
+   "name": "grade_list",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 1 on all",
+   "role": "trailer list of the grade (1)",
+   "path": "title.part_brake.head.grade_list"
+  },
+  {
+   "name": "pad06",
+   "at": 6,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no load of +0x06 / +0x07 in the BRAKE readers (car is lh +0x04)",
+   "role": "zero (unread)",
+   "len": 2
+  },
+  {
+   "name": "pad14",
+   "at": 20,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "after the grade word; no load of +0x14..+0x17 in the BRAKE readers",
+   "role": "zero (unread)",
+   "len": 4
+  }
+ ]
+}

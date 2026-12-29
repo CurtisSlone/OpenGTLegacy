@@ -1,0 +1,22 @@
+version: 1
+id: gtl-event-pro-euro
+name: "Euro League"
+entry:
+  countries: [GB, DE, FR, IT, SE, ES, BE, NL]
+  power_hp: { max: 500 }
+opponents:
+  pace_s: [88.5, 93]
+races:
+  - laps: 4
+    courses: [gt2-roma, gt3-rome, gt1-circuit, gt4-seoul]
+  - laps: 4
+    courses: [gt4-midfield, gt2-parma, gt3-midfield, gt1-short]
+  - laps: 4
+    courses: [gt1-autumn, gt2-autumn, gt4-autumn, gt3-trialmt]
+  - laps: 4
+    courses: [gt3-apricot, gt2-new_parmas, gt4-apricot, gt1-mountain]
+  - laps: 3
+    courses: [gt2-rev_circuit, gt1-rev-circuit, gt3-r-grandvalley, gt4-r-grandvalley]
+title_bonus: 40000
+prize:
+  cars: [gt4-mbnz0003, gt2-buc1n, gt3-mb0010]

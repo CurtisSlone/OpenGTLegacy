@@ -1,0 +1,192 @@
+{
+ "title": "gt1",
+ "name": "PartRacing",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartRacing",
+ "tables": [
+  "RACING"
+ ],
+ "fields": [
+  {
+   "name": "track_front",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (u16); descriptor 80093FE0 -> spec+0x14",
+   "role": "front track",
+   "unit": "m",
+   "path": "car.spec.body.track_m.0",
+   "scale": 0.001
+  },
+  {
+   "name": "track_rear",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (u16); descriptor 80093FE0 -> spec+0x16",
+   "role": "rear track",
+   "unit": "m",
+   "path": "car.spec.body.track_m.1",
+   "scale": 0.001
+  },
+  {
+   "name": "width",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (u16); descriptor 80093FE0 -> spec+0x0C",
+   "role": "body width",
+   "unit": "m",
+   "path": "car.spec.body.width_m",
+   "scale": 0.001
+  },
+  {
+   "name": "cd",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; descriptor 80093FE0 -> spec+0x62",
+   "role": "drag coefficient",
+   "scale": 0.01,
+   "path": "car.spec.aero.cd"
+  },
+  {
+   "name": "weight",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 2: spec field x v / 100 (multiply, x 0x51EB851F >> 5) on u16 spec+0x5A; descriptor 80093FE0",
+   "role": "weight multiplier",
+   "unit": "%",
+   "path": "title.part_racing.weight_pct"
+  },
+  {
+   "name": "downforce_front_default",
+   "at": 8,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN settings 800432F0 (ranges), 80042AF0 (reset); GTMENU part fit 80031C44 (defaults): -> EQUIP +0x41 -> spec+0x88 (8006BC2C; Spec P)",
+   "role": "front downforce default",
+   "path": "title.part_racing.downforce_front.default"
+  },
+  {
+   "name": "downforce_rear_default",
+   "at": 9,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN settings 800432F0 (ranges), 80042AF0 (reset); GTMENU part fit 80031C44 (defaults): -> EQUIP +0x4E -> spec+0x89",
+   "role": "rear downforce default",
+   "path": "title.part_racing.downforce_rear.default"
+  },
+  {
+   "name": "downforce_front_min",
+   "at": 10,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN settings 800432F0 (ranges), 80042AF0 (reset); GTMENU part fit 80031C44 (defaults)",
+   "role": "front downforce min",
+   "path": "title.part_racing.downforce_front.min"
+  },
+  {
+   "name": "downforce_front_max",
+   "at": 11,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN settings 800432F0 (ranges), 80042AF0 (reset); GTMENU part fit 80031C44 (defaults)",
+   "role": "front downforce max",
+   "path": "title.part_racing.downforce_front.max"
+  },
+  {
+   "name": "downforce_rear_min",
+   "at": 12,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN settings 800432F0 (ranges), 80042AF0 (reset); GTMENU part fit 80031C44 (defaults)",
+   "role": "rear downforce min",
+   "path": "title.part_racing.downforce_rear.min"
+  },
+  {
+   "name": "downforce_rear_max",
+   "at": 13,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN settings 800432F0 (ranges), 80042AF0 (reset); GTMENU part fit 80031C44 (defaults)",
+   "role": "rear downforce max",
+   "path": "title.part_racing.downforce_rear.max"
+  },
+  {
+   "name": "car",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C038 lh at table 800941B9[block]; GTMENU part list 80011294 compares it with the garage car + 1",
+   "role": "car (SPEC record + 1)",
+   "path": "title.part_racing.head.car"
+  },
+  {
+   "name": "shop_name",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part name 80014DC0: indexes the shop-name pointer table 800585CC (lbu +0x1C; 0 on all)",
+   "role": "shop name variant (index in the kind's name table)",
+   "path": "title.part_racing.head.shop_name"
+  },
+  {
+   "name": "price",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU value sum 80012F78 and part price 80015424 (lw)",
+   "role": "price",
+   "unit": "Cr",
+   "scale": 0.01,
+   "path": "title.part_racing.head.price_cr"
+  },
+  {
+   "name": "name_index",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; GTMAIN 8006C0D4 returns the word address",
+   "role": "model name (string index)",
+   "path": "title.part_racing.head.name"
+  },
+  {
+   "name": "name_list",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 0 on all",
+   "role": "trailer list of the name (0)",
+   "path": "title.part_racing.head.name_list"
+  },
+  {
+   "name": "grade_index",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string (second word)",
+   "role": "grade name (string index)",
+   "path": "title.part_racing.head.grade"
+  },
+  {
+   "name": "grade_list",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 1 on all",
+   "role": "trailer list of the grade (1)",
+   "path": "title.part_racing.head.grade_list"
+  },
+  {
+   "name": "pad1d",
+   "at": 29,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no load of +0x1D..+0x1F in the RACING readers",
+   "role": "zero (unread)",
+   "len": 3
+  }
+ ]
+}

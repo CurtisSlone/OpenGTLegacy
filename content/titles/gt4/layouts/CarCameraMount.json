@@ -1,0 +1,86 @@
+{
+ "title": "gt4",
+ "name": "CarCameraMount",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarCameraMount",
+ "fields": [
+  {
+   "name": "eye_x",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "eye point in the model frame turned half a turn about x, m",
+   "evidence": "0037B580 (on-board camera, CameraSys)",
+   "unit": "m",
+   "path": "title.gt4.car.car_camera_mount.eye_x"
+  },
+  {
+   "name": "eye_y",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "eye point in the model frame turned half a turn about x, m",
+   "evidence": "0037B580 (on-board camera, CameraSys)",
+   "unit": "m",
+   "path": "title.gt4.car.car_camera_mount.eye_y"
+  },
+  {
+   "name": "eye_z",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "eye point in the model frame turned half a turn about x, m",
+   "evidence": "0037B580 (on-board camera, CameraSys)",
+   "unit": "m",
+   "path": "title.gt4.car.car_camera_mount.eye_z"
+  },
+  {
+   "name": "rot_x",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "rotation about x, y, z (pitch positive down)",
+   "evidence": "0037B580 (on-board camera, CameraSys)",
+   "unit": "deg",
+   "path": "title.gt4.car.car_camera_mount.rot_x"
+  },
+  {
+   "name": "rot_y",
+   "at": 16,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "rotation about x, y, z (pitch positive down)",
+   "evidence": "0037B580 (on-board camera, CameraSys)",
+   "unit": "deg",
+   "path": "title.gt4.car.car_camera_mount.rot_y"
+  },
+  {
+   "name": "rot_z",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "rotation about x, y, z (pitch positive down)",
+   "evidence": "0037B580 (on-board camera, CameraSys)",
+   "unit": "deg",
+   "path": "title.gt4.car.car_camera_mount.rot_z"
+  },
+  {
+   "name": "inv_tan_half_fov",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "1 / tan(fov / 2); fov = 2 atan(1 / v); +inf unused",
+   "evidence": "0037B580 (on-board camera, CameraSys)",
+   "path": "title.gt4.car.car_camera_mount.inv_tan_half_fov"
+  },
+  {
+   "name": "flags",
+   "at": 28,
+   "ty": "u32",
+   "status": "p",
+   "role": "bit 2 no head sway; other bits not traced",
+   "evidence": "0037B580 (on-board camera, CameraSys)",
+   "path": "title.gt4.car.car_camera_mount.flags"
+  }
+ ]
+}

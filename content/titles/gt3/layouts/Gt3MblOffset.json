@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3MblOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3MblOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "page / item offset (the page table, a page's or a multi item's list)",
+   "unit": "bytes",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager)",
+   "path": "title.menu.mbl_offset.offset"
+  }
+ ]
+}

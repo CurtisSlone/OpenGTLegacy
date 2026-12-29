@@ -1,0 +1,29 @@
+{
+ "title": "gt3",
+ "name": "Gt3Slot25",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Slot25",
+ "fields": [
+  {
+   "name": "number",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "role": "u32 1..7 in the first word, 0 elsewhere",
+   "unit": "",
+   "evidence": "CourseData.unk_64 is only relocated (GT3.md 5)",
+   "path": ""
+  },
+  {
+   "name": "rest",
+   "at": 4,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "zero",
+   "path": "",
+   "len": 12
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "title": "gt2",
+ "name": "SndSeqVolume",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndSeqVolume",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80079654 (per tick and track) reads the event stream; code byte 0..31 (bits 5-7 clear): switch on the code; code 4",
+   "role": "volume (4)",
+   "path": "title.sound.snd_seq_volume.code"
+  },
+  {
+   "name": "volume",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80079654 (per tick and track) reads the event stream; code byte 0..31 (bits 5-7 clear): switch on the code; channel +8 = D_8008FDFC[v], channel level +10 = song level x that >> 14",
+   "role": "channel volume (index into the volume curve)",
+   "path": "title.sound.snd_seq_volume.volume"
+  }
+ ]
+}

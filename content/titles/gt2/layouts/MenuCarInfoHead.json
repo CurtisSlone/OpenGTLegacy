@@ -1,0 +1,33 @@
+{
+ "title": "gt2",
+ "name": "MenuCarInfoHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCarInfoHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "resident 80060908 loads slot 1 (/.carinfoa) to D_801C8E38; 80060934 reads +4 only; \"CAR\\0\"",
+   "role": "tag"
+  },
+  {
+   "name": "count",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80060908 loads slot 1 (/.carinfoa) to D_801C8E38; 80060934 (binary search bound)",
+   "role": "cars",
+   "path": "title.menu.menu_car_info_head.count"
+  },
+  {
+   "name": "w06",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "resident 80060908 loads slot 1 (/.carinfoa) to D_801C8E38; no reader; 0",
+   "role": "zero"
+  }
+ ]
+}

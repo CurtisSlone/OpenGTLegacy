@@ -1,0 +1,48 @@
+{
+ "title": "gt3",
+ "name": "Gt3Vls0Point",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Vls0Point",
+ "fields": [
+  {
+   "name": "parts",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the visible-node list {u16 n, u16 node[n]} (P4: was read as the fourth word)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_point.parts"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "view point x",
+   "unit": "m",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_point.x"
+  },
+  {
+   "name": "y",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "view point y",
+   "unit": "m",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_point.y"
+  },
+  {
+   "name": "z",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "view point z",
+   "unit": "m",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_point.z"
+  }
+ ]
+}

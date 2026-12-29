@@ -1,0 +1,63 @@
+{
+ "title": "gt4",
+ "name": "SpecdbBrake",
+ "size": 6,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbBrake",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_brake.price"
+  },
+  {
+   "name": "stage",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage (0 stock)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_brake.stage"
+  },
+  {
+   "name": "brake_front",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "one wheel brake torque; N.m = raw x 98",
+   "evidence": "00361908 m178",
+   "scale": 98.0,
+   "unit": "N.m",
+   "path": "car.spec.brakes.torque_nm.0"
+  },
+  {
+   "name": "brake_rear",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "00361908",
+   "scale": 98.0,
+   "unit": "N.m",
+   "path": "car.spec.brakes.torque_nm.1"
+  },
+  {
+   "name": "handbrake",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "handbrake torque",
+   "evidence": "00361908 m178[2]",
+   "scale": 98.0,
+   "unit": "N.m",
+   "path": "car.spec.brakes.handbrake_nm"
+  }
+ ],
+ "tables": [
+  "BRAKE"
+ ]
+}

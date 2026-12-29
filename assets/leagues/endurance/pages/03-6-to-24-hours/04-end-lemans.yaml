@@ -1,0 +1,14 @@
+version: 1
+id: gtl-event-end-lemans
+name: "Le Mans 24 Hours"
+entry:
+  tags: [lmp, gtcar]
+opponents:
+  level: s
+  pace_s: [81, 83.5]
+races:
+  - minutes: 1440
+    courses: [gt4-sarthe24, gt3-testcourse, gt2-rev_circuit, gt1-special-stage-city]
+pays: [500000, 300000, 200000, 140000, 100000, 60000]
+prize:
+  cars: [gt4-bntl0001, gt2-t2h9r]

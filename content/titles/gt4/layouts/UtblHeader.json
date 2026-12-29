@@ -1,0 +1,56 @@
+{
+ "title": "gt4",
+ "name": "UtblHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/UtblHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'UTBL'",
+   "evidence": "GT3 Revisited text.md:56 (UTBL, jis2uni.dat)",
+   "path": "title.gt4.misc.utbl_header.magic"
+  },
+  {
+   "name": "rows",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "row count",
+   "evidence": "GT3 Revisited text.md:56 (UTBL, jis2uni.dat)",
+   "path": "title.gt4.misc.utbl_header.rows"
+  },
+  {
+   "name": "codes",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "code count",
+   "evidence": "GT3 Revisited text.md:56 (UTBL, jis2uni.dat)",
+   "path": "title.gt4.misc.utbl_header.codes"
+  },
+  {
+   "name": "row_table",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the rows",
+   "evidence": "GT3 Revisited text.md:56 (UTBL, jis2uni.dat)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.utbl_header.row_table"
+  },
+  {
+   "name": "data",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the u16 Unicode values",
+   "evidence": "GT3 Revisited text.md:56 (UTBL, jis2uni.dat)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.utbl_header.data"
+  }
+ ],
+ "note": "font/jis2uni.dat: a JIS / Shift-JIS to Unicode table"
+}

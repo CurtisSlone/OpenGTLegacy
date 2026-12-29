@@ -1,0 +1,43 @@
+{
+ "title": "gt1",
+ "name": "TrackVertex",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackVertex",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "draw lwc2 VXY0 (80010200); walls 80024300 and the grid read word 0 as (x, z) against (point - center & 0xFFF00000) >> 8",
+   "role": "x from the section origin",
+   "unit": "vertex units"
+  },
+  {
+   "name": "z",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as x",
+   "role": "z from the section origin",
+   "unit": "vertex units"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "draw lwc2 VZ0 (80010204)",
+   "role": "height",
+   "unit": "vertex units"
+  },
+  {
+   "name": "pad",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the draw loads word 1 into VZ0, which keeps the low 16 bits only (GTE); no other read of +6 found",
+   "role": "pad"
+  }
+ ]
+}

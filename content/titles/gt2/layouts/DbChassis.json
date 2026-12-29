@@ -1,0 +1,142 @@
+{
+ "title": "gt2",
+ "name": "DbChassis",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbChassis",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "record key",
+   "role": "owner car ID",
+   "path": "title.cardb.db_chassis.owner"
+  },
+  {
+   "name": "front_weight",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092314[0x12<-0x04]",
+   "role": "front weight",
+   "unit": "fraction",
+   "path": "car.spec.body.front_weight",
+   "scale": 0.01
+  },
+  {
+   "name": "unread_05",
+   "at": 5,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader; {0,1} (88 cars set)",
+   "role": "unread"
+  },
+  {
+   "name": "grip_f",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x17E<-0x06]; 80031954 (0 -> 100)",
+   "role": "chassis grip F",
+   "unit": "fraction",
+   "path": "car.spec.body.chassis_grip.0",
+   "scale": 0.01
+  },
+  {
+   "name": "grip_r",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x17F<-0x07]",
+   "role": "chassis grip R",
+   "unit": "fraction",
+   "path": "car.spec.body.chassis_grip.1",
+   "scale": 0.01
+  },
+  {
+   "name": "length",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "UI 8001AFA8",
+   "role": "overall length",
+   "unit": "m",
+   "path": "car.spec.body.length_m",
+   "scale": 0.001
+  },
+  {
+   "name": "height",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "[0x0E<-0x0A]; 8001AFA8",
+   "role": "height",
+   "unit": "m",
+   "path": "car.spec.body.height_m",
+   "scale": 0.001
+  },
+  {
+   "name": "wheelbase",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "[0x10<-0x0C]",
+   "role": "wheelbase",
+   "unit": "m",
+   "path": "car.spec.body.wheelbase_m",
+   "scale": 0.001
+  },
+  {
+   "name": "mass",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "[0x5A<-0x0E]; 8001AFA8",
+   "role": "weight",
+   "unit": "kg",
+   "path": "car.spec.body.mass_kg"
+  },
+  {
+   "name": "yaw_inertia",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x57<-0x10] (UNITS.md)",
+   "role": "yaw inertia",
+   "unit": "kg.m^2",
+   "path": "car.spec.body.inertia.yaw_kgm2",
+   "scale": 100.0
+  },
+  {
+   "name": "pitch_inertia",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x58<-0x11]",
+   "role": "pitch inertia",
+   "unit": "kg.m^2",
+   "path": "car.spec.body.inertia.pitch_kgm2",
+   "scale": 15.915494309189533
+  },
+  {
+   "name": "roll_inertia",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x59<-0x12]",
+   "role": "roll inertia",
+   "unit": "kg.m^2",
+   "path": "car.spec.body.inertia.roll_kgm2",
+   "scale": 15.915494309189533
+  },
+  {
+   "name": "unread_13",
+   "at": 19,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "copied to spec+0x5C, which nothing reads (dead copy); 46..60",
+   "role": "unread"
+  }
+ ]
+}

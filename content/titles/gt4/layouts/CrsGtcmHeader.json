@@ -1,0 +1,123 @@
+{
+ "title": "gt4",
+ "name": "CrsGtcmHeader",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsGtcmHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'GTCM'",
+   "evidence": "003BEB58 (GTCM relocate) and its reader at 0x3BEBC8",
+   "path": "title.gt4.course.crs_gtcm_header.tag"
+  },
+  {
+   "name": "load_base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load base (0 on disc)",
+   "evidence": "003BEB58 (GTCM relocate) and its reader at 0x3BEBC8",
+   "unit": "address",
+   "path": "title.gt4.course.crs_gtcm_header.load_base"
+  },
+  {
+   "name": "zero_08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "word_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "open",
+   "role": "not identified (9824 on the photo stages)",
+   "evidence": "census"
+  },
+  {
+   "name": "width",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "role": "picture width",
+   "evidence": "legacy COURSE-FORMAT.md 13.1",
+   "unit": "px",
+   "path": "title.gt4.course.crs_gtcm_header.width"
+  },
+  {
+   "name": "height",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "role": "picture height",
+   "evidence": "legacy COURSE-FORMAT.md 13.1",
+   "unit": "px",
+   "path": "title.gt4.course.crs_gtcm_header.height"
+  },
+  {
+   "name": "center_x",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "course x at the picture center",
+   "evidence": "003BEB58 (GTCM relocate) and its reader at 0x3BEBC8 (lwc1 +0x18)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_gtcm_header.center_x"
+  },
+  {
+   "name": "center_z",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "course z at the picture center",
+   "evidence": "003BEB58 (GTCM relocate) and its reader at 0x3BEBC8 (+0x1C)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_gtcm_header.center_z"
+  },
+  {
+   "name": "scale",
+   "at": 32,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "pixels per meter",
+   "evidence": "003BEB58 (GTCM relocate) and its reader at 0x3BEBC8 (+0x20)",
+   "unit": "px/m",
+   "path": "title.gt4.course.crs_gtcm_header.scale"
+  },
+  {
+   "name": "turn",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "map rotation",
+   "evidence": "003BEB58 (GTCM relocate) and its reader at 0x3BEBC8 (+0x24, through the sin / cos call)",
+   "unit": "deg",
+   "path": "title.gt4.course.crs_gtcm_header.turn"
+  },
+  {
+   "name": "picture",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the Tex1 picture (0x30 on the 14 photo stages: no ribbon words)",
+   "evidence": "003BEB58 (GTCM relocate) and its reader at 0x3BEBC8: 00498B28",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_gtcm_header.picture"
+  },
+  {
+   "name": "ribbon_n",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "ribbon pair count (0 with no lap)",
+   "evidence": "003BEB58 (GTCM relocate) and its reader at 0x3BEBC8 (lw +0x2C)",
+   "path": "title.gt4.course.crs_gtcm_header.ribbon_n"
+  }
+ ],
+ "note": "the 0x30 bytes every course has; race maps add CrsGtcmRibbonHead at +0x30"
+}

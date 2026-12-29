@@ -1,0 +1,60 @@
+{
+ "title": "gt1",
+ "name": "ReplayInputFlags",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayInputFlags",
+ "fields": [
+  {
+   "name": "analog_steer",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x52 -> C+0; 80020C54: bit 0 set: steer = -(ReplayInputSteer x 64), else from the buttons; the pad mapper 80028C10 sets it when the steering input is analog; 0 on all 29",
+   "role": "steering is analog",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.replay.replay_input_flags.analog_steer"
+  },
+  {
+   "name": "analog_throttle",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80020CE8: bit 1 set: throttle = table 8008F3F0[pedal step], else button bit 2; 80028D90 sets it",
+   "role": "throttle is analog",
+   "bits": [
+    1,
+    1
+   ],
+   "path": "title.replay.replay_input_flags.analog_throttle"
+  },
+  {
+   "name": "analog_brake",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80020D20: bit 2 set: brake = table 8008F3F0[brake step], else button bit 3; 80028DB4 sets it",
+   "role": "brake is analog",
+   "bits": [
+    2,
+    1
+   ],
+   "path": "title.replay.replay_input_flags.analog_brake"
+  },
+  {
+   "name": "zero",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "the mapper clears pad +0x52 (80028A2C) and sets only bits 0..2 (80028D30, 80028D90, 80028DB4); 0 on all 29",
+   "role": "always 0",
+   "bits": [
+    3,
+    5
+   ],
+   "path": "title.replay.replay_input_flags.zero"
+  }
+ ]
+}

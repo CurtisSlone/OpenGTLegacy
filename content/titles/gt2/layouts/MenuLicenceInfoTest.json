@@ -1,0 +1,105 @@
+{
+ "title": "gt2",
+ "name": "MenuLicenceInfoTest",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuLicenceInfoTest",
+ "fields": [
+  {
+   "name": "title",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; +8: string = file + this, kept at D_801C8B00 +1240",
+   "role": "title string offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_licence_info_test.title"
+  },
+  {
+   "name": "lines",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; +10: line count, kept at +1276; 4..6 in all files",
+   "role": "text lines",
+   "path": "title.menu.menu_licence_info_test.lines"
+  },
+  {
+   "name": "line0",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; +12 + 2k for k < lines: line string offset, kept at +1244 + 4k (0 when k >= lines)",
+   "role": "line 0 string offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_licence_info_test.line0"
+  },
+  {
+   "name": "line1",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; +12 + 2k for k < lines: line string offset, kept at +1244 + 4k (0 when k >= lines)",
+   "role": "line 1 string offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_licence_info_test.line1"
+  },
+  {
+   "name": "line2",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; +12 + 2k for k < lines: line string offset, kept at +1244 + 4k (0 when k >= lines)",
+   "role": "line 2 string offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_licence_info_test.line2"
+  },
+  {
+   "name": "line3",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; +12 + 2k for k < lines: line string offset, kept at +1244 + 4k (0 when k >= lines)",
+   "role": "line 3 string offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_licence_info_test.line3"
+  },
+  {
+   "name": "line4",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; +12 + 2k for k < lines: line string offset, kept at +1244 + 4k (0 when k >= lines)",
+   "role": "line 4 string offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_licence_info_test.line4"
+  },
+  {
+   "name": "line5",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; +12 + 2k for k < lines: line string offset, kept at +1244 + 4k (0 when k >= lines)",
+   "role": "line 5 string offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_licence_info_test.line5"
+  },
+  {
+   "name": "line6",
+   "at": 16,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; read only for k < lines and lines <= 6 in all 120 entries of the 2 v1.0 files (and the 7 of the second revision): 0",
+   "role": "line 6 string offset",
+   "unit": "bytes"
+  },
+  {
+   "name": "line7",
+   "at": 18,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; read only for k < lines and lines <= 6 in all 120 entries of the 2 v1.0 files (and the 7 of the second revision): 0",
+   "role": "line 7 string offset",
+   "unit": "bytes"
+  }
+ ]
+}

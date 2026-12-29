@@ -1,0 +1,44 @@
+{
+ "title": "gt2",
+ "name": "MenuUsedCarEntry",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuUsedCarEntry",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800224CC (80060A80: dropped when the car is hidden in the language's region); 800206F8 (800182A8 / 800182FC names)",
+   "role": "car ID",
+   "path": "title.menu.menu_used_car_entry.code"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800206F8: word & 0xFFFFFF -> 8001FCDC (number text) -> drawn as the price",
+   "role": "price",
+   "bits": [
+    0,
+    24
+   ],
+   "unit": "credits",
+   "path": "title.menu.menu_used_car_entry.price"
+  },
+  {
+   "name": "paint",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800206F8: s8 +7 -> 80060C38 / 80060BA0: matched case-folded against the car's .carinfoa paint codes; the swatch color is drawn",
+   "role": "paint code (ASCII)",
+   "bits": [
+    24,
+    8
+   ],
+   "path": "title.menu.menu_used_car_entry.paint"
+  }
+ ]
+}

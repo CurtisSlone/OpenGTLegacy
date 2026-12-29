@@ -1,0 +1,66 @@
+{
+ "title": "gt2",
+ "name": "DbPropellerShaft",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbPropellerShaft",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "shop search 80076480 -> 80076658/80076728/80077D90",
+   "role": "owner car ID (key)",
+   "path": "title.cardb.db_propeller_shaft.owner"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076480 (UI price)",
+   "role": "price",
+   "unit": "credits",
+   "path": "title.cardb.db_propeller_shaft.price"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "shop search, ovl3 80011858, ovl4 800129B8",
+   "role": "stage",
+   "path": "title.cardb.db_propeller_shaft.stage"
+  },
+  {
+   "name": "drag_pct",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092434",
+   "role": "drag factor",
+   "unit": "%",
+   "path": "title.cardb.db_propeller_shaft.drag_pct"
+  },
+  {
+   "name": "front_pct",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092434 [0x64], 0x80092AF4 [0x182, 0x183]",
+   "role": "wheel F and drive inertia factor",
+   "unit": "%",
+   "path": "title.cardb.db_propeller_shaft.front_pct"
+  },
+  {
+   "name": "wheel_r_pct",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092434 [0x65]",
+   "role": "wheel inertia R factor",
+   "unit": "%",
+   "path": "title.cardb.db_propeller_shaft.wheel_r_pct"
+  }
+ ]
+}

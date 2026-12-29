@@ -1,0 +1,184 @@
+{
+ "title": "gt1",
+ "name": "TrackMeshHeader",
+ "size": 68,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackMeshHeader",
+ "fields": [
+  {
+   "name": "vertex_slot",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "mesh 80024570 stores the vertex address (header + 0x44)",
+   "role": "pointer slot: vertices"
+  },
+  {
+   "name": "face_slot_F3",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570 stores face list 0's address",
+   "role": "pointer slot: F3 faces"
+  },
+  {
+   "name": "face_slot_F4",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570 stores face list 1's address",
+   "role": "pointer slot: F4 faces"
+  },
+  {
+   "name": "face_slot_G3",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570 stores face list 2's address",
+   "role": "pointer slot: G3 faces"
+  },
+  {
+   "name": "face_slot_G4",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570 stores face list 3's address",
+   "role": "pointer slot: G4 faces"
+  },
+  {
+   "name": "face_slot_Ft3",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570 stores face list 4's address",
+   "role": "pointer slot: Ft3 faces"
+  },
+  {
+   "name": "face_slot_Ft4",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570 stores face list 5's address",
+   "role": "pointer slot: Ft4 faces"
+  },
+  {
+   "name": "face_slot_Gt3",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570 stores face list 6's address",
+   "role": "pointer slot: Gt3 faces"
+  },
+  {
+   "name": "face_slot_Gt4",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570 stores face list 7's address",
+   "role": "pointer slot: Gt4 faces"
+  },
+  {
+   "name": "billboard_slot",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570",
+   "role": "pointer slot: billboards"
+  },
+  {
+   "name": "glow_slot",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570",
+   "role": "pointer slot: glows"
+  },
+  {
+   "name": "vertices",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80024570 lw +0x2C x 8",
+   "role": "vertex count"
+  },
+  {
+   "name": "faces_F3",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024570 lhu +0x30 + 2k x the size table 8008F764; draw routine 80010180",
+   "role": "F3 face count"
+  },
+  {
+   "name": "faces_F4",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024570 lhu +0x30 + 2k x the size table 8008F764; draw routine 80010324",
+   "role": "F4 face count"
+  },
+  {
+   "name": "faces_G3",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024570 lhu +0x30 + 2k x the size table 8008F764; draw routine 800104F4",
+   "role": "G3 face count"
+  },
+  {
+   "name": "faces_G4",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024570 lhu +0x30 + 2k x the size table 8008F764; draw routine 80010684",
+   "role": "G4 face count"
+  },
+  {
+   "name": "faces_Ft3",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024570 lhu +0x30 + 2k x the size table 8008F764; draw routine 80010884",
+   "role": "Ft3 face count"
+  },
+  {
+   "name": "faces_Ft4",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024570 lhu +0x30 + 2k x the size table 8008F764; draw routine 80010E50",
+   "role": "Ft4 face count"
+  },
+  {
+   "name": "faces_Gt3",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024570 lhu +0x30 + 2k x the size table 8008F764; draw routine 8001191C",
+   "role": "Gt3 face count"
+  },
+  {
+   "name": "faces_Gt4",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024570 lhu +0x30 + 2k x the size table 8008F764; draw routine 80011AFC",
+   "role": "Gt4 face count"
+  },
+  {
+   "name": "billboards",
+   "at": 64,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024570 x 16; drawn by 80026564 (80011D58)",
+   "role": "billboard count"
+  },
+  {
+   "name": "glows",
+   "at": 66,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024570 x 20; drawn by 800267B4 (80011D68)",
+   "role": "glow count"
+  }
+ ]
+}

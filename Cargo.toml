@@ -1,0 +1,169 @@
+# GT Legacy monorepo: one Cargo workspace for every crate and binary.
+#
+# Layout (a folder per layer; code depends only downward):
+#   apps/     binaries: game, showroom, courserunner, installer, add-title
+#   tools/    car-tools, track-tools (libraries + a CLI each), ovol-tools, ovol-explorer
+#   systems/  game systems: physics, vehicle, course, race, career, ui, hud, audio, camera, ...
+#   content/  OVol: container, codec, records, schema; modfile; layout-check and its test title layout-fixture
+#   content/titles/  per-title readers and importers into OVol (gt1, gt2, gt3, gt4, own)
+#   assets/   the game's own data and images (not a crate): content/assets builds them into the `game` volume
+#   engine/   core, math, render, audio out, input, store, clock
+#
+# Members are listed by hand as each crate lands (Cargo cannot glob a folder that has no crate yet).
+
+[workspace]
+resolver = "3"
+exclude = ["third-party"]
+members = ["content/ovol", "content/ovol/derive", "content/disc", "content/modfile", "content/library", "content/assets", "tools/ovol-tools", "tools/ovol-explorer", "tools/render-check", "content/layout-check", "content/layout-fixture", "content/titles/gt1", "content/titles/gt2", "content/titles/gt3", "content/titles/gt4", "engine/render", "engine/crt", "systems/draw", "tools/gt2-fonts", "engine/glyph-trace", "systems/hud", "engine/controller", "systems/input", "apps/courserunner", "engine/ui", "apps/showroom", "engine/core", "systems/menu", "systems/screens", "systems/game", "apps/game", "apps/installer", "systems/physics/profiles/classic/core", "systems/physics/profiles/classic/cardb", "systems/course", "systems/physics", "systems/physics/driver", "systems/physics/profiles/classic/tick", "systems/physics/profiles/classic/model", "systems/physics/profiles/modern-core", "systems/physics/profiles/modern-host", "systems/physics/profiles/amateur", "systems/physics/profiles/professional", "systems/physics/profiles/master", "systems/physics/profiles/all", "tools/touring-materials", "systems/vehicle", "systems/catalog", "systems/career", "systems/part-rules", "tools/part-effects", "engine/audio", "systems/audio", "engine/storage", "systems/camera", "systems/race-state", "systems/race", "systems/replay", "tools/mixed-cars", "tools/xtask"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+publish = false
+
+# Third-party versions are pinned exactly (=x.y.z): a library update must never change stored or built bytes
+# unnoticed (determinism; OVol parity).
+[workspace.dependencies]
+sha2 = "=0.10.9"
+zstd = { version = "=0.13.3", default-features = false }
+# The read check of v2 entries.
+xxhash-rust = { version = "=0.8.15", features = ["xxh3"] }
+# The assets build (content/assets checks the layout JSON), GT4's car placement and GT3's course marks. The
+# `float_roundtrip` feature must stay off in the whole workspace: with it, those values move one step and the
+# installed records change.
+serde_json = "=1.0.151"
+# Layout data files (the HUD layout, systems/hud): the version already in the lock (through eframe), derive only.
+serde = { version = "=1.0.229", features = ["derive"] }
+# The data files in YAML (content/assets only): pure Rust without unsafe,
+# YAML 1.2 booleans, line and column in every error. Only `deserialize` (no writer, no comment capture).
+serde-saphyr = { version = "=3.1.0", default-features = false, features = ["deserialize"] }
+# GT3 and GT4 install: textures of more than 256 colors as BC4 / BC7 blocks (CPU encoders only, no wgpu).
+block_compression = { version = "=0.11.0", default-features = false, features = ["bc15", "bc7"] }
+# Build time only (ovol-derive).
+proc-macro2 = "=1.0.107"
+quote = "=1.0.47"
+syn = "=2.0.119"
+# Title install code only (GT2 .gz, GT4 GT4.VOL entries).
+miniz_oxide = "=0.8.9"
+# The common renderer (engine-render): wgpu with Vulkan, DX12, Metal and GL, WGSL shaders only. The software
+# adapters (lavapipe / llvmpipe, WARP) come through the same backends.
+wgpu = { version = "=30.0.1", default-features = false, features = ["std", "wgsl", "vulkan", "dx12", "metal", "gles"] }
+# Blocks on wgpu's futures (adapter and device requests, buffer maps).
+pollster = "=1.0.1"
+# Plain-old-data casts for GPU buffers.
+bytemuck = { version = "=1.25.2", features = ["derive"] }
+# PNG reading and writing (shots, pictures); the version already in the lock (eframe).
+png = "=0.18.1"
+# render-check's window (tools only): the version already in the lock (eframe); X11 only.
+winit = { version = "=0.30.13", default-features = false, features = ["rwh_06", "x11"] }
+# Controllers on Windows (engine/controller): XInput loaded at run time (xinput1_4, then 1_3 and older), so a missing
+# DLL is an error, not a crash. Windows targets only.
+rusty-xinput = "=1.3.0"
+# Controllers on Linux (engine/controller): the kernel's devices with the community controller database; Linux targets
+# only (its default features must stay on: a Windows backend, unused here, that gilrs requires to build).
+gilrs = "=0.11.2"
+# The PlayStation controllers on Windows (engine/controller): their own reports through Windows' HID interface. Windows targets
+# only, with its Rust backend (`windows-native`), so no C is built.
+hidapi = { version = "=2.6.7", default-features = false, features = ["windows-native"] }
+# The stick curve (`x^curve`, systems/game's pad): a portable pow, so a curve gives the same byte on every
+# platform; the version already in the lock.
+libm = "=0.2.16"
+# The content tools' panels (engine/ui: Showroom, CourseRunner): egui drawn through engine-render's UI meshes on
+# the workspace's wgpu, events from winit through egui-winit. 0.35 is the newest egui for Rust 1.92 (the version
+# eframe already pins); egui-wgpu is not used (0.35's is on wgpu 29). No clipboard, no links, X11 only (as winit).
+egui = { version = "=0.35.0", default-features = false, features = ["default_fonts"] }
+# The title screen's words: Ubuntu Light as egui already carries it, its outlines read by the reader egui already uses.
+epaint_default_fonts = "=0.35.0"
+skrifa = "=0.42.1"
+egui-winit = { version = "=0.35.0", default-features = false, features = ["x11"] }
+# The audio device (engine-audio's `device` feature). Windows (and macOS): cpal.
+cpal = { version = "=0.18.2", default-features = false }
+# Linux: PulseAudio's protocol over its socket (PipeWire speaks it too), in Rust. cpal there links libasound, which
+# needs ALSA's development files to build and the library to start; this needs neither. Its calls are futures.
+pulseaudio = { version = "=0.3.2", default-features = false }
+futures-executor = { version = "0.3", default-features = false, features = ["std"] }
+# The player's own songs (systems/audio's `mine`): MP3, OGG Vorbis, FLAC and WAV with their tags, in Rust without unsafe
+# (MPL-2.0: used unchanged). Not `opt-simd`, which only brings another FFT.
+symphonia = { version = "=0.6.1", default-features = false, features = [
+    "mp3", "flac", "ogg", "vorbis", "wav", "pcm", "id3v1", "id3v2", "ape",
+] }
+# wgpu's and the other libraries' own log lines, into game.log (apps/game); the version already in the lock.
+log = "=0.4.35"
+# The machine's state in game.log around a freeze or a lost GPU (apps/game's `machine`): NVIDIA's own management
+# library, loaded at run time (no NVIDIA driver: an error, and the lines go without it), and the CPU and memory.
+# sysinfo 0.38 is the newest for Rust 1.92.
+nvml-wrapper = "=0.13.0"
+sysinfo = { version = "=0.38.0", default-features = false, features = ["system"] }
+# The whole CPU's times on Windows through a safe call (sysinfo's own figure there reads 100% on some machines).
+winsafe = { version = "=0.0.28", default-features = false, features = ["kernel", "advapi"] }
+# Workspace crates.
+engine-audio = { path = "engine/audio" }
+audio = { path = "systems/audio" }
+ovol = { path = "content/ovol" }
+ovol-derive = { path = "content/ovol/derive" }
+title-disc = { path = "content/disc" }
+modfile = { path = "content/modfile" }
+content-library = { path = "content/library" }
+assets = { path = "content/assets" }
+engine-render = { path = "engine/render" }
+engine-crt = { path = "engine/crt" }
+glyph-trace = { path = "engine/glyph-trace" }
+draw = { path = "systems/draw" }
+race-state = { path = "systems/race-state" }
+hud = { path = "systems/hud" }
+engine-controller = { path = "engine/controller" }
+input = { path = "systems/input" }
+engine-ui = { path = "engine/ui", default-features = false }
+engine-core = { path = "engine/core" }
+engine-storage = { path = "engine/storage" }
+# The Showroom and CourseRunner libraries as game screens; the window features stay off here.
+screens = { path = "systems/screens", default-features = false }
+menu = { path = "systems/menu" }
+game = { path = "systems/game" }
+course = { path = "systems/course" }
+physics = { path = "systems/physics" }
+computer-driver = { path = "systems/physics/driver" }
+profile-classic = { path = "systems/physics/profiles/classic/tick" }
+profile-classic-model = { path = "systems/physics/profiles/classic/model" }
+modern-core = { path = "systems/physics/profiles/modern-core" }
+modern-host = { path = "systems/physics/profiles/modern-host" }
+profile-amateur = { path = "systems/physics/profiles/amateur" }
+profile-professional = { path = "systems/physics/profiles/professional" }
+profile-master = { path = "systems/physics/profiles/master" }
+profiles = { path = "systems/physics/profiles/all" }
+race = { path = "systems/race" }
+classic-core = { path = "systems/physics/profiles/classic/core" }
+cardb = { path = "systems/physics/profiles/classic/cardb" }
+vehicle = { path = "systems/vehicle" }
+catalog = { path = "systems/catalog" }
+career = { path = "systems/career" }
+replay = { path = "systems/replay" }
+camera = { path = "systems/camera" }
+ovol-explorer = { path = "tools/ovol-explorer", default-features = false }
+installer = { path = "apps/installer" }
+part-rules = { path = "systems/part-rules" }
+
+# wgpu's Vulkan layer with the driver's error code logged before wgpu replaces it with "unexpected error"
+# (third-party/wgpu-hal/GT-LEGACY.md): the same version, the same behavior.
+[patch.crates-io]
+wgpu-hal = { path = "third-party/wgpu-hal" }
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+
+[workspace.lints.clippy]
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+debug = "line-tables-only"
+
+# (one generated reader in it, `MenuRaceText`, takes the optimizer over ten minutes; it only runs at install time)
+[profile.release.package.title-gt2]
+opt-level = 1

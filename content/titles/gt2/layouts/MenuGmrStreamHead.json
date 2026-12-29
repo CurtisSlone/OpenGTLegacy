@@ -1,0 +1,117 @@
+{
+ "title": "gt2",
+ "name": "MenuGmrStreamHead",
+ "size": 25,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGmrStreamHead",
+ "fields": [
+  {
+   "name": "ticks",
+   "at": 0,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "ticks recorded",
+   "path": "title.menu.menu_gmr_stream_head.ticks"
+  },
+  {
+   "name": "left",
+   "at": 4,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "ticks left (playback)",
+   "path": "title.menu.menu_gmr_stream_head.left"
+  },
+  {
+   "name": "run",
+   "at": 8,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "run count of the pending record",
+   "path": "title.menu.menu_gmr_stream_head.run"
+  },
+  {
+   "name": "ended",
+   "at": 12,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "1 = full or finished",
+   "path": "title.menu.menu_gmr_stream_head.ended"
+  },
+  {
+   "name": "pos",
+   "at": 14,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "write / read position",
+   "path": "title.menu.menu_gmr_stream_head.pos"
+  },
+  {
+   "name": "written",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); 800699D4 copies 25 + this many bytes",
+   "role": "stream bytes written",
+   "unit": "bytes",
+   "path": "title.menu.menu_gmr_stream_head.written"
+  },
+  {
+   "name": "capacity",
+   "at": 18,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "capacity",
+   "path": "title.menu.menu_gmr_stream_head.capacity"
+  },
+  {
+   "name": "flag",
+   "at": 20,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "pending flag byte",
+   "path": "title.menu.menu_gmr_stream_head.flag"
+  },
+  {
+   "name": "values_0",
+   "at": 21,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "pending values (u8 0)",
+   "path": "title.menu.menu_gmr_stream_head.values_0"
+  },
+  {
+   "name": "values_1",
+   "at": 22,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "pending values (u8 1)",
+   "path": "title.menu.menu_gmr_stream_head.values_1"
+  },
+  {
+   "name": "values_2",
+   "at": 23,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "pending values (u8 2)",
+   "path": "title.menu.menu_gmr_stream_head.values_2"
+  },
+  {
+   "name": "values_3",
+   "at": 24,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); resident 800699D4(blocks, 0) unpacks the joined blocks with 800697E0 (copy n bytes, advance (n + 3) & ~3): set-up 1420 -> save + 0xBF7C; set-up +10 = race type: 6 -> timing 252, a count, then per car 224 + stream; else per car (2 when 0, 1 otherwise) spec 448 (not when 0), timing 252, stream 25 + header +16; stream header copied to car block + 252 (roles as ProgLicenceDemo b0_*); ",
+   "role": "pending values (u8 3)",
+   "path": "title.menu.menu_gmr_stream_head.values_3"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "title": "gt4",
+ "name": "CarGroup6",
+ "size": 56,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarGroup6",
+ "fields": [
+  {
+   "name": "from_x",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "link point 0 (from) x, y, z in its space, m",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "unit": "m",
+   "path": "title.gt4.car.car_group6.from_x"
+  },
+  {
+   "name": "from_y",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "link point 0 (from) x, y, z in its space, m",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "unit": "m",
+   "path": "title.gt4.car.car_group6.from_y"
+  },
+  {
+   "name": "from_z",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "link point 0 (from) x, y, z in its space, m",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "unit": "m",
+   "path": "title.gt4.car.car_group6.from_z"
+  },
+  {
+   "name": "from_space",
+   "at": 12,
+   "ty": "i16",
+   "status": "p",
+   "role": "space of the point: 0 car body; 1 wheel hub `index` (object +0x94 + 0x38 index, side = index & 1); other values: link frame `index` built before (object +0x178 + 0x40 index); census 0 / 1",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "path": "title.gt4.car.car_group6.from_space"
+  },
+  {
+   "name": "from_index",
+   "at": 14,
+   "ty": "i16",
+   "status": "p",
+   "role": "wheel (0..3) or frame index for the space",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "path": "title.gt4.car.car_group6.from_index"
+  },
+  {
+   "name": "to_x",
+   "at": 16,
+   "ty": "f32",
+   "status": "p",
+   "role": "link point 1 (to) x, y, z in its space, m",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "unit": "m",
+   "path": "title.gt4.car.car_group6.to_x"
+  },
+  {
+   "name": "to_y",
+   "at": 20,
+   "ty": "f32",
+   "status": "p",
+   "role": "link point 1 (to) x, y, z in its space, m",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "unit": "m",
+   "path": "title.gt4.car.car_group6.to_y"
+  },
+  {
+   "name": "to_z",
+   "at": 24,
+   "ty": "f32",
+   "status": "p",
+   "role": "link point 1 (to) x, y, z in its space, m",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "unit": "m",
+   "path": "title.gt4.car.car_group6.to_z"
+  },
+  {
+   "name": "to_space",
+   "at": 28,
+   "ty": "i16",
+   "status": "p",
+   "role": "space of the point: 0 car body; 1 wheel hub `index` (object +0x94 + 0x38 index, side = index & 1); other values: link frame `index` built before (object +0x178 + 0x40 index); census 0 / 1",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "path": "title.gt4.car.car_group6.to_space"
+  },
+  {
+   "name": "to_index",
+   "at": 30,
+   "ty": "i16",
+   "status": "p",
+   "role": "wheel (0..3) or frame index for the space",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "path": "title.gt4.car.car_group6.to_index"
+  },
+  {
+   "name": "up_x",
+   "at": 32,
+   "ty": "f32",
+   "status": "p",
+   "role": "link point 2 (up) x, y, z in its space, m",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "unit": "m",
+   "path": "title.gt4.car.car_group6.up_x"
+  },
+  {
+   "name": "up_y",
+   "at": 36,
+   "ty": "f32",
+   "status": "p",
+   "role": "link point 2 (up) x, y, z in its space, m",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "unit": "m",
+   "path": "title.gt4.car.car_group6.up_y"
+  },
+  {
+   "name": "up_z",
+   "at": 40,
+   "ty": "f32",
+   "status": "p",
+   "role": "link point 2 (up) x, y, z in its space, m",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "unit": "m",
+   "path": "title.gt4.car.car_group6.up_z"
+  },
+  {
+   "name": "up_space",
+   "at": 44,
+   "ty": "i16",
+   "status": "p",
+   "role": "space of the point: 0 car body; 1 wheel hub `index` (object +0x94 + 0x38 index, side = index & 1); other values: link frame `index` built before (object +0x178 + 0x40 index); census 0 / 1",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "path": "title.gt4.car.car_group6.up_space"
+  },
+  {
+   "name": "up_index",
+   "at": 46,
+   "ty": "i16",
+   "status": "p",
+   "role": "wheel (0..3) or frame index for the space",
+   "evidence": "004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "path": "title.gt4.car.car_group6.up_index"
+  },
+  {
+   "name": "zero_30",
+   "at": 48,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every record; 004517E0 reads +0x00..+0x2F only",
+   "evidence": "census (constant); 004517E0 (called by 00452188): info +0x48 count (at most 16), +0x4C records; per record three points (+0x00, +0x10, +0x20) put through 004515C0 in the space their +12 names, then 00451670 builds frame k (object +0x178 + 0x40 k) from the three",
+   "len": 8
+  }
+ ],
+ "note": "suspension link frames (6 cars with exposed suspension arms)"
+}

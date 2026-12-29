@@ -1,0 +1,96 @@
+{
+ "title": "gt1",
+ "name": "GtmainEventMoney",
+ "size": 36,
+ "samples": "$GTL_SAMPLES/gt1/samples/GtmainEventMoney",
+ "fields": [
+  {
+   "name": "pole",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 80022D04 / 80022DA4 (credits 800C4C74, capped at 2,000,000,000): 80022D04(0) after the run before the race pays money[0] when its place 800B6402 = 0; that place sets the start position (\"Start Position\" print 80027C8C)",
+   "role": "credits for first place in the run before the race (the qualifying run: name P)",
+   "unit": "credits",
+   "path": "title.gt1.events.gtmain_event_money.pole"
+  },
+  {
+   "name": "place1",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 80022D04 / 80022DA4 (credits 800C4C74, capped at 2,000,000,000): 80022D04(1) after the race pays money[1 + place]",
+   "role": "credits for race place 1",
+   "unit": "credits",
+   "path": "title.gt1.events.gtmain_event_money.place1"
+  },
+  {
+   "name": "place2",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 80022D04 / 80022DA4 (credits 800C4C74, capped at 2,000,000,000): 80022D04(1) after the race pays money[1 + place]",
+   "role": "credits for race place 2",
+   "unit": "credits",
+   "path": "title.gt1.events.gtmain_event_money.place2"
+  },
+  {
+   "name": "place3",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 80022D04 / 80022DA4 (credits 800C4C74, capped at 2,000,000,000): 80022D04(1) after the race pays money[1 + place]",
+   "role": "credits for race place 3",
+   "unit": "credits",
+   "path": "title.gt1.events.gtmain_event_money.place3"
+  },
+  {
+   "name": "place4",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 80022D04 / 80022DA4 (credits 800C4C74, capped at 2,000,000,000): 80022D04(1) after the race pays money[1 + place]",
+   "role": "credits for race place 4",
+   "unit": "credits",
+   "path": "title.gt1.events.gtmain_event_money.place4"
+  },
+  {
+   "name": "place5",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 80022D04 / 80022DA4 (credits 800C4C74, capped at 2,000,000,000): 80022D04(1) after the race pays money[1 + place]",
+   "role": "credits for race place 5",
+   "unit": "credits",
+   "path": "title.gt1.events.gtmain_event_money.place5"
+  },
+  {
+   "name": "place6",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 80022D04 / 80022DA4 (credits 800C4C74, capped at 2,000,000,000): 80022D04(1) after the race pays money[1 + place]",
+   "role": "credits for race place 6",
+   "unit": "credits",
+   "path": "title.gt1.events.gtmain_event_money.place6"
+  },
+  {
+   "name": "bonus",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 80022D04 / 80022DA4 (credits 800C4C74, capped at 2,000,000,000): 80022DA4 at the event end adds money[7] when the place byte is 0 (800B637E for a series, 800B6402 for a single race); 0 on the single races",
+   "role": "credits for winning the series",
+   "unit": "credits",
+   "path": "title.gt1.events.gtmain_event_money.bonus"
+  },
+  {
+   "name": "w8",
+   "at": 32,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "GTMAIN 80022D04 / 80022DA4 (credits 800C4C74, capped at 2,000,000,000): the readers index 0, 1 + place (place 0..5) and 7 only; 0 on all 22",
+   "role": "unread"
+  }
+ ]
+}

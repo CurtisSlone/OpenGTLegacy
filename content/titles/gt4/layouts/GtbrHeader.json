@@ -1,0 +1,111 @@
+{
+ "title": "gt4",
+ "name": "GtbrHeader",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt4/samples/GtbrHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'GTBR'",
+   "evidence": "GT3 Revisited car_model.md:684-700 (GTBR; GT4's race/brake.bin has the same size and header)",
+   "path": "title.gt4.misc.gtbr_header.magic"
+  },
+  {
+   "name": "load_base",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "relocation base (0 on disc)",
+   "evidence": "GT3 Revisited car_model.md:684-700 (GTBR; GT4's race/brake.bin has the same size and header)",
+   "path": "title.gt4.misc.gtbr_header.load_base"
+  },
+  {
+   "name": "zero_08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "size",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "file size",
+   "evidence": "GT3 Revisited car_model.md:684-700 (GTBR; GT4's race/brake.bin has the same size and header)",
+   "unit": "bytes",
+   "path": "title.gt4.misc.gtbr_header.size"
+  },
+  {
+   "name": "tex",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the Tex1 set (excluded media)",
+   "evidence": "GT3 Revisited car_model.md:684-700 (GTBR; GT4's race/brake.bin has the same size and header)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtbr_header.tex"
+  },
+  {
+   "name": "first_rotor",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "role": "first rotor texture",
+   "evidence": "GT3 Revisited car_model.md:684-700 (GTBR; GT4's race/brake.bin has the same size and header)",
+   "path": "title.gt4.misc.gtbr_header.first_rotor"
+  },
+  {
+   "name": "first_caliper",
+   "at": 24,
+   "ty": "u32",
+   "status": "p",
+   "role": "first caliper texture",
+   "evidence": "GT3 Revisited car_model.md:684-700 (GTBR; GT4's race/brake.bin has the same size and header)",
+   "path": "title.gt4.misc.gtbr_header.first_caliper"
+  },
+  {
+   "name": "glow",
+   "at": 28,
+   "ty": "u32",
+   "status": "p",
+   "role": "glow texture",
+   "evidence": "GT3 Revisited car_model.md:684-700 (GTBR; GT4's race/brake.bin has the same size and header)",
+   "path": "title.gt4.misc.gtbr_header.glow"
+  },
+  {
+   "name": "rotors",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the rotor table (7 x 16 bytes)",
+   "evidence": "GT3 Revisited car_model.md:684-700 (GTBR; GT4's race/brake.bin has the same size and header)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtbr_header.rotors"
+  },
+  {
+   "name": "calipers",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the caliper table (30 x 32 bytes)",
+   "evidence": "GT3 Revisited car_model.md:684-700 (GTBR; GT4's race/brake.bin has the same size and header)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.gtbr_header.calipers"
+  },
+  {
+   "name": "zero_28",
+   "at": 40,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census",
+   "len": 8
+  }
+ ],
+ "note": "race/brake.bin"
+}

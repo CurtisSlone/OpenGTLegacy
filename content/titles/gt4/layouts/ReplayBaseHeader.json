@@ -1,0 +1,66 @@
+{
+ "title": "gt4",
+ "name": "ReplayBaseHeader",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt4/samples/ReplayBaseHeader",
+ "fields": [
+  {
+   "name": "header_size",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "header size (0x40)",
+   "evidence": "GT4 Revisited replay.md:25-42 (Serialize::Base 0x44CF60; ReplayData version check 0x44D140)",
+   "unit": "bytes",
+   "path": "title.gt4.misc.replay_base_header.header_size"
+  },
+  {
+   "name": "body_size",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "enciphered body size (the zero pad after it is ZeroPad)",
+   "evidence": "GT4 Revisited replay.md:25-42 (Serialize::Base 0x44CF60; ReplayData version check 0x44D140); census: 0x40 + body + zero pad = file size on all 592",
+   "unit": "bytes",
+   "path": "title.gt4.misc.replay_base_header.body_size"
+  },
+  {
+   "name": "zero_08",
+   "at": 8,
+   "ty": "u16",
+   "status": "p",
+   "role": "0",
+   "evidence": "GT4 Revisited replay.md:25-42 (Serialize::Base 0x44CF60; ReplayData version check 0x44D140)",
+   "path": "title.gt4.misc.replay_base_header.zero_08"
+  },
+  {
+   "name": "version",
+   "at": 10,
+   "ty": "u16",
+   "status": "p",
+   "role": "ReplayData version (4; another is refused)",
+   "evidence": "GT4 Revisited replay.md:25-42 (Serialize::Base 0x44CF60; ReplayData version check 0x44D140)",
+   "path": "title.gt4.misc.replay_base_header.version"
+  },
+  {
+   "name": "key",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "body CRC-32 low 24 bits, the first body byte above (the cipher's seed)",
+   "evidence": "GT4 Revisited replay.md:25-42 (Serialize::Base 0x44CF60; ReplayData version check 0x44D140)",
+   "path": "title.gt4.misc.replay_base_header.key"
+  },
+  {
+   "name": "name",
+   "at": 16,
+   "ty": "bytes",
+   "status": "p",
+   "role": "serializer name, NUL padded ('Base')",
+   "evidence": "GT4 Revisited replay.md:25-42 (Serialize::Base 0x44CF60; ReplayData version check 0x44D140)",
+   "len": 48,
+   "path": "title.gt4.misc.replay_base_header.name"
+  }
+ ],
+ "note": "replay/license/<event>: this header, the enciphered body (excluded: cipher on the console's float multiply and divide), zero pad"
+}

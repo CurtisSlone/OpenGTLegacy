@@ -1,0 +1,27 @@
+{
+ "title": "gt4",
+ "name": "Rt01Header",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rt01Header",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'RT01'",
+   "evidence": "census (rtext/US.rtt)",
+   "path": "title.gt4.misc.rt01_header.magic"
+  },
+  {
+   "name": "pairs",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "pair count (RtextPair records follow; the texts after them, NUL ended, not padded)",
+   "evidence": "census: the first text starts at 8 + 8 x count and every pair resolves",
+   "path": "title.gt4.misc.rt01_header.pairs"
+  }
+ ],
+ "note": "rtext/US.rtt (not described by the references)"
+}

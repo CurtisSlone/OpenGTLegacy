@@ -1,0 +1,98 @@
+{
+ "title": "gt2",
+ "name": "ProgTextTemplate",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgTextTemplate",
+ "fields": [
+  {
+   "name": "w0",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "28-byte text templates D_80091BA0, D_80091BC0, D_80091BE0, D_80092030: copied whole (W28) into a text object by resident 8006DBC8, 8006E0DC, 8007254C, 80073458, which then set +11 (s8), +12 (u16), +16, +20 (s32) and pass it to 8006C370; initial value",
+   "role": "template word +0",
+   "path": "title.program.prog_text_template.w0"
+  },
+  {
+   "name": "w4",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "28-byte text templates D_80091BA0, D_80091BC0, D_80091BE0, D_80092030: copied whole (W28) into a text object by resident 8006DBC8, 8006E0DC, 8007254C, 80073458, which then set +11 (s8), +12 (u16), +16, +20 (s32) and pass it to 8006C370; initial value",
+   "role": "template word +4",
+   "path": "title.program.prog_text_template.w4"
+  },
+  {
+   "name": "w8_lo",
+   "at": 8,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "28-byte text templates D_80091BA0, D_80091BC0, D_80091BE0, D_80092030: copied whole (W28) into a text object by resident 8006DBC8, 8006E0DC, 8007254C, 80073458, which then set +11 (s8), +12 (u16), +16, +20 (s32) and pass it to 8006C370; initial value",
+   "role": "template half +8",
+   "path": "title.program.prog_text_template.w8_lo"
+  },
+  {
+   "name": "b10",
+   "at": 10,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "28-byte text templates D_80091BA0, D_80091BC0, D_80091BE0, D_80092030: copied whole (W28) into a text object by resident 8006DBC8, 8006E0DC, 8007254C, 80073458, which then set +11 (s8), +12 (u16), +16, +20 (s32) and pass it to 8006C370; initial value",
+   "role": "template byte +10",
+   "path": "title.program.prog_text_template.b10"
+  },
+  {
+   "name": "b11",
+   "at": 11,
+   "ty": "i8",
+   "status": "p",
+   "evidence": "28-byte text templates D_80091BA0, D_80091BC0, D_80091BE0, D_80092030: copied whole (W28) into a text object by resident 8006DBC8, 8006E0DC, 8007254C, 80073458, which then set +11 (s8), +12 (u16), +16, +20 (s32) and pass it to 8006C370; set by the callers",
+   "role": "template byte +11",
+   "path": "title.program.prog_text_template.b11"
+  },
+  {
+   "name": "h12",
+   "at": 12,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "28-byte text templates D_80091BA0, D_80091BC0, D_80091BE0, D_80092030: copied whole (W28) into a text object by resident 8006DBC8, 8006E0DC, 8007254C, 80073458, which then set +11 (s8), +12 (u16), +16, +20 (s32) and pass it to 8006C370; set by 8006E0DC (200)",
+   "role": "template half +12",
+   "path": "title.program.prog_text_template.h12"
+  },
+  {
+   "name": "h14",
+   "at": 14,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "28-byte text templates D_80091BA0, D_80091BC0, D_80091BE0, D_80092030: copied whole (W28) into a text object by resident 8006DBC8, 8006E0DC, 8007254C, 80073458, which then set +11 (s8), +12 (u16), +16, +20 (s32) and pass it to 8006C370; initial value",
+   "role": "template half +14",
+   "path": "title.program.prog_text_template.h14"
+  },
+  {
+   "name": "w16",
+   "at": 16,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "28-byte text templates D_80091BA0, D_80091BC0, D_80091BE0, D_80092030: copied whole (W28) into a text object by resident 8006DBC8, 8006E0DC, 8007254C, 80073458, which then set +11 (s8), +12 (u16), +16, +20 (s32) and pass it to 8006C370; set by the callers",
+   "role": "template word +16",
+   "path": "title.program.prog_text_template.w16"
+  },
+  {
+   "name": "w20",
+   "at": 20,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "28-byte text templates D_80091BA0, D_80091BC0, D_80091BE0, D_80092030: copied whole (W28) into a text object by resident 8006DBC8, 8006E0DC, 8007254C, 80073458, which then set +11 (s8), +12 (u16), +16, +20 (s32) and pass it to 8006C370; set by the callers",
+   "role": "template word +20",
+   "path": "title.program.prog_text_template.w20"
+  },
+  {
+   "name": "w24",
+   "at": 24,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "28-byte text templates D_80091BA0, D_80091BC0, D_80091BE0, D_80092030: copied whole (W28) into a text object by resident 8006DBC8, 8006E0DC, 8007254C, 80073458, which then set +11 (s8), +12 (u16), +16, +20 (s32) and pass it to 8006C370; initial value",
+   "role": "template word +24",
+   "path": "title.program.prog_text_template.w24"
+  }
+ ]
+}

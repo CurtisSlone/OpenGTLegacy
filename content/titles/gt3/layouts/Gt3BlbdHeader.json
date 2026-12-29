@@ -1,0 +1,155 @@
+{
+ "title": "gt3",
+ "name": "Gt3BlbdHeader",
+ "size": 44,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BlbdHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"BLBd\"",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.blbd_header.tag",
+   "len": 4
+  },
+  {
+   "name": "base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0)",
+   "unit": "",
+   "evidence": "gt3-decomp T454 SpriteModel / spriteset_relocate",
+   "path": "title.course.blbd_header.base"
+  },
+  {
+   "name": "ptr08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "offset relocated when non-zero; 0",
+   "unit": "",
+   "evidence": "gt3-decomp T454 SpriteModel.unk_08: only relocated (P4)",
+   "path": ""
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp SpriteModel.unk_0C[4]: no access (P4)",
+   "path": ""
+  },
+  {
+   "name": "list_count",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_header.list_count"
+  },
+  {
+   "name": "record_count",
+   "at": 18,
+   "ty": "u16",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": ""
+  },
+  {
+   "name": "type_count",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.blbd_header.type_count"
+  },
+  {
+   "name": "mesh_count",
+   "at": 22,
+   "ty": "u16",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "",
+   "path": ""
+  },
+  {
+   "name": "lists",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "part offset table (from the BLBd header)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T454 SpriteModel.parts",
+   "path": "title.course.blbd_header.lists",
+   "link": {
+    "to": "Gt3BlbdPartOffset",
+    "at": true,
+    "from": "self",
+    "count": "list_count",
+    "list": true,
+    "base": "title.course.blbd.parts"
+   }
+  },
+  {
+   "name": "tex1",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.blbd_header.tex1"
+  },
+  {
+   "name": "records",
+   "at": 32,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "",
+   "path": ""
+  },
+  {
+   "name": "types",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "sprite type table (from the BLBd header)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T454 SpriteModel.sprites",
+   "path": "title.course.blbd_header.types",
+   "link": {
+    "to": "Gt3BlbdSpriteType",
+    "at": true,
+    "from": "self",
+    "count": "type_count",
+    "list": true,
+    "base": "title.course.blbd.types"
+   }
+  },
+  {
+   "name": "set_table",
+   "at": 40,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "",
+   "path": ""
+  }
+ ]
+}

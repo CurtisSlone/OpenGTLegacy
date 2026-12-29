@@ -1,0 +1,72 @@
+{
+ "title": "gt4",
+ "name": "SpecdbNaTune",
+ "size": 11,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbNaTune",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_na_tune.price"
+  },
+  {
+   "name": "power_top_pct",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "top gain",
+   "evidence": "00442900",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_na_tune.power_top_pct"
+  },
+  {
+   "name": "power_bottom_pct",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "bottom gain",
+   "evidence": "00442900",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_na_tune.power_bottom_pct"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_na_tune.stage"
+  },
+  {
+   "name": "curve_rpm_shift",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "adds to every curve rpm byte",
+   "evidence": "00442900 (+0xC0..)",
+   "scale": 100.0,
+   "unit": "rpm",
+   "path": "title.gt4.specdb.specdb_na_tune.curve_rpm_shift"
+  },
+  {
+   "name": "rev_limit_rise",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rev limit rise",
+   "evidence": "00442900 -> spec +0xBD",
+   "scale": 100.0,
+   "unit": "rpm",
+   "path": "title.gt4.specdb.specdb_na_tune.rev_limit_rise"
+  }
+ ],
+ "tables": [
+  "NATUNE"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "title": "gt4",
+ "name": "PmbGroup",
+ "size": 80,
+ "samples": "$GTL_SAMPLES/gt4/samples/PmbGroup",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "role": "name, NUL padded",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "len": 64,
+   "path": "title.gt4.misc.pmb_group.name"
+  },
+  {
+   "name": "elements_n",
+   "at": 64,
+   "ty": "u32",
+   "status": "p",
+   "role": "element count",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_group.elements_n"
+  },
+  {
+   "name": "elements",
+   "at": 68,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the element offsets",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_group.elements"
+  },
+  {
+   "name": "groups_n",
+   "at": 72,
+   "ty": "u32",
+   "status": "p",
+   "role": "sub-group count",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_group.groups_n"
+  },
+  {
+   "name": "groups",
+   "at": 76,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the sub-group offsets",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_group.groups"
+  }
+ ],
+ "note": "a page or a layer"
+}

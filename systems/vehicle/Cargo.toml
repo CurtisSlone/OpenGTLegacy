@@ -1,0 +1,14 @@
+[package]
+name = "vehicle"
+description = "The car as the game sees it: a VehicleSpec from the OVol Car record through the Filled (import rules: map, derive, donor, stand-in) and Tuned (fitted parts) decorators, and the GT2 presenter: a filled, tuned spec as one car's own GT2 rows and model box for GT2's builder"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-core.workspace = true
+ovol.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,303 @@
+{
+ "title": "gt3",
+ "name": "Gt3BodyTable",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BodyTable",
+ "fields": [
+  {
+   "name": "base",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0)",
+   "unit": "",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.base"
+  },
+  {
+   "name": "shape_0",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 0: offset from the table (0 = none); also the table end (0x40)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_0",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.0"
+   }
+  },
+  {
+   "name": "shape_1",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 1: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_1",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.1"
+   }
+  },
+  {
+   "name": "shape_2",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 2: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_2",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.2"
+   }
+  },
+  {
+   "name": "shape_3",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 3: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_3",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.3"
+   }
+  },
+  {
+   "name": "shape_4",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 4: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_4",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.4"
+   }
+  },
+  {
+   "name": "shape_5",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 5: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_5",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.5"
+   }
+  },
+  {
+   "name": "shape_6",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 6: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_6",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.6"
+   }
+  },
+  {
+   "name": "shape_7",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 7: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_7",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.7"
+   }
+  },
+  {
+   "name": "shape_8",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 8: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_8",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.8"
+   }
+  },
+  {
+   "name": "shape_9",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 9: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_9",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.9"
+   }
+  },
+  {
+   "name": "shape_10",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 10: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_10",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.10"
+   }
+  },
+  {
+   "name": "shape_11",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 11: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_11",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.11"
+   }
+  },
+  {
+   "name": "shape_12",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 12: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_12",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.12"
+   }
+  },
+  {
+   "name": "shape_13",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 13: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_13",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.13"
+   }
+  },
+  {
+   "name": "shape_14",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid body shape 14: offset from the table (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T179 CourseObjTable (CourseData +0x90; shapes = (obj[0] - 4) / 4); Rev course.md \"Rigid bodies\"",
+   "path": "title.paramdb.body_table.shape_14",
+   "link": {
+    "to": "Gt3BodyType",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.bodies.14"
+   }
+  }
+ ]
+}

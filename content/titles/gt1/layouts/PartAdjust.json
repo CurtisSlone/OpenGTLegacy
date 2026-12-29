@@ -1,0 +1,78 @@
+{
+ "title": "gt1",
+ "name": "PartAdjust",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartAdjust",
+ "tables": [
+  "ADJUST"
+ ],
+ "fields": [
+  {
+   "name": "yaw_inertia",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; descriptor 80093F64 (EQUIP +0x02 slot, 8006BAB4 action 1) -> spec+0x57",
+   "role": "yaw inertia",
+   "unit": "x400 steps",
+   "path": "title.part_adjust.inertia_yaw"
+  },
+  {
+   "name": "downforce_front",
+   "at": 1,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; descriptor 80093F64 (EQUIP +0x02 slot, 8006BAB4 action 1) -> spec+0x88 (Spec: P)",
+   "role": "downforce front",
+   "path": "title.part_adjust.downforce.0"
+  },
+  {
+   "name": "downforce_rear",
+   "at": 2,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; descriptor 80093F64 (EQUIP +0x02 slot, 8006BAB4 action 1) -> spec+0x89",
+   "role": "downforce rear",
+   "path": "title.part_adjust.downforce.1"
+  },
+  {
+   "name": "steer_bands",
+   "at": 3,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 5, 12 bytes); descriptor 80093F64 (EQUIP +0x02 slot, 8006BAB4 action 1) -> spec+0x45 (Spec: P)",
+   "role": "steering bands",
+   "len": 12,
+   "path": "title.part_adjust.steer_bands"
+  },
+  {
+   "name": "steer_rate",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; descriptor 80093F64 (EQUIP +0x02 slot, 8006BAB4 action 1) -> spec+0x118",
+   "role": "steering speed limit",
+   "unit": "rad/s",
+   "scale": 0.17453292519943295,
+   "path": "car.spec.steering.rate_limit_radps"
+  },
+  {
+   "name": "bump_rubber_rear",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; descriptor 80093F64 (EQUIP +0x02 slot, 8006BAB4 action 1) -> spec+0x7C",
+   "role": "rear bump rubber",
+   "path": "car.spec.axles.1.bump_rubber_step"
+  },
+  {
+   "name": "pad",
+   "at": 17,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ADJUST's only reader is descriptor 80093F64 (+0x00..+0x10); no getter call with block 14 elsewhere",
+   "role": "zero (unread)",
+   "len": 3
+  }
+ ]
+}

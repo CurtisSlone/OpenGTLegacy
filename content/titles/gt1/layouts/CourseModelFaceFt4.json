@@ -1,0 +1,216 @@
+{
+ "title": "gt1",
+ "name": "CourseModelFaceFt4",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseModelFaceFt4",
+ "fields": [
+  {
+   "name": "v0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: w0 & 0x3FF",
+   "role": "vertex 0",
+   "bits": [
+    0,
+    10
+   ]
+  },
+  {
+   "name": "v1",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: (w0 >> 7) & 0x1FF8",
+   "role": "vertex 1",
+   "bits": [
+    10,
+    10
+   ]
+  },
+  {
+   "name": "v2",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: (w0 >> 17) & 0x1FF8",
+   "role": "vertex 2",
+   "bits": [
+    20,
+    10
+   ]
+  },
+  {
+   "name": "far_sort",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: (w0 >> 30) & 1 sorts by the far corner and adds 0x60 to the OT index",
+   "role": "sort far",
+   "bits": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "cull",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: MAC0 & w0 < 0 skips the face",
+   "role": "cull back faces",
+   "bits": [
+    31,
+    1
+   ]
+  },
+  {
+   "name": "v3",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: w1 & 0x3FF",
+   "role": "vertex 3",
+   "bits": [
+    0,
+    10
+   ]
+  },
+  {
+   "name": "no_depth_cue",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: w1 & 0x400 sets IR0 = 0",
+   "role": "skips the depth cue",
+   "bits": [
+    10,
+    1
+   ]
+  },
+  {
+   "name": "w1_rest",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "model draw 80015D44 reads w1 bits 0-10 only; 0 on all",
+   "role": "unused",
+   "bits": [
+    11,
+    21
+   ]
+  },
+  {
+   "name": "c0_r",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: lwc2 RGBC; the GTE passes the top byte as the GPU code",
+   "role": "color 0 red"
+  },
+  {
+   "name": "c0_g",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: lwc2 RGBC; the GTE passes the top byte as the GPU code",
+   "role": "color 0 green"
+  },
+  {
+   "name": "c0_b",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: lwc2 RGBC; the GTE passes the top byte as the GPU code",
+   "role": "color 0 blue"
+  },
+  {
+   "name": "c0_code",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: lwc2 RGBC; the GTE passes the top byte as the GPU code",
+   "role": "GPU command code"
+  },
+  {
+   "name": "tu0",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: copied into the packet (GT2 model face order)",
+   "role": "u0"
+  },
+  {
+   "name": "tv0",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: copied into the packet (GT2 model face order)",
+   "role": "v0"
+  },
+  {
+   "name": "clut",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: copied into the packet (GT2 model face order)",
+   "role": "CLUT"
+  },
+  {
+   "name": "tu1",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: copied into the packet (GT2 model face order)",
+   "role": "u1"
+  },
+  {
+   "name": "tv1",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: copied into the packet (GT2 model face order)",
+   "role": "v1"
+  },
+  {
+   "name": "tpage",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: copied into the packet (GT2 model face order)",
+   "role": "texture page"
+  },
+  {
+   "name": "tu2",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: copied into the packet (GT2 model face order)",
+   "role": "u2"
+  },
+  {
+   "name": "tv2",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: copied into the packet (GT2 model face order)",
+   "role": "v2"
+  },
+  {
+   "name": "tu3",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: copied into the packet (GT2 model face order)",
+   "role": "u3"
+  },
+  {
+   "name": "tv3",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "model draw 80015D44: copied into the packet (GT2 model face order)",
+   "role": "v3"
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "title": "gt4",
+ "name": "CrsGdgtType",
+ "size": 160,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsGdgtType",
+ "fields": [
+  {
+   "name": "index",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "role": "type index",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.index"
+  },
+  {
+   "name": "zero_1",
+   "at": 1,
+   "ty": "u8",
+   "status": "unread",
+   "role": "0 on every instance",
+   "evidence": "census (constant on every instance)"
+  },
+  {
+   "name": "shape",
+   "at": 2,
+   "ty": "u8",
+   "status": "open",
+   "role": "2 boxes, 0 cones (role not traced)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2"
+  },
+  {
+   "name": "hull_n",
+   "at": 3,
+   "ty": "u8",
+   "status": "p",
+   "role": "hull point count",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull_n"
+  },
+  {
+   "name": "inertia_x",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "principal inertia",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.inertia_x"
+  },
+  {
+   "name": "inertia_y",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "principal inertia",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.inertia_y"
+  },
+  {
+   "name": "inertia_z",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "principal inertia",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.inertia_z"
+  },
+  {
+   "name": "hull0_x",
+   "at": 16,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 0 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull0_x"
+  },
+  {
+   "name": "hull0_y",
+   "at": 20,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 0 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull0_y"
+  },
+  {
+   "name": "hull0_z",
+   "at": 24,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 0 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull0_z"
+  },
+  {
+   "name": "hull0_w",
+   "at": 28,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 0 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull0_w"
+  },
+  {
+   "name": "hull1_x",
+   "at": 32,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 1 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull1_x"
+  },
+  {
+   "name": "hull1_y",
+   "at": 36,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 1 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull1_y"
+  },
+  {
+   "name": "hull1_z",
+   "at": 40,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 1 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull1_z"
+  },
+  {
+   "name": "hull1_w",
+   "at": 44,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 1 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull1_w"
+  },
+  {
+   "name": "hull2_x",
+   "at": 48,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 2 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull2_x"
+  },
+  {
+   "name": "hull2_y",
+   "at": 52,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 2 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull2_y"
+  },
+  {
+   "name": "hull2_z",
+   "at": 56,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 2 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull2_z"
+  },
+  {
+   "name": "hull2_w",
+   "at": 60,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 2 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull2_w"
+  },
+  {
+   "name": "hull3_x",
+   "at": 64,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 3 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull3_x"
+  },
+  {
+   "name": "hull3_y",
+   "at": 68,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 3 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull3_y"
+  },
+  {
+   "name": "hull3_z",
+   "at": 72,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 3 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull3_z"
+  },
+  {
+   "name": "hull3_w",
+   "at": 76,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 3 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull3_w"
+  },
+  {
+   "name": "hull4_x",
+   "at": 80,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 4 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull4_x"
+  },
+  {
+   "name": "hull4_y",
+   "at": 84,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 4 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull4_y"
+  },
+  {
+   "name": "hull4_z",
+   "at": 88,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 4 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull4_z"
+  },
+  {
+   "name": "hull4_w",
+   "at": 92,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 4 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull4_w"
+  },
+  {
+   "name": "hull5_x",
+   "at": 96,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 5 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull5_x"
+  },
+  {
+   "name": "hull5_y",
+   "at": 100,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 5 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull5_y"
+  },
+  {
+   "name": "hull5_z",
+   "at": 104,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 5 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull5_z"
+  },
+  {
+   "name": "hull5_w",
+   "at": 108,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 5 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull5_w"
+  },
+  {
+   "name": "hull6_x",
+   "at": 112,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 6 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull6_x"
+  },
+  {
+   "name": "hull6_y",
+   "at": 116,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 6 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull6_y"
+  },
+  {
+   "name": "hull6_z",
+   "at": 120,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 6 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull6_z"
+  },
+  {
+   "name": "hull6_w",
+   "at": 124,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 6 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull6_w"
+  },
+  {
+   "name": "hull7_x",
+   "at": 128,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 7 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull7_x"
+  },
+  {
+   "name": "hull7_y",
+   "at": 132,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 7 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull7_y"
+  },
+  {
+   "name": "hull7_z",
+   "at": 136,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 7 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull7_z"
+  },
+  {
+   "name": "hull7_w",
+   "at": 140,
+   "ty": "f32",
+   "status": "p",
+   "role": "hull point 7 (x, y, z, 1)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_type.hull7_w"
+  },
+  {
+   "name": "radius",
+   "at": 144,
+   "ty": "f32",
+   "status": "p",
+   "role": "radius",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "unit": "m",
+   "path": "title.gt4.course.crs_gdgt_type.radius"
+  },
+  {
+   "name": "mass",
+   "at": 148,
+   "ty": "f32",
+   "status": "p",
+   "role": "mass",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "unit": "kg",
+   "path": "title.gt4.course.crs_gdgt_type.mass"
+  },
+  {
+   "name": "zero_98",
+   "at": 152,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every type",
+   "evidence": "census (constant on every instance)",
+   "len": 8
+  }
+ ]
+}

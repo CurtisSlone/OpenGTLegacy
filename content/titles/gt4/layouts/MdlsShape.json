@@ -1,0 +1,74 @@
+{
+ "title": "gt4",
+ "name": "MdlsShape",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/MdlsShape",
+ "fields": [
+  {
+   "name": "base",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load address: 0 on disc, the relocator stores the shape address",
+   "evidence": "00498AE0 (shape relocate: lw / sw +0)",
+   "unit": "address",
+   "path": "title.gt4.model.mdls_shape.base"
+  },
+  {
+   "name": "scale",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "scale of 16-bit positions (0 for 32-bit positions), m per step; set as VU float register 193 when it changes",
+   "evidence": "0049D328 (shape draw) 0x49D3B0 (lwc1 +4) -> 0049E548(.., 193); legacy CAR-FORMAT.md 3.1",
+   "unit": "m",
+   "path": "title.gt4.model.mdls_shape.scale"
+  },
+  {
+   "name": "format",
+   "at": 8,
+   "ty": "u8",
+   "status": "p",
+   "role": "vertex format byte (legacy: the low half of the format flags; 0x01 / 0x02 / 0x05 / 0x40 ..); nonzero adds a step after each batch",
+   "evidence": "0049D328 (shape draw) 0x49D4CC (lbu +8); legacy CAR-FORMAT.md 3.1",
+   "path": "title.gt4.model.mdls_shape.format"
+  },
+  {
+   "name": "format_hi",
+   "at": 9,
+   "ty": "u8",
+   "status": "p",
+   "role": "vertex format flags: bit 6 (0x40) tested before the batches, bit 7 (0x80) calls 0049D960 per batch",
+   "evidence": "0049D328 (shape draw) 0x49D440 / 0x49D494 (lbu +9)",
+   "path": "title.gt4.model.mdls_shape.format_hi"
+  },
+  {
+   "name": "batches",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "batch count (records of 8 bytes from +0x10)",
+   "evidence": "00498AE0 (loop bound); 0049D328 (shape draw) (lhu +0xA)",
+   "path": "title.gt4.model.mdls_shape.batches"
+  },
+  {
+   "name": "vertices",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "vertex count (added to the draw statistics, SPR +0x1020)",
+   "evidence": "0049D328 (shape draw) 0x49D3E4; legacy CAR-FORMAT.md 3.1",
+   "path": "title.gt4.model.mdls_shape.vertices"
+  },
+  {
+   "name": "triangles",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "triangle count (added to the draw statistics, SPR +0x1024)",
+   "evidence": "0049D328 (shape draw) 0x49D414; legacy CAR-FORMAT.md 3.1",
+   "path": "title.gt4.model.mdls_shape.triangles"
+  }
+ ],
+ "note": "ModelSet2 shape head (every shape of every MDLS: files, CAR4 slots, course slots); batch records follow at +0x10"
+}

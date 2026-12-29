@@ -1,0 +1,82 @@
+{
+ "title": "gt4",
+ "name": "PmbTextStyle",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/PmbTextStyle",
+ "fields": [
+  {
+   "name": "one",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "role": "1",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_text_style.one"
+  },
+  {
+   "name": "align",
+   "at": 2,
+   "ty": "u16",
+   "status": "p",
+   "role": "alignment",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_text_style.align"
+  },
+  {
+   "name": "r",
+   "at": 4,
+   "ty": "u8",
+   "status": "p",
+   "role": "text color r",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_text_style.r"
+  },
+  {
+   "name": "g",
+   "at": 5,
+   "ty": "u8",
+   "status": "p",
+   "role": "text color g",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_text_style.g"
+  },
+  {
+   "name": "b",
+   "at": 6,
+   "ty": "u8",
+   "status": "p",
+   "role": "text color b",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_text_style.b"
+  },
+  {
+   "name": "a",
+   "at": 7,
+   "ty": "u8",
+   "status": "p",
+   "role": "text color a",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_text_style.a"
+  },
+  {
+   "name": "text",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the text",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_text_style.text"
+  },
+  {
+   "name": "font",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the font name",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_text_style.font"
+  }
+ ]
+}

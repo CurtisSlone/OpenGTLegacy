@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "ReplayRecordPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayRecordPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "record size = (stream bytes + 0x356) & ~3 (GTOS 80010D74, GTMAIN 8002CAF0): 0..3 bytes after the stream; the reader stops at the stream length (S+0x10); 0 on all 43",
+   "role": "record pad to 4 bytes"
+  }
+ ]
+}

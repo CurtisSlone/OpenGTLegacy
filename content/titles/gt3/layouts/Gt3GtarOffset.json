@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtarOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtarOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table offset after the index (& ~align_mask); the last entry the end",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase getDataBlock 0x00231548",
+   "path": "title.database.gtar_offset.offset"
+  }
+ ]
+}

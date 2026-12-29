@@ -1,0 +1,22 @@
+{
+ "title": "gt2",
+ "name": "MenuGmrDirEntryUnused",
+ "size": 92,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGmrDirEntryUnused",
+ "fields": [
+  {
+   "name": "entry",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); entries at p >= demos are never indexed",
+   "role": "unused directory entry",
+   "len": 92,
+   "elem": [
+    {
+     "to": "ProgPadByte"
+    }
+   ]
+  }
+ ]
+}

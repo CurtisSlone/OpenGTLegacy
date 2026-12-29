@@ -1,0 +1,44 @@
+{
+  "about": "render-check reference scenes. IDs and cameras only: no pictures and no game data. Every scene is drawn on a magenta background; baselines are machine outputs under ~/.cache/gt-legacy/ref-check/baseline/, outside the repository.",
+  "size": [640, 400],
+  "turntable": {
+    "about": "The menu's Tools page turntable (systems/menu, tile tool-showroom: gt3-am0006, gt2-nr34n, gt1-arcade-00), drawn as the menu draws it (studio light, reflection fade and exposure from the layout's car_view) without the floor disc, at six turn angles.",
+    "layout": "assets/menu/gt-menu-v2.json",
+    "size": [900, 820],
+    "yaws_deg": [90, 140, 40, 180, 0, 270],
+    "cars": ["gt3-am0006", "gt2-nr34n", "gt1-arcade-00", "gt4-niss0046"]
+  },
+  "car_views": [
+    {"name": "front34", "yaw": 2.44, "pitch": 0.20, "zoom": 0.8},
+    {"name": "rear34", "yaw": -0.70, "pitch": 0.20, "zoom": 0.8},
+    {"name": "side", "yaw": 1.5708, "pitch": 0.05, "zoom": 0.8},
+    {"name": "top", "yaw": 0.6, "pitch": 1.2, "zoom": 0.8}
+  ],
+  "cars": [
+    "gt1-arcade-00", "gt1-car-176",
+    "gt2-nr34n", "gt2-a222n", "gt2-gtlsn", "gt2-a-a7r",
+    "gt3-am0006", "gt3-ni0026", "gt3-ni0137",
+    "gt4-niss0007", "gt4-mazd0028", "gt4-chev0011", "gt4-pscl0001"
+  ],
+  "courses": [
+    {"id": "gt1-mountain", "at": [0.2, 0.5, 0.8]},
+    {"id": "gt1-autumn", "at": [0.2, 0.5, 0.8]},
+    {"id": "gt2-laguna", "at": [0.2, 0.5, 0.8]},
+    {"id": "gt2-seattle", "at": [0.2, 0.5, 0.8]},
+    {"id": "gt2-roma_night", "at": [0.2, 0.5, 0.8]},
+    {"id": "gt3-trialmt", "at": [0.2, 0.5, 0.8]},
+    {"id": "gt3-akasaka", "at": [0.2, 0.5, 0.8]},
+    {"id": "gt4-tsukuba", "at": [0.2, 0.5, 0.8]},
+    {"id": "gt4-r-trialmt", "at": [0.2, 0.5, 0.8]}
+  ],
+  "legacy": {
+    "about": "Legacy reference captures: GT3 / GT4 Revisited run on the player's own discs, 60 car views and 30 course views, with the exact cameras legacy fitted. Used when the folder exists; each scene is drawn with the reference's camera and size, cars compared by silhouette (IoU), courses by tile luma.",
+    "dir": "~/.cache/REF-MATCH/caps",
+    "gt4_cars": {
+      "r34_gtr_v_99": "gt4-niss0046", "ford_gt_05": "gt4-ford0006", "nsx_r_02": "gt4-hond0031",
+      "impreza_wrx_sti_02": "gt4-subr0001", "lancer_evo8_gsr_03": "gt4-mits0001", "rx7_spiritr_a_02": "gt4-mazd0007",
+      "castrol_nsx_00": "gt4-hond0024", "xanavi_nismo_gtr_03": "gt4-niss0024", "r8_race_01": "gt4-audi0015",
+      "xsara_wrc_99": "gt4-citr0006"
+    }
+  }
+}

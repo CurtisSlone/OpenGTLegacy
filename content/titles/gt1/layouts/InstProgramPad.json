@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "InstProgramPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/InstProgramPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "the note-on 8002EB9C reads 4 + count bytes of a program and the program table is read nowhere else (relocate and note-on); 0 on all 56",
+   "role": "zero to the next 4-byte program (unread)"
+  }
+ ]
+}

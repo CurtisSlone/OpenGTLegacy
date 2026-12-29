@@ -1,0 +1,21 @@
+version: 1
+id: gtl-event-amateur-elise
+name: "Elise Trophy"
+entry:
+  tags: [elise]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [99, 108]
+races:
+  - laps: 5
+    courses: [gt4-motegi-west, gt2-mini, gt1-mini, gt3-super]
+  - laps: 3
+    courses: [gt1-short, gt2-short, gt4-grandvalley-east, gt3-midfield]
+  - laps: 2
+    courses: [gt4-r-yosemite, gt2-sprint2, gt3-trialmt, gt1-mountain]
+  - laps: 5
+    courses: [gt1-rev-mini, gt4-r-mini, gt3-r-deepforest, gt2-rev_mini]
+  - laps: 3
+    courses: [gt3-laguna, gt2-laguna, gt4-laguna, gt1-autumn]
+prize:
+  cars: [gt4-lotu0005, gt2-iomsn, gt3-lo0011]

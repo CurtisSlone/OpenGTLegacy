@@ -1,0 +1,15 @@
+version: 1
+id: gtl-event-end-route5
+name: "Route 5 All-Night"
+entry:
+  tags: [tuner]
+opponents:
+  level: ib
+  pace_s: [92, 95]
+races:
+  - laps: 53
+    courses: [gt1-highway, gt2-highway, gt4-route5, gt3-route11]
+    stand_in_laps: { gt3-route11: 44 }
+pays: [150000, 90000, 60000, 42000, 30000, 18000]
+prize:
+  cars: [gt2-a2l7r, gt4-audi0003]

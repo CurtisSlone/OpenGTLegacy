@@ -1,0 +1,128 @@
+{
+ "title": "gt2",
+ "name": "TexPicSpriteCell",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexPicSpriteCell",
+ "fields": [
+  {
+   "name": "col",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021E9C (bit 7 clear): SPRT 16 x 8, 8-bit tpage: x = (w & 0xFF) << 4 (bit 7 is 0 here)",
+   "role": "cell column",
+   "bits": [
+    0,
+    7
+   ],
+   "unit": "16-pixel cells",
+   "path": "title.texture.tex_pic_sprite_cell.col"
+  },
+  {
+   "name": "flat",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021F74: bit 7 selects the sprite path",
+   "role": "flat tile flag (0)",
+   "bits": [
+    7,
+    1
+   ],
+   "path": "title.texture.tex_pic_sprite_cell.flat"
+  },
+  {
+   "name": "row",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021E9C (bit 7 clear): SPRT 16 x 8, 8-bit tpage: y = (w >> 5) & 0x7F8",
+   "role": "cell row",
+   "bits": [
+    8,
+    8
+   ],
+   "unit": "8-line cells",
+   "path": "title.texture.tex_pic_sprite_cell.row"
+  },
+  {
+   "name": "u",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021E9C (bit 7 clear): SPRT 16 x 8, 8-bit tpage: u = bits 16-19 << 4",
+   "role": "texture u",
+   "bits": [
+    16,
+    4
+   ],
+   "unit": "16 pixels",
+   "path": "title.texture.tex_pic_sprite_cell.u"
+  },
+  {
+   "name": "tpage_x",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021E9C (bit 7 clear): SPRT 16 x 8, 8-bit tpage: tpage x bit (768 + 128 * bit)",
+   "role": "tpage column",
+   "bits": [
+    20,
+    1
+   ],
+   "path": "title.texture.tex_pic_sprite_cell.tpage_x"
+  },
+  {
+   "name": "v",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021E9C (bit 7 clear): SPRT 16 x 8, 8-bit tpage: v = (w >> 18) & 0xF8",
+   "role": "texture v",
+   "bits": [
+    21,
+    5
+   ],
+   "unit": "8 lines",
+   "path": "title.texture.tex_pic_sprite_cell.v"
+  },
+  {
+   "name": "tpage_y",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021E9C (bit 7 clear): SPRT 16 x 8, 8-bit tpage: tpage y bit (256 * bit)",
+   "role": "tpage row",
+   "bits": [
+    26,
+    1
+   ],
+   "path": "title.texture.tex_pic_sprite_cell.tpage_y"
+  },
+  {
+   "name": "bit27",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl4 80021E9C (bit 7 clear): SPRT 16 x 8, 8-bit tpage reads bits 16-26 and 28-31 only",
+   "role": "unused",
+   "bits": [
+    27,
+    1
+   ]
+  },
+  {
+   "name": "clut",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021E9C (bit 7 clear): SPRT 16 x 8, 8-bit tpage: CLUT (256 * (t & 1), 504 + (t >> 1))",
+   "role": "CLUT index",
+   "bits": [
+    28,
+    4
+   ],
+   "path": "title.texture.tex_pic_sprite_cell.clut"
+  }
+ ]
+}

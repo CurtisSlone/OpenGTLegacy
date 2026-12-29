@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuCourseMapZipFlags",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCourseMapZipFlags",
+ "fields": [
+  {
+   "name": "kinds",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80083C1C (kept asm; asm-c C passes the equivalence gate): LZ inflate of 18864 bytes from member + 16; every member ends exactly at its course_mapinfo size (78 of 78); a flag byte comes before each 8 items, bit 0 first: 0 = literal byte, 1 = copy (the last flag byte of a member can have bits past the output end, never tested)",
+   "role": "item kinds for the next 8 items",
+   "path": "title.menu.menu_course_map_zip_flags.kinds"
+  }
+ ]
+}

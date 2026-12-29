@@ -1,0 +1,27 @@
+{
+ "title": "gt4",
+ "name": "CrsMot1EventKey",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsMot1EventKey",
+ "fields": [
+  {
+   "name": "t",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "time in the clip",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "s",
+   "path": "title.gt4.course.crs_mot1_event_key.t"
+  },
+  {
+   "name": "value",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "value (summed between two times by fn_00429740)",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_mot1_event_key.value"
+  }
+ ]
+}

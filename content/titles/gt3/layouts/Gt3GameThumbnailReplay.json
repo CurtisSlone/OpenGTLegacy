@@ -1,0 +1,140 @@
+{
+ "title": "gt3",
+ "name": "Gt3GameThumbnailReplay",
+ "size": 96,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GameThumbnailReplay",
+ "fields": [
+  {
+   "name": "type",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "thumbnail type (0 game, 1 setting, 2 replay, 3 best lap)",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": "title.replay.game_thumbnail_replay.type"
+  },
+  {
+   "name": "unk_04",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it) unk_04",
+   "path": ""
+  },
+  {
+   "name": "time",
+   "at": 8,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "time",
+   "unit": "ms",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": "title.replay.game_thumbnail_replay.time"
+  },
+  {
+   "name": "unk_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": ""
+  },
+  {
+   "name": "car",
+   "at": 16,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "car id",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": "title.replay.game_thumbnail_replay.car"
+  },
+  {
+   "name": "course",
+   "at": 24,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "course id",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": "title.replay.game_thumbnail_replay.course"
+  },
+  {
+   "name": "laps",
+   "at": 32,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "laps",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": "title.replay.game_thumbnail_replay.laps"
+  },
+  {
+   "name": "power",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "power",
+   "unit": "PS",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": "title.replay.game_thumbnail_replay.power"
+  },
+  {
+   "name": "comment",
+   "at": 40,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "comment (16 characters + NUL)",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": "title.replay.game_thumbnail_replay.comment",
+   "len": 17
+  },
+  {
+   "name": "licence_name",
+   "at": 57,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"<licence name>[<test>]\"",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": "title.replay.game_thumbnail_replay.licence_name",
+   "len": 27
+  },
+  {
+   "name": "category",
+   "at": 84,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "category (9..14 a licence test; 0x11 a top speed)",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": "title.replay.game_thumbnail_replay.category"
+  },
+  {
+   "name": "sub_category",
+   "at": 88,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it)",
+   "path": "title.replay.game_thumbnail_replay.sub_category"
+  },
+  {
+   "name": "unk_5c",
+   "at": 92,
+   "ty": "u32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp T108 GameThumbnail (Serialize::Base::describe fills it) unk_5C",
+   "path": ""
+  }
+ ]
+}

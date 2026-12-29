@@ -1,0 +1,278 @@
+{
+ "title": "gt1",
+ "name": "CourseModelHeader",
+ "size": 88,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseModelHeader",
+ "fields": [
+  {
+   "name": "vertex_slot",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "models 8002F7E4 stores the vertex address (header + 0x58)",
+   "role": "pointer slot: vertices"
+  },
+  {
+   "name": "face_slot_F3",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002F7E4",
+   "role": "pointer slot: F3 faces"
+  },
+  {
+   "name": "face_slot_F4",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002F7E4",
+   "role": "pointer slot: F4 faces"
+  },
+  {
+   "name": "face_slot_G3",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002F7E4",
+   "role": "pointer slot: G3 faces"
+  },
+  {
+   "name": "face_slot_G4",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002F7E4",
+   "role": "pointer slot: G4 faces"
+  },
+  {
+   "name": "face_slot_Ft3",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002F7E4",
+   "role": "pointer slot: Ft3 faces"
+  },
+  {
+   "name": "face_slot_Ft4",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002F7E4",
+   "role": "pointer slot: Ft4 faces"
+  },
+  {
+   "name": "face_slot_Gt3",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002F7E4",
+   "role": "pointer slot: Gt3 faces"
+  },
+  {
+   "name": "face_slot_Gt4",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002F7E4",
+   "role": "pointer slot: Gt4 faces"
+  },
+  {
+   "name": "billboard_slot",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002F7E4",
+   "role": "pointer slot: billboards"
+  },
+  {
+   "name": "glow_slot",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002F7E4",
+   "role": "pointer slot: glows"
+  },
+  {
+   "name": "vertices",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 lhu +0x2C x 8",
+   "role": "vertex count"
+  },
+  {
+   "name": "vertices_hi",
+   "at": 46,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "read only as lhu +0x2C; 0 on all",
+   "role": "high half (not read)"
+  },
+  {
+   "name": "faces_F3",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 x the size table 800911B4; model draw 800150C4",
+   "role": "F3 face count"
+  },
+  {
+   "name": "faces_F4",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 x the size table 800911B4; model draw 80015244",
+   "role": "F4 face count"
+  },
+  {
+   "name": "faces_G3",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 x the size table 800911B4; model draw 80015418",
+   "role": "G3 face count"
+  },
+  {
+   "name": "faces_G4",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 x the size table 800911B4; model draw 800155B0",
+   "role": "G4 face count"
+  },
+  {
+   "name": "faces_Ft3",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 x the size table 800911B4; model draw 800157B4",
+   "role": "Ft3 face count"
+  },
+  {
+   "name": "faces_Ft4",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 x the size table 800911B4; model draw 80015D44",
+   "role": "Ft4 face count"
+  },
+  {
+   "name": "faces_Gt3",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 x the size table 800911B4; model draw 800167E0",
+   "role": "Gt3 face count"
+  },
+  {
+   "name": "faces_Gt4",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 x the size table 800911B4; model draw 80016990",
+   "role": "Gt4 face count"
+  },
+  {
+   "name": "billboards",
+   "at": 64,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 x 28; 8002F64C passes it to 8002E91C",
+   "role": "billboard count"
+  },
+  {
+   "name": "glows",
+   "at": 66,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002F7E4 x 20; 8002F65C passes it to 8002EB6C",
+   "role": "glow count"
+  },
+  {
+   "name": "box_min_x",
+   "at": 68,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "instance placer 8002F510 lh +0x44..+0x50 into the 8 box corners for the frustum test 8006EB94",
+   "role": "bounding box min x",
+   "unit": "model units"
+  },
+  {
+   "name": "box_min_y",
+   "at": 70,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as box_min_x",
+   "role": "bounding box min y",
+   "unit": "model units"
+  },
+  {
+   "name": "box_min_z",
+   "at": 72,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as box_min_x",
+   "role": "bounding box min z",
+   "unit": "model units"
+  },
+  {
+   "name": "box_min_pad",
+   "at": 74,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "8002F510 reads +0x44, 46, 48, 4C, 4E, 50 only; 0 on all",
+   "role": "pad"
+  },
+  {
+   "name": "box_max_x",
+   "at": 76,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "instance placer 8002F510 lh +0x44..+0x50 into the 8 box corners for the frustum test 8006EB94",
+   "role": "bounding box max x",
+   "unit": "model units"
+  },
+  {
+   "name": "box_max_y",
+   "at": 78,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as box_min_x",
+   "role": "bounding box max y",
+   "unit": "model units"
+  },
+  {
+   "name": "box_max_z",
+   "at": 80,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as box_min_x",
+   "role": "bounding box max z",
+   "unit": "model units"
+  },
+  {
+   "name": "box_max_pad",
+   "at": 82,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "8002F510 reads +0x44, 46, 48, 4C, 4E, 50 only; 0 on all",
+   "role": "pad"
+  },
+  {
+   "name": "shift",
+   "at": 84,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "instance placer 8002F3F4 lh +0x54 sets the vertex scale shift",
+   "role": "vertex scale shift"
+  },
+  {
+   "name": "shift_pad",
+   "at": 86,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no load of +0x56 found on a model header; 0 on all",
+   "role": "pad"
+  }
+ ]
+}

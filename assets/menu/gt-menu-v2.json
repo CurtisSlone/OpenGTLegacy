@@ -1,0 +1,314 @@
+{
+  "palette": {
+    "gt2-black": [0, 0, 0],
+    "gt2-bar": [24, 24, 24],
+    "gt2-gray-dark": [66, 66, 66],
+    "gt2-floor": [82, 82, 82],
+    "gt2-gray": [165, 165, 165],
+    "gt2-ink": [214, 214, 214],
+    "gt2-white": [222, 222, 222],
+    "gt2-value-yellow": [239, 173, 33],
+    "gt2-amber": [247, 148, 0],
+    "gt2-panel-amber": [222, 132, 0],
+    "gt2-cream": [239, 198, 132],
+    "gt2-state-orange": [255, 156, 74],
+    "gt2-line-orange": [255, 99, 0],
+    "orange": [242, 112, 31],
+    "orange-red": [232, 64, 28],
+    "orange-deep": [225, 49, 30],
+    "logo-blue": [30, 111, 224],
+    "logo-red": [224, 32, 30],
+    "logo-silver": [214, 214, 214]
+  },
+  "design": [1920, 1080],
+  "ui2d": "gt2-ui2d",
+  "clear": "$gt2-black",
+  "pixel_grid": 2,
+  "styles": {
+    "logo-g": { "font": "race-large", "cap": 42, "color": "$logo-blue", "pixel_scale": 3 },
+    "logo-t": { "font": "race-large", "cap": 42, "color": "$logo-red", "pixel_scale": 3 },
+    "logo-legacy": { "font": "race-large", "cap": 28, "color": "$logo-silver", "pixel_scale": 2 },
+    "bar-label": { "font": "race-large", "cap": 24, "color": "$gt2-gray", "pixel_font": "race-medium", "pixel_scale": 2 },
+    "bar-value": { "font": "race-large", "cap": 21, "color": "$gt2-value-yellow", "pixel_scale": 1 },
+    "bar-mid": { "font": "race-large", "cap": 24, "color": "$gt2-white", "pixel_font": "race-medium", "pixel_scale": 2 },
+    "bar-day": { "font": "race-large", "cap": 24, "color": "$gt2-white", "pixel_font": "race-medium", "pixel_scale": 2 },
+    "bar-big": { "font": "race-large", "cap": 30.8, "color": "$gt2-value-yellow", "pixel_font": "race-medium", "pixel_scale": 2 },
+    "badge-big": { "font": "race-large", "cap": 19.6, "color": "$gt2-black", "pixel_scale": 1, "fill_only": true },
+    "tile-title-big": { "font": "race-large", "cap": 30.8, "color": "$gt2-white", "pixel_font": "race-medium", "pixel_scale": 2 },
+    "tile-title": { "font": "race-large", "cap": 23.8, "color": "$gt2-white", "pixel_scale": 1 },
+    "tile-title-tall": { "font": "race-large", "cap": 28, "color": "$gt2-white", "pixel_font": "race-medium", "pixel_scale": 2 },
+    "sub": { "font": "gtmode-menu", "cap": 22, "color": "$gt2-ink", "fallback": "race-large", "pixel_scale": 2 },
+    "sub-ink": { "font": "gtmode-menu", "cap": 22, "color": "$gt2-white", "fallback": "race-large", "pixel_scale": 2 },
+    "sub-black": { "font": "gtmode-menu", "cap": 22, "color": "$gt2-black", "fallback": "race-large", "pixel_scale": 2, "fill_only": true },
+    "accent": { "font": "race-large", "cap": 19.6, "color": "$gt2-value-yellow", "pixel_scale": 1 },
+    "accent-small": { "font": "race-large", "cap": 24, "color": "$gt2-value-yellow", "pixel_font": "race-medium", "pixel_scale": 2 },
+    "mode-on": { "font": "race-large", "cap": 23.8, "color": "$gt2-black", "pixel_scale": 1, "fill_only": true },
+    "mode-off": { "font": "race-large", "cap": 23.8, "color": "$gt2-ink", "pixel_scale": 1 },
+    "small-label": { "font": "race-large", "cap": 24, "color": "$gt2-gray", "pixel_font": "race-medium", "pixel_scale": 2 },
+    "page-on": { "font": "race-large", "cap": 19.6, "color": "$gt2-value-yellow", "pixel_scale": 1 },
+    "page-off": { "font": "race-large", "cap": 19.6, "color": "$gt2-gray", "pixel_scale": 1 },
+    "shortcut": { "font": "gtmode-menu", "cap": 22, "color": "$gt2-gray", "fallback": "race-large", "pixel_scale": 2 },
+    "hint": { "font": "gtmode-menu", "cap": 22, "color": "$gt2-ink", "fallback": "race-large", "pixel_scale": 2 },
+    "hint-key": { "font": "gtmode-menu", "cap": 22, "color": "$gt2-amber", "fallback": "race-large", "pixel_scale": 2 },
+    "ghost": { "font": "race-large", "cap": 154, "color": "$gt2-white", "opacity": 0.06, "pixel_scale": 6 },
+    "gtauto-gt": { "font": "race-large", "cap": 77, "color": "$gt2-black", "pixel_scale": 3, "fill_only": true },
+    "gtauto-auto": { "font": "race-large", "cap": 58.8, "color": "$gt2-black", "pixel_scale": 2, "fill_only": true },
+    "badge": { "font": "race-large", "cap": 24, "color": "$gt2-black", "pixel_font": "race-medium", "pixel_scale": 2, "fill_only": true },
+    "badge-off": { "font": "race-large", "cap": 24, "color": "$gt2-amber", "pixel_font": "race-medium", "pixel_scale": 2 },
+    "button": { "font": "race-large", "cap": 18.2, "color": "$gt2-black", "pixel_scale": 1, "fill_only": true },
+    "page-title": { "font": "race-large", "cap": 36, "color": "$gt2-white", "pixel_font": "race-medium", "pixel_scale": 3 },
+    "panel-title": { "font": "race-large", "cap": 36, "color": "$gt2-value-yellow", "pixel_font": "race-medium", "pixel_scale": 3 },
+    "panel-body": { "font": "gtmode-menu", "cap": 22, "color": "$gt2-ink", "fallback": "race-large", "pixel_scale": 2 },
+    "note": { "font": "gtmode-menu", "cap": 22, "color": "$gt2-amber", "fallback": "race-large", "pixel_scale": 2 }
+  },
+  "word_space": { "gtmode-menu": 5, "race-large": 9, "race-medium": 5, "race-small": 3 },
+  "fills": {
+    "photo": { "color": "$gt2-bar", "to": "$gt2-black", "diagonal": true, "opacity": 0.94, "border": "$gt2-amber" },
+    "photo-dim": { "color": "$gt2-bar", "to": "$gt2-black", "diagonal": true, "opacity": 0.8, "border": "$gt2-amber" },
+    "dark": { "color": "$gt2-black", "opacity": 0.8, "border": "$gt2-amber" },
+    "scrim": { "color": "$gt2-black", "opacity": 0.3, "border": "$gt2-amber" },
+    "car-scrim": { "color": "$gt2-black", "opacity": 0.12, "border": "$gt2-amber" },
+    "accent": { "color": "$gt2-amber", "to": "$gt2-panel-amber", "vertical": true, "border": "$gt2-black" },
+    "button": { "color": "$gt2-amber", "to": "$orange" }
+  },
+  "background": {
+    "image": "gt-menu-bg.png",
+    "rate": 0.2,
+    "height": 1080
+  },
+  "strip": { "x": 440, "y": 140, "page_w": 1400, "gap": 40, "slide_seconds": 0.32, "view": [401, 122, 1920, 1080] },
+  "ghost": { "rate": 0.6, "dx": 40, "y": 1000, "style": "ghost" },
+  "outline": "$orange-red",
+  "side_outline": "$gt2-white",
+  "outline_width": 5,
+  "outline_gap": 6,
+  "tile_pad": [22, 46, 24],
+  "title_step": 1.55,
+  "sub_step": 36,
+  "sub_style": "sub",
+  "pages": [
+    {
+      "name": "GT Mode",
+      "ghost": "GT MODE",
+      "tiles": [
+        { "id": "go-race", "name": "Go Race", "rect": [0, 358, 926, 462], "fill": "photo", "opens": "Leagues", "title": ["Go Race"], "title_style": "tile-title-big", "pictures": [{"kind": "art", "id": "tile.events", "titles": ["gt4", "gt2", "gt1"]}, {"kind": "course", "id": "gt2-laguna", "view": "grid"}, {"kind": "course", "id": "gt1-circuit", "view": "grid"}], "picture_fill": "scrim" },
+        { "id": "license", "name": "License Center", "rect": [0, 0, 453, 338], "fill": "photo", "screen": "events-license", "title": ["License Center"], "title_style": "tile-title", "pictures": [{"kind": "art", "id": "tile.license_center", "titles": ["gt3"], "crop": [50, 60, 240, 180]}, {"kind": "art", "id": "tile.license_center", "titles": ["gt4", "gt2", "gt1"]}, { "kind": "course", "id": "gt2-tc_lisence", "view": "grid" }, { "kind": "course", "id": "gt1-tc-lisence", "view": "grid" }], "picture_fill": "scrim",
+          "extras": [
+            {"kind": "art", "role": "license.b", "rect": [14, 262, 64, 60], "titles": ["gt2", "gt4", "gt3", "gt1"], "alt": [{"kind": "rect", "rect": [22, 290, 38, 32], "color": "$gt2-amber", "to": "$orange-deep"}, {"kind": "text", "at": [41, 312], "text": "B", "style": "badge", "align": "center"}]},
+            {"kind": "art", "role": "license.a", "rect": [84, 262, 64, 60], "titles": ["gt2", "gt4", "gt3", "gt1"], "alt": [{"kind": "rect", "rect": [66, 290, 38, 32], "color": "$gt2-amber", "to": "$orange-deep"}, {"kind": "text", "at": [85, 312], "text": "A", "style": "badge", "align": "center"}]},
+            {"kind": "art", "role": "license.ib", "rect": [154, 262, 64, 60], "titles": ["gt2", "gt4", "gt3", "gt1"], "alt": [{"kind": "rect", "rect": [110, 290, 38, 32], "color": "$gt2-amber", "to": "$orange-deep"}, {"kind": "text", "at": [129, 312], "text": "IB", "style": "badge", "align": "center"}]},
+            {"kind": "art", "role": "license.ia", "rect": [224, 262, 64, 60], "titles": ["gt2", "gt4", "gt3", "gt1"], "alt": [{"kind": "rect", "rect": [154, 290, 38, 32], "color": "$gt2-amber", "to": "$orange-deep"}, {"kind": "text", "at": [173, 312], "text": "IA", "style": "badge", "align": "center"}]},
+            {"kind": "art", "role": "license.s", "rect": [294, 262, 64, 60], "titles": ["gt2", "gt4", "gt3", "gt1"], "alt": [{"kind": "frame", "rect": [198, 290, 38, 32], "color": "$gt2-amber", "width": 2}, {"kind": "text", "at": [217, 312], "text": "S", "style": "badge-off", "align": "center"}]},
+            {"kind": "art", "role": "license.r", "rect": [364, 262, 64, 60], "titles": ["gt2", "gt4", "gt3", "gt1"]}
+          ] },
+        { "id": "buy-cars", "name": "Buy Cars", "rect": [473, 0, 453, 338], "fill": "photo", "opens": "Buy Cars", "title": ["Buy Cars"], "title_style": "tile-title", "pictures": [{"kind": "art", "id": "tile.dealerships", "titles": ["gt3", "gt4", "gt2", "gt1"]}, { "kind": "car", "id": "gt2-nr34n" }, { "kind": "car", "id": "gt3-am0006" }, { "kind": "car", "id": "gt1-arcade-00" }], "picture_fill": "scrim" },
+        { "id": "gtauto", "name": "GT Auto", "rect": [946, 0, 454, 820], "fill": "accent", "title": [], "title_style": "gtauto-gt", "screen": "gtauto",
+          "outline": "$gt2-white",
+          "extras": [
+            {"kind": "art", "role": "tile.gt_auto", "titles": ["gt4"], "rect": [0, 343, 454, 134], "alt": [
+              { "kind": "text", "at": [30, 403], "text": "GT", "style": "gtauto-gt" },
+              { "kind": "text", "at": [30, 503], "text": "AUTO", "style": "gtauto-auto" } ] }
+          ] }
+      ]
+    },
+    {
+      "name": "Leagues",
+      "parent": "GT Mode",
+      "ghost": "LEAGUES",
+      "tiles": [
+        { "id": "league-open", "name": "Open League", "rect": [0, 0, 1400, 125], "fill": "photo", "screen": "events-open", "title": ["Open"], "title_style": "tile-title", "sub": ["B license, or none"], "pictures": [{"kind": "art", "id": "tile.events", "titles": ["gt4", "gt2", "gt1"]}, {"kind": "course", "id": "gt2-laguna", "view": "grid"}, {"kind": "course", "id": "gt1-circuit", "view": "grid"}], "picture_fill": "scrim" },
+        { "id": "league-amateur", "name": "Amateur League", "rect": [0, 139, 1400, 125], "fill": "photo", "screen": "events-amateur", "title": ["Amateur"], "title_style": "tile-title", "sub": ["License A or IC, rally"], "pictures": [{"kind": "course", "id": "gt2-highway", "view": "grid"}, {"kind": "course", "id": "gt1-highway", "view": "grid"}], "picture_fill": "scrim" },
+        { "id": "league-professional", "name": "Professional League", "rect": [0, 278, 1400, 125], "fill": "photo", "screen": "events-professional", "title": ["Professional"], "title_style": "tile-title", "sub": ["License IB"], "pictures": [{"kind": "course", "id": "gt2-grindel", "view": "grid"}, {"kind": "course", "id": "gt1-circuit", "view": "grid"}], "picture_fill": "scrim" },
+        { "id": "league-master", "name": "Master League", "rect": [0, 417, 1400, 125], "fill": "photo", "screen": "events-master", "title": ["Master"], "title_style": "tile-title", "sub": ["License IA or S"], "pictures": [{"kind": "course", "id": "gt4-nurburgring", "view": "grid"}, {"kind": "course", "id": "gt2-autumn", "view": "grid"}, {"kind": "course", "id": "gt1-autumn", "view": "grid"}], "picture_fill": "scrim" },
+        { "id": "league-endurance", "name": "Endurance League", "rect": [0, 556, 1400, 125], "fill": "photo", "screen": "events-long", "title": ["Endurance"], "title_style": "tile-title", "sub": ["Long races, tire wear"], "pictures": [{"kind": "art", "id": "tile.endurance", "titles": ["gt4"]}, {"kind": "course", "id": "gt4-sarthe24", "view": "grid"}, {"kind": "course", "id": "gt2-laguna", "view": "low"}], "picture_fill": "scrim" },
+        { "id": "legacy", "name": "Legacy Races", "rect": [0, 695, 1400, 125], "fill": "photo", "opens": "Legacy Races", "title": ["Legacy Races"], "title_style": "tile-title", "sub": ["GT League, Events, Endurance, Rally"], "pictures": [{"kind": "course", "id": "gt2-seattle", "view": "grid"}, {"kind": "course", "id": "gt1-circuit", "view": "grid"}], "picture_fill": "scrim" }
+      ]
+    },
+    {
+      "name": "Legacy Races",
+      "parent": "Leagues",
+      "ghost": "EVENTS",
+      "tiles": [
+        { "id": "gt-league", "name": "GT League", "rect": [0, 0, 900, 400], "fill": "photo", "screen": "events-league", "title": ["GT League"], "title_style": "tile-title-big", "pictures": [{"kind": "art", "id": "tile.events", "titles": ["gt4", "gt2", "gt1"]}, {"kind": "course", "id": "gt2-laguna", "view": "grid"}, {"kind": "course", "id": "gt1-circuit", "view": "grid"}, {"kind": "course", "id": "gt4-sarthe24", "view": "grid"}], "picture_fill": "scrim" },
+        { "id": "events", "name": "Events", "rect": [920, 0, 480, 400], "fill": "photo", "screen": "events-special", "title": ["Events"], "title_style": "tile-title", "pictures": [{"kind": "art", "id": "tile.mission", "titles": ["gt4"]}, {"kind": "course", "id": "gt2-highway", "view": "grid"}, {"kind": "course", "id": "gt1-highway", "view": "grid"}], "picture_fill": "scrim" },
+        { "id": "endurance", "name": "Endurance", "rect": [0, 420, 690, 400], "fill": "photo", "screen": "events-endurance", "title": ["Endurance"], "title_style": "tile-title", "pictures": [{"kind": "art", "id": "tile.endurance", "titles": ["gt4"]}, {"kind": "course", "id": "gt4-sarthe24", "view": "grid"}, {"kind": "course", "id": "gt2-laguna", "view": "low"}], "picture_fill": "scrim" },
+        { "id": "rally", "name": "Rally", "rect": [710, 420, 690, 400], "fill": "photo", "screen": "events-rally", "title": ["Rally"], "title_style": "tile-title", "pictures": [{"kind": "art", "id": "tile.rally", "titles": ["gt3"]}, {"kind": "course", "id": "gt2-seattle", "view": "grid"}, {"kind": "course", "id": "gt1-autumn", "view": "grid"}], "picture_fill": "scrim" }
+      ]
+    },
+    {
+      "name": "Buy Cars",
+      "parent": "GT Mode",
+      "ghost": "CARS",
+      "tiles": [
+        { "id": "dealers", "name": "New Cars", "rect": [0, 0, 690, 820], "fill": "photo", "title": ["New Cars"], "title_style": "tile-title-big", "sub": ["By dealer"], "screen": "dealers", "pictures": [{"kind": "art", "id": "tile.dealerships", "titles": ["gt3", "gt4", "gt2", "gt1"]}, { "kind": "car", "id": "gt2-nr34n" }, { "kind": "car", "id": "gt3-am0006" }, { "kind": "car", "id": "gt1-arcade-00" }], "picture_fill": "scrim" },
+        { "id": "used", "name": "Used Car Lot", "rect": [710, 0, 690, 820], "fill": "photo", "title": ["Used Car Lot"], "title_style": "tile-title-big", "sub": ["The day's cars"], "screen": "used-cars", "pictures": [{"kind": "art", "id": "tile.used_cars", "titles": ["gt3"]}, { "kind": "car", "id": "gt2-a222n", "view": "front" }, { "kind": "car", "id": "gt2-nr32n", "view": "front" }], "picture_fill": "scrim" }
+      ]
+    },
+    {
+      "name": "Tools",
+      "ghost": "TOOLS",
+      "mode": "mode-tools",
+      "tiles": [
+        { "id": "tool-showroom", "name": "Showroom", "rect": [0, 0, 900, 820], "fill": "photo", "title": ["Showroom"], "title_style": "tile-title-big", "screen": "showroom", "pictures": [{ "kind": "car", "id": "gt3-am0006", "view": "side" }, { "kind": "car", "id": "gt2-nr34n", "view": "side" }, { "kind": "car", "id": "gt1-arcade-00", "view": "side" }], "picture_fill": "car-scrim", "turntable": true },
+        { "id": "tool-courserunner", "name": "CourseRunner", "rect": [920, 0, 480, 400], "fill": "photo", "title": ["CourseRunner"], "title_style": "tile-title", "screen": "courserunner", "pictures": [{ "kind": "course", "id": "gt2-seattle", "view": "grid" }, { "kind": "course", "id": "gt1-autumn", "view": "grid" }], "picture_fill": "scrim" },
+        { "id": "tool-ovol-explorer", "name": "OVol Explorer", "rect": [920, 420, 480, 400], "fill": "photo-dim", "title": ["OVol", "Explorer"], "title_style": "tile-title", "screen": "ovol-explorer" }
+      ]
+    },
+    {
+      "name": "Arcade Mode",
+      "ghost": "ARCADE",
+      "mode": "mode-arcade",
+      "view": "arcade"
+    },
+    { "name": "Garage", "ghost": "GARAGE", "mode": "mode-garage", "view": "garage" },
+    { "name": "Options", "ghost": "OPTIONS", "mode": "mode-options", "view": "options" },
+    { "name": "Saves", "ghost": "SAVES", "mode": "mode-saves", "view": "saves" },
+    { "name": "Manual", "ghost": "MANUAL", "mode": "mode-manual" },
+    { "name": "Music", "ghost": "MUSIC", "mode": "mode-music", "view": "music" },
+    { "name": "Library", "ghost": "LIBRARY", "mode": "mode-library", "view": "library" }
+  ],
+  "empty_page": { "title_style": "page-title", "title_at": [0, 60], "note": "Nothing here yet.", "note_style": "sub-ink", "note_at": [0, 110] },
+  "top_bar": [
+    { "kind": "rect", "rect": [0, 0, 1920, 120], "color": "$gt2-black", "opacity": 0.94 },
+    { "kind": "rect", "rect": [0, 120, 1920, 2], "color": "$gt2-amber" },
+    { "kind": "image", "image": "gt-logo.png", "rect": [39.5, 14, 261, 92],
+      "alt": [
+        {"kind": "art", "role": "logo.gt", "titles": ["gt3", "gt4"], "rect": [40, 17, 132, 86], "fit": "contain", "with": [{"kind": "text", "at": [186, 88], "text": "LEGACY", "style": "logo-legacy"}], "alt": [{"kind": "text", "at": [48, 88], "text": "G", "style": "logo-g"}, {"kind": "text", "at": [94, 88], "text": "T", "style": "logo-t"}, {"kind": "text", "at": [150, 88], "text": "LEGACY", "style": "logo-legacy"}]}
+      ] },
+    { "kind": "rect", "rect": [360, 20, 1, 80], "color": "$gt2-white", "opacity": 0.2 },
+    { "kind": "rect", "rect": [700, 20, 1, 80], "color": "$gt2-white", "opacity": 0.2 },
+    { "kind": "rect", "rect": [1500, 20, 1, 80], "color": "$gt2-white", "opacity": 0.2 },
+    { "kind": "text", "at": [390, 50], "text": "Credits", "style": "bar-label" },
+    { "kind": "text", "at": [390, 96], "text": "1,250,000 Cr.", "style": "bar-value", "bind": "credits" },
+    { "kind": "text", "at": [730, 52], "text": "Nissan Skyline GT-R V-spec (R33) '97", "style": "bar-mid", "bind": "car-name" },
+    { "kind": "text", "at": [730, 96], "text": "276 HP / 3,395 lbs. / 4WD", "style": "bar-label", "bind": "car-line" },
+    { "kind": "text", "at": [1530, 52], "text": "Day 214", "style": "bar-day", "bind": "day" },
+    { "kind": "text", "at": [1530, 96], "text": "Sat Dec 5", "style": "bar-label" },
+    { "kind": "text", "at": [1890, 74], "text": "13:01", "style": "bar-big", "align": "right" }
+  ],
+  "left_column": [
+    { "kind": "rect", "rect": [0, 122, 400, 958], "color": "$gt2-black" },
+    { "kind": "rect", "rect": [400, 122, 2, 958], "color": "$gt2-amber" },
+    { "kind": "rect", "rect": [0, 150, 400, 78], "color": "$gt2-bar" },
+    { "kind": "text", "at": [72, 202], "text": "GT MODE", "style": "mode-off" },
+    { "kind": "rect", "rect": [0, 234, 400, 78], "color": "$gt2-bar" },
+    { "kind": "text", "at": [72, 286], "text": "ARCADE MODE", "style": "mode-off" },
+    { "kind": "rect", "rect": [0, 318, 400, 78], "color": "$gt2-bar" },
+    { "kind": "text", "at": [72, 370], "text": "GARAGE", "style": "mode-off" },
+    { "kind": "rect", "rect": [0, 402, 400, 78], "color": "$gt2-bar" },
+    { "kind": "text", "at": [72, 454], "text": "OPTIONS", "style": "mode-off" },
+    { "kind": "rect", "rect": [0, 486, 400, 78], "color": "$gt2-bar" },
+    { "kind": "text", "at": [72, 538], "text": "SAVES", "style": "mode-off" },
+    { "kind": "rect", "rect": [0, 570, 400, 78], "color": "$gt2-bar" },
+    { "kind": "text", "at": [72, 622], "text": "MANUAL", "style": "mode-off" },
+    { "kind": "rect", "rect": [0, 654, 400, 78], "color": "$gt2-bar" },
+    { "kind": "text", "at": [72, 706], "text": "MUSIC", "style": "mode-off" },
+    { "kind": "rect", "rect": [0, 738, 400, 78], "color": "$gt2-bar" },
+    { "kind": "text", "at": [72, 790], "text": "LIBRARY", "style": "mode-off" },
+    { "kind": "rect", "rect": [0, 822, 400, 78], "color": "$gt2-bar" },
+    { "kind": "text", "at": [72, 874], "text": "TOOLS", "style": "mode-off" }
+  ],
+  "mode_on": {
+    "mode-gt": [
+      { "kind": "rect", "rect": [0, 150, 400, 78], "color": "$gt2-amber", "to": "$orange-deep" },
+      { "kind": "poly", "pts": [[34, 168], [44, 168], [32, 210], [22, 210]], "color": "$gt2-black" },
+      { "kind": "poly", "pts": [[50, 168], [60, 168], [48, 210], [38, 210]], "color": "$gt2-black" },
+      { "kind": "text", "at": [72, 202], "text": "GT MODE", "style": "mode-on" }
+    ],
+    "mode-arcade": [
+      { "kind": "rect", "rect": [0, 234, 400, 78], "color": "$gt2-amber", "to": "$orange-deep" },
+      { "kind": "poly", "pts": [[34, 252], [44, 252], [32, 294], [22, 294]], "color": "$gt2-black" },
+      { "kind": "poly", "pts": [[50, 252], [60, 252], [48, 294], [38, 294]], "color": "$gt2-black" },
+      { "kind": "text", "at": [72, 286], "text": "ARCADE MODE", "style": "mode-on" }
+    ],
+    "mode-garage": [
+      { "kind": "rect", "rect": [0, 318, 400, 78], "color": "$gt2-amber", "to": "$orange-deep" },
+      { "kind": "poly", "pts": [[34, 336], [44, 336], [32, 378], [22, 378]], "color": "$gt2-black" },
+      { "kind": "poly", "pts": [[50, 336], [60, 336], [48, 378], [38, 378]], "color": "$gt2-black" },
+      { "kind": "text", "at": [72, 370], "text": "GARAGE", "style": "mode-on" }
+    ],
+    "mode-options": [
+      { "kind": "rect", "rect": [0, 402, 400, 78], "color": "$gt2-amber", "to": "$orange-deep" },
+      { "kind": "poly", "pts": [[34, 420], [44, 420], [32, 462], [22, 462]], "color": "$gt2-black" },
+      { "kind": "poly", "pts": [[50, 420], [60, 420], [48, 462], [38, 462]], "color": "$gt2-black" },
+      { "kind": "text", "at": [72, 454], "text": "OPTIONS", "style": "mode-on" }
+    ],
+    "mode-saves": [
+      { "kind": "rect", "rect": [0, 486, 400, 78], "color": "$gt2-amber", "to": "$orange-deep" },
+      { "kind": "poly", "pts": [[34, 504], [44, 504], [32, 546], [22, 546]], "color": "$gt2-black" },
+      { "kind": "poly", "pts": [[50, 504], [60, 504], [48, 546], [38, 546]], "color": "$gt2-black" },
+      { "kind": "text", "at": [72, 538], "text": "SAVES", "style": "mode-on" }
+    ],
+    "mode-manual": [
+      { "kind": "rect", "rect": [0, 570, 400, 78], "color": "$gt2-amber", "to": "$orange-deep" },
+      { "kind": "poly", "pts": [[34, 588], [44, 588], [32, 630], [22, 630]], "color": "$gt2-black" },
+      { "kind": "poly", "pts": [[50, 588], [60, 588], [48, 630], [38, 630]], "color": "$gt2-black" },
+      { "kind": "text", "at": [72, 622], "text": "MANUAL", "style": "mode-on" }
+    ],
+    "mode-music": [
+      { "kind": "rect", "rect": [0, 654, 400, 78], "color": "$gt2-amber", "to": "$orange-deep" },
+      { "kind": "poly", "pts": [[34, 672], [44, 672], [32, 714], [22, 714]], "color": "$gt2-black" },
+      { "kind": "poly", "pts": [[50, 672], [60, 672], [48, 714], [38, 714]], "color": "$gt2-black" },
+      { "kind": "text", "at": [72, 706], "text": "MUSIC", "style": "mode-on" }
+    ],
+    "mode-library": [
+      { "kind": "rect", "rect": [0, 738, 400, 78], "color": "$gt2-amber", "to": "$orange-deep" },
+      { "kind": "poly", "pts": [[34, 756], [44, 756], [32, 798], [22, 798]], "color": "$gt2-black" },
+      { "kind": "poly", "pts": [[50, 756], [60, 756], [48, 798], [38, 798]], "color": "$gt2-black" },
+      { "kind": "text", "at": [72, 790], "text": "LIBRARY", "style": "mode-on" }
+    ],
+    "mode-tools": [
+      { "kind": "rect", "rect": [0, 822, 400, 78], "color": "$gt2-amber", "to": "$orange-deep" },
+      { "kind": "poly", "pts": [[34, 840], [44, 840], [32, 882], [22, 882]], "color": "$gt2-black" },
+      { "kind": "poly", "pts": [[50, 840], [60, 840], [48, 882], [38, 882]], "color": "$gt2-black" },
+      { "kind": "text", "at": [72, 874], "text": "TOOLS", "style": "mode-on" }
+    ]
+  },
+  "hotspots": [
+    { "id": "mode-gt", "name": "GT Mode", "rect": [0, 150, 400, 78], "opens": "GT Mode" },
+    { "id": "mode-arcade", "name": "Arcade Mode", "rect": [0, 234, 400, 78], "opens": "Arcade Mode" },
+    { "id": "mode-garage", "name": "Garage", "rect": [0, 318, 400, 78] },
+    { "id": "mode-options", "name": "Options", "rect": [0, 402, 400, 78] },
+    { "id": "mode-saves", "name": "Saves", "rect": [0, 486, 400, 78] },
+    { "id": "mode-manual", "name": "Manual", "rect": [0, 570, 400, 78] },
+    { "id": "mode-music", "name": "Music", "rect": [0, 654, 400, 78] },
+    { "id": "mode-library", "name": "Library", "rect": [0, 738, 400, 78] },
+    { "id": "mode-tools", "name": "Tools", "rect": [0, 822, 400, 78], "opens": "Tools" }
+  ],
+  "focus_column": ["mode-gt", "mode-arcade", "mode-garage", "mode-options", "mode-saves", "mode-manual", "mode-music", "mode-library", "mode-tools"],
+  "dots": { "x": 1060, "y": 1030, "step": 24, "radius": 6, "on": "$orange-red", "off": "$gt2-gray-dark" },
+  "hints": [
+    { "kind": "rect", "rect": [1450, 996, 430, 64], "color": "$gt2-black", "opacity": 0.7 },
+    { "kind": "text", "at": [1574, 1039], "text": "[cross]", "style": "hint-key", "align": "right" },
+    { "kind": "text", "at": [1586, 1039], "text": "Select", "style": "hint" },
+    { "kind": "text", "at": [1764, 1039], "text": "[circle]", "style": "hint-key", "align": "right" },
+    { "kind": "text", "at": [1776, 1039], "text": "Back", "style": "hint" }
+  ],
+  "panel": {
+    "rect": [560, 390, 800, 300],
+    "color": "$gt2-bar",
+    "border": "$gt2-amber",
+    "title_style": "panel-title",
+    "body_style": "panel-body",
+    "not_built": "(not built yet)",
+    "hint": "[circle] or a right click to go back"
+  },
+  "note_at": [440, 992],
+  "note_style": "note",
+  "car_view": {
+    "seconds_per_turn": 12,
+    "start_yaw_deg": 112.5,
+    "pause_while_sliding": true,
+    "pitch_deg": 9.67,
+    "distance_m": 9.3,
+    "focal_per_height": 3.1,
+    "floor_at": 0.72,
+    "fit_aspect": 1.8,
+    "views": { "three-quarter": 140, "rear-three-quarter": 40, "front": 180, "side": 90, "rear": 0, "low": 140 },
+    "clear": "$gt2-black",
+    "floor": { "radius_m": 4.0, "center": "$gt2-floor", "rim": "$gt2-black" },
+    "reflection_fade": 0.6667,
+    "light": { "toward": [0.35, 0.6, 0.7], "color": [0.7, 0.7, 0.7], "ambient": [0.45, 0.45, 0.45] },
+    "exposure": { "gt4": 2.0 }
+  }
+}

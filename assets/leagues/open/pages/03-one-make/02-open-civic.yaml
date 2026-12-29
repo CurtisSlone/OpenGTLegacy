@@ -1,0 +1,18 @@
+version: 1
+id: gtl-event-open-civic
+name: "Civic Trophy"
+entry:
+  tags: [civic]
+opponents:
+  pace_s: [104, 118]
+races:
+  - laps: 2
+    courses: [gt4-motegi-east, gt2-testline, gt1-testline, gt3-midfield]
+  - laps: 2
+    courses: [gt4-suzuka-east, gt2-short, gt1-short, gt3-trialmt]
+  - laps: 4
+    courses: [gt1-rev-mini, gt2-rev_mini, gt4-r-mini, gt3-r-deepforest]
+  - laps: 2
+    courses: [gt3-akasaka, gt4-akasaka, gt2-sprint2, gt1-circuit]
+prize:
+  cars: [gt4-spon0002, gt2-h2scn, gt3-sp0001]

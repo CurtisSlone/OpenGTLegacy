@@ -1,0 +1,27 @@
+{
+ "title": "gt1",
+ "name": "GthtmlHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt1/samples/GthtmlHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "format id \"@(#)GTHTML\"; GTMENU 8001BE20 page interpreter: opcode byte at page+0x10, low 7 bits through the jump table 80053DF4, bit 7 = end tag starts at +0x10 (8001BE28)",
+   "role": "tag",
+   "len": 10,
+   "path": "title.menu.gthtml_header.tag"
+  },
+  {
+   "name": "pad",
+   "at": 10,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "the interpreter starts at +0x10; 0 on all",
+   "role": "zero",
+   "len": 6
+  }
+ ]
+}

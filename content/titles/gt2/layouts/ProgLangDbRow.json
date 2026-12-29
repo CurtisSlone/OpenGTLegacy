@@ -1,0 +1,53 @@
+{
+ "title": "gt2",
+ "name": "ProgLangDbRow",
+ "size": 10,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgLangDbRow",
+ "fields": [
+  {
+   "name": "gtmode_data",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident D_8009229C row = save language byte D_801C9340[0] (0 jpn, 1..6 Western); 80076C84 (GT mode database, mode 2)",
+   "role": "slot of the GT mode car database",
+   "path": "title.program.prog_lang_db_row.gtmode_data"
+  },
+  {
+   "name": "arcade_data",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident D_8009229C row = save language byte D_801C9340[0] (0 jpn, 1..6 Western); 80076D14 (arcade database, mode 1)",
+   "role": "slot of the arcade database",
+   "path": "title.program.prog_lang_db_row.arcade_data"
+  },
+  {
+   "name": "license_data",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident D_8009229C row = save language byte D_801C9340[0] (0 jpn, 1..6 Western); 80076D98 (licence database, mode 3)",
+   "role": "slot of the licence database",
+   "path": "title.program.prog_lang_db_row.license_data"
+  },
+  {
+   "name": "unistrdb",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident D_8009229C row = save language byte D_801C9340[0] (0 jpn, 1..6 Western); 80076998 (string database)",
+   "role": "slot of the string database",
+   "path": "title.program.prog_lang_db_row.unistrdb"
+  },
+  {
+   "name": "gtmode_race",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident D_8009229C row = save language byte D_801C9340[0] (0 jpn, 1..6 Western); 80076C08 (event database)",
+   "role": "slot of the event database",
+   "path": "title.program.prog_lang_db_row.gtmode_race"
+  }
+ ]
+}

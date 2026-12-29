@@ -1,0 +1,113 @@
+{
+ "title": "gt3",
+ "name": "Gt3Clutch",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Clutch",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.clutch.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.clutch.car"
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.clutch.stage"
+  },
+  {
+   "name": "friction_pct",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "engine friction multiplier",
+   "unit": "%",
+   "evidence": "flywheel()",
+   "path": "title.paramdb.clutch.friction_pct"
+  },
+  {
+   "name": "inertia_pct",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "engine inertia multiplier",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.clutch.inertia_pct"
+  },
+  {
+   "name": "wheel_front_pct",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "wheel inertia multiplier front",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.clutch.wheel_front_pct"
+  },
+  {
+   "name": "wheel_rear_pct",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "wheel inertia multiplier rear",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.clutch.wheel_rear_pct"
+  },
+  {
+   "name": "clutch_capacity",
+   "at": 21,
+   "ty": "u8",
+   "status": "unread",
+   "role": "copied to CarSpec +0xCC, which nothing reads; the clutch uses +0xCD (never written): no effect in GT3 (150 / 240)",
+   "unit": "kgf.m?",
+   "evidence": "specClutch; gear_calc reads unk_0CD (GT3.md 1.3)",
+   "path": ""
+  },
+  {
+   "name": "unused_16",
+   "at": 22,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "InertiaRecord.unk_16",
+   "path": "",
+   "len": 6
+  },
+  {
+   "name": "price",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.clutch.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t15"
+ ]
+}

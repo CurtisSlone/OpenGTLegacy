@@ -1,0 +1,205 @@
+{
+ "title": "gt1",
+ "name": "PartTireCompound",
+ "size": 200,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartTireCompound",
+ "tables": [
+  "TIRECMP"
+ ],
+ "fields": [
+  {
+   "name": "front_load_scale",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; sub-descriptor 80094038 (reached only through TIRE, 8006B994) -> spec+0x8C (load curve scale, Spec P)",
+   "role": "front load curve scale",
+   "unit": "1/300",
+   "path": "title.part_tire_compound.front.load_scale"
+  },
+  {
+   "name": "front_grip",
+   "at": 1,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; sub-descriptor 80094038 (reached only through TIRE, 8006B994) -> spec+0x86 (compound grip byte, Spec P)",
+   "role": "front grip byte",
+   "path": "title.part_tire_compound.front.grip"
+  },
+  {
+   "name": "front_uncopied_a",
+   "at": 2,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "sub-descriptor 80094038 (reached only through TIRE, 8006B994) lists it for spec+0x11A with shape 4, whose case (8006B9F0) copies 0 bytes; no other TIRECMP reader",
+   "role": "front 9 bytes never copied",
+   "len": 9
+  },
+  {
+   "name": "front_uncopied_b",
+   "at": 11,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "sub-descriptor 80094038 (reached only through TIRE, 8006B994) lists it for spec+0x12C with shape 4 (0 bytes)",
+   "role": "front 9 bytes never copied",
+   "len": 9
+  },
+  {
+   "name": "front_lateral",
+   "at": 20,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 7, 17 bytes); sub-descriptor 80094038 (reached only through TIRE, 8006B994) -> spec+0x8E (Spec lat curve)",
+   "role": "front lateral curve (n, 8 x, 8 y)",
+   "len": 17,
+   "path": "title.part_tire_compound.front.lateral"
+  },
+  {
+   "name": "front_slip_drive",
+   "at": 37,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 8, 19 bytes) -> spec+0xB0",
+   "role": "front slip-ratio curve, drive",
+   "len": 19,
+   "path": "title.part_tire_compound.front.slip_drive"
+  },
+  {
+   "name": "front_slip_brake",
+   "at": 56,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 8) -> spec+0xC3",
+   "role": "front slip-ratio curve, brake",
+   "len": 19,
+   "path": "title.part_tire_compound.front.slip_brake"
+  },
+  {
+   "name": "front_load13",
+   "at": 75,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 6, 13 bytes) -> spec+0xFC",
+   "role": "front 13-byte curve",
+   "len": 13,
+   "path": "title.part_tire_compound.front.load13"
+  },
+  {
+   "name": "front_slip_drive_c",
+   "at": 88,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 3, 6 bytes) -> spec+0x15E (Spec P)",
+   "role": "front slip curve C, drive",
+   "len": 6,
+   "path": "title.part_tire_compound.front.slip_drive_c"
+  },
+  {
+   "name": "front_slip_brake_c",
+   "at": 94,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 3) -> spec+0x164 (Spec P)",
+   "role": "front slip curve C, brake",
+   "len": 6,
+   "path": "title.part_tire_compound.front.slip_brake_c"
+  },
+  {
+   "name": "rear_load_scale",
+   "at": 100,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; sub-descriptor 80094038 (reached only through TIRE, 8006B994) -> spec+0x8D (load curve scale, Spec P)",
+   "role": "rear load curve scale",
+   "unit": "1/300",
+   "path": "title.part_tire_compound.rear.load_scale"
+  },
+  {
+   "name": "rear_grip",
+   "at": 101,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; sub-descriptor 80094038 (reached only through TIRE, 8006B994) -> spec+0x87 (compound grip byte, Spec P)",
+   "role": "rear grip byte",
+   "path": "title.part_tire_compound.rear.grip"
+  },
+  {
+   "name": "rear_uncopied_a",
+   "at": 102,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "sub-descriptor 80094038 (reached only through TIRE, 8006B994) lists it for spec+0x123 with shape 4, whose case (8006B9F0) copies 0 bytes; no other TIRECMP reader",
+   "role": "rear 9 bytes never copied",
+   "len": 9
+  },
+  {
+   "name": "rear_uncopied_b",
+   "at": 111,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "sub-descriptor 80094038 (reached only through TIRE, 8006B994) lists it for spec+0x135 with shape 4 (0 bytes)",
+   "role": "rear 9 bytes never copied",
+   "len": 9
+  },
+  {
+   "name": "rear_lateral",
+   "at": 120,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 7, 17 bytes); sub-descriptor 80094038 (reached only through TIRE, 8006B994) -> spec+0x9F (Spec lat curve)",
+   "role": "rear lateral curve (n, 8 x, 8 y)",
+   "len": 17,
+   "path": "title.part_tire_compound.rear.lateral"
+  },
+  {
+   "name": "rear_slip_drive",
+   "at": 137,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 8, 19 bytes) -> spec+0xD6",
+   "role": "rear slip-ratio curve, drive",
+   "len": 19,
+   "path": "title.part_tire_compound.rear.slip_drive"
+  },
+  {
+   "name": "rear_slip_brake",
+   "at": 156,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 8) -> spec+0xE9",
+   "role": "rear slip-ratio curve, brake",
+   "len": 19,
+   "path": "title.part_tire_compound.rear.slip_brake"
+  },
+  {
+   "name": "rear_load13",
+   "at": 175,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 6, 13 bytes) -> spec+0x109",
+   "role": "rear 13-byte curve",
+   "len": 13,
+   "path": "title.part_tire_compound.rear.load13"
+  },
+  {
+   "name": "rear_slip_drive_c",
+   "at": 188,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 3, 6 bytes) -> spec+0x16A (Spec P)",
+   "role": "rear slip curve C, drive",
+   "len": 6,
+   "path": "title.part_tire_compound.rear.slip_drive_c"
+  },
+  {
+   "name": "rear_slip_brake_c",
+   "at": 194,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy (shape 3) -> spec+0x170 (Spec P)",
+   "role": "rear slip curve C, brake",
+   "len": 6,
+   "path": "title.part_tire_compound.rear.slip_brake_c"
+  }
+ ]
+}

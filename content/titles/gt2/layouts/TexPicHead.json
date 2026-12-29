@@ -1,0 +1,46 @@
+{
+ "title": "gt2",
+ "name": "TexPicHead",
+ "size": 16384,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexPicHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ovl4 800213B0 -> 80020FA8 -> 80021168 -> 80021954: first 0x4000 bytes to the picture buffer D_800529B0; no reader of +0..+3 (D_800529B0 users: 80020D44, 800213B0, 80022264 read +4 on and +0x1F84 on)",
+   "role": "\"GTMP\"",
+   "len": 4
+  },
+  {
+   "name": "cells",
+   "at": 4,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "80022264 -> 80021F74 reads 63 x 32 cell words (see TexPicFlatCell, TexPicSpriteCell)",
+   "role": "tilemap: 63 rows x 32 cell words",
+   "len": 8064,
+   "path": "title.texture.tex_pic_head.cells"
+  },
+  {
+   "name": "cluts",
+   "at": 8068,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "80021358 LoadImage (0, 504, 512 x 8) (rule 2)",
+   "role": "16 CLUTs of 256 colors",
+   "len": 8192,
+   "path": "title.texture.tex_pic_head.cluts"
+  },
+  {
+   "name": "tail",
+   "at": 16260,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no reader: 80021F74 stops at +0x1F84, 80021358 at +0x3F84; the stream (800215F4) only copies it",
+   "role": "leftover bytes",
+   "len": 124
+  }
+ ]
+}

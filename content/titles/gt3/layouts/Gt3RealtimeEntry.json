@@ -1,0 +1,28 @@
+{
+ "title": "gt3",
+ "name": "Gt3RealtimeEntry",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3RealtimeEntry",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "\"<table>_<key>\" name offset (sorted)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T517 realtime_load 0x00245588, realtime_find, realtime_set_language (RealTimeData)",
+   "path": "title.text.realtime_entry.name"
+  },
+  {
+   "name": "text",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "text offset in a language block",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T517 realtime_load 0x00245588, realtime_find, realtime_set_language (RealTimeData)",
+   "path": "title.text.realtime_entry.text"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "title": "gt4",
+ "name": "SpecdbGtdbCode",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbGtdbCode",
+ "fields": [
+  {
+   "name": "bits",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "code length",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "unit": "bits",
+   "path": "title.gt4.specdb.specdb_gtdb_code.bits"
+  },
+  {
+   "name": "byte",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "the byte it stands for",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "path": "title.gt4.specdb.specdb_gtdb_code.byte"
+  },
+  {
+   "name": "half_2",
+   "at": 2,
+   "ty": "u16",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)"
+  },
+  {
+   "name": "code",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "the code (matched on its low bits)",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "path": "title.gt4.specdb.specdb_gtdb_code.code"
+  }
+ ]
+}

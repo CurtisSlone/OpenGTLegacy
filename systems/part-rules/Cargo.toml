@@ -1,0 +1,19 @@
+[package]
+name = "part-rules"
+description = "The part rules: what GT2's part rows change on GT2's own cars, measured across the car database, and the upgrade options that rule makes for a car of another title."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+cardb.workspace = true
+ovol.workspace = true
+title-gt2 = { path = "../../content/titles/gt2" }
+
+[dev-dependencies]
+profile-classic.workspace = true
+vehicle.workspace = true
+
+[lints]
+workspace = true

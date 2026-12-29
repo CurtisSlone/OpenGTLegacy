@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "ReplayDirSpare",
+ "size": 52,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayDirSpare",
+ "fields": [
+  {
+   "name": "slot",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "slots past the count (64 slots fill +0x208..+0xF07); every directory loop stops at the count (80011954, 80021B0C); 3 slots hold stale IA-8 copies",
+   "role": "unused directory slot",
+   "len": 52
+  }
+ ]
+}

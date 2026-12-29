@@ -1,0 +1,38 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrwMarker",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrwMarker",
+ "fields": [
+  {
+   "name": "type",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "only type 2 is read; 0 / 1 = start / finish copies, unread",
+   "unit": "",
+   "evidence": "runway_marker_count (GT3.md 2.3)",
+   "path": "title.course.gtrw_marker.type"
+  },
+  {
+   "name": "key",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "type 2: 0 timing gate, 1 logger line",
+   "unit": "",
+   "evidence": "getGatePosition, getLoggerSectorPosition",
+   "path": "title.course.gtrw_marker.key"
+  },
+  {
+   "name": "distance",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "lap distance",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtrw_marker.distance"
+  }
+ ]
+}

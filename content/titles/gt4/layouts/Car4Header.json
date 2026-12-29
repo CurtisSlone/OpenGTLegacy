@@ -1,0 +1,152 @@
+{
+ "title": "gt4",
+ "name": "Car4Header",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt4/samples/Car4Header",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "CAR4",
+   "evidence": "census",
+   "path": "title.gt4.car.car4_header.magic"
+  },
+  {
+   "name": "base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load address (0 on disc); relocation delta = file - this",
+   "evidence": "004583D0",
+   "path": "title.gt4.car.car4_header.base"
+  },
+  {
+   "name": "size",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "file size, bytes",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780) (p->size)",
+   "path": "title.gt4.car.car4_header.size"
+  },
+  {
+   "name": "zero_0c",
+   "at": 12,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every file",
+   "evidence": "census (constant on every instance)",
+   "len": 4
+  },
+  {
+   "name": "info_offset",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "car info block (lamps, exhausts, cameras, driver, names, tire diameters), file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00458F98",
+   "path": "title.gt4.car.car4_header.info_offset"
+  },
+  {
+   "name": "hull_offset",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "convex hull of the body (CarHull), file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00458400 (CAR4 slot relocation, called by 004583D0 / 00458780): relocated only",
+   "path": "title.gt4.car.car4_header.hull_offset"
+  },
+  {
+   "name": "body_offset",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "body MDLS (4 models: body, windows, shadow, headlight pool), file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00454410",
+   "path": "title.gt4.car.car4_header.body_offset"
+  },
+  {
+   "name": "body_paint_offset",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Pat0 paint patches of the body (0 on the car/lod files, whose patches are the separate .pat file), file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00458238 (Pat0 relocation)",
+   "path": "title.gt4.car.car4_header.body_paint_offset"
+  },
+  {
+   "name": "wheels_offset",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "wheel MDLS, file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00454580 MDLS test, 00454410",
+   "path": "title.gt4.car.car4_header.wheels_offset"
+  },
+  {
+   "name": "paint_offset",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Pat0 paint patches of the wheels, file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00458238 (Pat0 relocation)",
+   "path": "title.gt4.car.car4_header.paint_offset"
+  },
+  {
+   "name": "slot6_offset",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "MDLS (0 on every file), file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00454580 MDLS test, 00454410",
+   "path": "title.gt4.car.car4_header.slot6_offset"
+  },
+  {
+   "name": "tire_front_offset",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "front tire MDLS, file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00454580 MDLS test, 00454410",
+   "path": "title.gt4.car.car4_header.tire_front_offset"
+  },
+  {
+   "name": "tire_rear_offset",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rear tire MDLS, file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00454580 MDLS test, 00454410",
+   "path": "title.gt4.car.car4_header.tire_rear_offset"
+  },
+  {
+   "name": "figure_offset",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "driver figure model set MDLS (pass 3 called it brake_offset), file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00454410; pass 8 census C3: the MDLS at this slot carries the symbol CRANIUM on all 1,602 car files that have one (SKINNING on 20), no brake names; GT4 Revisited model.md:227-236, 606-612",
+   "path": "title.gt4.car.car4_header.figure_offset"
+  },
+  {
+   "name": "tex_offset",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Tex1 texture set (0 on every file), file offset, 0 = none",
+   "evidence": "00458400 (CAR4 slot relocation, called by 004583D0 / 00458780); 00498B28",
+   "path": "title.gt4.car.car4_header.tex_offset"
+  },
+  {
+   "name": "zero_3c",
+   "at": 60,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every file (pad to 0x40, where the info block starts)",
+   "evidence": "census (constant on every instance)",
+   "len": 4
+  }
+ ]
+}

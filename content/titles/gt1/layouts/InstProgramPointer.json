@@ -1,0 +1,18 @@
+{
+ "title": "gt1",
+ "name": "InstProgramPointer",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/InstProgramPointer",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocate 8007F0B0 adds the bank address to each of the +0x20 words; GTMENU note-on 8002EB9C (= GT2 80079370) 8002EBE0 loads +0x24 + 4 x program",
+   "role": "program offset in the bank",
+   "unit": "bytes",
+   "path": "title.inst_program_pointer.offset"
+  }
+ ]
+}

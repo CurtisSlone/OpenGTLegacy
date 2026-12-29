@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuPageCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuPageCount",
+ "fields": [
+  {
+   "name": "entries",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; t9: entries after the groups (800214F8)",
+   "role": "entries",
+   "path": "title.menu.menu_page_count.entries"
+  }
+ ]
+}

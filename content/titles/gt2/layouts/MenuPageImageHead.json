@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuPageImageHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuPageImageHead",
+ "fields": [
+  {
+   "name": "image_cells",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021270: LoadImage (640, 256, 128 x h) with h = (n >> 5) x 8, + 8 when n & 31; the pixels follow and are uploaded whole (rule 2); every cell word's image cell is < n",
+   "role": "image cells (16 x 8, 4-bit)",
+   "path": "title.menu.menu_page_image_head.image_cells"
+  }
+ ]
+}

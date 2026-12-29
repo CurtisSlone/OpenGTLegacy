@@ -1,0 +1,10 @@
+[package]
+name = "engine-core"
+description = "The engine's core: the tick clock at a rate the game gives (game time is the tick count, owned by the game; the display only hands in how much real time passed), the event queue (Observer), entity ids and columns, the access plan, a schedule runner. Knows no title and no game."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

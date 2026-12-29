@@ -1,0 +1,27 @@
+{
+ "title": "gt4",
+ "name": "SpecdbGtdbIndex",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbGtdbIndex",
+ "fields": [
+  {
+   "name": "row",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "row id (sorted; the paint tables repeat an id)",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "path": "title.gt4.specdb.specdb_gtdb_index.row"
+  },
+  {
+   "name": "offset",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the packed row from the packed rows' start",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "unit": "byte offset",
+   "path": "title.gt4.specdb.specdb_gtdb_index.offset"
+  }
+ ]
+}

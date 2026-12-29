@@ -1,0 +1,102 @@
+{
+ "title": "gt2",
+ "name": "MenuPageSprite",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuPageSprite",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl4 800220B4 (from 80022264, every frame) builds one SPRT (code 0x64, color 0x808080) per item: packet word 2 low half",
+   "role": "screen x",
+   "unit": "px",
+   "path": "title.menu.menu_page_sprite.x"
+  },
+  {
+   "name": "y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl4 800220B4 (from 80022264, every frame) builds one SPRT (code 0x64, color 0x808080) per item: packet word 2 high half",
+   "role": "screen y",
+   "unit": "px",
+   "path": "title.menu.menu_page_sprite.y"
+  },
+  {
+   "name": "u",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl4 800220B4 (from 80022264, every frame) builds one SPRT (code 0x64, color 0x808080) per item: packet +12 low byte",
+   "role": "texture u",
+   "unit": "px",
+   "path": "title.menu.menu_page_sprite.u"
+  },
+  {
+   "name": "v",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl4 800220B4 (from 80022264, every frame) builds one SPRT (code 0x64, color 0x808080) per item: packet +12 high byte",
+   "role": "texture v",
+   "unit": "px",
+   "path": "title.menu.menu_page_sprite.v"
+  },
+  {
+   "name": "w",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl4 800220B4 (from 80022264, every frame) builds one SPRT (code 0x64, color 0x808080) per item: packet word 4: (t & 0xFF) | (t & 0xFF00) << 8",
+   "role": "width",
+   "unit": "px",
+   "path": "title.menu.menu_page_sprite.w"
+  },
+  {
+   "name": "h",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl4 800220B4 (from 80022264, every frame) builds one SPRT (code 0x64, color 0x808080) per item: packet word 4 high half",
+   "role": "height",
+   "unit": "px",
+   "path": "title.menu.menu_page_sprite.h"
+  },
+  {
+   "name": "tpage",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl4 800220B4 (from 80022264, every frame) builds one SPRT (code 0x64, color 0x808080) per item: draw mode 0xE1000000 | (t & 31): texture page x (64 halfwords) and y bit; 11 (704, 0) in all",
+   "role": "texture page",
+   "bits": [
+    0,
+    5
+   ],
+   "path": "title.menu.menu_page_sprite.tpage"
+  },
+  {
+   "name": "tpage_hi",
+   "at": 8,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl4 800220B4 (from 80022264, every frame) builds one SPRT (code 0x64, color 0x808080) per item: masked with 31; 0 in all",
+   "role": "unused",
+   "bits": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "clut",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl4 800220B4 (from 80022264, every frame) builds one SPRT (code 0x64, color 0x808080) per item: packet +14: GPU CLUT word (y << 6 | x / 16; rule 2)",
+   "role": "CLUT",
+   "path": "title.menu.menu_page_sprite.clut"
+  }
+ ]
+}

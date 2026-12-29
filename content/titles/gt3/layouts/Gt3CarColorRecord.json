@@ -1,0 +1,94 @@
+{
+ "title": "gt3",
+ "name": "Gt3CarColorRecord",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CarColorRecord",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "color code (sorted)",
+   "unit": "",
+   "evidence": "findColor",
+   "path": "title.car_color.car_color_record.code"
+  },
+  {
+   "name": "name_intl",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "carcolor.sdb string for countries 1..6",
+   "unit": "",
+   "evidence": "getColorName",
+   "path": "title.car_color.car_color_record.name_intl"
+  },
+  {
+   "name": "name_jp",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "carcolor.sdb string for JP and others",
+   "unit": "",
+   "evidence": "getColorName",
+   "path": "title.car_color.car_color_record.name_jp"
+  },
+  {
+   "name": "r",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "red",
+   "unit": "",
+   "evidence": "rgb word 0x00BBGGRR (T485; u068 / u109 rgba)",
+   "path": "title.car_color.car_color_record.r",
+   "bits": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "g",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "green",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_color.car_color_record.g",
+   "bits": [
+    8,
+    8
+   ]
+  },
+  {
+   "name": "b",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "blue",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_color.car_color_record.b",
+   "bits": [
+    16,
+    8
+   ]
+  },
+  {
+   "name": "a",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "0 on all (read with the word as alpha)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_color.car_color_record.a",
+   "bits": [
+    24,
+    8
+   ]
+  }
+ ]
+}

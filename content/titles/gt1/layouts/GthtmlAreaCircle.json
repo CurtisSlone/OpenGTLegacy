@@ -1,0 +1,65 @@
+{
+ "title": "gt1",
+ "name": "GthtmlAreaCircle",
+ "size": 10,
+ "samples": "$GTL_SAMPLES/gt1/samples/GthtmlAreaCircle",
+ "fields": [
+  {
+   "name": "op",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU 8001BE20 page interpreter: opcode byte at page+0x10, low 7 bits through the jump table 80053DF4, bit 7 = end tag: 0x05 -> 80025574 (AREA): shape byte, u16 read into a local (8002A4DC), coordinates by shape, then the link string",
+   "role": "tag AREA (0x05)",
+   "path": "title.menu.gthtml_area_circle.op"
+  },
+  {
+   "name": "shape",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80025574: 2 = circle (3 coordinates)",
+   "role": "shape 2 circle",
+   "path": "title.menu.gthtml_area_circle.shape"
+  },
+  {
+   "name": "coord_count",
+   "at": 2,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "3 on all; read past",
+   "role": "coordinate count",
+   "path": "title.menu.gthtml_area_circle.coord_count"
+  },
+  {
+   "name": "cx",
+   "at": 4,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "800255F0 -> local +0x54",
+   "role": "center x?",
+   "unit": "px",
+   "path": "title.menu.gthtml_area_circle.cx"
+  },
+  {
+   "name": "cy",
+   "at": 6,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "-> local +0x56",
+   "role": "center y?",
+   "unit": "px",
+   "path": "title.menu.gthtml_area_circle.cy"
+  },
+  {
+   "name": "r",
+   "at": 8,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "-> local +0x50; 25..50",
+   "role": "radius?",
+   "unit": "px",
+   "path": "title.menu.gthtml_area_circle.r"
+  }
+ ]
+}

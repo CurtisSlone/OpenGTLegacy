@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "CoursePointerSlot",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/CoursePointerSlot",
+ "fields": [
+  {
+   "name": "slot",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the u32 slot arrays the resolver fills with addresses: section table +0xC + 4i (800246D4), object table +4 + 4i (80024830), model table +4 + 4i (80024950), camera table +4 + 4i (80024A20); 0 in the file",
+   "role": "pointer slot (0 in the file)"
+  }
+ ]
+}

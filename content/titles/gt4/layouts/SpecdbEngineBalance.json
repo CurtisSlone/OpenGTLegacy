@@ -1,0 +1,72 @@
+{
+ "title": "gt4",
+ "name": "SpecdbEngineBalance",
+ "size": 9,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbEngineBalance",
+ "fields": [
+  {
+   "name": "power_top_pct",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "top gain",
+   "evidence": "00442AE8",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_engine_balance.power_top_pct"
+  },
+  {
+   "name": "power_bottom_pct",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "bottom gain",
+   "evidence": "00442AE8",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_engine_balance.power_bottom_pct"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_engine_balance.price"
+  },
+  {
+   "name": "stage",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_engine_balance.stage"
+  },
+  {
+   "name": "curve_rpm_shift",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "adds to every curve rpm byte",
+   "evidence": "00442AE8",
+   "scale": 100.0,
+   "unit": "rpm",
+   "path": "title.gt4.specdb.specdb_engine_balance.curve_rpm_shift"
+  },
+  {
+   "name": "rev_limit_rise",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rev limit rise",
+   "evidence": "00442AE8",
+   "scale": 100.0,
+   "unit": "rpm",
+   "path": "title.gt4.specdb.specdb_engine_balance.rev_limit_rise"
+  }
+ ],
+ "tables": [
+  "ENGINEBALANCE"
+ ]
+}

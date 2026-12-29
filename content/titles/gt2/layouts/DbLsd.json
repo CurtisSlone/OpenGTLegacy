@@ -1,0 +1,240 @@
+{
+ "title": "gt2",
+ "name": "DbLsd",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbLsd",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "shop search 80076480 -> 80076658/80076728/80077D90",
+   "role": "owner car ID (key)",
+   "path": "title.cardb.db_lsd.owner"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076480 (UI price)",
+   "role": "price",
+   "unit": "credits",
+   "path": "title.cardb.db_lsd.price"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "shop search, ovl3 80011858, ovl4 800129B8",
+   "role": "stage",
+   "path": "title.cardb.db_lsd.stage"
+  },
+  {
+   "name": "unread_09",
+   "at": 9,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "unread_0a",
+   "at": 10,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "unread_0b",
+   "at": 11,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "kind_f",
+   "at": 12,
+   "ty": "i8",
+   "status": "decoded",
+   "evidence": "[0x184/0x185]; 80034770 index in D_80046CEC \"frnmhvyt\"",
+   "role": "LSD kind letter",
+   "path": "car.spec.diffs.0.kind_raw"
+  },
+  {
+   "name": "initial_f",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x6E.. -> spec+0x186..; 80034770 by kind",
+   "role": "initial (kind-dependent unit)",
+   "path": "car.spec.diffs.0.initial_step"
+  },
+  {
+   "name": "initial_min_f",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI 8005FBAC",
+   "role": "min",
+   "path": "title.cardb.db_lsd.initial_min_f"
+  },
+  {
+   "name": "initial_max_f",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "max",
+   "path": "title.cardb.db_lsd.initial_max_f"
+  },
+  {
+   "name": "accel_f",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "spec+0x188..; 80034770",
+   "role": "accel (kind-dependent unit)",
+   "path": "car.spec.diffs.0.accel_step"
+  },
+  {
+   "name": "accel_min_f",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "min",
+   "path": "title.cardb.db_lsd.accel_min_f"
+  },
+  {
+   "name": "accel_max_f",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "max",
+   "path": "title.cardb.db_lsd.accel_max_f"
+  },
+  {
+   "name": "decel_f",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "spec+0x18A..; 80034770",
+   "role": "decel (kind-dependent unit)",
+   "path": "car.spec.diffs.0.decel_step"
+  },
+  {
+   "name": "decel_min_f",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "min",
+   "path": "title.cardb.db_lsd.decel_min_f"
+  },
+  {
+   "name": "decel_max_f",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "max",
+   "path": "title.cardb.db_lsd.decel_max_f"
+  },
+  {
+   "name": "kind_r",
+   "at": 22,
+   "ty": "i8",
+   "status": "decoded",
+   "evidence": "[0x184/0x185]; 80034770 index in D_80046CEC \"frnmhvyt\"",
+   "role": "LSD kind letter",
+   "path": "car.spec.diffs.1.kind_raw"
+  },
+  {
+   "name": "initial_r",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x6E.. -> spec+0x186..; 80034770 by kind",
+   "role": "initial (kind-dependent unit)",
+   "path": "car.spec.diffs.1.initial_step"
+  },
+  {
+   "name": "initial_min_r",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI 8005FBAC",
+   "role": "min",
+   "path": "title.cardb.db_lsd.initial_min_r"
+  },
+  {
+   "name": "initial_max_r",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "max",
+   "path": "title.cardb.db_lsd.initial_max_r"
+  },
+  {
+   "name": "accel_r",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "spec+0x188..; 80034770",
+   "role": "accel (kind-dependent unit)",
+   "path": "car.spec.diffs.1.accel_step"
+  },
+  {
+   "name": "accel_min_r",
+   "at": 27,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "min",
+   "path": "title.cardb.db_lsd.accel_min_r"
+  },
+  {
+   "name": "accel_max_r",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "max",
+   "path": "title.cardb.db_lsd.accel_max_r"
+  },
+  {
+   "name": "decel_r",
+   "at": 29,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "spec+0x18A..; 80034770",
+   "role": "decel (kind-dependent unit)",
+   "path": "car.spec.diffs.1.decel_step"
+  },
+  {
+   "name": "decel_min_r",
+   "at": 30,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "min",
+   "path": "title.cardb.db_lsd.decel_min_r"
+  },
+  {
+   "name": "decel_max_r",
+   "at": 31,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "max",
+   "path": "title.cardb.db_lsd.decel_max_r"
+  }
+ ]
+}

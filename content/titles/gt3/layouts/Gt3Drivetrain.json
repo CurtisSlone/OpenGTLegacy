@@ -1,0 +1,188 @@
+{
+ "title": "gt3",
+ "name": "Gt3Drivetrain",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Drivetrain",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.drivetrain.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.drivetrain.car"
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.drivetrain.stage"
+  },
+  {
+   "name": "front_torque_min",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front torque share (4WD slider) (min)",
+   "unit": "%",
+   "evidence": "Rev stock_equipment clamp(+13, +11, +12); specDrivetrain awdSplit",
+   "path": "title.paramdb.drivetrain.front_torque_min"
+  },
+  {
+   "name": "front_torque_max",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front torque share (4WD slider) (max)",
+   "unit": "%",
+   "evidence": "Rev stock_equipment clamp(+13, +11, +12); specDrivetrain awdSplit",
+   "path": "title.paramdb.drivetrain.front_torque_max"
+  },
+  {
+   "name": "front_torque_default",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front torque share (4WD slider) (default)",
+   "unit": "fraction",
+   "evidence": "Rev stock_equipment clamp(+13, +11, +12); specDrivetrain awdSplit",
+   "path": ".drivetrain.center_split",
+   "scale": 0.01
+  },
+  {
+   "name": "layout",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "drive layout",
+   "unit": "",
+   "evidence": "spec layout",
+   "path": ".drivetrain.layout",
+   "enum": {
+    "0": "fr",
+    "1": "ff",
+    "2": "awd",
+    "3": "mr",
+    "4": "rr"
+   }
+  },
+  {
+   "name": "awd_type",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "4WD system (254 = none)",
+   "unit": "",
+   "evidence": "spec awdType; drive_class",
+   "path": ".drivetrain.awd_mode_raw",
+   "when": "raw(awd_type) != 254"
+  },
+  {
+   "name": "engine_friction",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "engine friction torque at the last curve point, linear in rpm",
+   "unit": "N.m",
+   "evidence": "engine_setup torqueScale; car_pre_step (GT3.md 1.6)",
+   "path": ".engine.drag_nm",
+   "scale": 0.98
+  },
+  {
+   "name": "wheel_inertia_front",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "wheel spin inertia",
+   "unit": "kg.m^2",
+   "evidence": "gear_calc x 0.01 (GT3.md 1.4)",
+   "path": ".drivetrain.wheel_inertia_kgm2.0",
+   "scale": 0.01
+  },
+  {
+   "name": "wheel_inertia_rear",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "wheel spin inertia",
+   "unit": "kg.m^2",
+   "evidence": "",
+   "path": ".drivetrain.wheel_inertia_kgm2.1",
+   "scale": 0.01
+  },
+  {
+   "name": "shaft_inertia_front",
+   "at": 28,
+   "ty": "u16",
+   "status": "p",
+   "role": "driveline inertia: x 0.01 x final ratio added to 2 x wheel",
+   "unit": "kg.m^2 per ratio",
+   "evidence": "gear_calc",
+   "path": "title.paramdb.drivetrain.shaft_inertia_front",
+   "scale": 0.01
+  },
+  {
+   "name": "shaft_inertia_rear",
+   "at": 30,
+   "ty": "u16",
+   "status": "p",
+   "role": "as front",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.drivetrain.shaft_inertia_rear",
+   "scale": 0.01
+  },
+  {
+   "name": "engine_inertia",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "engine inertia",
+   "unit": "kg.m^2",
+   "evidence": "gear_calc x 0.001",
+   "path": ".gearbox.clutch.inertia_kgm2",
+   "scale": 0.001
+  },
+  {
+   "name": "unused_22",
+   "at": 34,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "DrivetrainRecord.unk_22",
+   "path": "",
+   "len": 2
+  },
+  {
+   "name": "price",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.drivetrain.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t13"
+ ]
+}

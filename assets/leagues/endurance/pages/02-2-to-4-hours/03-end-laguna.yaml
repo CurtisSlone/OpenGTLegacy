@@ -1,0 +1,13 @@
+version: 1
+id: gtl-event-end-laguna
+name: "Laguna Seca 200 Miles"
+opponents:
+  level: ic
+  pace_s: [93, 95]
+races:
+  - laps: 90
+    courses: [gt3-laguna, gt4-laguna, gt2-laguna, gt1-circuit]
+    stand_in_laps: { gt4-laguna: 86, gt2-laguna: 91, gt1-circuit: 65 }
+pays: [220000, 132000, 88000, 61600, 44000, 26400]
+prize:
+  cars: [gt2-bjjrr, gt4-ford0007]

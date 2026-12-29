@@ -1,0 +1,16 @@
+{
+ "title": "gt2",
+ "name": "SndInstProgramPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndInstProgramPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "80079370 reads 4 + n_tones bytes of a program; the next program is found through the offset table; 0 in every file",
+   "role": "padding to 4 bytes"
+  }
+ ]
+}

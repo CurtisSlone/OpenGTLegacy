@@ -1,0 +1,97 @@
+{
+ "title": "gt2",
+ "name": "BsoFaceQuad",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/BsoFaceQuad",
+ "fields": [
+  {
+   "name": "v0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "vertex 0",
+   "bits": [
+    0,
+    12
+   ],
+   "path": "title.sky.bso_face_quad.v0"
+  },
+  {
+   "name": "v1",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "vertex 1",
+   "bits": [
+    12,
+    12
+   ],
+   "path": "title.sky.bso_face_quad.v1"
+  },
+  {
+   "name": "w0_pad",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader; 0",
+   "role": "pad",
+   "bits": [
+    24,
+    7
+   ]
+  },
+  {
+   "name": "front",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80018CA8: w0 > 0 -> OT[1], else OT[0]",
+   "role": "layer",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.sky.bso_face_quad.front"
+  },
+  {
+   "name": "v3",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80018CA8 (3rd packet XY)",
+   "role": "vertex 3",
+   "bits": [
+    0,
+    12
+   ],
+   "path": "title.sky.bso_face_quad.v3"
+  },
+  {
+   "name": "v2",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80018CA8 (quads: 4th packet XY)",
+   "role": "vertex 2",
+   "bits": [
+    12,
+    12
+   ],
+   "path": "title.sky.bso_face_quad.v2"
+  },
+  {
+   "name": "w1_pad",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader; 0",
+   "role": "pad",
+   "bits": [
+    24,
+    8
+   ]
+  }
+ ]
+}

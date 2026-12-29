@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "ProgPanEntry",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgPanEntry",
+ "fields": [
+  {
+   "name": "v",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "D_8008FEFC (128 entries): resident 8007A080 scales a volume by tbl[p] and tbl[127 - p] >> 14 (left / right for pan p)",
+   "role": "pan gain",
+   "path": "title.program.prog_pan_entry.v"
+  }
+ ]
+}

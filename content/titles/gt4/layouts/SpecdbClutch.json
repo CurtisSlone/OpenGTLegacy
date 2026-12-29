@@ -1,0 +1,78 @@
+{
+ "title": "gt4",
+ "name": "SpecdbClutch",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbClutch",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_clutch.price"
+  },
+  {
+   "name": "stage",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage (0 stock)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_clutch.stage"
+  },
+  {
+   "name": "engine_inertia_pct",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x DRIVETRAIN +0",
+   "evidence": "00442D60",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_clutch.engine_inertia_pct"
+  },
+  {
+   "name": "engine_drag_pct",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x DRIVETRAIN +2",
+   "evidence": "00442D60",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_clutch.engine_drag_pct"
+  },
+  {
+   "name": "wheel_inertia_front_pct",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x DRIVETRAIN +4",
+   "evidence": "00442D60",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_clutch.wheel_inertia_front_pct"
+  },
+  {
+   "name": "wheel_inertia_rear_pct",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x DRIVETRAIN +6",
+   "evidence": "00442D60",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_clutch.wheel_inertia_rear_pct"
+  },
+  {
+   "name": "runtime_161",
+   "at": 7,
+   "ty": "u8",
+   "status": "unread",
+   "role": "150 / 240 -> spec +0x161, which no spec consumer loads",
+   "evidence": "00442D60 writes; no load of +0x161 in 004413C8, 003F3B68, 00363B10, 00361908 and its callees (0034ACA8, 0034EF30, 0034ED48, 00361570, 0036CD98, 00360B60, 00360DC8, 00360780, 00361798), 003F1700/1728/1748/1750"
+  }
+ ],
+ "tables": [
+  "CLUTCH"
+ ]
+}

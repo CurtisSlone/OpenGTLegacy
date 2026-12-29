@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "PartTrailerSlot",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartTrailerSlot",
+ "fields": [
+  {
+   "name": "slot",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C210 / GTMENU 8003200C (trailer relocate) stores each list address here; readers load trailer + 4 + 4 x list",
+   "role": "list pointer slot (0 in the file)",
+   "path": "title.part_trailer_slot.slot"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "title": "gt4",
+ "name": "SpecdbAllowEntry",
+ "size": 480,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbAllowEntry",
+ "fields": [
+  {
+   "name": "cars",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "60 x {GENERIC_CAR row, 0}",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "len": 480,
+   "path": "title.gt4.specdb.specdb_allow_entry.cars"
+  }
+ ],
+ "tables": [
+  "ALLOW_ENTRY"
+ ]
+}

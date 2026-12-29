@@ -1,0 +1,143 @@
+{
+ "title": "gt3",
+ "name": "Gt3BrakeController",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BrakeController",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.brake_controller.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.brake_controller.car"
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.brake_controller.stage"
+  },
+  {
+   "name": "front_count",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "ABS levels front",
+   "unit": "",
+   "evidence": "specBrakeController: interpolate",
+   "path": "title.paramdb.brake_controller.front_count"
+  },
+  {
+   "name": "front_from",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "ABS value at level 1 front (x 0.1 = absK)",
+   "unit": "",
+   "evidence": "CarDynamics_init absK = value x 0.1",
+   "path": "title.paramdb.brake_controller.front_from",
+   "scale": 0.1
+  },
+  {
+   "name": "front_to",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "ABS value at the last level front",
+   "unit": "",
+   "evidence": "as above",
+   "path": "title.paramdb.brake_controller.front_to",
+   "scale": 0.1
+  },
+  {
+   "name": "default_level",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default level, both axles",
+   "unit": "",
+   "evidence": "Rev stock_equipment uses +0x14 for front and rear",
+   "path": ".brakes.controller_gain.0",
+   "fill": "(raw(front_from) + floor(min(raw(front_count) - 1, 1) * (raw(front_to) - raw(front_from)) * (min(max(raw(default_level), 1), raw(front_count)) - 1) / max(raw(front_count) - 1, 1))) * 0.1",
+   "also": [
+    {
+     "path": ".brakes.controller_gain.1",
+     "fill": "(raw(rear_from) + floor(min(raw(rear_count) - 1, 1) * (raw(rear_to) - raw(rear_from)) * (min(max(raw(default_level), 1), raw(rear_count)) - 1) / max(raw(rear_count) - 1, 1))) * 0.1"
+    }
+   ]
+  },
+  {
+   "name": "rear_count",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "ABS levels rear",
+   "unit": "",
+   "evidence": "specBrakeController",
+   "path": "title.paramdb.brake_controller.rear_count"
+  },
+  {
+   "name": "rear_from",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear value at level 1",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.brake_controller.rear_from",
+   "scale": 0.1
+  },
+  {
+   "name": "rear_to",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear value at the last level",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.brake_controller.rear_to",
+   "scale": 0.1
+  },
+  {
+   "name": "rear_default_unused",
+   "at": 24,
+   "ty": "u32",
+   "status": "unread",
+   "role": "9 on 172 of 173 rows (= the front default): likely a rear default GT3 never reads",
+   "unit": "",
+   "evidence": "BrakeControllerRecord.unk_18; neither reference reads it (GT3.md 1.11)",
+   "path": ""
+  },
+  {
+   "name": "price",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.brake_controller.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t01"
+ ]
+}

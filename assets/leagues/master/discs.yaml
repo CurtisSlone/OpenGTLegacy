@@ -1,0 +1,6 @@
+# The league of each disc event: by the license it asks for, by its ID, or by its kind.
+version: 1
+licenses: [ia, s]
+events:
+  - id: "gt3-event-d*-0003"
+    reason: "the set's third race"

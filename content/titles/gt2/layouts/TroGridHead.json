@@ -1,0 +1,446 @@
+{
+ "title": "gt2",
+ "name": "TroGridHead",
+ "size": 104,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroGridHead",
+ "fields": [
+  {
+   "name": "x0",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80027974: gx = (x - x0) >> shx",
+   "role": "grid origin x",
+   "unit": "vertex units",
+   "path": "title.course.tro_grid_head.x0"
+  },
+  {
+   "name": "z0",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80027974",
+   "role": "grid origin z",
+   "unit": "vertex units",
+   "path": "title.course.tro_grid_head.z0"
+  },
+  {
+   "name": "shift_x",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80027974",
+   "role": "cell shift x",
+   "path": "title.course.tro_grid_head.shift_x"
+  },
+  {
+   "name": "shift_z",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80027974",
+   "role": "cell shift z",
+   "path": "title.course.tro_grid_head.shift_z"
+  },
+  {
+   "name": "count0",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 0 face count",
+   "path": "title.course.tro_grid_head.count0"
+  },
+  {
+   "name": "count1",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 1 face count",
+   "path": "title.course.tro_grid_head.count1"
+  },
+  {
+   "name": "count2",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 2 face count",
+   "path": "title.course.tro_grid_head.count2"
+  },
+  {
+   "name": "count3",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 3 face count",
+   "path": "title.course.tro_grid_head.count3"
+  },
+  {
+   "name": "count4",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 4 face count",
+   "path": "title.course.tro_grid_head.count4"
+  },
+  {
+   "name": "count5",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 5 face count",
+   "path": "title.course.tro_grid_head.count5"
+  },
+  {
+   "name": "count6",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 6 face count",
+   "path": "title.course.tro_grid_head.count6"
+  },
+  {
+   "name": "count7",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 7 face count",
+   "path": "title.course.tro_grid_head.count7"
+  },
+  {
+   "name": "count8",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 8 face count",
+   "path": "title.course.tro_grid_head.count8"
+  },
+  {
+   "name": "count9",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 9 face count",
+   "path": "title.course.tro_grid_head.count9"
+  },
+  {
+   "name": "count10",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 10 face count",
+   "path": "title.course.tro_grid_head.count10"
+  },
+  {
+   "name": "count11",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 11 face count",
+   "path": "title.course.tro_grid_head.count11"
+  },
+  {
+   "name": "count12",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 12 face count",
+   "path": "title.course.tro_grid_head.count12"
+  },
+  {
+   "name": "count13",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 13 face count",
+   "path": "title.course.tro_grid_head.count13"
+  },
+  {
+   "name": "count14",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 14 face count",
+   "path": "title.course.tro_grid_head.count14"
+  },
+  {
+   "name": "count15",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98 (relocation)",
+   "role": "cell 15 face count",
+   "path": "title.course.tro_grid_head.count15"
+  },
+  {
+   "name": "list0_ptr",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 0 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count0",
+    "list": true,
+    "base": "title.course.grid_cell_0"
+   },
+   "path": "title.course.tro_grid_head.list0_ptr"
+  },
+  {
+   "name": "list1_ptr",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 1 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count1",
+    "list": true,
+    "base": "title.course.grid_cell_1"
+   },
+   "path": "title.course.tro_grid_head.list1_ptr"
+  },
+  {
+   "name": "list2_ptr",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 2 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count2",
+    "list": true,
+    "base": "title.course.grid_cell_2"
+   },
+   "path": "title.course.tro_grid_head.list2_ptr"
+  },
+  {
+   "name": "list3_ptr",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 3 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count3",
+    "list": true,
+    "base": "title.course.grid_cell_3"
+   },
+   "path": "title.course.tro_grid_head.list3_ptr"
+  },
+  {
+   "name": "list4_ptr",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 4 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count4",
+    "list": true,
+    "base": "title.course.grid_cell_4"
+   },
+   "path": "title.course.tro_grid_head.list4_ptr"
+  },
+  {
+   "name": "list5_ptr",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 5 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count5",
+    "list": true,
+    "base": "title.course.grid_cell_5"
+   },
+   "path": "title.course.tro_grid_head.list5_ptr"
+  },
+  {
+   "name": "list6_ptr",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 6 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count6",
+    "list": true,
+    "base": "title.course.grid_cell_6"
+   },
+   "path": "title.course.tro_grid_head.list6_ptr"
+  },
+  {
+   "name": "list7_ptr",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 7 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count7",
+    "list": true,
+    "base": "title.course.grid_cell_7"
+   },
+   "path": "title.course.tro_grid_head.list7_ptr"
+  },
+  {
+   "name": "list8_ptr",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 8 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count8",
+    "list": true,
+    "base": "title.course.grid_cell_8"
+   },
+   "path": "title.course.tro_grid_head.list8_ptr"
+  },
+  {
+   "name": "list9_ptr",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 9 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count9",
+    "list": true,
+    "base": "title.course.grid_cell_9"
+   },
+   "path": "title.course.tro_grid_head.list9_ptr"
+  },
+  {
+   "name": "list10_ptr",
+   "at": 80,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 10 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count10",
+    "list": true,
+    "base": "title.course.grid_cell_10"
+   },
+   "path": "title.course.tro_grid_head.list10_ptr"
+  },
+  {
+   "name": "list11_ptr",
+   "at": 84,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 11 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count11",
+    "list": true,
+    "base": "title.course.grid_cell_11"
+   },
+   "path": "title.course.tro_grid_head.list11_ptr"
+  },
+  {
+   "name": "list12_ptr",
+   "at": 88,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 12 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count12",
+    "list": true,
+    "base": "title.course.grid_cell_12"
+   },
+   "path": "title.course.tro_grid_head.list12_ptr"
+  },
+  {
+   "name": "list13_ptr",
+   "at": 92,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 13 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count13",
+    "list": true,
+    "base": "title.course.grid_cell_13"
+   },
+   "path": "title.course.tro_grid_head.list13_ptr"
+  },
+  {
+   "name": "list14_ptr",
+   "at": 96,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 14 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count14",
+    "list": true,
+    "base": "title.course.grid_cell_14"
+   },
+   "path": "title.course.tro_grid_head.list14_ptr"
+  },
+  {
+   "name": "list15_ptr",
+   "at": 100,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974; 80026D98",
+   "role": "cell 15 face list",
+   "link": {
+    "to": "TroGridFaceRef",
+    "at": true,
+    "count": "count15",
+    "list": true,
+    "base": "title.course.grid_cell_15"
+   },
+   "path": "title.course.tro_grid_head.list15_ptr"
+  }
+ ]
+}

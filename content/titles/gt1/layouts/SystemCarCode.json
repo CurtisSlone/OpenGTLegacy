@@ -1,0 +1,27 @@
+{
+ "title": "gt1",
+ "name": "SystemCarCode",
+ "size": 6,
+ "samples": "$GTL_SAMPLES/gt1/samples/SystemCarCode",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 80069FB8 fills the header slots +0x18..+0x44 with the sections (legacy COURSE-FORMAT.md 13); +0x24 + 0x20 + 6 k: 8006B648 (GTMENU 800368A8), found by strcmp in 8006B808",
+   "role": "body code (CAR.DAT pair k)",
+   "len": 5,
+   "path": "title.gt1.system.system_car_code.code"
+  },
+  {
+   "name": "nul",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8006B808 strcmp stops here; 0 on all 344",
+   "role": "NUL",
+   "path": "title.gt1.system.system_car_code.nul"
+  }
+ ]
+}

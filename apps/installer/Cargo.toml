@@ -1,0 +1,30 @@
+[package]
+name = "installer"
+description = "The content installer: disc images into OVol installs, editions and mods beside them, part options for the other titles' cars. A library the game holds, and the `ovol-install` program."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lib]
+name = "installer"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ovol-install"
+path = "src/main.rs"
+
+[dependencies]
+catalog.workspace = true
+course.workspace = true
+ovol.workspace = true
+title-disc.workspace = true
+modfile.workspace = true
+part-rules.workspace = true
+title-gt1 = { path = "../../content/titles/gt1" }
+title-gt2 = { path = "../../content/titles/gt2" }
+title-gt3 = { path = "../../content/titles/gt3" }
+title-gt4 = { path = "../../content/titles/gt4" }
+
+[lints]
+workspace = true

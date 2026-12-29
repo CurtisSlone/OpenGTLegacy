@@ -1,0 +1,19 @@
+version: 1
+id: gtl-event-amateur-evoimpreza
+name: "Evolution and Impreza Trophy"
+entry:
+  tags: [lancerevo, impreza]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [98, 103]
+races:
+  - laps: 3
+    courses: [gt2-rev_sprint2, gt4-yosemite, gt3-r-trialmt, gt1-rev-outbahn]
+  - laps: 2
+    courses: [gt4-r-newyork, gt3-r-seattle, gt2-seattle_r, gt1-rev-highway]
+  - laps: 3
+    courses: [gt2-tahiti_t_rev, gt4-r-trialmt, gt3-r-apricot, gt1-rev-mountain]
+  - laps: 3
+    courses: [gt1-autumn, gt2-autumn, gt4-autumn, gt3-trialmt]
+prize:
+  cars: [gt2-s222n, gt4-subr0019, gt3-sb0007]

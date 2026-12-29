@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "ProgCopyListEnd",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgCopyListEnd",
+ "fields": [
+  {
+   "name": "zero",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 80077544 interprets 0-terminated u32 lists: dst = p2 + (w & 0x3FF), src = p1 + (w >> 10 & 0x3FF), shape = w >> 20 & 15, op = w >> 24; lists passed by 800762D0, 80076E6C, 80076150, 80076210, 800779D4, 80076ED0, 80077C3C and 80077124 (direct and through the kind table D_8009299C); the loop stops at a 0 word",
+   "role": "list terminator",
+   "path": "title.program.prog_copy_list_end.zero"
+  }
+ ]
+}

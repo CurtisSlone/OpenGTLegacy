@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-amateur-nineties
+name: "Nineties Japan Cup"
+entry:
+  countries: [JP]
+  year: { min: 1990, max: 1999 }
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [99, 104]
+races:
+  - laps: 4
+    courses: [gt4-suzuka-east, gt2-short, gt1-short, gt3-deepforest]
+  - laps: 3
+    courses: [gt1-highway, gt2-highway, gt4-route5, gt3-route5-dry]
+  - laps: 2
+    courses: [gt4-r-akasaka, gt3-r-akasaka, gt2-rev_circuit, gt1-rev-circuit]
+  - laps: 3
+    courses: [gt1-mountain, gt2-mountain, gt3-trialmt, gt4-trialmt]
+  - laps: 2
+    courses: [gt3-r-route11, gt1-rev-outbahn, gt2-rev_sprint2, gt4-r-route5]
+title_bonus: 20000
+prize:
+  cars: [gt2-t2m2n, gt4-toyt0026, gt3-ty0078]

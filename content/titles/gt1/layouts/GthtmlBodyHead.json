@@ -1,0 +1,26 @@
+{
+ "title": "gt1",
+ "name": "GthtmlBodyHead",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/GthtmlBodyHead",
+ "fields": [
+  {
+   "name": "op",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU 8001BE20 page interpreter: opcode byte at page+0x10, low 7 bits through the jump table 80053DF4, bit 7 = end tag: 0x0D -> 80025760",
+   "role": "tag BODY (0x0D)",
+   "path": "title.menu.gthtml_body_head.op"
+  },
+  {
+   "name": "flags",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80025760: bit 0 color -> 800A7A84, bit 1 picture name (string), bit 2 color -> 800A7A94, bit 3 -> 800A7A80, bit 4 -> 800A7A8C (+ 800A7A90), bit 5 -> 800A7A88 (colors 3 bytes, 8002A584); 2 on all pages",
+   "role": "attributes present (2 = background picture name only)",
+   "path": "title.menu.gthtml_body_head.flags"
+  }
+ ]
+}

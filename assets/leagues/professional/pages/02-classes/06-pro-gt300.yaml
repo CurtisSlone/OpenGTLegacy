@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-pro-gt300
+name: "GT300 Championship"
+entry:
+  tags: [gt300]
+  power_hp: { max: 420 }
+opponents:
+  pace_s: [87.5, 92]
+races:
+  - laps: 5
+    courses: [gt4-tsukuba, gt1-short, gt2-short, gt3-trialmt]
+  - laps: 3
+    courses: [gt4-motegi, gt1-mountain, gt2-mountain, gt3-apricot]
+  - laps: 4
+    courses: [gt2-autumn, gt1-autumn, gt4-autumn, gt3-trialmt]
+  - laps: 4
+    courses: [gt3-r-trialmt, gt1-rev-mountain, gt2-rev_mountain, gt4-r-trialmt]
+  - laps: 4
+    courses: [gt1-test-in2, gt2-test_in2, gt3-deepforest, gt4-deepforest]
+pays: [10000, 6000, 4000, 2800, 2000, 1200]
+title_bonus: 50000
+prize:
+  cars: [gt4-asl-0001, gt2-t2mmr, gt3-ty0135]

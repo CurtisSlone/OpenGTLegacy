@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuIdxWord",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuIdxWord",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80020D7C loads /gtmenu/commonpic.idx (slot 177) and the language's gtmenudat.idx (D_80052968[lang] +6); ovl4 80021064 / 80021168: member i starts at (w[i] & ~3) bytes into the .dat (plus the .dat's first sector from D_801E3020) and is w[i+1] - w[i] bytes long; 800210E4 seeks to it; the low 2 bits enter only the length",
+   "role": "member offset (bytes); the last word is the end",
+   "path": "title.menu.menu_idx_word.offset"
+  }
+ ]
+}

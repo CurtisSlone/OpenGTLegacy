@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3TextByte",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3TextByte",
+ "fields": [
+  {
+   "name": "char",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "a byte of a NUL-terminated string (names, texts)",
+   "unit": "",
+   "evidence": "strcmp / strlen / the font printers read them",
+   "path": "title.common.text_byte.char"
+  }
+ ]
+}

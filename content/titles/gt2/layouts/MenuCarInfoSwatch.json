@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuCarInfoSwatch",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCarInfoSwatch",
+ "fields": [
+  {
+   "name": "color",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "resident 80060908 loads slot 1 (/.carinfoa) to D_801C8E38; body +2i: 80060C38 returns it; ovl4 800206F8 draws it as the swatch rectangle color (8006BA18); the bit format was not followed",
+   "role": "swatch color of paint i",
+   "path": "title.menu.menu_car_info_swatch.color"
+  }
+ ]
+}

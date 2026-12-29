@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3GcfEntryOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GcfEntryOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "an entry: offset from its table / group start",
+   "unit": "bytes",
+   "evidence": "GCF_REL",
+   "path": "title.gameconf.gcf_entry_offset.offset"
+  }
+ ]
+}

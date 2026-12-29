@@ -1,0 +1,294 @@
+{
+ "title": "gt3",
+ "name": "Gt3Asc",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Asc",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.asc.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "car id",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.car",
+   "len": 8
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.asc.stage"
+  },
+  {
+   "name": "a_count",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "channel A levels",
+   "unit": "",
+   "evidence": "ascc()",
+   "path": "title.paramdb.asc.a_count"
+  },
+  {
+   "name": "a_default",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.a_default"
+  },
+  {
+   "name": "a_threshold",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "oversteer brake slip threshold",
+   "unit": "",
+   "evidence": "x 0.01",
+   "path": "title.paramdb.asc.a_threshold",
+   "scale": 0.01
+  },
+  {
+   "name": "a_from",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "brake gain",
+   "unit": "",
+   "evidence": "x 0.01",
+   "path": "title.paramdb.asc.a_from",
+   "scale": 0.01
+  },
+  {
+   "name": "a_to",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.a_to",
+   "scale": 0.01
+  },
+  {
+   "name": "enable_16",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "enable bits (2)",
+   "unit": "",
+   "evidence": "packed into ascFlags",
+   "path": "title.paramdb.asc.enable_16"
+  },
+  {
+   "name": "enable_17",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "enable bits (2)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.enable_17"
+  },
+  {
+   "name": "b_count",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "channel B levels",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.b_count"
+  },
+  {
+   "name": "b_from",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "ABS-release gain",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.b_from",
+   "scale": 0.01
+  },
+  {
+   "name": "b_to",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.b_to",
+   "scale": 0.01
+  },
+  {
+   "name": "b_default",
+   "at": 27,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.b_default"
+  },
+  {
+   "name": "enable_1c",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "enable bits (2)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.enable_1c"
+  },
+  {
+   "name": "enable_1d",
+   "at": 29,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "enable bits (2)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.enable_1d"
+  },
+  {
+   "name": "c_count",
+   "at": 30,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "channel C levels",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.c_count"
+  },
+  {
+   "name": "c_from",
+   "at": 31,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "understeer brake gain",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.c_from",
+   "scale": 0.01
+  },
+  {
+   "name": "c_to",
+   "at": 32,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.c_to",
+   "scale": 0.01
+  },
+  {
+   "name": "c_default",
+   "at": 33,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.c_default"
+  },
+  {
+   "name": "c_threshold",
+   "at": 34,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "understeer threshold",
+   "unit": "",
+   "evidence": "x 0.01",
+   "path": "title.paramdb.asc.c_threshold",
+   "scale": 0.01
+  },
+  {
+   "name": "d_count",
+   "at": 35,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "channel D levels",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.d_count"
+  },
+  {
+   "name": "d_from",
+   "at": 36,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.d_from",
+   "scale": 0.01
+  },
+  {
+   "name": "d_to",
+   "at": 37,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.d_to",
+   "scale": 0.01
+  },
+  {
+   "name": "d_default",
+   "at": 38,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.asc.d_default"
+  },
+  {
+   "name": "unused_27",
+   "at": 39,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "AsccRecord.unk_27",
+   "path": "",
+   "len": 5
+  },
+  {
+   "name": "price",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.asc.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t23"
+ ]
+}

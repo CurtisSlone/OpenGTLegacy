@@ -1,0 +1,8 @@
+version: 1
+name: "Rally"
+values:
+  opponents:
+    pace_s: [83.5, 89]
+    grid: 2
+  pays: [20000, 10000]
+  title_bonus: 60000

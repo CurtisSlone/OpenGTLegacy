@@ -1,0 +1,34 @@
+{
+ "title": "gt1",
+ "name": "UsedCarHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt1/samples/UsedCarHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "open",
+   "evidence": "GTMENU 800128B0 keeps MENU_RAW entry 4 (USEDCAR); no load of +0..+0x0B found",
+   "role": "\"@(#)USEDCAR\" + NUL",
+   "len": 12
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u16",
+   "status": "open",
+   "evidence": "GTMENU 800128B0 keeps MENU_RAW entry 4 (USEDCAR); 0 on the disc; no load found",
+   "role": "unknown"
+  },
+  {
+   "name": "lists",
+   "at": 14,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "GTMENU 800128B0 keeps MENU_RAW entry 4 (USEDCAR); 800128E8 returns lh +0x0E (6)",
+   "role": "lists per slot",
+   "path": "title.gt1.menu.used_car_header.lists"
+  }
+ ]
+}

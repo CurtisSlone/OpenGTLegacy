@@ -1,0 +1,19 @@
+version: 1
+id: gtl-event-amateur-silvia
+name: "Silvia Trophy"
+entry:
+  tags: [silvia]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [100, 106]
+races:
+  - laps: 3
+    courses: [gt1-autumn, gt2-autumn, gt4-autumn, gt3-deepforest]
+  - laps: 4
+    courses: [gt4-route5-club, gt2-shortway, gt1-shortway, gt3-route5-dry]
+  - laps: 5
+    courses: [gt4-kashiwa, gt2-mini, gt1-mini, gt3-super]
+  - laps: 3
+    courses: [gt2-rev_test_in2, gt1-rev-test-in2, gt3-r-deepforest, gt4-r-deepforest]
+prize:
+  cars: [gt2-n2skn, gt3-ni0087, gt4-niss0056]

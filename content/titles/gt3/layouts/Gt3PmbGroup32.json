@@ -1,0 +1,59 @@
+{
+ "title": "gt3",
+ "name": "Gt3PmbGroup32",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3PmbGroup32",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "page or layer name; N = 32 (old Japanese files)",
+   "unit": "",
+   "evidence": "Rev menu.md (facts only)",
+   "path": "title.menu.pmb_group32.name",
+   "len": 32
+  },
+  {
+   "name": "count_a",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "items / elements",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_group32.count_a"
+  },
+  {
+   "name": "list_a",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_group32.list_a"
+  },
+  {
+   "name": "count_b",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "layers / widgets",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_group32.count_b"
+  },
+  {
+   "name": "list_b",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_group32.list_b"
+  }
+ ]
+}

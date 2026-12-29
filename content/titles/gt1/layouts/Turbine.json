@@ -1,0 +1,163 @@
+{
+ "title": "gt1",
+ "name": "Turbine",
+ "size": 56,
+ "samples": "$GTL_SAMPLES/gt1/samples/Turbine",
+ "tables": [
+  "TURBINE"
+ ],
+ "fields": [
+  {
+   "name": "torque_pct",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "descriptor 800940C4: 16 torque points x v/100",
+   "role": "torque multipliers per point",
+   "len": 16,
+   "unit": "%",
+   "path": "title.gt1.turbine.torque_pct"
+  },
+  {
+   "name": "boost_default",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031B98 -> EQUIP +0x3F",
+   "role": "default boost gauge",
+   "unit": "bar",
+   "scale": 0.1,
+   "path": "title.gt1.turbine.boost.default"
+  },
+  {
+   "name": "boost_shape",
+   "at": 17,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "descriptor 800940A8 -> spec+0x178..+0x17D",
+   "role": "turbo shape",
+   "len": 6,
+   "path": "title.gt1.turbine.shape"
+  },
+  {
+   "name": "boost_min",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.2; ranges hold on all 314",
+   "role": "boost min",
+   "unit": "bar",
+   "scale": 0.1,
+   "path": "title.gt1.turbine.boost.min"
+  },
+  {
+   "name": "boost_max",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "as min",
+   "role": "boost max",
+   "unit": "bar",
+   "scale": 0.1,
+   "path": "title.gt1.turbine.boost.max"
+  },
+  {
+   "name": "w19",
+   "at": 25,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "pass 3: TURBINE record readers (part apply 8006BAB4 / GTMENU 8003186C / GTOS 8002E890 through descriptors 800940C4 (+0x00..+0x0F) and 800940A8 (+0x11..+0x16); part fit arm 0x23 (GTMAIN 8006BFE0, GTMENU 80031B98, GTOS 8002ED5C) +0x10; GTMENU shop list 8001CB74 TURBINE arm (x0x38) +0x1A / +0x2B / +0x2C; head tables 800941C8 / 800941E0 / 800941F8 = 0x1A / 0x2B / 0x30; debug pages GTMAIN 800419C4 / 80043014 +0x17 / +0x18) load no byte of +0x19..+0x1F; 0 on all 314",
+   "role": "unread"
+  },
+  {
+   "name": "car",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "head table 800941B9",
+   "role": "car (SPEC record + 1)",
+   "path": "title.gt1.turbine.head.car"
+  },
+  {
+   "name": "w1c",
+   "at": 28,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "pass 3: as w19 (no TURBINE reader loads +0x1C / +0x1D); data: 0 on 240, 65..244 on 74",
+   "role": "unread"
+  },
+  {
+   "name": "shop_name",
+   "at": 30,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "pass 4: GTMENU part shop name 80014DC0, TURBINE arm 800152A0: lbu block + 0x38 k + 0x36 (= record +0x1E), x 4 into the pointer table 800585E8 (GT1.md R6); equals the stage +0x2B on all 314",
+   "role": "shop name index",
+   "path": "title.gt1.turbine.head.shop_name"
+  },
+  {
+   "name": "w1f",
+   "at": 31,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "as w1c (the shop-name arm loads only +0x1E); 0 on all 314",
+   "role": "unread"
+  },
+  {
+   "name": "text",
+   "at": 32,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no load at +0x20..+0x2A in GTMAIN 8006BD04 / descriptor 800940A8 or GTMENU part fit 80031B98 (loads +0x10..+0x2E enumerated) or value sum 80012F78; \"tub\" + car code + \"bs\"",
+   "role": "build-tool key",
+   "len": 11
+  },
+  {
+   "name": "stage",
+   "at": 43,
+   "ty": "i8",
+   "status": "decoded",
+   "evidence": "head table 800941D1",
+   "role": "shop stage",
+   "path": "title.gt1.turbine.head.stage"
+  },
+  {
+   "name": "price",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU 80012F78 adds it",
+   "role": "price",
+   "unit": "Cr",
+   "scale": 0.01,
+   "path": "title.gt1.turbine.head.price_cr"
+  },
+  {
+   "name": "name",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "head table 800941E9: trailer list 0",
+   "role": "name index",
+   "path": "title.gt1.turbine.head.name"
+  },
+  {
+   "name": "grade",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.1",
+   "role": "grade index",
+   "path": "title.gt1.turbine.head.grade"
+  },
+  {
+   "name": "one",
+   "at": 54,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "1 on every record",
+   "role": "constant 1",
+   "path": "title.gt1.turbine.one"
+  }
+ ]
+}

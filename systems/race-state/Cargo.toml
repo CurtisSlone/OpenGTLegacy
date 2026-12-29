@@ -1,0 +1,13 @@
+[package]
+name = "race-state"
+description = "The race's shared state as an entity component system: the car and view tables, the components several systems share (motion, progress, standing, body, look, controls, shots), the course and clock rows, and the race's plan of who writes and who reads each, checked when the world is built. Plain data, no logic"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-core.workspace = true
+
+[lints]
+workspace = true

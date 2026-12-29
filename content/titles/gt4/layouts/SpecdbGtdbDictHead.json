@@ -1,0 +1,27 @@
+{
+ "title": "gt4",
+ "name": "SpecdbGtdbDictHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbGtdbDictHead",
+ "fields": [
+  {
+   "name": "size",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "dictionary bytes from here (8 + 512 + 8 x codes; the empty ARCADEINFO_TUNED says 0x208 but stops after this head)",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "unit": "bytes",
+   "path": "title.gt4.specdb.specdb_gtdb_dict_head.size"
+  },
+  {
+   "name": "codes",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "long code count",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "path": "title.gt4.specdb.specdb_gtdb_dict_head.codes"
+  }
+ ]
+}

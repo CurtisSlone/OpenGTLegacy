@@ -1,0 +1,137 @@
+{
+ "title": "gt4",
+ "name": "CrsBlbdHeader",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsBlbdHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'BLBd'",
+   "evidence": "0x450310 (BLBd relocate)",
+   "path": "title.gt4.course.crs_blbd_header.tag"
+  },
+  {
+   "name": "load_base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load base (0 on disc)",
+   "evidence": "0x450310 (BLBd relocate)",
+   "unit": "address",
+   "path": "title.gt4.course.crs_blbd_header.load_base"
+  },
+  {
+   "name": "used",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset (relocated when nonzero)",
+   "evidence": "0x450310 (+8)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_blbd_header.used"
+  },
+  {
+   "name": "used_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "bytes used",
+   "evidence": "census",
+   "path": "title.gt4.course.crs_blbd_header.used_0c"
+  },
+  {
+   "name": "list_n",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "entry count of +0x18",
+   "evidence": "0x450310 (lhu +0x10)",
+   "path": "title.gt4.course.crs_blbd_header.list_n"
+  },
+  {
+   "name": "half_12",
+   "at": 18,
+   "ty": "u16",
+   "status": "unread",
+   "role": "0 on every instance",
+   "evidence": "census (constant on every instance)"
+  },
+  {
+   "name": "types_n",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "record count of +0x24 (16 bytes each)",
+   "evidence": "0x450310 (lhu +0x14)",
+   "path": "title.gt4.course.crs_blbd_header.types_n"
+  },
+  {
+   "name": "half_16",
+   "at": 22,
+   "ty": "u16",
+   "status": "unread",
+   "role": "0 on every instance",
+   "evidence": "census (constant on every instance)"
+  },
+  {
+   "name": "lists",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of list_n offsets",
+   "evidence": "0x450310",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_blbd_header.lists"
+  },
+  {
+   "name": "tex",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the embedded Tex1",
+   "evidence": "0x450310 -> 00498B28",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_blbd_header.tex"
+  },
+  {
+   "name": "ofs_20",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset",
+   "evidence": "0x450310",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_blbd_header.ofs_20"
+  },
+  {
+   "name": "records",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of types_n 16-byte records (+8, +0xC offsets)",
+   "evidence": "0x450310",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_blbd_header.records"
+  },
+  {
+   "name": "alt_table",
+   "at": 40,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a pointer table used for list entries with bit 15 set; 0 on all 110 (no such entries)",
+   "evidence": "BillboardSet__render 0x45078C (lw +0x28, index entry & 0x7FFF); census 0",
+   "path": "title.gt4.course.crs_blbd_header.alt_table"
+  },
+  {
+   "name": "zero_2c",
+   "at": 44,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 on every instance",
+   "evidence": "census (constant on every instance)"
+  }
+ ]
+}

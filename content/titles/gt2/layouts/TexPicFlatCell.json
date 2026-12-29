@@ -1,0 +1,86 @@
+{
+ "title": "gt2",
+ "name": "TexPicFlatCell",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexPicFlatCell",
+ "fields": [
+  {
+   "name": "col",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021D1C (bit 7 set): TILE 16 x 8: x = (w & 0x3F) << 4",
+   "role": "cell column",
+   "bits": [
+    0,
+    6
+   ],
+   "unit": "16-pixel cells",
+   "path": "title.texture.tex_pic_flat_cell.col"
+  },
+  {
+   "name": "col_hi",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl4 80021D1C (bit 7 set): TILE 16 x 8 masks with 0x3F",
+   "role": "unused column bit",
+   "bits": [
+    6,
+    1
+   ]
+  },
+  {
+   "name": "flat",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021F74: bit 7 selects 80021D1C (flat) or 80021E9C (sprite)",
+   "role": "flat tile flag (1)",
+   "bits": [
+    7,
+    1
+   ],
+   "path": "title.texture.tex_pic_flat_cell.flat"
+  },
+  {
+   "name": "row",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021D1C (bit 7 set): TILE 16 x 8: y = (w >> 5) & 0x7F8",
+   "role": "cell row",
+   "bits": [
+    8,
+    8
+   ],
+   "unit": "8-line cells",
+   "path": "title.texture.tex_pic_flat_cell.row"
+  },
+  {
+   "name": "color",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021D1C (bit 7 set): TILE 16 x 8: BGR555 -> GPU 24-bit color (0 skipped when page flag 9)",
+   "role": "tile color (PS1 BGR555)",
+   "bits": [
+    16,
+    15
+   ],
+   "path": "title.texture.tex_pic_flat_cell.color"
+  },
+  {
+   "name": "color_hi",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl4 80021D1C (bit 7 set): TILE 16 x 8 masks with 0x7FFF",
+   "role": "unused",
+   "bits": [
+    31,
+    1
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+version: 1
+id: gtl-event-end-trial
+name: "Trial Mountain 30 Laps"
+entry:
+  car_kind: road
+opponents:
+  level: a
+  pace_s: [99, 101]
+races:
+  - laps: 30
+    courses: [gt3-trialmt, gt4-trialmt, gt2-mountain, gt1-circuit]
+    stand_in_laps: { gt1-circuit: 24 }
+pays: [120000, 72000, 48000, 33600, 24000, 14400]
+prize:
+  cars: [gt3-fo0030, gt2-uf40n]

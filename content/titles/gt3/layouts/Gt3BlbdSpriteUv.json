@@ -1,0 +1,88 @@
+{
+ "title": "gt3",
+ "name": "Gt3BlbdSpriteUv",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BlbdSpriteUv",
+ "fields": [
+  {
+   "name": "u0",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner UV",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_uv.u0"
+  },
+  {
+   "name": "v0",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner UV",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_uv.v0"
+  },
+  {
+   "name": "u1",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner UV",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_uv.u1"
+  },
+  {
+   "name": "v1",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner UV",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_uv.v1"
+  },
+  {
+   "name": "u2",
+   "at": 16,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner UV",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_uv.u2"
+  },
+  {
+   "name": "v2",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner UV",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_uv.v2"
+  },
+  {
+   "name": "u3",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner UV",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_uv.u3"
+  },
+  {
+   "name": "v3",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner UV",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_uv.v3"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "title": "gt1",
+ "name": "CourseCameraBody2",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseCameraBody2",
+ "fields": [
+  {
+   "name": "view",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "kind 2 step 8001D4AC -> 8001DB0C: below 6 indexes the on-board view table 8008F31C (16 B rows)",
+   "role": "on-board view"
+  },
+  {
+   "name": "zoom",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8001DB0C -> 8001DF30",
+   "role": "zoom"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+version: 1
+id: gtl-event-end-grandvalley
+name: "Grand Valley 300 km"
+entry:
+  car_kind: race
+opponents:
+  level: ib
+  pace_s: [87, 89.5]
+races:
+  - laps: 60
+    courses: [gt3-grandvalley, gt4-grandvalley, gt1-circuit, gt2-circuit]
+    stand_in_laps: { gt4-grandvalley: 61, gt1-circuit: 61, gt2-circuit: 61 }
+pays: [210000, 126000, 84000, 58800, 42000, 25200]
+prize:
+  cars: [gt3-cs0004, gt4-dodg0001, gt2-d2tvr]

@@ -1,0 +1,59 @@
+{
+ "title": "gt4",
+ "name": "CrsMot1Motion",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsMot1Motion",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the name (start_camera1, start_jingleN ...)",
+   "evidence": "00427698 (Mot1 relocate) relocates +0 (0x427680)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_mot1_motion.name"
+  },
+  {
+   "name": "half_4",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "role": "0 on every instance",
+   "evidence": "census (constant on every instance)"
+  },
+  {
+   "name": "half_6",
+   "at": 6,
+   "ty": "u16",
+   "status": "open",
+   "role": "track number or 0xFFFF (legacy 13.3: the track)",
+   "evidence": "legacy COURSE-FORMAT.md 13.3; census"
+  },
+  {
+   "name": "half_8",
+   "at": 8,
+   "ty": "u16",
+   "status": "open",
+   "role": "not identified (0xFFFF on some)",
+   "evidence": "census"
+  },
+  {
+   "name": "half_a",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "role": "0 on every instance",
+   "evidence": "census (constant on every instance)"
+  },
+  {
+   "name": "word_c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 on every instance",
+   "evidence": "census (constant on every instance)"
+  }
+ ],
+ "note": "16-byte records (the relocator steps by 16); clips at +0x10 are 16-byte records too (0x42B098 per clip)"
+}

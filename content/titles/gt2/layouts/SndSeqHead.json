@@ -1,0 +1,37 @@
+{
+ "title": "gt2",
+ "name": "SndSeqHead",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndSeqHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "8007A0D4 returns 0 unless the word is SEQG (0x47514553)",
+   "role": "file tag",
+   "len": 4,
+   "path": "title.sound.snd_seq_head.magic"
+  },
+  {
+   "name": "self",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4: delta = buffer - self; 0 in every file",
+   "role": "relocation base",
+   "unit": "bytes",
+   "path": "title.sound.snd_seq_head.self"
+  },
+  {
+   "name": "n_songs",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4: relocation loop count; ovl4 80022780 picks song file + 12 + 72 x i",
+   "role": "song count",
+   "path": "title.sound.snd_seq_head.n_songs"
+  }
+ ]
+}

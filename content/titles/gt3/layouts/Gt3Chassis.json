@@ -1,0 +1,169 @@
+{
+ "title": "gt3",
+ "name": "Gt3Chassis",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Chassis",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.chassis.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.chassis.car"
+  },
+  {
+   "name": "front_weight",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "static front weight share",
+   "unit": "fraction",
+   "evidence": "specChassis -> frontWeight; CarDynamics_init x 0.01",
+   "path": ".body.front_weight",
+   "scale": 0.01
+  },
+  {
+   "name": "flag_11",
+   "at": 17,
+   "ty": "u8",
+   "status": "unread",
+   "role": "1 on the 79 cars with an adjustable rear wing (79 of 79), 0 else",
+   "unit": "",
+   "evidence": "specChassis / getHeight skip it; Rev too (GT3.md 1.1)",
+   "path": ""
+  },
+  {
+   "name": "grip_front_lo",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front axle grip: per mille = ((raw + 124) mod 256) + 900",
+   "unit": "fraction",
+   "evidence": "specChassis +124 (u8 wrap); CarDynamics_init +900, x 0.001",
+   "path": ".body.chassis_grip.0",
+   "fill": "(raw(grip_front_lo) + 124 - 256 * floor((raw(grip_front_lo) + 124) / 256) + 900) / 1000"
+  },
+  {
+   "name": "grip_front_hi",
+   "at": 19,
+   "ty": "u8",
+   "status": "unread",
+   "role": "high byte of the u16 per mille (3 or 4)",
+   "unit": "",
+   "evidence": "both read the low byte only",
+   "path": ""
+  },
+  {
+   "name": "length",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "body length",
+   "unit": "m",
+   "evidence": "specChassis -> length",
+   "path": ".body.length_m",
+   "scale": 0.001
+  },
+  {
+   "name": "height",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "body height",
+   "unit": "m",
+   "evidence": "getHeight (0x00234A08 users)",
+   "path": ".body.height_m",
+   "scale": 0.001
+  },
+  {
+   "name": "wheelbase",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "wheelbase",
+   "unit": "m",
+   "evidence": "specChassis; CarDynamics_init x 0.001",
+   "path": ".body.wheelbase_m",
+   "scale": 0.001
+  },
+  {
+   "name": "weight",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "curb mass",
+   "unit": "kg",
+   "evidence": "specChassis; + driver 65 + fuel 55 kg in CarDynamics_init",
+   "path": ".body.mass_kg"
+  },
+  {
+   "name": "yaw_inertia",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "yaw inertia; pitch = 100 v / (2 pi), roll = 100 floor(v / 2) / (2 pi) (the pitch and roll levers carry 2 pi, inertia.md)",
+   "unit": "kg.m^2",
+   "evidence": "CarDynamics_init yaw = raw x 100",
+   "path": ".body.inertia.yaw_kgm2",
+   "scale": 100.0,
+   "also": [
+    {
+     "path": ".body.inertia.pitch_kgm2",
+     "fill": "raw(yaw_inertia) * 100 / 6.283185307179586"
+    },
+    {
+     "path": ".body.inertia.roll_kgm2",
+     "fill": "floor(raw(yaw_inertia) / 2) * 100 / 6.283185307179586"
+    }
+   ]
+  },
+  {
+   "name": "cg_term",
+   "at": 29,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "load-transfer height = (raw mm + ride-height cg) / 2",
+   "unit": "mm",
+   "evidence": "CarDynamics_init lever (GT3.md 1.8)",
+   "path": "title.paramdb.chassis.cg_term"
+  },
+  {
+   "name": "grip_rear_lo",
+   "at": 30,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear axle grip, as front",
+   "unit": "fraction",
+   "evidence": "specChassis",
+   "path": ".body.chassis_grip.1",
+   "fill": "(raw(grip_rear_lo) + 124 - 256 * floor((raw(grip_rear_lo) + 124) / 256) + 900) / 1000"
+  },
+  {
+   "name": "grip_rear_hi",
+   "at": 31,
+   "ty": "u8",
+   "status": "unread",
+   "role": "high byte of the rear u16",
+   "unit": "",
+   "evidence": "low byte only",
+   "path": ""
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t03"
+ ]
+}

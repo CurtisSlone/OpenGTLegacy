@@ -1,0 +1,30 @@
+{
+ "title": "gt2",
+ "name": "CamPathHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/CamPathHead",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80011890",
+   "role": "path kind",
+   "enum": {
+    "0": "linear",
+    "1": "cubic"
+   },
+   "path": "title.tv_cameras.cam_path_head.kind"
+  },
+  {
+   "name": "n",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800118F8 / 80011A58; n = 0 only on seatt_s / 2p_seatt_s record 47 (all-zero record, laps 0..0, range 0..0): 800117C4 can never select it (needs 0 <= d < 0)",
+   "role": "entries",
+   "path": "title.tv_cameras.cam_path_head.n"
+  }
+ ]
+}

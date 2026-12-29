@@ -1,0 +1,274 @@
+{
+ "title": "gt2",
+ "name": "CarLodHead",
+ "size": 80,
+ "samples": "$GTL_SAMPLES/gt2/samples/CarLodHead",
+ "fields": [
+  {
+   "name": "n_vertices",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C (relocation), 80063E04 (0 = nothing drawn)",
+   "role": "vertex count",
+   "path": "title.car_model.car_lod_head.n_vertices"
+  },
+  {
+   "name": "n_normals",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C, 800615D4",
+   "role": "normal count",
+   "path": "title.car_model.car_lod_head.n_normals"
+  },
+  {
+   "name": "n_f3",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C (list places), 800616A8/80063E04 (draw loops); G3/G4/GT3/GT4 0 in every file",
+   "role": "F3 face count",
+   "path": "title.car_model.car_lod_head.n_f3"
+  },
+  {
+   "name": "n_f4",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C (list places), 800616A8/80063E04 (draw loops); G3/G4/GT3/GT4 0 in every file",
+   "role": "F4 face count",
+   "path": "title.car_model.car_lod_head.n_f4"
+  },
+  {
+   "name": "n_g3",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C (list places), 800616A8/80063E04 (draw loops); G3/G4/GT3/GT4 0 in every file",
+   "role": "G3 face count",
+   "path": "title.car_model.car_lod_head.n_g3"
+  },
+  {
+   "name": "n_g4",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C (list places), 800616A8/80063E04 (draw loops); G3/G4/GT3/GT4 0 in every file",
+   "role": "G4 face count",
+   "path": "title.car_model.car_lod_head.n_g4"
+  },
+  {
+   "name": "n_ft3",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C (list places), 800616A8/80063E04 (draw loops); G3/G4/GT3/GT4 0 in every file",
+   "role": "FT3 face count",
+   "path": "title.car_model.car_lod_head.n_ft3"
+  },
+  {
+   "name": "n_ft4",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C (list places), 800616A8/80063E04 (draw loops); G3/G4/GT3/GT4 0 in every file",
+   "role": "FT4 face count",
+   "path": "title.car_model.car_lod_head.n_ft4"
+  },
+  {
+   "name": "n_gt3",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C (list places), 800616A8/80063E04 (draw loops); G3/G4/GT3/GT4 0 in every file",
+   "role": "GT3 face count",
+   "path": "title.car_model.car_lod_head.n_gt3"
+  },
+  {
+   "name": "n_gt4",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C (list places), 800616A8/80063E04 (draw loops); G3/G4/GT3/GT4 0 in every file",
+   "role": "GT4 face count",
+   "path": "title.car_model.car_lod_head.n_gt4"
+  },
+  {
+   "name": "offset0",
+   "at": 20,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80060F2C overwrites +0x14.. with RAM pointers from the counts (RAM order differs from the file order); dead: 80060F2C stores all ten pointers before any read",
+   "role": "file offset word"
+  },
+  {
+   "name": "offset1",
+   "at": 24,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80060F2C overwrites +0x14.. with RAM pointers from the counts (RAM order differs from the file order); dead: 80060F2C stores all ten pointers before any read",
+   "role": "file offset word"
+  },
+  {
+   "name": "offset2",
+   "at": 28,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80060F2C overwrites +0x14.. with RAM pointers from the counts (RAM order differs from the file order); dead: 80060F2C stores all ten pointers before any read",
+   "role": "file offset word"
+  },
+  {
+   "name": "offset3",
+   "at": 32,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80060F2C overwrites +0x14.. with RAM pointers from the counts (RAM order differs from the file order); dead: 80060F2C stores all ten pointers before any read",
+   "role": "file offset word"
+  },
+  {
+   "name": "offset4",
+   "at": 36,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80060F2C overwrites +0x14.. with RAM pointers from the counts (RAM order differs from the file order); dead: 80060F2C stores all ten pointers before any read",
+   "role": "file offset word"
+  },
+  {
+   "name": "offset5",
+   "at": 40,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80060F2C overwrites +0x14.. with RAM pointers from the counts (RAM order differs from the file order); dead: 80060F2C stores all ten pointers before any read",
+   "role": "file offset word"
+  },
+  {
+   "name": "offset6",
+   "at": 44,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80060F2C overwrites +0x14.. with RAM pointers from the counts (RAM order differs from the file order); dead: 80060F2C stores all ten pointers before any read",
+   "role": "file offset word"
+  },
+  {
+   "name": "offset7",
+   "at": 48,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80060F2C overwrites +0x14.. with RAM pointers from the counts (RAM order differs from the file order); dead: 80060F2C stores all ten pointers before any read",
+   "role": "file offset word"
+  },
+  {
+   "name": "offset8",
+   "at": 52,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80060F2C overwrites +0x14.. with RAM pointers from the counts (RAM order differs from the file order); dead: 80060F2C stores all ten pointers before any read",
+   "role": "file offset word"
+  },
+  {
+   "name": "offset9",
+   "at": 56,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80060F2C overwrites +0x14.. with RAM pointers from the counts (RAM order differs from the file order); dead: 80060F2C stores all ten pointers before any read",
+   "role": "file offset word"
+  },
+  {
+   "name": "box_min_x",
+   "at": 60,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808 (frustum box, via 80067354/80048448/800146EC); LOD 0: ovl0 80017E00 (car box: -z_min*125>>9 mm)",
+   "role": "box min x",
+   "unit": "LOD vertex units",
+   "path": "title.car_model.car_lod_head.box_min_x"
+  },
+  {
+   "name": "box_min_y",
+   "at": 62,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808",
+   "role": "box min y",
+   "unit": "LOD vertex units",
+   "path": "title.car_model.car_lod_head.box_min_y"
+  },
+  {
+   "name": "box_min_z",
+   "at": 64,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808; 80017E00",
+   "role": "box min z",
+   "unit": "LOD vertex units",
+   "path": "title.car_model.car_lod_head.box_min_z"
+  },
+  {
+   "name": "box_min_pad",
+   "at": 66,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "8007B808 reads vx, vy, vz only",
+   "role": "pad"
+  },
+  {
+   "name": "box_max_x",
+   "at": 68,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808; 80017E00 (half width)",
+   "role": "box max x",
+   "unit": "LOD vertex units",
+   "path": "title.car_model.car_lod_head.box_max_x"
+  },
+  {
+   "name": "box_max_y",
+   "at": 70,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808",
+   "role": "box max y",
+   "unit": "LOD vertex units",
+   "path": "title.car_model.car_lod_head.box_max_y"
+  },
+  {
+   "name": "box_max_z",
+   "at": 72,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808; 80017E00",
+   "role": "box max z",
+   "unit": "LOD vertex units",
+   "path": "title.car_model.car_lod_head.box_max_z"
+  },
+  {
+   "name": "box_max_pad",
+   "at": 74,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "8007B808 reads vx, vy, vz only",
+   "role": "pad"
+  },
+  {
+   "name": "scale",
+   "at": 76,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007B7B0 (GTE shift), ovl0 80017E00 (bounds << (scale-16)), ovl0 80011568",
+   "role": "vertex scale: one unit = 2^(scale-16)/4096 m",
+   "unit": "exponent",
+   "path": "title.car_model.car_lod_head.scale"
+  },
+  {
+   "name": "bound_radius",
+   "at": 78,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007B7B0 -> 8007B1DC (GTE headroom: bit length of |T| + radius<<(scale-12)); ovl0 80011568 (trackside camera zoom = dist*13824>>(scale-16) / radius); within 0.03% of the farthest vertex from the origin",
+   "role": "bounding-sphere radius about the model origin",
+   "unit": "LOD vertex units",
+   "path": "title.car_model.car_lod_head.bound_radius"
+  }
+ ]
+}

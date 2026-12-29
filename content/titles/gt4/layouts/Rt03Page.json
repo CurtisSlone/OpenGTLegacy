@@ -1,0 +1,45 @@
+{
+ "title": "gt4",
+ "name": "Rt03Page",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rt03Page",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the page name (ArcadeProject::CarRoot ...)",
+   "evidence": "GT4 Revisited src/gt4r/menu/text_table.cpp:19-21 (RT03 facts: page and pair records)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.rt03_page.name"
+  },
+  {
+   "name": "pairs_n",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "pair count",
+   "evidence": "GT4 Revisited src/gt4r/menu/text_table.cpp:19-21 (RT03 facts: page and pair records)",
+   "path": "title.gt4.misc.rt03_page.pairs_n"
+  },
+  {
+   "name": "pairs",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the pairs",
+   "evidence": "GT4 Revisited src/gt4r/menu/text_table.cpp:19-21 (RT03 facts: page and pair records)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.rt03_page.pairs"
+  },
+  {
+   "name": "pad",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "'^^^^' (0x5E5E5E5E) on every page",
+   "evidence": "census"
+  }
+ ]
+}

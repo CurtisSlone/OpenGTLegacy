@@ -1,0 +1,30 @@
+{
+ "title": "gt3",
+ "name": "Gt3AiStamp",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3AiStamp",
+ "fields": [
+  {
+   "name": "text",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "tool stamp \"build MM/DD/YY hh:mm:ss\" and a newline (94 distinct)",
+   "unit": "",
+   "evidence": "Rev course.md \"AI lines\"; no reader in gt3-decomp (the lines start at +0x48)",
+   "path": "",
+   "len": 24
+  },
+  {
+   "name": "pad",
+   "at": 24,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on all 319 files",
+   "unit": "",
+   "evidence": "no reader",
+   "path": "",
+   "len": 8
+  }
+ ]
+}

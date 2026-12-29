@@ -1,0 +1,16 @@
+[package]
+name = "profile-professional"
+description = "The Professional physics profile: the modern core at 120 steps a second with Professional's settings as typed, versioned data, and its PhysicsModel"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+modern-core.workspace = true
+modern-host.workspace = true
+profile-classic.workspace = true
+classic-core.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "TrackVisPad",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackVisPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "visibility 800246B8 skips it ((count | 1) x 2 + 2); 0 on all",
+   "role": "alignment"
+  }
+ ]
+}

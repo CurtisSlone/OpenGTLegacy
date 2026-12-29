@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-open-light
+name: "Lightweight Cup"
+entry:
+  weight_kg: { max: 1000 }
+  power_hp: { max: 200 }
+opponents:
+  pace_s: [106, 118]
+races:
+  - laps: 3
+    courses: [gt4-tsukuba, gt2-short, gt1-mini, gt3-deepforest]
+  - laps: 2
+    courses: [gt2-autumn, gt4-autumn, gt1-autumn, gt3-trialmt]
+  - laps: 2
+    courses: [gt4-suzuka-east, gt1-short, gt2-testline, gt3-midfield]
+  - laps: 2
+    courses: [gt1-rev-testline, gt4-r-highspeedring, gt3-r-apricot, gt2-rev_testline]
+  - laps: 2
+    courses: [gt3-r-deepforest, gt1-rev-test-in2, gt2-rev_test_in2, gt4-r-deepforest]
+pays: [2500, 1500, 1000, 700, 500, 300]
+title_bonus: 10000
+prize:
+  cars: [gt2-hcrxn, gt4-hond0008, gt3-ho0022]

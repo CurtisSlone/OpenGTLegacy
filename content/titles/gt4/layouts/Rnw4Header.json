@@ -1,0 +1,502 @@
+{
+ "title": "gt4",
+ "name": "Rnw4Header",
+ "size": 192,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4Header",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'RNW4'",
+   "evidence": "003E5818 (RNW4 relocator)",
+   "path": "title.gt4.runway.rnw4_header.tag"
+  },
+  {
+   "name": "load_base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load base (0 on disc)",
+   "evidence": "003E5818 (RNW4 relocator) (+4)",
+   "unit": "address",
+   "path": "title.gt4.runway.rnw4_header.load_base"
+  },
+  {
+   "name": "data_size",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "bytes used after +0x30 (section length - 0..112)",
+   "evidence": "census",
+   "path": "title.gt4.runway.rnw4_header.data_size"
+  },
+  {
+   "name": "zero_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 everywhere",
+   "evidence": "census"
+  },
+  {
+   "name": "word_10",
+   "at": 16,
+   "ty": "u32",
+   "status": "open",
+   "role": "4 on 73 courses, 0 on 37",
+   "evidence": "census"
+  },
+  {
+   "name": "course_length",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "lap length (V wraps here)",
+   "evidence": "RaceCourse__getCourseLength (+0x14); 003E6610",
+   "unit": "m",
+   "path": "physics.length_m",
+   "scale": 1.0
+  },
+  {
+   "name": "start_v",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "start V when no sub-course is chosen (0 on all)",
+   "evidence": "RaceCourse__getStartVCoord",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_header.start_v"
+  },
+  {
+   "name": "goal_v",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "goal V when no sub-course is chosen",
+   "evidence": "RaceCourse__getGoalVCoord",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_header.goal_v"
+  },
+  {
+   "name": "box_min_x",
+   "at": 32,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "collision mesh box: min x, y, z, max x, y, z",
+   "evidence": "GT4Course__RunwayData__search / traverse (+0x20..+0x34)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_header.box_min_x"
+  },
+  {
+   "name": "box_min_y",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "collision mesh box: min x, y, z, max x, y, z",
+   "evidence": "GT4Course__RunwayData__search / traverse (+0x20..+0x34)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_header.box_min_y"
+  },
+  {
+   "name": "box_min_z",
+   "at": 40,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "collision mesh box: min x, y, z, max x, y, z",
+   "evidence": "GT4Course__RunwayData__search / traverse (+0x20..+0x34)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_header.box_min_z"
+  },
+  {
+   "name": "box_max_x",
+   "at": 44,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "collision mesh box: min x, y, z, max x, y, z",
+   "evidence": "GT4Course__RunwayData__search / traverse (+0x20..+0x34)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_header.box_max_x"
+  },
+  {
+   "name": "box_max_y",
+   "at": 48,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "collision mesh box: min x, y, z, max x, y, z",
+   "evidence": "GT4Course__RunwayData__search / traverse (+0x20..+0x34)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_header.box_max_y"
+  },
+  {
+   "name": "box_max_z",
+   "at": 52,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "collision mesh box: min x, y, z, max x, y, z",
+   "evidence": "GT4Course__RunwayData__search / traverse (+0x20..+0x34)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_header.box_max_z"
+  },
+  {
+   "name": "checkpoint_sets",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table 0 count (8-byte records)",
+   "evidence": "003E5818 (RNW4 relocator) loop; GT4Course__RunwayData__Section__checkPointCount reads +0x38",
+   "path": "title.gt4.runway.rnw4_header.checkpoint_sets"
+  },
+  {
+   "name": "grid_slots",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table 1 count (start grid)",
+   "evidence": "legacy COURSE-FORMAT.md 5; census = table size / 16",
+   "path": "title.gt4.runway.rnw4_header.grid_slots"
+  },
+  {
+   "name": "sections",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table 2 count (cross-sections, 40 bytes)",
+   "evidence": "legacy COURSE-FORMAT.md 5; census = table size / 40",
+   "path": "title.gt4.runway.rnw4_header.sections"
+  },
+  {
+   "name": "section_refs",
+   "at": 62,
+   "ty": "u16",
+   "status": "p",
+   "role": "table 3 count (u16 cross-section numbers listed per cell)",
+   "evidence": "legacy COURSE-FORMAT.md 5; census",
+   "path": "title.gt4.runway.rnw4_header.section_refs"
+  },
+  {
+   "name": "table4_count",
+   "at": 64,
+   "ty": "u16",
+   "status": "p",
+   "role": "table 4 count: course lamps (32-byte records; 9 night / city courses)",
+   "evidence": "RacePS2Base__virtual_111, 0038E7C8 (lhu +0x40); census = table size / 32",
+   "path": "title.gt4.runway.rnw4_header.table4_count"
+  },
+  {
+   "name": "table5_count",
+   "at": 66,
+   "ty": "u16",
+   "status": "p",
+   "role": "table 5 count (u16 lamp numbers; 9 courses)",
+   "evidence": "census = table size / 2; no load of +0x42 found",
+   "path": "title.gt4.runway.rnw4_header.table5_count"
+  },
+  {
+   "name": "gadgets",
+   "at": 68,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table 6 count (gadget placements)",
+   "evidence": "00395B60 reads +0x44 / +0x70",
+   "path": "title.gt4.runway.rnw4_header.gadgets"
+  },
+  {
+   "name": "vertices",
+   "at": 70,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table 7 count",
+   "evidence": "census = table size / 16",
+   "path": "title.gt4.runway.rnw4_header.vertices"
+  },
+  {
+   "name": "triangles",
+   "at": 72,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table 8 count",
+   "evidence": "census = table size / 12",
+   "path": "title.gt4.runway.rnw4_header.triangles"
+  },
+  {
+   "name": "cells",
+   "at": 74,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table 9 count (16-byte cells) = 2^kd_depth",
+   "evidence": "003E5818 (RNW4 relocator) loop over +0x4A",
+   "path": "title.gt4.runway.rnw4_header.cells"
+  },
+  {
+   "name": "kd_depth",
+   "at": 76,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "kd-tree depth: traverse starts at depth count - 1; 2^depth cells",
+   "evidence": "GT4Course__RunwayData__search (+0x4C)",
+   "path": "title.gt4.runway.rnw4_header.kd_depth"
+  },
+  {
+   "name": "wall_points",
+   "at": 78,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table 11 count",
+   "evidence": "census = table size / 16",
+   "path": "title.gt4.runway.rnw4_header.wall_points"
+  },
+  {
+   "name": "lamps_per_vertex",
+   "at": 80,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "length of each table-5 lamp list (lamps lit per car, at most 9): 6 / 5 on the 9 lamp courses, 0 elsewhere",
+   "evidence": "0038E7C8 0x38E964 (lhu +0x50, loop bound, capped at 9)",
+   "path": "title.gt4.runway.rnw4_header.lamps_per_vertex"
+  },
+  {
+   "name": "pit_points",
+   "at": 82,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table 14 count (pit boxes)",
+   "evidence": "0046A510 reads +0x52 with +0x90",
+   "path": "title.gt4.runway.rnw4_header.pit_points"
+  },
+  {
+   "name": "sub_courses",
+   "at": 84,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "table 17 count (32-byte sub-courses)",
+   "evidence": "003E5818 (RNW4 relocator) loop; RaceCourse__getSectionCount reads +0x54",
+   "path": "title.gt4.runway.rnw4_header.sub_courses"
+  },
+  {
+   "name": "count_56",
+   "at": 86,
+   "ty": "u16",
+   "status": "unread",
+   "role": "0 everywhere",
+   "evidence": "census"
+  },
+  {
+   "name": "table0",
+   "at": 88,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of checkpoint sets",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table0"
+  },
+  {
+   "name": "table1",
+   "at": 92,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of grid slots",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table1"
+  },
+  {
+   "name": "table2",
+   "at": 96,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of cross-sections (003E6610)",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table2"
+  },
+  {
+   "name": "table3",
+   "at": 100,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of cell cross-section lists",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table3"
+  },
+  {
+   "name": "table4",
+   "at": 104,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of table 4",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table4"
+  },
+  {
+   "name": "table5",
+   "at": 108,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of table 5",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table5"
+  },
+  {
+   "name": "table6",
+   "at": 112,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of gadget placements",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table6"
+  },
+  {
+   "name": "table7",
+   "at": 116,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of vertices (checkHit +0x74)",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table7"
+  },
+  {
+   "name": "table8",
+   "at": 120,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of triangles (checkHit +0x78)",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table8"
+  },
+  {
+   "name": "table9",
+   "at": 124,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of cells (checkHit +0x7C)",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table9"
+  },
+  {
+   "name": "table10",
+   "at": 128,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of kd-tree nodes (traverse +0x80)",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table10"
+  },
+  {
+   "name": "table11",
+   "at": 132,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of wall points (003E6A58 +0x84)",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table11"
+  },
+  {
+   "name": "wall_refs",
+   "at": 136,
+   "ty": "u32",
+   "status": "p",
+   "role": "table 13 entry count (u16 numbers of wall points); not relocated",
+   "evidence": "003E5818 (RNW4 relocator) skips +0x88; census = table 13 size / 2 on 109",
+   "path": "title.gt4.runway.rnw4_header.wall_refs"
+  },
+  {
+   "name": "table13",
+   "at": 140,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of wall lists, u16 (003E6A58 +0x8C)",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table13"
+  },
+  {
+   "name": "table14",
+   "at": 144,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of pit points (0046A510 +0x90)",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table14"
+  },
+  {
+   "name": "surface_mask",
+   "at": 148,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "bit c set = surface code c occurs; builds the course surface flags",
+   "evidence": "00360348 (+0x94, bits 0..14)",
+   "path": "title.gt4.runway.rnw4_header.surface_mask"
+  },
+  {
+   "name": "course_flags_bit0",
+   "at": 152,
+   "ty": "u32",
+   "status": "open",
+   "role": "bit 0",
+   "evidence": "census (33 + ... courses)",
+   "bits": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "course_flags_bit1",
+   "at": 152,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "bit 1: surface codes 0 / 7 / 8 / 9 / 12 also set flag 4",
+   "evidence": "00360348 (+0x98 & 2)",
+   "bits": [
+    1,
+    1
+   ],
+   "path": "title.gt4.runway.rnw4_header.course_flags_bit1"
+  },
+  {
+   "name": "course_flags_hi",
+   "at": 152,
+   "ty": "u32",
+   "status": "open",
+   "role": "bits 2..31 (values 4, 8, 16 seen)",
+   "evidence": "census",
+   "bits": [
+    2,
+    30
+   ]
+  },
+  {
+   "name": "table17",
+   "at": 156,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of sub-courses (getStartVCoord +0x9C)",
+   "evidence": "003E5818 (RNW4 relocator) (relocated)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_header.table17"
+  },
+  {
+   "name": "open_a0",
+   "at": 160,
+   "ty": "bytes",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "no reader identified in CORE.GT4 (see GT4.md)",
+   "len": 32
+  }
+ ],
+ "note": "RNW4 header (0xA0..0xBF zero padding before table 0)",
+ "root": "physics"
+}

@@ -1,0 +1,94 @@
+{
+ "title": "gt4",
+ "name": "CrsMot1Track",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsMot1Track",
+ "fields": [
+  {
+   "name": "seconds",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "clip length (7.0 s on the first course clip)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3; pass 8: GT4 Revisited camera.md:541-553 and pit_scene.md:20-36 (objects, sequences, entries, clip events), framed on every Mot1 (220 course sections, 6 pit scene sections, 2 .mot files)",
+   "unit": "s",
+   "path": "title.gt4.course.crs_mot1_track.seconds"
+  },
+  {
+   "name": "f1",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "clip value 1 (+4: 19.0 on Tsukuba's countdown clip; +8, +0xC zero on the course sets)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3; pass 8: GT4 Revisited camera.md:541-553 and pit_scene.md:20-36 (objects, sequences, entries, clip events), framed on every Mot1 (220 course sections, 6 pit scene sections, 2 .mot files)",
+   "path": "title.gt4.course.crs_mot1_track.f1"
+  },
+  {
+   "name": "f2",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "clip value 2 (+4: 19.0 on Tsukuba's countdown clip; +8, +0xC zero on the course sets)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3; pass 8: GT4 Revisited camera.md:541-553 and pit_scene.md:20-36 (objects, sequences, entries, clip events), framed on every Mot1 (220 course sections, 6 pit scene sections, 2 .mot files)",
+   "path": "title.gt4.course.crs_mot1_track.f2"
+  },
+  {
+   "name": "f3",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "clip value 3 (+4: 19.0 on Tsukuba's countdown clip; +8, +0xC zero on the course sets)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3; pass 8: GT4 Revisited camera.md:541-553 and pit_scene.md:20-36 (objects, sequences, entries, clip events), framed on every Mot1 (220 course sections, 6 pit scene sections, 2 .mot files)",
+   "path": "title.gt4.course.crs_mot1_track.f3"
+  },
+  {
+   "name": "name",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the clip name",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3; pass 8: GT4 Revisited camera.md:541-553 and pit_scene.md:20-36 (objects, sequences, entries, clip events), framed on every Mot1 (220 course sections, 6 pit scene sections, 2 .mot files)",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_mot1_track.name"
+  },
+  {
+   "name": "channels_n",
+   "at": 20,
+   "ty": "u16",
+   "status": "p",
+   "role": "channel count (10 on the cameras)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3; pass 8: GT4 Revisited camera.md:541-553 and pit_scene.md:20-36 (objects, sequences, entries, clip events), framed on every Mot1 (220 course sections, 6 pit scene sections, 2 .mot files)",
+   "path": "title.gt4.course.crs_mot1_track.channels_n"
+  },
+  {
+   "name": "events_n",
+   "at": 22,
+   "ty": "u16",
+   "status": "p",
+   "role": "event count (CrsMot1Event; pit scenes)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3; pass 8: GT4 Revisited camera.md:541-553 and pit_scene.md:20-36 (objects, sequences, entries, clip events), framed on every Mot1 (220 course sections, 6 pit scene sections, 2 .mot files)",
+   "path": "title.gt4.course.crs_mot1_track.events_n"
+  },
+  {
+   "name": "channels",
+   "at": 24,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the channel offsets",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3; pass 8: GT4 Revisited camera.md:541-553 and pit_scene.md:20-36 (objects, sequences, entries, clip events), framed on every Mot1 (220 course sections, 6 pit scene sections, 2 .mot files)",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_mot1_track.channels"
+  },
+  {
+   "name": "events",
+   "at": 28,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the events (CrsMot1Event, 16 bytes each); with no events it points at the key data",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap 13.3; pass 8: GT4 Revisited camera.md:541-553 and pit_scene.md:20-36 (objects, sequences, entries, clip events), framed on every Mot1 (220 course sections, 6 pit scene sections, 2 .mot files)",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_mot1_track.events"
+  }
+ ],
+ "note": "a Mot1 clip (GT4 Revisited \"clip\"). Pass 7 fields f0 / first_curve renamed; +0x14 split into two u16"
+}

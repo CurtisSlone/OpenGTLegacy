@@ -1,0 +1,11 @@
+{"title": "fixture", "name": "FixSave", "size": 16, "samples": "../samples/FixSave",
+ "fields": [
+  {"name": "year", "at": 0, "ty": "u16", "invert": true, "path": "car.description.year", "status": "decoded", "role": "model year, stored inverted"},
+  {"name": "mass", "at": 2, "ty": "u16", "invert": true, "scale": 0.5, "unit": "kg", "path": "car.spec.body.mass_kg", "status": "decoded", "role": "mass x 2, stored inverted"},
+  {"name": "kind", "at": 4, "ty": "u8", "bits": [0, 4], "invert": true, "enum": {"0": "road", "1": "race"}, "path": "car.description.kind", "status": "decoded", "role": "car kind, stored inverted (low nibble)"},
+  {"name": "plain", "at": 4, "ty": "u8", "bits": [4, 4], "status": "decoded", "role": "a plain nibble sharing the byte"},
+  {"name": "maker", "at": 5, "ty": "bytes", "len": 4, "invert": true, "path": "car.description.maker", "status": "decoded", "role": "maker text, stored inverted"},
+  {"name": "delta", "at": 9, "ty": "i8", "invert": true, "status": "decoded", "role": "a signed byte, stored inverted"},
+  {"name": "word", "at": 10, "ty": "u16", "status": "decoded", "role": "a plain word"},
+  {"name": "gain", "at": 12, "ty": "f32", "invert": true, "status": "decoded", "role": "a float, stored inverted"}
+ ]}

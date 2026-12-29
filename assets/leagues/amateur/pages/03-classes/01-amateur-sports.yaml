@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-amateur-sports
+name: "Sports Car Cup"
+entry:
+  tags: [sports]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [98, 103]
+races:
+  - laps: 3
+    courses: [gt4-fisco, gt2-testline, gt1-testline, gt3-midfield]
+  - laps: 3
+    courses: [gt3-apricot, gt4-apricot, gt2-new_parmas, gt1-mountain]
+  - laps: 2
+    courses: [gt4-yosemite, gt2-sprint2, gt1-outbahn, gt3-trialmt]
+  - laps: 2
+    courses: [gt2-circuit, gt1-circuit, gt4-grandvalley, gt3-grandvalley]
+  - laps: 3
+    courses: [gt1-rev-test-in2, gt2-rev_test_in2, gt3-r-deepforest, gt4-r-deepforest]
+pays: [6000, 3600, 2400, 1700, 1200, 800]
+title_bonus: 25000
+prize:
+  cars: [gt4-niss0118, gt2-n2stn, gt3-ni0026]

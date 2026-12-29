@@ -1,0 +1,239 @@
+{
+ "title": "gt4",
+ "name": "SpecdbAscc",
+ "size": 25,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbAscc",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_ascc.price"
+  },
+  {
+   "name": "stage",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage (0 stock)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_ascc.stage"
+  },
+  {
+   "name": "a_axles",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "channel a: bit 0 front axle, bit 1 rear axle get the action (2 bits into spec +0x1B8)",
+   "evidence": "00442F10, 00361908, 003F94C0",
+   "path": "title.gt4.specdb.specdb_ascc.a_axles"
+  },
+  {
+   "name": "a_steps",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "steps",
+   "evidence": "004452C0",
+   "path": "title.gt4.specdb.specdb_ascc.a_steps"
+  },
+  {
+   "name": "a_min",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "value at step 1 (x0.01)",
+   "evidence": "00361908",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_ascc.a_min"
+  },
+  {
+   "name": "a_max",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "value at the last step",
+   "evidence": "00361908",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_ascc.a_max"
+  },
+  {
+   "name": "a_default_step",
+   "at": 7,
+   "ty": "u8",
+   "status": "p",
+   "role": "garage default step",
+   "evidence": "garage",
+   "path": "title.gt4.specdb.specdb_ascc.a_default_step"
+  },
+  {
+   "name": "a_threshold",
+   "at": 8,
+   "ty": "u8",
+   "status": "p",
+   "role": "channel a threshold on state +0x478 (x0.01; input unit not proved)",
+   "evidence": "003F94C0: x = (s - b) a",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_ascc.a_threshold"
+  },
+  {
+   "name": "b_axles",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "channel b: bit 0 front axle, bit 1 rear axle get the action (2 bits into spec +0x1B8)",
+   "evidence": "00442F10, 00361908, 003F94C0",
+   "path": "title.gt4.specdb.specdb_ascc.b_axles"
+  },
+  {
+   "name": "b_steps",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "steps",
+   "evidence": "004452C0",
+   "path": "title.gt4.specdb.specdb_ascc.b_steps"
+  },
+  {
+   "name": "b_min",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x0.01",
+   "evidence": "00361908",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_ascc.b_min"
+  },
+  {
+   "name": "b_max",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x0.01",
+   "evidence": "00361908",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_ascc.b_max"
+  },
+  {
+   "name": "b_default_step",
+   "at": 13,
+   "ty": "u8",
+   "status": "p",
+   "role": "garage default step",
+   "evidence": "garage",
+   "path": "title.gt4.specdb.specdb_ascc.b_default_step"
+  },
+  {
+   "name": "c_axles",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "channel c: bit 0 front axle, bit 1 rear axle get the action (2 bits into spec +0x1B8)",
+   "evidence": "00442F10, 00361908, 003F94C0",
+   "path": "title.gt4.specdb.specdb_ascc.c_axles"
+  },
+  {
+   "name": "c_steps",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "steps",
+   "evidence": "004452C0",
+   "path": "title.gt4.specdb.specdb_ascc.c_steps"
+  },
+  {
+   "name": "c_min",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x0.01",
+   "evidence": "00361908",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_ascc.c_min"
+  },
+  {
+   "name": "c_max",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x0.01",
+   "evidence": "00361908",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_ascc.c_max"
+  },
+  {
+   "name": "c_default_step",
+   "at": 18,
+   "ty": "u8",
+   "status": "p",
+   "role": "garage default step",
+   "evidence": "garage",
+   "path": "title.gt4.specdb.specdb_ascc.c_default_step"
+  },
+  {
+   "name": "c_threshold",
+   "at": 19,
+   "ty": "u8",
+   "status": "p",
+   "role": "channel c threshold on state +0x470 (x0.01)",
+   "evidence": "003F94C0: x = (v - e) d",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_ascc.c_threshold"
+  },
+  {
+   "name": "d_axles",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "channel d: bit 0 front axle, bit 1 rear axle get the action (2 bits into spec +0x1B8)",
+   "evidence": "00442F10, 00361908, 003F94C0",
+   "path": "title.gt4.specdb.specdb_ascc.d_axles"
+  },
+  {
+   "name": "d_steps",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "steps",
+   "evidence": "004452C0",
+   "path": "title.gt4.specdb.specdb_ascc.d_steps"
+  },
+  {
+   "name": "d_min",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x0.01",
+   "evidence": "00361908",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_ascc.d_min"
+  },
+  {
+   "name": "d_max",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x0.01",
+   "evidence": "00361908",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_ascc.d_max"
+  },
+  {
+   "name": "d_default_step",
+   "at": 24,
+   "ty": "u8",
+   "status": "p",
+   "role": "garage default step",
+   "evidence": "garage",
+   "path": "title.gt4.specdb.specdb_ascc.d_default_step"
+  }
+ ],
+ "note": "law: 003F94C0 (GT4.md ASCC). a: off-brake, adds (s - thr) x gain to the other side brakes; c: off-brake, (v - thr) x gain same side; b: braking, scales side brakes by 1 - (s - 0.1) gain; d: braking, other side 1 - (v - 0.1) gain",
+ "tables": [
+  "ASCC"
+ ]
+}

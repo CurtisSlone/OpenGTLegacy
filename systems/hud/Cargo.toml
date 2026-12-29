@@ -1,0 +1,17 @@
+[package]
+name = "hud"
+description = "The race HUD: a typed HUD state drawn from a title's Ui2d art (OVol) by a layout read from a data file (JSON), as 2D overlay quads for engine-render. Title-neutral; a title's layout is data (GT2's: content/titles/gt2/hud/classic.json)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+ovol.workspace = true
+engine-render.workspace = true
+glyph-trace.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

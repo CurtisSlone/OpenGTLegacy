@@ -1,0 +1,67 @@
+{
+ "title": "gt4",
+ "name": "SpecdbNos",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbNos",
+ "fields": [
+  {
+   "name": "nos_value",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "role": "100 on every row; spec +0x11E, car +0x10D8 = raw x 100",
+   "evidence": "004430D8, 00361908",
+   "path": "title.gt4.specdb.specdb_nos.nos_value"
+  },
+  {
+   "name": "price",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_nos.price"
+  },
+  {
+   "name": "stage",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_nos.stage"
+  },
+  {
+   "name": "level_default",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "garage NOS level default -> car +0x167 -> spec +0x11D -> car +0x10D4 (x0.01)",
+   "evidence": "00445230, 004430D8, 00361908",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_nos.level_default"
+  },
+  {
+   "name": "level_6",
+   "at": 6,
+   "ty": "u8",
+   "status": "p",
+   "role": "10 on every row; range bound of the setting (likely min)",
+   "evidence": "no CORE reader found",
+   "path": "title.gt4.specdb.specdb_nos.level_6"
+  },
+  {
+   "name": "level_7",
+   "at": 7,
+   "ty": "u8",
+   "status": "p",
+   "role": "50/70/100; range bound (likely max)",
+   "evidence": "no CORE reader found",
+   "path": "title.gt4.specdb.specdb_nos.level_7"
+  }
+ ],
+ "tables": [
+  "NOS"
+ ]
+}

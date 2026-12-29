@@ -1,0 +1,14 @@
+version: 1
+id: gtl-event-end-motegi
+name: "Motegi 8 Hours"
+entry:
+  car_kind: race
+opponents:
+  level: ia
+  pace_s: [82, 84.5]
+races:
+  - minutes: 480
+    courses: [gt4-motegi, gt3-midfield, gt2-mountain, gt1-rev-outbahn]
+pays: [420000, 252000, 168000, 117600, 84000, 50400]
+prize:
+  cars: [gt4-hond0061, gt2-h2nrr]

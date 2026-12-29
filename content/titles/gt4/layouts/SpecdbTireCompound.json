@@ -1,0 +1,222 @@
+{
+ "title": "gt4",
+ "name": "SpecdbTireCompound",
+ "size": 90,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbTireCompound",
+ "fields": [
+  {
+   "name": "wear",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "wear accumulator factor",
+   "evidence": "00442490",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_tire_compound.wear"
+  },
+  {
+   "name": "grip",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "mu = raw/100",
+   "evidence": "00442490",
+   "scale": 0.01,
+   "path": ".grip"
+  },
+  {
+   "name": "load_x_0",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "load curve load (N = raw x 196, GT2's load byte)",
+   "evidence": "00361008",
+   "path": ".load.points.0.0"
+  },
+  {
+   "name": "load_x_1",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "load curve load (N = raw x 196, GT2's load byte)",
+   "evidence": "00361008",
+   "path": ".load.points.1.0"
+  },
+  {
+   "name": "load_x_2",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "load curve load (N = raw x 196, GT2's load byte)",
+   "evidence": "00361008",
+   "path": ".load.points.2.0"
+  },
+  {
+   "name": "load_x_3",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "load curve load (N = raw x 196, GT2's load byte)",
+   "evidence": "00361008",
+   "path": ".load.points.3.0"
+  },
+  {
+   "name": "load_factor_0",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "load curve factor",
+   "evidence": "00361008",
+   "scale": 0.005,
+   "path": ".load.points.0.1"
+  },
+  {
+   "name": "load_factor_1",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "load curve factor",
+   "evidence": "00361008",
+   "scale": 0.005,
+   "path": ".load.points.1.1"
+  },
+  {
+   "name": "load_factor_2",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "load curve factor",
+   "evidence": "00361008",
+   "scale": 0.005,
+   "path": ".load.points.2.1"
+  },
+  {
+   "name": "load_factor_3",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "load curve factor",
+   "evidence": "00361008",
+   "scale": 0.005,
+   "path": ".load.points.3.1"
+  },
+  {
+   "name": "lateral_span",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "degrees, 0 = 90",
+   "evidence": "00361220",
+   "unit": "deg",
+   "path": "title.gt4.specdb.specdb_tire_compound.lateral_span"
+  },
+  {
+   "name": "lateral_curve",
+   "at": 11,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "8 x (raw/255 span), 8 factors /200",
+   "evidence": "00361220",
+   "len": 16,
+   "path": "title.gt4.specdb.specdb_tire_compound.lateral_curve"
+  },
+  {
+   "name": "drag_along_curve",
+   "at": 27,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "6 angles (raw/255 pi/2), 6 factors",
+   "evidence": "00361220",
+   "len": 12,
+   "path": "title.gt4.specdb.specdb_tire_compound.drag_along_curve"
+  },
+  {
+   "name": "braking_curve",
+   "at": 39,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "slip -raw/255, factor /200",
+   "evidence": "00361008",
+   "len": 12,
+   "path": "title.gt4.specdb.specdb_tire_compound.braking_curve"
+  },
+  {
+   "name": "braking_slip_copy",
+   "at": 51,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "copy of +39",
+   "evidence": "legacy DECODE-GT4: not read",
+   "len": 6
+  },
+  {
+   "name": "braking_second_factor",
+   "at": 57,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "ABS target curve (tire item +0x170)",
+   "evidence": "003F9870 when +87 = 1",
+   "len": 6,
+   "path": "title.gt4.specdb.specdb_tire_compound.braking_second_factor"
+  },
+  {
+   "name": "driving_curve",
+   "at": 63,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "slip raw/255, factor /200",
+   "evidence": "00361008",
+   "len": 12,
+   "path": "title.gt4.specdb.specdb_tire_compound.driving_curve"
+  },
+  {
+   "name": "driving_slip_copy",
+   "at": 75,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "copy of +63",
+   "evidence": "legacy DECODE-GT4: not read",
+   "len": 6
+  },
+  {
+   "name": "driving_second_factor",
+   "at": 81,
+   "ty": "bytes",
+   "status": "p",
+   "role": "second factor at the driving slips",
+   "evidence": "copied; reader not found",
+   "len": 6,
+   "path": "title.gt4.specdb.specdb_tire_compound.driving_second_factor"
+  },
+  {
+   "name": "tarmac_switch",
+   "at": 87,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "1: ABS blends to the +57 curve and steering uses the direct law",
+   "evidence": "00361570 -> record +0x1D8 -> 003F9870, 003513F8",
+   "path": "title.gt4.specdb.specdb_tire_compound.tarmac_switch"
+  },
+  {
+   "name": "slip_speed_lateral",
+   "at": 88,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lateral x is the slip speed",
+   "evidence": "record +0x1D9; legacy DECODE-GT4",
+   "path": "title.gt4.specdb.specdb_tire_compound.slip_speed_lateral"
+  },
+  {
+   "name": "side_force_alone",
+   "at": 89,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "1 side force capped alone, 0 friction circle",
+   "evidence": "record +0x1DA; legacy DECODE-GT4",
+   "path": "title.gt4.specdb.specdb_tire_compound.side_force_alone"
+  }
+ ],
+ "tables": [
+  "TIRECOMPOUND"
+ ]
+}

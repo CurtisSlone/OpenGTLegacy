@@ -1,0 +1,64 @@
+{
+ "title": "gt1",
+ "name": "CourseCameraHead",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseCameraHead",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024A20 sizes by it; the camera step 8001CC38 dispatches 0 -> 8001D360, 1 -> 8001D438, 2 -> 8001D4AC, 3 -> 8001D4DC",
+   "role": "camera kind",
+   "enum": {
+    "0": "path",
+    "1": "fixed",
+    "2": "onboard",
+    "3": "tracking"
+   }
+  },
+  {
+   "name": "lap_first",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "camera pick 8002442C (from 8001CB9C): lhu +2 <= the folded lap",
+   "role": "first lap"
+  },
+  {
+   "name": "lap_last",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "camera pick 8002442C (from 8001CB9C): lhu +4 >= the folded lap",
+   "role": "last lap"
+  },
+  {
+   "name": "section",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "kinds 0, 1, 3 (8001D398, 8001D488, 8001D524) pass lhu +6 to the section search 80023D9C as its start; kind 2 does not read it",
+   "role": "section the search starts from"
+  },
+  {
+   "name": "start",
+   "at": 8,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "camera pick 8002442C (from 8001CB9C): track distance window [start, end) with the lap wrap (section table +0); 8001CBC4 makes the progress (d - start) x 4096 / (end - start) at 800B3950",
+   "role": "window start",
+   "unit": "course units"
+  },
+  {
+   "name": "end",
+   "at": 12,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "as start",
+   "role": "window end",
+   "unit": "course units"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+[package]
+name = "engine-controller"
+description = "Every controller the game reads, in one neutral form: XInput on Windows (and Sony's controllers over HID), gilrs on Linux; the motors; the keyboard's drive keys. Title-neutral, no window library."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+# XInput is Windows only; the DLL (xinput1_4, then 1_3, ...) is loaded at run time, so a missing one is an error
+# message, not a crash.
+[target.'cfg(windows)'.dependencies]
+rusty-xinput.workspace = true
+# DualSense and DualShock 4 (`playstation`).
+hidapi.workspace = true
+
+# Linux: gilrs (the kernel's input devices with the community controller database; needs libudev, which every
+# desktop system has; building needs its development files: libudev-dev or systemd-devel).
+[target.'cfg(target_os = "linux")'.dependencies]
+gilrs.workspace = true
+
+[lints]
+workspace = true

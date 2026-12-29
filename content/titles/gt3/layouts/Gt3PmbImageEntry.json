@@ -1,0 +1,28 @@
+{
+ "title": "gt3",
+ "name": "Gt3PmbImageEntry",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3PmbImageEntry",
+ "fields": [
+  {
+   "name": "size",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "unpacked size",
+   "unit": "bytes",
+   "evidence": "Rev menu.md (facts only)",
+   "path": "title.menu.pmb_image_entry.size"
+  },
+  {
+   "name": "offset",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "raw Tex1 or gzip member",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_image_entry.offset"
+  }
+ ]
+}

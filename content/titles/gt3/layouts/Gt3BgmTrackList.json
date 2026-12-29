@@ -1,0 +1,28 @@
+{
+ "title": "gt3",
+ "name": "Gt3BgmTrackList",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BgmTrackList",
+ "fields": [
+  {
+   "name": "tracks",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the group's tracks",
+   "unit": "bytes",
+   "evidence": "BgmTrackList.tracks",
+   "path": "title.bgm.bgm_track_list.tracks"
+  },
+  {
+   "name": "count",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "tracks",
+   "unit": "",
+   "evidence": "BgmTrackList.count",
+   "path": "title.bgm.bgm_track_list.count"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "title": "gt4",
+ "name": "SpecdbRaceEntries",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbRaceEntries",
+ "fields": [
+  {
+   "name": "enemy_row",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "ENEMY_CARS row",
+   "evidence": "RaceSpec__getEnemyCode returns entry i first s64 (row | table << 32)",
+   "path": "title.gt4.specdb.specdb_race_entries.enemy_row"
+  },
+  {
+   "name": "enemy_table",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "38 = ENEMY_CARS",
+   "evidence": "00448A58 derefs table 0x26",
+   "path": "title.gt4.specdb.specdb_race_entries.enemy_table"
+  },
+  {
+   "name": "car_row",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "second ref: small values 1..13 with table 0, or 0xFFFFFFFF none; role not proved",
+   "evidence": "data; RaceSpec__getEnemy not read",
+   "path": "title.gt4.specdb.specdb_race_entries.car_row"
+  },
+  {
+   "name": "car_table",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "0 = GENERIC_CAR, or 0xFFFFFFFF",
+   "evidence": "data",
+   "path": "title.gt4.specdb.specdb_race_entries.car_table"
+  }
+ ],
+ "note": "specdb RACES/<race id>: {u32 n, u32 0} + n entries; loaded by RaceSpec__loadEnemyInfo"
+}

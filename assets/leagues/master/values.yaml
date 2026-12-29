@@ -1,0 +1,6 @@
+# What every event of this league takes, unless its page or its own file says otherwise.
+version: 1
+format: series
+opponents:
+  level: ia
+part_tier: 3

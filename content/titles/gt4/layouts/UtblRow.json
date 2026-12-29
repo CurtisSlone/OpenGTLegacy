@@ -1,0 +1,35 @@
+{
+ "title": "gt4",
+ "name": "UtblRow",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/UtblRow",
+ "fields": [
+  {
+   "name": "first_low",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "first low byte of the row",
+   "evidence": "GT3 Revisited text.md:56 (UTBL, jis2uni.dat)",
+   "path": "title.gt4.misc.utbl_row.first_low"
+  },
+  {
+   "name": "high",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "high byte",
+   "evidence": "GT3 Revisited text.md:56 (UTBL, jis2uni.dat)",
+   "path": "title.gt4.misc.utbl_row.high"
+  },
+  {
+   "name": "first_index",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "index of the row's first value",
+   "evidence": "GT3 Revisited text.md:56 (UTBL, jis2uni.dat)",
+   "path": "title.gt4.misc.utbl_row.first_index"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+[package]
+name = "ovol-tools"
+description = "Command-line tools over OVol: check and list a volume's entries, build the game's own volume, print the record tables, and export a GT2 disc's pictures."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "ovol-tools"
+path = "src/main.rs"
+
+[dependencies]
+ovol.workspace = true
+title-disc.workspace = true
+sha2.workspace = true
+# The game's own files (`assets`).
+assets.workspace = true
+# `gt2-pictures`: GT2's picture catalog, and the PNGs it writes.
+title-gt2 = { path = "../../content/titles/gt2" }
+png.workspace = true
+
+[lints]
+workspace = true

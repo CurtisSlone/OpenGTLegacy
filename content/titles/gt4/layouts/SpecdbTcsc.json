@@ -1,0 +1,98 @@
+{
+ "title": "gt4",
+ "name": "SpecdbTcsc",
+ "size": 10,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbTcsc",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_tcsc.price"
+  },
+  {
+   "name": "stage",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage (0 stock)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_tcsc.stage"
+  },
+  {
+   "name": "steer_fade_slope",
+   "at": 3,
+   "ty": "u8",
+   "status": "p",
+   "role": "block +0x24: target scale = 1 - (|x| - offset) slope, x = state +0x58C",
+   "evidence": "003F9D00 -> 003F9C80",
+   "scale": 0.1,
+   "path": "title.gt4.specdb.specdb_tcsc.steer_fade_slope"
+  },
+  {
+   "name": "steer_fade_offset",
+   "at": 4,
+   "ty": "u8",
+   "status": "p",
+   "role": "block +0x28: offset of that fade",
+   "evidence": "003F9C80",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_tcsc.steer_fade_offset"
+  },
+  {
+   "name": "gain",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "block +0x20: throttle factor = clamp((min slip - target) gain + 1, 0, 1); 0 = TCS off",
+   "evidence": "003F9D00, 003F9CD0",
+   "scale": 0.1,
+   "path": "title.gt4.specdb.specdb_tcsc.gain"
+  },
+  {
+   "name": "level_steps",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "steps",
+   "evidence": "004452C0",
+   "path": "title.gt4.specdb.specdb_tcsc.level_steps"
+  },
+  {
+   "name": "level_min",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "value at step 1, x0.01 (0/100 = 1.0)",
+   "evidence": "00361908",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_tcsc.level_min"
+  },
+  {
+   "name": "level_max",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x0.01",
+   "evidence": "00361908",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_tcsc.level_max"
+  },
+  {
+   "name": "level_default_step",
+   "at": 9,
+   "ty": "u8",
+   "status": "p",
+   "role": "garage default step",
+   "evidence": "garage",
+   "path": "title.gt4.specdb.specdb_tcsc.level_default_step"
+  }
+ ],
+ "tables": [
+  "TCSC"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "title": "gt4",
+ "name": "FlareMesh",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/FlareMesh",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the mesh's VIF packet",
+   "evidence": "GT3 Revisited course.md:556 (race/flare.bin: mesh table; the meshes are VIF packets, excluded geometry)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.flare_mesh.offset"
+  },
+  {
+   "name": "qwc",
+   "at": 4,
+   "ty": "u16",
+   "status": "p",
+   "role": "packet size in quadwords",
+   "evidence": "GT3 Revisited course.md:556 (race/flare.bin: mesh table; the meshes are VIF packets, excluded geometry)",
+   "unit": "16 bytes",
+   "path": "title.gt4.misc.flare_mesh.qwc"
+  },
+  {
+   "name": "texture",
+   "at": 6,
+   "ty": "u16",
+   "status": "p",
+   "role": "texture (0: untextured)",
+   "evidence": "GT3 Revisited course.md:556 (race/flare.bin: mesh table; the meshes are VIF packets, excluded geometry)",
+   "path": "title.gt4.misc.flare_mesh.texture"
+  }
+ ]
+}

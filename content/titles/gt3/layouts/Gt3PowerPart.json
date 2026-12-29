@@ -1,0 +1,86 @@
+{
+ "title": "gt3",
+ "name": "Gt3PowerPart",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3PowerPart",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.power_part.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.power_part.car"
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.power_part.stage"
+  },
+  {
+   "name": "top_pct",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "torque factor at the curve top",
+   "unit": "%",
+   "evidence": "power_factors (Rev); torqueTop",
+   "path": "title.paramdb.power_part.top_pct"
+  },
+  {
+   "name": "bottom_pct",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "torque factor at the curve bottom",
+   "unit": "%",
+   "evidence": "torqueBottom",
+   "path": "title.paramdb.power_part.bottom_pct"
+  },
+  {
+   "name": "unused_13",
+   "at": 19,
+   "ty": "u8",
+   "status": "unread",
+   "role": "zero on all",
+   "unit": "",
+   "evidence": "PowerRecord.unk_13",
+   "path": ""
+  },
+  {
+   "name": "price",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.power_part.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t07",
+  "t09",
+  "t10",
+  "t19",
+  "t20"
+ ]
+}

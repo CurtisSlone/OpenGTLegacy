@@ -1,0 +1,85 @@
+{
+ "title": "gt2",
+ "name": "CamFixedBody",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt2/samples/CamFixedBody",
+ "fields": [
+  {
+   "name": "zoom",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "800112C4",
+   "role": "zoom H",
+   "path": "title.tv_cameras.cam_fixed_body.zoom"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "800112C4 (view+0xB8)",
+   "role": "position x",
+   "unit": "course units",
+   "path": "title.tv_cameras.cam_fixed_body.x"
+  },
+  {
+   "name": "y",
+   "at": 8,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "800112C4",
+   "role": "position y",
+   "unit": "course units",
+   "path": "title.tv_cameras.cam_fixed_body.y"
+  },
+  {
+   "name": "z",
+   "at": 12,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "800112C4 (negated)",
+   "role": "position z",
+   "unit": "course units",
+   "path": "title.tv_cameras.cam_fixed_body.z"
+  },
+  {
+   "name": "ay",
+   "at": 16,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800112C4 -> 80081284 (-v)",
+   "role": "angle",
+   "unit": "4096 = turn",
+   "path": "title.tv_cameras.cam_fixed_body.ay"
+  },
+  {
+   "name": "ax",
+   "at": 18,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80081284 (-v)",
+   "role": "angle",
+   "unit": "4096 = turn",
+   "path": "title.tv_cameras.cam_fixed_body.ax"
+  },
+  {
+   "name": "az",
+   "at": 20,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80081284 (v)",
+   "role": "angle",
+   "unit": "4096 = turn",
+   "path": "title.tv_cameras.cam_fixed_body.az"
+  },
+  {
+   "name": "pad",
+   "at": 22,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader; 0",
+   "role": "pad"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "title": "gt1",
+ "name": "SeqgHeader",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt1/samples/SeqgHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMENU 8002F994 / GTOS 8003D264 (= GT2 resident 8007A0D4) check \"SEQG\"",
+   "role": "magic",
+   "len": 4,
+   "path": "title.gt1.seqg_header.magic"
+  },
+  {
+   "name": "self",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated to the file address",
+   "role": "self pointer slot",
+   "path": "title.gt1.seqg_header.self"
+  },
+  {
+   "name": "songs",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocate loop count; 72-byte song records follow",
+   "role": "song count",
+   "path": "title.gt1.seqg_header.songs"
+  }
+ ]
+}

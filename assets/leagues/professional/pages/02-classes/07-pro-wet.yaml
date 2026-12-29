@@ -1,0 +1,17 @@
+version: 1
+id: gtl-event-pro-wet
+name: "Wet Race"
+entry:
+  power_hp: { max: 500 }
+opponents:
+  pace_s: [89.5, 93]
+races:
+  - laps: 4
+    courses: [gt3-route5, gt4-route5, gt2-highway, gt1-highway]
+  - laps: 5
+    courses: [gt4-tsukuba-wet, gt3-r-route5, gt2-rhighway, gt1-rev-highway]
+pays: [9000, 5400, 3600, 2500, 1800, 1100]
+title_bonus: 40000
+prize:
+  cars: [gt4-audi0005, gt2-bu42n, gt3-ru0010]
+needs: [wet]

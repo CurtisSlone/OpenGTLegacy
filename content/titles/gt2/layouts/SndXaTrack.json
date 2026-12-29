@@ -1,0 +1,36 @@
+{
+ "title": "gt2",
+ "name": "SndXaTrack",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndXaTrack",
+ "fields": [
+  {
+   "name": "name_ptr",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "read only by 80080E10, which nothing calls (Sim src, port asm-c)",
+   "role": "pointer to the track name"
+  },
+  {
+   "name": "start",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80080E34: request +0x24 = MUSIC.DAT LBA (D_800957B8, boot 80011494) + start; 80080F4C (length)",
+   "role": "first sector of the track",
+   "unit": "sectors from MUSIC.DAT's start",
+   "path": "title.sound.snd_xa_track.start"
+  },
+  {
+   "name": "end",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80080E34: request +0x28 = LBA + end (stop or loop there); 80080F4C: seconds = (end - start + 74) / 75 -> ovl0 80029984 race hold",
+   "role": "end sector of the track",
+   "unit": "sectors from MUSIC.DAT's start",
+   "path": "title.sound.snd_xa_track.end"
+  }
+ ]
+}

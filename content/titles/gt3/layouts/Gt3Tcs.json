@@ -1,0 +1,137 @@
+{
+ "title": "gt3",
+ "name": "Gt3Tcs",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Tcs",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.tcs.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "car id (0 on shared rows)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.tcs.car",
+   "len": 8
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.tcs.stage"
+  },
+  {
+   "name": "default_level",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default TCS level",
+   "unit": "",
+   "evidence": "resetTcsc",
+   "path": ".assists.tcs_level"
+  },
+  {
+   "name": "count",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "levels",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.tcs.count"
+  },
+  {
+   "name": "throttle_gain",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "throttle cut gain",
+   "unit": "",
+   "evidence": "x 0.1 (car_traction_control)",
+   "path": "title.paramdb.tcs.throttle_gain",
+   "scale": 0.1
+  },
+  {
+   "name": "fade_slope",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lateral fade slope",
+   "unit": "",
+   "evidence": "x 0.1",
+   "path": "title.paramdb.tcs.fade_slope",
+   "scale": 0.1
+  },
+  {
+   "name": "from",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "slip target at level 1 (0 / 100 = off)",
+   "unit": "%",
+   "evidence": "x 0.01",
+   "path": "title.paramdb.tcs.from"
+  },
+  {
+   "name": "to",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "slip target at the last level",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.tcs.to"
+  },
+  {
+   "name": "fade_start",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lateral fade start",
+   "unit": "",
+   "evidence": "x 0.01",
+   "path": "title.paramdb.tcs.fade_start",
+   "scale": 0.01
+  },
+  {
+   "name": "unused_18",
+   "at": 24,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "TcsRecord.unk_18",
+   "path": "",
+   "len": 4
+  },
+  {
+   "name": "price",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.tcs.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t22"
+ ]
+}

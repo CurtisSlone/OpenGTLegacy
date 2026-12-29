@@ -1,0 +1,26 @@
+{
+ "title": "gt2",
+ "name": "MenuCourseMapZipHead",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCourseMapZipHead",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ovl2 80017CFC (map object at arcade state + 660, set up by 80017B60 from 80013BC8) reads entry i of course_mapinfo, then 80015824 -> 8007CEEC reads `size` bytes at course_map sector + entry sector; the callback 800179F8 inflates with resident 80083C1C(dst, member + 16, 18864) and uploads the TIM inside (8007BB2C / 8007BB68, x and y from the map object, not the file); the inflater starts at member + 16; no reader of +0..+11; \"@(#)GT-ZIP\" + 2 zeros in all 78",
+   "role": "member tag",
+   "len": 12
+  },
+  {
+   "name": "out_size",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl2 80017CFC (map object at arcade state + 660, set up by 80017B60 from 80013BC8) reads entry i of course_mapinfo, then 80015824 -> 8007CEEC reads `size` bytes at course_map sector + entry sector; the callback 800179F8 inflates with resident 80083C1C(dst, member + 16, 18864) and uploads the TIM inside (8007BB2C / 8007BB68, x and y from the map object, not the file); not read: 800179F8 passes the constant 18864; equals 18864 in all 78 (the inflated TIM size); still unread: resident 80083C1C (asm) reads forward from member + 16; the size is the constant 18864 passed by ovl2 800179F8",
+   "role": "inflated size",
+   "unit": "bytes"
+  }
+ ]
+}

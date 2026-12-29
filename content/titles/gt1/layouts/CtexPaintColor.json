@@ -1,0 +1,63 @@
+{
+ "title": "gt1",
+ "name": "CtexPaintColor",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/CtexPaintColor",
+ "fields": [
+  {
+   "name": "r",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 80070F04 uploads paint n (CTEX +0x8060 + 512 n) as a 64 x 4 CLUT rect; 8006E870 (the course car-light tint) unpacks each color as r = c & 0x1F",
+   "role": "red",
+   "bits": [
+    0,
+    5
+   ],
+   "unit": "1/31",
+   "path": "title.ctex.paint.r"
+  },
+  {
+   "name": "g",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 80070F04 uploads paint n (CTEX +0x8060 + 512 n) as a 64 x 4 CLUT rect; 8006E870 (the course car-light tint) unpacks each color as g = (c >> 5) & 0x1F",
+   "role": "green",
+   "bits": [
+    5,
+    5
+   ],
+   "unit": "1/31",
+   "path": "title.ctex.paint.g"
+  },
+  {
+   "name": "b",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 80070F04 uploads paint n (CTEX +0x8060 + 512 n) as a 64 x 4 CLUT rect; 8006E870 (the course car-light tint) unpacks each color as b = (c >> 10) & 0x1F",
+   "role": "blue",
+   "bits": [
+    10,
+    5
+   ],
+   "unit": "1/31",
+   "path": "title.ctex.paint.b"
+  },
+  {
+   "name": "stp",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 80070F04 uploads paint n (CTEX +0x8060 + 512 n) as a 64 x 4 CLUT rect; 8006E870 (the course car-light tint) unpacks each color as stp = c >> 15 (kept or set on a 0 result); GPU: semi-transparency on semi faces, and 0x0000 = clear",
+   "role": "STP bit",
+   "bits": [
+    15,
+    1
+   ],
+   "path": "title.ctex.paint.stp"
+  }
+ ]
+}

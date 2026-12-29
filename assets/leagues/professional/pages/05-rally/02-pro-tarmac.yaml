@@ -1,0 +1,19 @@
+version: 1
+id: gtl-event-pro-tarmac
+name: "Tarmac Rally"
+entry:
+  not_tags: [racecar, jgtc, touring, gt300]
+  power_hp: { max: 500 }
+opponents:
+  pace_s: [90, 94]
+races:
+  - laps: 4
+    courses: [gt2-tahiti_t_rev, gt1-rev-mountain, gt3-r-apricot, gt4-r-trialmt]
+  - laps: 6
+    courses: [gt4-r-hongkong, gt1-rev-highway, gt2-seatt_s_r, gt3-r-deepforest]
+  - laps: 7
+    courses: [gt1-rev-mini, gt2-rev_mini, gt4-r-mini, gt3-r-deepforest]
+  - laps: 4
+    courses: [gt3-r-rome, gt2-rev_roma, gt1-rev-circuit, gt4-r-seoul]
+prize:
+  cars: [gt4-citr0006, gt2-fcr8r, gt3-mi0094]

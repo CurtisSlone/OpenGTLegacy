@@ -1,0 +1,98 @@
+{
+ "title": "gt2",
+ "name": "RaceTiming",
+ "size": 252,
+ "samples": "$GTL_SAMPLES/gt2/samples/RaceTiming",
+ "fields": [
+  {
+   "name": "h0",
+   "at": 0,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "car timing block (252 bytes; save + 50600 + 17688 i): reset 8005E20C (+0, +2, +4 = 0, +6 = -1, the 12 records, +0xF8 = -1); read by 8002C718 (lap table), 8005E2D4, 8001374C / 80013824 (writers); ",
+   "role": "value +0",
+   "path": "title.race.race_timing.h0"
+  },
+  {
+   "name": "h2",
+   "at": 2,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "car timing block (252 bytes; save + 50600 + 17688 i): reset 8005E20C (+0, +2, +4 = 0, +6 = -1, the 12 records, +0xF8 = -1); read by 8002C718 (lap table), 8005E2D4, 8001374C / 80013824 (writers); ",
+   "role": "value +2",
+   "path": "title.race.race_timing.h2"
+  },
+  {
+   "name": "n_records",
+   "at": 4,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "car timing block (252 bytes; save + 50600 + 17688 i): reset 8005E20C (+0, +2, +4 = 0, +6 = -1, the 12 records, +0xF8 = -1); read by 8002C718 (lap table), 8005E2D4, 8001374C / 80013824 (writers); 8002C718 reads it as the lap record count",
+   "role": "lap record count",
+   "path": "title.race.race_timing.n_records"
+  },
+  {
+   "name": "h6",
+   "at": 6,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "car timing block (252 bytes; save + 50600 + 17688 i): reset 8005E20C (+0, +2, +4 = 0, +6 = -1, the 12 records, +0xF8 = -1); read by 8002C718 (lap table), 8005E2D4, 8001374C / 80013824 (writers); ",
+   "role": "value +6 (-1 after reset)",
+   "path": "title.race.race_timing.h6"
+  },
+  {
+   "name": "laps",
+   "at": 8,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "car timing block (252 bytes; save + 50600 + 17688 i): reset 8005E20C (+0, +2, +4 = 0, +6 = -1, the 12 records, +0xF8 = -1); read by 8002C718 (lap table), 8005E2D4, 8001374C / 80013824 (writers); ten lap records",
+   "role": "lap records",
+   "len": 200,
+   "elem": [
+    {
+     "to": "RaceLapRecord"
+    }
+   ],
+   "path": "title.race.race_timing.laps"
+  },
+  {
+   "name": "rec_d0",
+   "at": 208,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "car timing block (252 bytes; save + 50600 + 17688 i): reset 8005E20C (+0, +2, +4 = 0, +6 = -1, the 12 records, +0xF8 = -1); read by 8002C718 (lap table), 8005E2D4, 8001374C / 80013824 (writers); record at +0xD0",
+   "role": "record A",
+   "len": 20,
+   "elem": [
+    {
+     "to": "RaceLapRecord"
+    }
+   ],
+   "path": "title.race.race_timing.rec_d0"
+  },
+  {
+   "name": "rec_e4",
+   "at": 228,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "car timing block (252 bytes; save + 50600 + 17688 i): reset 8005E20C (+0, +2, +4 = 0, +6 = -1, the 12 records, +0xF8 = -1); read by 8002C718 (lap table), 8005E2D4, 8001374C / 80013824 (writers); record at +0xE4",
+   "role": "record B",
+   "len": 20,
+   "elem": [
+    {
+     "to": "RaceLapRecord"
+    }
+   ],
+   "path": "title.race.race_timing.rec_e4"
+  },
+  {
+   "name": "w_f8",
+   "at": 248,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "car timing block (252 bytes; save + 50600 + 17688 i): reset 8005E20C (+0, +2, +4 = 0, +6 = -1, the 12 records, +0xF8 = -1); read by 8002C718 (lap table), 8005E2D4, 8001374C / 80013824 (writers); ",
+   "role": "value +0xF8 (-1 after reset)",
+   "path": "title.race.race_timing.w_f8"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "CrsCrssChannel",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsCrssChannel",
+ "fields": [
+  {
+   "name": "emitters",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "emitter count",
+   "evidence": "00457E78 (CRSS relocate)",
+   "path": "title.gt4.course.crs_crss_channel.emitters"
+  }
+ ]
+}

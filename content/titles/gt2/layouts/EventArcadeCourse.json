@@ -1,0 +1,121 @@
+{
+ "title": "gt2",
+ "name": "EventArcadeCourse",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt2/samples/EventArcadeCourse",
+ "fields": [
+  {
+   "name": "stem",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; 8001D120 hashes it (80082F14) into +0x10",
+   "role": "course file stem string address (the crsobj stem: OVol gt2- course id)",
+   "path": "title.events.event_arcade_course.stem"
+  },
+  {
+   "name": "name",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; 8001D120 ends the list when it is 0",
+   "role": "display name string address, 0 ends the list",
+   "path": "title.events.event_arcade_course.name"
+  },
+  {
+   "name": "info",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; 80022D98 passes it to 80022BD8 and its s16 +6 to 800228A4 (preview)",
+   "role": "course info block address",
+   "path": "title.events.event_arcade_course.info"
+  },
+  {
+   "name": "flags",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; census: 0x10 only in the two reverse lists, 0x08 only in the two battle lists; reader not traced in this pass",
+   "role": "list flags (0x10 reverse, 0x08 battle: P)",
+   "path": "title.events.event_arcade_course.flags"
+  },
+  {
+   "name": "key",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; 8001D120 writes the stem hash here; 80022D98 passes it to 80022BD8 and 80017C44; 0 on disc",
+   "role": "course hash slot (written at run time)",
+   "path": "title.events.event_arcade_course.key"
+  },
+  {
+   "name": "licence",
+   "at": 20,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; 8001D120 lh +0x14 -> 8002357C (licence held); -1 none",
+   "role": "licence needed: 0 S, 1 IA, 2 IB, 3 IC, 4 A, 5 B, -1 none",
+   "enum": {
+    "-1": "none",
+    "0": "S",
+    "1": "IA",
+    "2": "IB",
+    "3": "IC",
+    "4": "A",
+    "5": "B"
+   },
+   "path": "title.events.event_arcade_course.licence"
+  },
+  {
+   "name": "h22",
+   "at": 22,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; 8001D120, 800229B0 and 80022D98 read +0, +4, +8, +0x10, +0x14, +0x18, +0x1C only; 0 on all 131",
+   "role": "unread"
+  },
+  {
+   "name": "flag_index",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; 8001D120 for a reverse list: avail = save +0xB8 [flag_index] bit 2; -1 = always open",
+   "role": "save flag byte index for the reverse unlock, -1 none",
+   "path": "title.events.event_arcade_course.flag_index"
+  },
+  {
+   "name": "avail",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; 8001D120 writes 1 (held) or the flag bit; 800229B0 falls back to the forward entry when 0; 0 on disc",
+   "role": "entry open (written at run time)",
+   "path": "title.events.event_arcade_course.avail"
+  },
+  {
+   "name": "b29",
+   "at": 29,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; pad after the s8 at +0x1C (800229B0 Entry); 0 on all 131",
+   "role": "unread"
+  },
+  {
+   "name": "b30",
+   "at": 30,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; same; 0 on all 131",
+   "role": "unread"
+  },
+  {
+   "name": "b31",
+   "at": 31,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "ovl2 Arcade course lists D_80050730 (road), D_800509F0 (road reverse), D_80050CB0 (time trial), D_80050FB0 (time trial reverse), D_800512B0 (rally), D_800513F0 (battle road), D_800516B0 (battle rally): 32-byte entries until name == 0; 8001D210 calls 8001D120(list, reverse) on each at menu start; same; 0 on all 131",
+   "role": "unread"
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "title": "gt2",
+ "name": "DbGear",
+ "size": 36,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbGear",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "shop search 80076480 -> 80076658/80076728/80077D90",
+   "role": "owner car ID (key)",
+   "path": "title.cardb.db_gear.owner"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076480 (UI price)",
+   "role": "price",
+   "unit": "credits",
+   "path": "title.cardb.db_gear.price"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "shop search, ovl3 80011858, ovl4 800129B8",
+   "role": "stage",
+   "path": "title.cardb.db_gear.stage"
+  },
+  {
+   "name": "n_gears",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092444[0x2A]; UI 8005F744; ovl4 800178E4",
+   "role": "forward gear count",
+   "path": "title.cardb.db_gear.n_gears"
+  },
+  {
+   "name": "ratio0",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x80092598 -> set-up +0x3C -> 8007797C -> spec+0x18",
+   "role": "reverse",
+   "unit": "ratio",
+   "path": "car.spec.gearbox.reverse",
+   "scale": 0.001
+  },
+  {
+   "name": "ratio1",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x80092598 -> set-up +0x3C -> 8007797C -> spec+0x18",
+   "role": "gear 1",
+   "unit": "ratio",
+   "path": "car.spec.gearbox.ratios.0",
+   "scale": 0.001,
+   "when": "raw(n_gears) >= 1"
+  },
+  {
+   "name": "ratio2",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x80092598 -> set-up +0x3C -> 8007797C -> spec+0x18",
+   "role": "gear 2",
+   "unit": "ratio",
+   "path": "car.spec.gearbox.ratios.1",
+   "scale": 0.001,
+   "when": "raw(n_gears) >= 2"
+  },
+  {
+   "name": "ratio3",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x80092598 -> set-up +0x3C -> 8007797C -> spec+0x18",
+   "role": "gear 3",
+   "unit": "ratio",
+   "path": "car.spec.gearbox.ratios.2",
+   "scale": 0.001,
+   "when": "raw(n_gears) >= 3"
+  },
+  {
+   "name": "ratio4",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x80092598 -> set-up +0x3C -> 8007797C -> spec+0x18",
+   "role": "gear 4",
+   "unit": "ratio",
+   "path": "car.spec.gearbox.ratios.3",
+   "scale": 0.001,
+   "when": "raw(n_gears) >= 4"
+  },
+  {
+   "name": "ratio5",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x80092598 -> set-up +0x3C -> 8007797C -> spec+0x18",
+   "role": "gear 5",
+   "unit": "ratio",
+   "path": "car.spec.gearbox.ratios.4",
+   "scale": 0.001,
+   "when": "raw(n_gears) >= 5"
+  },
+  {
+   "name": "ratio6",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x80092598 -> set-up +0x3C -> 8007797C -> spec+0x18",
+   "role": "gear 6",
+   "unit": "ratio",
+   "path": "car.spec.gearbox.ratios.5",
+   "scale": 0.001,
+   "when": "raw(n_gears) >= 6"
+  },
+  {
+   "name": "ratio7",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x80092598 -> set-up +0x3C -> 8007797C -> spec+0x18",
+   "role": "gear 7",
+   "unit": "ratio",
+   "path": "car.spec.gearbox.ratios.6",
+   "scale": 0.001,
+   "when": "raw(n_gears) >= 7"
+  },
+  {
+   "name": "final",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "set-up +0x4C, [0x28]",
+   "role": "final drive default",
+   "unit": "ratio",
+   "path": "car.spec.gearbox.final_drive",
+   "scale": 0.001
+  },
+  {
+   "name": "final_max",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "UI 8005FBAC",
+   "role": "final max",
+   "unit": "ratio",
+   "path": "title.cardb.db_gear.final_max",
+   "scale": 0.001
+  },
+  {
+   "name": "final_min",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "UI 8005FBAC",
+   "role": "final min",
+   "unit": "ratio",
+   "path": "title.cardb.db_gear.final_min",
+   "scale": 0.001
+  },
+  {
+   "name": "adjustable",
+   "at": 32,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x1AA]; 800346EC; UI 8005E9B4",
+   "role": "ratios from the auto level",
+   "path": "car.spec.gearbox.adjustable"
+  },
+  {
+   "name": "auto_level",
+   "at": 33,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "set-up +0x4E, [0x1AB]; 80034770",
+   "role": "auto level (255 none)",
+   "unit": "km/h",
+   "path": "car.spec.gearbox.auto_level_kmh",
+   "scale": 10.0,
+   "when": "raw(auto_level) != 255"
+  },
+  {
+   "name": "auto_min",
+   "at": 34,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "auto level min",
+   "unit": "km/h",
+   "path": "car.spec.gearbox.top_speed_kmh.0",
+   "scale": 10.0
+  },
+  {
+   "name": "auto_max",
+   "at": 35,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "auto level max",
+   "unit": "km/h",
+   "path": "car.spec.gearbox.top_speed_kmh.1",
+   "scale": 10.0
+  }
+ ]
+}

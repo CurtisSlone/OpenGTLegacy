@@ -1,0 +1,28 @@
+version: 1
+id: gtl-event-amateur-final
+name: "Amateur Championship"
+entry:
+  power_hp: { max: 340 }
+opponents:
+  level: ib
+  pace_s: [97, 102]
+part_tier: 2
+races:
+  - laps: 3
+    courses: [gt4-suzuka, gt3-trialmt, gt2-mountain, gt1-mountain]
+  - laps: 3
+    courses: [gt3-grandvalley, gt4-grandvalley, gt2-circuit, gt1-circuit]
+  - laps: 3
+    courses: [gt1-outbahn, gt3-route11, gt4-route5, gt2-highway]
+  - laps: 3
+    courses: [gt4-motegi, gt2-testline, gt1-testline, gt3-midfield]
+  - laps: 4
+    courses: [gt2-test_in2, gt4-deepforest, gt3-deepforest, gt1-test-in2]
+  - laps: 2
+    courses: [gt1-special-stage-city, gt2-seattle, gt3-akasaka, gt4-seoul]
+  - laps: 3
+    courses: [gt3-r-rome, gt2-rev_roma, gt1-rev-circuit, gt4-r-seoul]
+pays: [10000, 6000, 4000, 2800, 2000, 1200]
+title_bonus: 80000
+prize:
+  cars: [gt4-hond0004, gt2-hnann, gt3-ho0064]

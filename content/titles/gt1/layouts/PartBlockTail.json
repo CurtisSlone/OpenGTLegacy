@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "PartBlockTail",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartBlockTail",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "after the last list (SPEC, COLOR: 2 bytes each, 0): the relocate stops after list n - 1 and no reader addresses past it",
+   "role": "archive entry pad"
+  }
+ ]
+}

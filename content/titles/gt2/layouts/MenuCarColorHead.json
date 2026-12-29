@@ -1,0 +1,40 @@
+{
+ "title": "gt2",
+ "name": "MenuCarColorHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCarColorHead",
+ "fields": [
+  {
+   "name": "magic_0",
+   "at": 0,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl4 800222D0 loads slot 0 (/.carcolor) and slot 4 (/.ccjapanese, language 0) or 5 (/.cclatain); 80022354 reads +8 + 2i only; \"CCOL00\"",
+   "role": "tag (u16 0)"
+  },
+  {
+   "name": "magic_1",
+   "at": 2,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl4 800222D0 loads slot 0 (/.carcolor) and slot 4 (/.ccjapanese, language 0) or 5 (/.cclatain); 80022354 reads +8 + 2i only; \"CCOL00\"",
+   "role": "tag (u16 1)"
+  },
+  {
+   "name": "magic_2",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl4 800222D0 loads slot 0 (/.carcolor) and slot 4 (/.ccjapanese, language 0) or 5 (/.cclatain); 80022354 reads +8 + 2i only; \"CCOL00\"",
+   "role": "tag (u16 2)"
+  },
+  {
+   "name": "w06",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl4 800222D0 loads slot 0 (/.carcolor) and slot 4 (/.ccjapanese, language 0) or 5 (/.cclatain); no reader; 0",
+   "role": "zero"
+  }
+ ]
+}

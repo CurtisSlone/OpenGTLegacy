@@ -1,0 +1,120 @@
+{
+ "title": "gt3",
+ "name": "Gt3BrakeFileHeader",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BrakeFileHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "\"GTBR\" (unk_00)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "",
+   "len": 4
+  },
+  {
+   "name": "base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_file_header.base"
+  },
+  {
+   "name": "w08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 (unk_08)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": ""
+  },
+  {
+   "name": "size",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "file size (unk_08 + 4: no access)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": ""
+  },
+  {
+   "name": "tex",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Tex1 set offset",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_file_header.tex"
+  },
+  {
+   "name": "disc_tex",
+   "at": 20,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "first disc texture (1)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_file_header.disc_tex"
+  },
+  {
+   "name": "caliper_tex",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "first caliper texture (8)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_file_header.caliper_tex"
+  },
+  {
+   "name": "glow_tex",
+   "at": 28,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "heat glow texture (0)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_file_header.glow_tex"
+  },
+  {
+   "name": "discs",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "disc records offset",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_file_header.discs"
+  },
+  {
+   "name": "calipers",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "caliper records offset",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_file_header.calipers"
+  },
+  {
+   "name": "pad",
+   "at": 40,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero to 0x30 (past the struct)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "",
+   "len": 8
+  }
+ ]
+}

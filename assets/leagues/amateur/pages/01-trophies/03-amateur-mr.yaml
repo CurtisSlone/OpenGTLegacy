@@ -1,0 +1,21 @@
+version: 1
+id: gtl-event-amateur-mr
+name: "MR Trophy"
+entry:
+  drivetrain: MR
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [99, 104]
+races:
+  - laps: 3
+    courses: [gt3-montecarlo, gt4-montecarlo, gt2-roma, gt1-circuit]
+  - laps: 3
+    courses: [gt2-tahiti_t, gt4-trialmt, gt3-apricot, gt1-testline]
+  - laps: 2
+    courses: [gt4-motegi, gt2-circuit, gt3-grandvalley, gt1-short]
+  - laps: 3
+    courses: [gt2-rev_mountain, gt1-rev-mountain, gt3-r-trialmt, gt4-r-trialmt]
+  - laps: 3
+    courses: [gt1-testline, gt2-testline, gt4-highspeedring, gt3-apricot]
+prize:
+  cars: [gt4-re--0009, gt2-frcsn, gt3-re0011]

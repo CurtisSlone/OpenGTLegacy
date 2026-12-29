@@ -1,0 +1,47 @@
+{
+ "title": "gt4",
+ "name": "PmbHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/PmbHeader",
+ "fields": [
+  {
+   "name": "pages_n",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "page count",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_header.pages_n"
+  },
+  {
+   "name": "pages",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the page offsets",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_header.pages"
+  },
+  {
+   "name": "images_n",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "image count",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_header.images_n"
+  },
+  {
+   "name": "images",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the image table",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_header.images"
+  }
+ ],
+ "note": "menu/*.pmb (5 files)"
+}

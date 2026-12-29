@@ -1,0 +1,395 @@
+{
+ "title": "gt1",
+ "name": "CarFaceG4",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt1/samples/CarFaceG4",
+ "fields": [
+  {
+   "name": "v0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): (w0 & 0x1FF) x 8 into the vertices",
+   "role": "vertex index 0",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.car_face.g4.v.0"
+  },
+  {
+   "name": "v1",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): (w0 >> 6) & 0xFF8",
+   "role": "vertex index 1",
+   "bits": [
+    9,
+    9
+   ],
+   "path": "title.car_face.g4.v.1"
+  },
+  {
+   "name": "v2",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): (w0 >> 15) & 0xFF8",
+   "role": "vertex index 2",
+   "bits": [
+    18,
+    9
+   ],
+   "path": "title.car_face.g4.v.2"
+  },
+  {
+   "name": "b27",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no test of bit 27 in any program (pass 1 scans; CarFaceWord0)",
+   "role": "unread",
+   "bits": [
+    27,
+    1
+   ]
+  },
+  {
+   "name": "reflective",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): w0 AND ctx +0x390 (0x10000000 in the race and showroom views) adds the refrect.tim overlay packet",
+   "role": "takes the reflection overlay",
+   "bits": [
+    28,
+    1
+   ],
+   "path": "title.car_face.g4.reflective"
+  },
+  {
+   "name": "b29_30",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "never tested; 0 on all",
+   "role": "unread",
+   "bits": [
+    29,
+    2
+   ]
+  },
+  {
+   "name": "cull",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): (NCLIP result) AND w0 < 0 skips the face",
+   "role": "back face culled",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.car_face.g4.cull"
+  },
+  {
+   "name": "v3",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): w1 & 0x1FF, the 4th corner",
+   "role": "vertex index 3",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.car_face.g4.v.3"
+  },
+  {
+   "name": "n0",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): (w1 >> 6) & 0x1FF8 into the normals (ctx +0x3B0)",
+   "role": "corner 0 normal index",
+   "bits": [
+    9,
+    10
+   ],
+   "path": "title.car_face.g4.n.0"
+  },
+  {
+   "name": "n1",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): (w1 >> 16) & 0x1FF8",
+   "role": "corner 1 normal index",
+   "bits": [
+    19,
+    10
+   ],
+   "path": "title.car_face.g4.n.1"
+  },
+  {
+   "name": "w1_b29_30",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "masked off by both normal reads; 0 on all",
+   "role": "unread",
+   "bits": [
+    29,
+    2
+   ]
+  },
+  {
+   "name": "sort_far",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): w1 >> 31 picks the farthest (1) or nearest (0) corner z for the OT slot",
+   "role": "sort by the farthest corner",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.car_face.g4.sort_far"
+  },
+  {
+   "name": "n2",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): w2 & 0x3FF",
+   "role": "corner 2 normal index",
+   "bits": [
+    0,
+    10
+   ],
+   "path": "title.car_face.g4.n.2"
+  },
+  {
+   "name": "n3",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): (w2 >> 7) & 0x1FF8",
+   "role": "corner 3 normal index",
+   "bits": [
+    10,
+    10
+   ],
+   "path": "title.car_face.g4.n.3"
+  },
+  {
+   "name": "w2_hi",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "masked off by every read; 0 on all",
+   "role": "unread",
+   "bits": [
+    20,
+    12
+   ]
+  },
+  {
+   "name": "r",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU polygon command byte; the draw writes word 3 into the packet as is (lwc2 RGBC, swc2 to packet +4); ignored by the GPU when the code's raw bit is set",
+   "role": "color r",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color.r"
+  },
+  {
+   "name": "g",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU polygon command byte; the draw writes word 3 into the packet as is (lwc2 RGBC, swc2 to packet +4); ignored by the GPU when the code's raw bit is set",
+   "role": "color g",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color.g"
+  },
+  {
+   "name": "b",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU polygon command byte; the draw writes word 3 into the packet as is (lwc2 RGBC, swc2 to packet +4); ignored by the GPU when the code's raw bit is set",
+   "role": "color b",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color.b"
+  },
+  {
+   "name": "raw",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU polygon command byte; the draw writes word 3 into the packet as is (lwc2 RGBC, swc2 to packet +4): bit 0, texture not modulated (no effect on untextured kinds)",
+   "role": "raw texture",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.car_face.g4.color.raw"
+  },
+  {
+   "name": "semi",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU polygon command byte; the draw writes word 3 into the packet as is (lwc2 RGBC, swc2 to packet +4): bit 1, semi-transparent",
+   "role": "semi-transparent",
+   "bits": [
+    1,
+    1
+   ],
+   "path": "title.car_face.g4.color.semi"
+  },
+  {
+   "name": "kind",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU polygon command byte; the draw writes word 3 into the packet as is (lwc2 RGBC, swc2 to packet +4): bits 2-4 textured, quad, Gouraud (fixed per list)",
+   "role": "packet kind bits",
+   "bits": [
+    2,
+    3
+   ],
+   "path": "title.car_face.g4.color.kind"
+  },
+  {
+   "name": "command",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GPU polygon command byte; the draw writes word 3 into the packet as is (lwc2 RGBC, swc2 to packet +4): 1 = polygon",
+   "role": "GPU command",
+   "bits": [
+    5,
+    3
+   ],
+   "path": "title.car_face.g4.color.command"
+  },
+  {
+   "name": "c1_r",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): Gouraud corner color word to the packet",
+   "role": "corner color r",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color1.r"
+  },
+  {
+   "name": "c1_g",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): Gouraud corner color word to the packet",
+   "role": "corner color g",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color1.g"
+  },
+  {
+   "name": "c1_b",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): Gouraud corner color word to the packet",
+   "role": "corner color b",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color1.b"
+  },
+  {
+   "name": "c1_pad",
+   "at": 19,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "the GPU ignores the top byte of a Gouraud packet's later color words; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "c2_r",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): Gouraud corner color word to the packet",
+   "role": "corner color r",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color2.r"
+  },
+  {
+   "name": "c2_g",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): Gouraud corner color word to the packet",
+   "role": "corner color g",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color2.g"
+  },
+  {
+   "name": "c2_b",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): Gouraud corner color word to the packet",
+   "role": "corner color b",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color2.b"
+  },
+  {
+   "name": "c2_pad",
+   "at": 23,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "the GPU ignores the top byte of a Gouraud packet's later color words; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "c3_r",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): Gouraud corner color word to the packet",
+   "role": "corner color r",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color3.r"
+  },
+  {
+   "name": "c3_g",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): Gouraud corner color word to the packet",
+   "role": "corner color g",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color3.g"
+  },
+  {
+   "name": "c3_b",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): Gouraud corner color word to the packet",
+   "role": "corner color b",
+   "unit": "1/255",
+   "path": "title.car_face.g4.color3.b"
+  },
+  {
+   "name": "c3_pad",
+   "at": 27,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "the GPU ignores the top byte of a Gouraud packet's later color words; 0 on all",
+   "role": "unread"
+  }
+ ]
+}

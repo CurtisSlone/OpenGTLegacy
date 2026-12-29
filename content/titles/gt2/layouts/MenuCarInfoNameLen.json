@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuCarInfoNameLen",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCarInfoNameLen",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": ".carinfoa record body after the swatches and paint codes: resident 800609F8 returns body + 3n + 1 (it skips the length byte) and the callers copy the name with 8008CDEC or draw it (ovl4 80011000, 8001F124, 80010368, 80012F7C, ovl1 8001E838, ovl2 80014EE0, 80010554, 8001F21C, ovl3 800121DC); no reader of the length byte; = strlen in all 1,110",
+   "role": "text length (unused)",
+   "unit": "bytes"
+  }
+ ]
+}

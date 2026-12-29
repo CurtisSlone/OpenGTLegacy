@@ -1,0 +1,120 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtcmHeader",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtcmHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"GTCM\"",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtcm_header.tag",
+   "len": 4
+  },
+  {
+   "name": "w04",
+   "at": 4,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp T164 RaceMiniMapData: relocate / project read +0x18..+0x28 only (unk_00[0x18]) (P4)",
+   "path": "",
+   "len": 8
+  },
+  {
+   "name": "size",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "bytes",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.gtcm_header.size"
+  },
+  {
+   "name": "width",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "map",
+   "unit": "px",
+   "evidence": "RaceMiniMapData (T179 +0x84)",
+   "path": "title.course.gtcm_header.width"
+  },
+  {
+   "name": "height",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "px",
+   "evidence": "",
+   "path": "title.course.gtcm_header.height"
+  },
+  {
+   "name": "cx",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "world centre",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtcm_header.cx"
+  },
+  {
+   "name": "cz",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtcm_header.cz"
+  },
+  {
+   "name": "scale",
+   "at": 32,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "px per m",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtcm_header.scale"
+  },
+  {
+   "name": "rotation",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "deg",
+   "evidence": "",
+   "path": "title.course.gtcm_header.rotation"
+  },
+  {
+   "name": "tex1",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtcm_header.tex1"
+  },
+  {
+   "name": "w2c",
+   "at": 44,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "",
+   "path": ""
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "ReplayFatEntry",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayFatEntry",
+ "fields": [
+  {
+   "name": "next",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTOS 80013A40 follows it; -1 ends a file; 1024 (0x400) = free (format 80022000 fills all 1024 entries)",
+   "role": "next data block / -1 end / 1024 free",
+   "path": "title.replay.replay_fat_entry.next"
+  }
+ ]
+}

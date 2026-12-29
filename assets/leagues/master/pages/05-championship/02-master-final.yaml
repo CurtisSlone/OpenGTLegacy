@@ -1,0 +1,33 @@
+version: 1
+id: gtl-event-master-final
+name: "World Championship"
+opponents:
+  pace_s: [79.5, 82.5]
+races:
+  - laps: 3
+    courses: [gt3-grandvalley, gt1-circuit, gt2-circuit, gt4-grandvalley]
+  - laps: 3
+    courses: [gt4-suzuka, gt2-mountain, gt1-mountain, gt3-trialmt]
+  - laps: 4
+    courses: [gt2-rev_roma, gt3-r-rome, gt1-rev-short, gt4-r-seoul]
+  - laps: 2
+    courses: [gt1-special-stage-city, gt3-akasaka, gt4-akasaka, gt2-seattle]
+  - laps: 5
+    courses: [gt4-tsukuba-wet, gt3-route5, gt2-highway, gt1-highway]
+  - laps: 4
+    courses: [gt3-laguna, gt2-laguna, gt4-laguna, gt1-autumn]
+  - laps: 3
+    courses: [gt4-new-fisco, gt2-testline, gt1-testline, gt3-apricot]
+  - laps: 3
+    courses: [gt1-outbahn, gt3-route11, gt2-sprint2, gt4-route5]
+  - laps: 5
+    courses: [gt2-test_in2, gt1-test-in2, gt3-deepforest, gt4-deepforest]
+  - laps: 2
+    courses: [gt4-sarthe, gt3-testcourse, gt2-rev_circuit, gt1-rev-circuit]
+pays: [50000, 30000, 20000, 14000, 10000, 6000]
+title_bonus: 500000
+prize:
+  cars: [gt4-niss0067, gt2-t2g8r, gt3-ty0056]
+rivals_not:
+  tag: rally
+  courses: [gt3-testcourse]

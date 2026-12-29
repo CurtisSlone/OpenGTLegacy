@@ -1,0 +1,170 @@
+{
+ "title": "gt1",
+ "name": "SeqgSong",
+ "size": 72,
+ "samples": "$GTL_SAMPLES/gt1/samples/SeqgSong",
+ "fields": [
+  {
+   "name": "resolution",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "16384 on all 16; not used by the relocate",
+   "role": "timing base?",
+   "path": "title.gt1.seqg_song.resolution"
+  },
+  {
+   "name": "tempo",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "1.6 M .. 2.2 M; not used by the relocate",
+   "role": "tempo?",
+   "path": "title.gt1.seqg_song.tempo"
+  },
+  {
+   "name": "track_00",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 0 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_00"
+  },
+  {
+   "name": "track_01",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 1 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_01"
+  },
+  {
+   "name": "track_02",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 2 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_02"
+  },
+  {
+   "name": "track_03",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 3 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_03"
+  },
+  {
+   "name": "track_04",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 4 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_04"
+  },
+  {
+   "name": "track_05",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 5 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_05"
+  },
+  {
+   "name": "track_06",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 6 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_06"
+  },
+  {
+   "name": "track_07",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 7 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_07"
+  },
+  {
+   "name": "track_08",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 8 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_08"
+  },
+  {
+   "name": "track_09",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 9 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_09"
+  },
+  {
+   "name": "track_10",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 10 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_10"
+  },
+  {
+   "name": "track_11",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 11 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_11"
+  },
+  {
+   "name": "track_12",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 12 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_12"
+  },
+  {
+   "name": "track_13",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 13 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_13"
+  },
+  {
+   "name": "track_14",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 14 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_14"
+  },
+  {
+   "name": "track_15",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero (8007A0D4 form)",
+   "role": "track 15 offset (0 none)",
+   "path": "title.gt1.seqg_song.track_15"
+  }
+ ]
+}

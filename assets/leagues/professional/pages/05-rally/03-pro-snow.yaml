@@ -1,0 +1,20 @@
+version: 1
+id: gtl-event-pro-snow
+name: "Snow Rally"
+entry:
+  tires: snow
+  not_tags: [racecar, jgtc, touring, gt300]
+  power_hp: { max: 500 }
+opponents:
+  pace_s: [92, 96]
+races:
+  - laps: 5
+    courses: [gt4-icerace, gt2-nn_dirt_2, gt3-smtsouth]
+  - laps: 4
+    courses: [gt4-nursnow, gt3-smtnorth, gt2-no_name_dirt]
+  - laps: 5
+    courses: [gt4-r-icerace, gt2-nn_dirt_2_rev, gt3-r-smtsouth]
+  - laps: 4
+    courses: [gt4-r-nursnow, gt3-r-smtnorth, gt2-no_name_dirt_rev]
+prize:
+  cars: [gt4-subr0006, gt2-s2irr, gt3-sb0039]

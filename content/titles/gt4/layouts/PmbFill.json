@@ -1,0 +1,16 @@
+{
+ "title": "gt4",
+ "name": "PmbFill",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt4/samples/PmbFill",
+ "fields": [
+  {
+   "name": "fill",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "fill byte 0x50 ('P') before an image (alignment)",
+   "evidence": "census: the walker claims only runs of 0x50 between records and images"
+  }
+ ]
+}

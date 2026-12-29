@@ -1,0 +1,86 @@
+{
+ "title": "gt2",
+ "name": "DbTireForceVol",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbTireForceVol",
+ "fields": [
+  {
+   "name": "grip0",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092518 -> spec+0x192+i; 80031954 v<<8/100 (0 -> 256)",
+   "role": "grip on surface 0",
+   "unit": "%",
+   "path": "title.cardb.db_tire_force_vol.grip0"
+  },
+  {
+   "name": "grip1",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092518 -> spec+0x192+i; 80031954 v<<8/100 (0 -> 256)",
+   "role": "grip on surface 1",
+   "unit": "%",
+   "path": "title.cardb.db_tire_force_vol.grip1"
+  },
+  {
+   "name": "grip2",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092518 -> spec+0x192+i; 80031954 v<<8/100 (0 -> 256)",
+   "role": "grip on surface 2",
+   "unit": "%",
+   "path": "title.cardb.db_tire_force_vol.grip2"
+  },
+  {
+   "name": "grip3",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092518 -> spec+0x192+i; 80031954 v<<8/100 (0 -> 256)",
+   "role": "grip on surface 3",
+   "unit": "%",
+   "path": "title.cardb.db_tire_force_vol.grip3"
+  },
+  {
+   "name": "grip4",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092518 -> spec+0x192+i; 80031954 v<<8/100 (0 -> 256)",
+   "role": "grip on surface 4",
+   "unit": "%",
+   "path": "title.cardb.db_tire_force_vol.grip4"
+  },
+  {
+   "name": "grip5",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092518 -> spec+0x192+i; 80031954 v<<8/100 (0 -> 256)",
+   "role": "grip on surface 5",
+   "unit": "%",
+   "path": "title.cardb.db_tire_force_vol.grip5"
+  },
+  {
+   "name": "grip6",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092518 -> spec+0x192+i; 80031954 v<<8/100 (0 -> 256)",
+   "role": "grip on surface 6",
+   "unit": "%",
+   "path": "title.cardb.db_tire_force_vol.grip6"
+  },
+  {
+   "name": "unread_07",
+   "at": 7,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "not copied (7 bytes); spec+0x199 stays 0 = 100 %",
+   "role": "unread"
+  }
+ ]
+}

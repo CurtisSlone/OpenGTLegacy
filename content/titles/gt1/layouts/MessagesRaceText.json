@@ -1,0 +1,168 @@
+{
+ "title": "gt1",
+ "name": "MessagesRaceText",
+ "size": 836,
+ "samples": "$GTL_SAMPLES/gt1/samples/MessagesRaceText",
+ "fields": [
+  {
+   "name": "text_0000",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 8002BEC4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820; holds up to 6 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"0 - 1000m\" (lang 0)",
+   "len": 59,
+   "path": "title.text.messages_race_text.text_0000"
+  },
+  {
+   "name": "text_003b",
+   "at": 59,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 8002A060, GTMAIN 8002A0B0, GTMAIN 80030CB4 (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820; holds up to 4 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"AT\" (lang 0)",
+   "len": 58,
+   "path": "title.text.messages_race_text.text_003b"
+  },
+  {
+   "name": "text_0075",
+   "at": 117,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 8002DCFC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820; holds up to 11 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Fastest Lap\" (lang 0)",
+   "len": 159,
+   "path": "title.text.messages_race_text.text_0075"
+  },
+  {
+   "name": "text_0114",
+   "at": 276,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800235C0, GTMAIN 8002372C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820",
+   "role": "text slot: \"Goal Time\" (lang 0)",
+   "len": 10,
+   "path": "title.text.messages_race_text.text_0114"
+  },
+  {
+   "name": "text_011e",
+   "at": 286,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8002FD34 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820",
+   "role": "text slot: \"Lap\" (lang 0)",
+   "len": 7,
+   "path": "title.text.messages_race_text.text_011e"
+  },
+  {
+   "name": "text_0125",
+   "at": 293,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8002DA44 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820",
+   "role": "text slot: \"Lap Time\" (lang 0)",
+   "len": 17,
+   "path": "title.text.messages_race_text.text_0125"
+  },
+  {
+   "name": "text_0136",
+   "at": 310,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8002A50C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820",
+   "role": "text slot: \"License\" (lang 0)",
+   "len": 9,
+   "path": "title.text.messages_race_text.text_0136"
+  },
+  {
+   "name": "text_013f",
+   "at": 319,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 80029584, GTMAIN 800295BC, GTMAIN 80038144 (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820",
+   "role": "text slot: \"License Test\" (lang 0)",
+   "len": 21,
+   "path": "title.text.messages_race_text.text_013f"
+  },
+  {
+   "name": "text_0154",
+   "at": 340,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 800288CC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820",
+   "role": "text slot: \"Loading...\" (lang 0)",
+   "len": 21,
+   "path": "title.text.messages_race_text.text_0154"
+  },
+  {
+   "name": "text_0169",
+   "at": 361,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 8002A064, GTMAIN 8002A0B4, GTMAIN 80030CD8 (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"MT\" (lang 0)",
+   "len": 48,
+   "path": "title.text.messages_race_text.text_0169"
+  },
+  {
+   "name": "text_0199",
+   "at": 409,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 800232D8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820; holds up to 7 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"NEXT\" (lang 0)",
+   "len": 100,
+   "path": "title.text.messages_race_text.text_0199"
+  },
+  {
+   "name": "text_01fd",
+   "at": 509,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 800232D0, GTMAIN 8002FF60 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Replay\" (lang 0)",
+   "len": 18,
+   "path": "title.text.messages_race_text.text_01fd"
+  },
+  {
+   "name": "text_020f",
+   "at": 527,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 800215A4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820; holds up to 6 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Running\u0085\" (lang 0)",
+   "len": 102,
+   "path": "title.text.messages_race_text.text_020f"
+  },
+  {
+   "name": "text_0275",
+   "at": 629,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 8002F9F0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820; holds up to 5 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Session\" (lang 0)",
+   "len": 88,
+   "path": "title.text.messages_race_text.text_0275"
+  },
+  {
+   "name": "text_02cd",
+   "at": 717,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMAIN 8002DBE8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820",
+   "role": "text slot: \"Total Record\" (lang 0)",
+   "len": 14,
+   "path": "title.text.messages_race_text.text_02cd"
+  },
+  {
+   "name": "text_02db",
+   "at": 731,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMAIN 8002D8FC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMAIN 8002BED4 loads MESSAGES lang to 800BD820; holds up to 11 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Total Time\" (lang 0)",
+   "len": 105,
+   "path": "title.text.messages_race_text.text_02db"
+  }
+ ]
+}

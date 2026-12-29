@@ -1,0 +1,69 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtdtHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtdtHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "\"GTDT\": checkMagic is empty",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase DataBlock.unk_00",
+   "path": "",
+   "len": 4
+  },
+  {
+   "name": "version",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "version (0x0827 paramdb, 0x0804 race tables)",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase getVersion",
+   "path": "title.database.gtdt_header.version"
+  },
+  {
+   "name": "w06",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase unk_06: no access",
+   "path": ""
+  },
+  {
+   "name": "count",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "records",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase getNumOfElements",
+   "path": "title.database.gtdt_header.count"
+  },
+  {
+   "name": "size",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "record size",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase getElementSize",
+   "path": "title.database.gtdt_header.size"
+  },
+  {
+   "name": "block",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "block number",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase getBlockNumber",
+   "path": "title.database.gtdt_header.block"
+  }
+ ]
+}

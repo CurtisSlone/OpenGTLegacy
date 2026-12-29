@@ -1,0 +1,103 @@
+{
+ "title": "gt3",
+ "name": "Gt3MblItemOld",
+ "size": 172,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3MblItemOld",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "role": "element name",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_item_old.name",
+   "len": 32
+  },
+  {
+   "name": "group",
+   "at": 32,
+   "ty": "bytes",
+   "status": "p",
+   "role": "layer group shown while focused",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_item_old.group",
+   "len": 32
+  },
+  {
+   "name": "layer",
+   "at": 64,
+   "ty": "bytes",
+   "status": "p",
+   "role": "layer shown while focused",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_item_old.layer",
+   "len": 32
+  },
+  {
+   "name": "action",
+   "at": 96,
+   "ty": "bytes",
+   "status": "p",
+   "role": "command run on confirm",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_item_old.action",
+   "len": 32
+  },
+  {
+   "name": "link",
+   "at": 128,
+   "ty": "bytes",
+   "status": "p",
+   "role": "page to switch to",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_item_old.link",
+   "len": 32
+  },
+  {
+   "name": "id",
+   "at": 160,
+   "ty": "i16",
+   "status": "p",
+   "role": "id (-1, 1)",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_item_old.id"
+  },
+  {
+   "name": "kind",
+   "at": 162,
+   "ty": "u16",
+   "status": "p",
+   "role": "item kind (0, 1, 2, 3, 20)",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_item_old.kind"
+  },
+  {
+   "name": "child_count",
+   "at": 164,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "children",
+   "unit": "",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_item_old.child_count"
+  },
+  {
+   "name": "children",
+   "at": 168,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "child offset table",
+   "unit": "bytes",
+   "evidence": "Rev menu.md \".mbl layout\" (facts only); gt3-decomp T211 PageManager::loadFile 0x001B6570 reads the .mbl (LinkManager); the old test layouts (Rev menu.md \"Known problems\": language, launch, default unused leftovers); field order from the current layout",
+   "path": "title.menu.mbl_item_old.children"
+  }
+ ]
+}

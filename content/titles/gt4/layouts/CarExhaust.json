@@ -1,0 +1,62 @@
+{
+ "title": "gt4",
+ "name": "CarExhaust",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarExhaust",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "outlet point, m",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); CarModel::AfterFireCallback",
+   "path": "title.gt4.car.car_exhaust.x"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "outlet point, m",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); CarModel::AfterFireCallback",
+   "path": "title.gt4.car.car_exhaust.y"
+  },
+  {
+   "name": "z",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "outlet point, m",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); CarModel::AfterFireCallback",
+   "path": "title.gt4.car.car_exhaust.z"
+  },
+  {
+   "name": "dx",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "outlet unit direction",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_exhaust.dx"
+  },
+  {
+   "name": "dy",
+   "at": 16,
+   "ty": "f32",
+   "status": "p",
+   "role": "outlet unit direction",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_exhaust.dy"
+  },
+  {
+   "name": "dz",
+   "at": 20,
+   "ty": "f32",
+   "status": "p",
+   "role": "outlet unit direction",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_exhaust.dz"
+  }
+ ]
+}

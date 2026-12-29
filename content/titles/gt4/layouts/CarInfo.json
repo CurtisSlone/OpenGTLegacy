@@ -1,0 +1,249 @@
+{
+ "title": "gt4",
+ "name": "CarInfo",
+ "size": 128,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarInfo",
+ "fields": [
+  {
+   "name": "flags_lo",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "role": "flags; bit 15 is a run-time mark (00458780 tests it, undoes the brake offset and clears it); disc values 0..28, bit 15 never set",
+   "evidence": "00458780; census",
+   "path": "title.gt4.car.car_info.flags_lo"
+  },
+  {
+   "name": "cockpit",
+   "at": 2,
+   "ty": "u8",
+   "status": "open",
+   "role": "byte +0x02: 0x20 most cars, 0x11 single-seaters, 1, 0x0F, 0 (GT4 Revisited: the cockpit kind; no reader of ours)",
+   "evidence": "census; no reader found (pass 8 split from a u16)"
+  },
+  {
+   "name": "codriver",
+   "at": 3,
+   "ty": "u8",
+   "status": "open",
+   "role": "byte +0x03: 1 on the rally cars, else 0 (GT4 Revisited: a co-driver flag; no reader of ours)",
+   "evidence": "census (pass 8)"
+  },
+  {
+   "name": "version",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "3 on every car",
+   "evidence": "census",
+   "path": "title.gt4.car.car_info.version"
+  },
+  {
+   "name": "runtime_0",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of an 8-byte runtime slot (zero on disc)",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.runtime_0"
+  },
+  {
+   "name": "runtime_1",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of an 8-byte runtime slot (zero on disc)",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.runtime_1"
+  },
+  {
+   "name": "runtime_2",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of an 8-byte runtime slot (zero on disc)",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.runtime_2"
+  },
+  {
+   "name": "runtime_3",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of an 8-byte runtime slot (zero on disc)",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.runtime_3"
+  },
+  {
+   "name": "head_lamps_count",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "head_lamps record count",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); 00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.head_lamps_count"
+  },
+  {
+   "name": "head_lamps_offset",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "head_lamps records, file offset",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.head_lamps_offset"
+  },
+  {
+   "name": "tail_lamps_count",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "tail_lamps record count",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); 00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.tail_lamps_count"
+  },
+  {
+   "name": "tail_lamps_offset",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "tail_lamps records, file offset",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.tail_lamps_offset"
+  },
+  {
+   "name": "brake_lamps_count",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "brake_lamps record count",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); 00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.brake_lamps_count"
+  },
+  {
+   "name": "brake_lamps_offset",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "brake_lamps records, file offset",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.brake_lamps_offset"
+  },
+  {
+   "name": "points_count",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "points record count",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); 00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.points_count"
+  },
+  {
+   "name": "points_offset",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "points records, file offset",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.points_offset"
+  },
+  {
+   "name": "exhausts_count",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "exhausts record count",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); 00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.exhausts_count"
+  },
+  {
+   "name": "exhausts_offset",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "exhausts records, file offset",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.exhausts_offset"
+  },
+  {
+   "name": "camera_mounts_count",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "camera_mounts record count",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); 00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.camera_mounts_count"
+  },
+  {
+   "name": "camera_mounts_offset",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "camera_mounts records, file offset",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.camera_mounts_offset"
+  },
+  {
+   "name": "group6_count",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "group6 record count",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); 00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.group6_count"
+  },
+  {
+   "name": "group6_offset",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "group6 records, file offset",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.group6_offset"
+  },
+  {
+   "name": "driver_offset",
+   "at": 80,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "driver block (CarDriver), file offset",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.driver_offset"
+  },
+  {
+   "name": "names_offset",
+   "at": 84,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "name list (CarNameList + CarNameEntry), file offset",
+   "evidence": "00458F98 (info block relocation: pointers +0x08..+0x14, odd words +0x1C..+0x4C, +0x50, +0x54)",
+   "path": "title.gt4.car.car_info.names_offset"
+  },
+  {
+   "name": "modeled_tire_diameter_front",
+   "at": 88,
+   "ty": "f32",
+   "status": "p",
+   "role": "tire diameter the body was modeled for, m (x1000 truncated = CHASSIS +22)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_info.modeled_tire_diameter_front"
+  },
+  {
+   "name": "modeled_tire_diameter_rear",
+   "at": 92,
+   "ty": "f32",
+   "status": "p",
+   "role": "as front (= CHASSIS +24)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_info.modeled_tire_diameter_rear"
+  },
+  {
+   "name": "zero_60",
+   "at": 96,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every car file",
+   "evidence": "census (constant)",
+   "len": 32
+  }
+ ]
+}

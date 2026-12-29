@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "TrackVisCount",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackVisCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "visibility 800246B8: (count | 1) x 2 + 2 skips the list (padded to 4)",
+   "role": "visible section count"
+  }
+ ]
+}

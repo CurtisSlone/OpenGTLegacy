@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "MenuPageClut",
+ "size": 1024,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuPageClut",
+ "fields": [
+  {
+   "name": "cluts",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl4 80021270 LoadImage (576, 248, 64 x 8) (rule 2): 32 CLUTs of 16 colors",
+   "role": "page CLUTs",
+   "len": 1024,
+   "path": "title.menu.menu_page_clut.cluts"
+  }
+ ]
+}

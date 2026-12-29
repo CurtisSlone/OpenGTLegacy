@@ -1,0 +1,18 @@
+{
+ "title": "gt1",
+ "name": "GameFontImage",
+ "size": 32768,
+ "samples": "$GTL_SAMPLES/gt1/samples/GameFontImage",
+ "fields": [
+  {
+   "name": "pixels",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006ECEC (font load, id 5 from all 4 callers) -> 800788F4: LZ-inflate 0x8000 B (80071678), LoadImage to (64 x id, 0), 64 x 256; the stream ends exactly at the file end (23,077 B)",
+   "role": "4-bit texture 256 x 256 px at VRAM (320, 0): glyphs of 4 font sizes; rows 0..3 start with the 4 CLUTs (GameFontClut)",
+   "len": 32768,
+   "path": "title.font.game_font_image.pixels"
+  }
+ ]
+}

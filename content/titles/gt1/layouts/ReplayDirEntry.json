@@ -1,0 +1,106 @@
+{
+ "title": "gt1",
+ "name": "ReplayDirEntry",
+ "size": 52,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayDirEntry",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTOS 80011968 compares it with \"Demo %d\" (8004B440); NUL-padded ASCII",
+   "role": "file name (Demo 1..4, B-1..8, A-1..8, IA-1..8)",
+   "len": 32,
+   "path": "title.replay.replay_dir_entry.name"
+  },
+  {
+   "name": "first_block",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTOS 80013A40 starts the FAT walk here",
+   "role": "first data block",
+   "path": "title.replay.replay_dir_entry.first_block"
+  },
+  {
+   "name": "block_count",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTOS 80011ADC / 80028240: EDC over count x 128 bytes",
+   "role": "data blocks",
+   "path": "title.replay.replay_dir_entry.block_count"
+  },
+  {
+   "name": "car",
+   "at": 36,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "equals record +0x1A0 on all 28 (listing copy; reader not traced)",
+   "role": "copy of record +0x1A0",
+   "path": "title.replay.replay_dir_entry.car"
+  },
+  {
+   "name": "kind",
+   "at": 38,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "equals record +0x330 on all 28",
+   "role": "copy of record +0x330",
+   "path": "title.replay.replay_dir_entry.kind"
+  },
+  {
+   "name": "w27",
+   "at": 39,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "pass 4: written only by the GTOS save (80015BB4 -> 80013988 -> 800135A0 -> 800134E0, from GTOS state +0x5A); the only loads are the directory compaction moves 8001363C / 800138DC, which copy every field of the next entry (+0x2F off entry - 8); no listing or load path reads it; B-1..8 = 0..7, A-1..8 = 16..23, IA-1..8 = 32..39 (class x 16 + test), demos 2, 0, 0, 3",
+   "role": "save-time byte (unread)"
+  },
+  {
+   "name": "mode",
+   "at": 40,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "equals record +0x331 on all 28",
+   "role": "copy of record +0x331",
+   "path": "title.replay.replay_dir_entry.mode"
+  },
+  {
+   "name": "course",
+   "at": 41,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "equals record +0x194 on all 28",
+   "role": "copy of record +0x194",
+   "path": "title.replay.replay_dir_entry.course"
+  },
+  {
+   "name": "w2a",
+   "at": 42,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "pass 4: the GTOS save 800134E0 writes +0x20..+0x31 but not +0x2A; no load of +0x2A (or +0x32 off entry - 8) in GTOS but the compaction moves; 0 on all 28",
+   "role": "unread"
+  },
+  {
+   "name": "total_ms",
+   "at": 44,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "equals record +0 on all 28",
+   "role": "copy of record +0",
+   "path": "title.replay.replay_dir_entry.total_ms"
+  },
+  {
+   "name": "edc",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTOS 8003AE00 over the file blocks, compared at 80011AF0 / 80028254; matches on all 28",
+   "role": "file check code",
+   "path": "title.replay.replay_dir_entry.edc"
+  }
+ ]
+}

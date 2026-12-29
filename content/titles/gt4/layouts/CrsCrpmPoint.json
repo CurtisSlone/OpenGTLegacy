@@ -1,0 +1,29 @@
+{
+ "title": "gt4",
+ "name": "CrsCrpmPoint",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsCrpmPoint",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "x",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_point.x"
+  },
+  {
+   "name": "z",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "z",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_point.z"
+  }
+ ],
+ "note": "CRPM outline points and cell targets"
+}

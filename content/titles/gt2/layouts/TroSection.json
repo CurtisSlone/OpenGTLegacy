@@ -1,0 +1,464 @@
+{
+ "title": "gt2",
+ "name": "TroSection",
+ "size": 164,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroSection",
+ "fields": [
+  {
+   "name": "prev",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80026E9C, 80028320",
+   "role": "previous section",
+   "path": "title.course.tro_section.prev"
+  },
+  {
+   "name": "next",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80026E9C, 80028320",
+   "role": "next section",
+   "path": "title.course.tro_section.next"
+  },
+  {
+   "name": "prev_ptr_ram",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "written by 80026E9C before any read; 0 in file",
+   "role": "RAM pointer"
+  },
+  {
+   "name": "next_ptr_ram",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "written by 80026E9C before any read; 0 in file",
+   "role": "RAM pointer"
+  },
+  {
+   "name": "group_mask",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002009C (OR of visible sections)",
+   "role": "instance groups 0..31 drawn",
+   "path": "title.course.tro_section.group_mask"
+  },
+  {
+   "name": "dist",
+   "at": 16,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80028514",
+   "role": "track distance at the start plane",
+   "unit": "track distance units",
+   "path": "title.course.tro_section.dist"
+  },
+  {
+   "name": "fa",
+   "at": 20,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80028514 (b = dot(next - p)*fa >> 12)",
+   "role": "along-track weight a",
+   "unit": "4.12",
+   "path": "title.course.tro_section.fa"
+  },
+  {
+   "name": "fb",
+   "at": 22,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80028514 (a = dot(p - s)*fb >> 12)",
+   "role": "along-track weight b",
+   "unit": "4.12",
+   "path": "title.course.tro_section.fb"
+  },
+  {
+   "name": "plane_x",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80027B48, 80028514, 800288F4",
+   "role": "start-plane point x",
+   "unit": "m",
+   "path": "title.course.tro_section.plane_x",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "plane_y",
+   "at": 28,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80027B48, 80028514, 800288F4",
+   "role": "start-plane point y",
+   "unit": "m",
+   "path": "title.course.tro_section.plane_y",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "plane_z",
+   "at": 32,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80027B48, 80028514, 800288F4",
+   "role": "start-plane point z",
+   "unit": "m",
+   "path": "title.course.tro_section.plane_z",
+   "scale": 1.52587890625e-05
+  },
+  {
+   "name": "normal_x",
+   "at": 36,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80027B48, 80028514 via 80081988 (s16[3])",
+   "role": "start-plane normal x",
+   "unit": "4.12",
+   "path": "title.course.tro_section.normal_x"
+  },
+  {
+   "name": "normal_y",
+   "at": 38,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80027B48, 80028514 via 80081988 (s16[3])",
+   "role": "start-plane normal y",
+   "unit": "4.12",
+   "path": "title.course.tro_section.normal_y"
+  },
+  {
+   "name": "normal_z",
+   "at": 40,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80027B48, 80028514 via 80081988 (s16[3])",
+   "role": "start-plane normal z",
+   "unit": "4.12",
+   "path": "title.course.tro_section.normal_z"
+  },
+  {
+   "name": "normal_pad",
+   "at": 42,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "80081988 reads s16[0..2] only; 0 in 14,268; still unread: no function takes a section pointer; 80081988 reads s16 +0/+2/+4 of section + 0x24 (3 callers); static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "pad"
+  },
+  {
+   "name": "radius",
+   "at": 44,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80026B40",
+   "role": "bounding radius of the render vertices",
+   "unit": "course units",
+   "path": "title.course.tro_section.radius"
+  },
+  {
+   "name": "centre_x",
+   "at": 48,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80028214, 80020F64, 80026B40; & 0xFFC00000 = vertex origin (80027BA8, 80027BFC, 80027F50)",
+   "role": "centre x",
+   "unit": "course units",
+   "path": "title.course.tro_section.centre_x"
+  },
+  {
+   "name": "centre_y",
+   "at": 52,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80028214, 80020F64, 80026B40; & 0xFFC00000 = vertex origin (80027BA8, 80027BFC, 80027F50)",
+   "role": "centre y",
+   "unit": "course units",
+   "path": "title.course.tro_section.centre_y"
+  },
+  {
+   "name": "centre_z",
+   "at": 56,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80028214, 80020F64, 80026B40; & 0xFFC00000 = vertex origin (80027BA8, 80027BFC, 80027F50)",
+   "role": "centre z",
+   "unit": "course units",
+   "path": "title.course.tro_section.centre_z"
+  },
+  {
+   "name": "across0",
+   "at": 60,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader (readers stop at +0x3B, resume at +0x44); still unread: no function takes a section pointer; 80081988 reads s16 +0/+2/+4 of section + 0x24 (3 callers); static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "across-track vector (x, 0, z, 0), tool output",
+   "unit": "4.12"
+  },
+  {
+   "name": "across1",
+   "at": 62,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader (readers stop at +0x3B, resume at +0x44); still unread: no function takes a section pointer; 80081988 reads s16 +0/+2/+4 of section + 0x24 (3 callers); static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "across-track vector (x, 0, z, 0), tool output",
+   "unit": "4.12"
+  },
+  {
+   "name": "across2",
+   "at": 64,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader (readers stop at +0x3B, resume at +0x44); still unread: no function takes a section pointer; 80081988 reads s16 +0/+2/+4 of section + 0x24 (3 callers); static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "across-track vector (x, 0, z, 0), tool output",
+   "unit": "4.12"
+  },
+  {
+   "name": "across3",
+   "at": 66,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader (readers stop at +0x3B, resume at +0x44); still unread: no function takes a section pointer; 80081988 reads s16 +0/+2/+4 of section + 0x24 (3 callers); static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "across-track vector (x, 0, z, 0), tool output",
+   "unit": "4.12"
+  },
+  {
+   "name": "box_hi_sl_x",
+   "at": 68,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 0: 0 inside, 1 crossing, 2 culled)",
+   "role": "hi mesh culling box sl_x",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_hi_sl_x"
+  },
+  {
+   "name": "box_hi_sl_z",
+   "at": 72,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 0: 0 inside, 1 crossing, 2 culled)",
+   "role": "hi mesh culling box sl_z",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_hi_sl_z"
+  },
+  {
+   "name": "box_hi_sr_x",
+   "at": 76,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 0: 0 inside, 1 crossing, 2 culled)",
+   "role": "hi mesh culling box sr_x",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_hi_sr_x"
+  },
+  {
+   "name": "box_hi_sr_z",
+   "at": 80,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 0: 0 inside, 1 crossing, 2 culled)",
+   "role": "hi mesh culling box sr_z",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_hi_sr_z"
+  },
+  {
+   "name": "box_hi_el_x",
+   "at": 84,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 0: 0 inside, 1 crossing, 2 culled)",
+   "role": "hi mesh culling box el_x",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_hi_el_x"
+  },
+  {
+   "name": "box_hi_el_z",
+   "at": 88,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 0: 0 inside, 1 crossing, 2 culled)",
+   "role": "hi mesh culling box el_z",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_hi_el_z"
+  },
+  {
+   "name": "box_hi_er_x",
+   "at": 92,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 0: 0 inside, 1 crossing, 2 culled)",
+   "role": "hi mesh culling box er_x",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_hi_er_x"
+  },
+  {
+   "name": "box_hi_er_z",
+   "at": 96,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 0: 0 inside, 1 crossing, 2 culled)",
+   "role": "hi mesh culling box er_z",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_hi_er_z"
+  },
+  {
+   "name": "box_hi_y_min",
+   "at": 100,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 0: 0 inside, 1 crossing, 2 culled)",
+   "role": "hi mesh culling box y_min",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_hi_y_min"
+  },
+  {
+   "name": "box_hi_y_max",
+   "at": 104,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 0: 0 inside, 1 crossing, 2 culled)",
+   "role": "hi mesh culling box y_max",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_hi_y_max"
+  },
+  {
+   "name": "box_lo_sl_x",
+   "at": 108,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 1: 0 inside, 1 crossing, 2 culled)",
+   "role": "lo mesh culling box sl_x",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_lo_sl_x"
+  },
+  {
+   "name": "box_lo_sl_z",
+   "at": 112,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 1: 0 inside, 1 crossing, 2 culled)",
+   "role": "lo mesh culling box sl_z",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_lo_sl_z"
+  },
+  {
+   "name": "box_lo_sr_x",
+   "at": 116,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 1: 0 inside, 1 crossing, 2 culled)",
+   "role": "lo mesh culling box sr_x",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_lo_sr_x"
+  },
+  {
+   "name": "box_lo_sr_z",
+   "at": 120,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 1: 0 inside, 1 crossing, 2 culled)",
+   "role": "lo mesh culling box sr_z",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_lo_sr_z"
+  },
+  {
+   "name": "box_lo_el_x",
+   "at": 124,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 1: 0 inside, 1 crossing, 2 culled)",
+   "role": "lo mesh culling box el_x",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_lo_el_x"
+  },
+  {
+   "name": "box_lo_el_z",
+   "at": 128,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 1: 0 inside, 1 crossing, 2 culled)",
+   "role": "lo mesh culling box el_z",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_lo_el_z"
+  },
+  {
+   "name": "box_lo_er_x",
+   "at": 132,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 1: 0 inside, 1 crossing, 2 culled)",
+   "role": "lo mesh culling box er_x",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_lo_er_x"
+  },
+  {
+   "name": "box_lo_er_z",
+   "at": 136,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 1: 0 inside, 1 crossing, 2 culled)",
+   "role": "lo mesh culling box er_z",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_lo_er_z"
+  },
+  {
+   "name": "box_lo_y_min",
+   "at": 140,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 1: 0 inside, 1 crossing, 2 culled)",
+   "role": "lo mesh culling box y_min",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_lo_y_min"
+  },
+  {
+   "name": "box_lo_y_max",
+   "at": 144,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80020E50 (mode 1: 0 inside, 1 crossing, 2 culled)",
+   "role": "lo mesh culling box y_max",
+   "unit": "course units",
+   "path": "title.course.tro_section.box_lo_y_max"
+  },
+  {
+   "name": "low_mesh_ptr",
+   "at": 148,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80026E14; 8002009C (mirror)",
+   "role": "low-detail mesh",
+   "path": "title.course.tro_section.low_mesh_ptr"
+  },
+  {
+   "name": "walls_ptr",
+   "at": 152,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80026E14; 80027F50",
+   "role": "walls",
+   "path": "title.course.tro_section.walls_ptr"
+  },
+  {
+   "name": "grid_ptr",
+   "at": 156,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80026E14; 80027BA8",
+   "role": "collision grid",
+   "path": "title.course.tro_section.grid_ptr"
+  },
+  {
+   "name": "vis_ptr",
+   "at": 160,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80026E14; 8002009C",
+   "role": "visibility list",
+   "path": "title.course.tro_section.vis_ptr"
+  }
+ ]
+}

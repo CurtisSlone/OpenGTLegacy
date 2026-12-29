@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "MenuColorNameOffset",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuColorNameOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl4 800222D0 loads slot 0 (/.carcolor) and slot 4 (/.ccjapanese, language 0) or 5 (/.cclatain); 8002239C: name = table + offsets[i]; 800223B0 copies it (u16 text in .ccjapanese, bytes widened to u16 in .cclatain) until 0",
+   "role": "color name offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_color_name_offset.offset"
+  }
+ ]
+}

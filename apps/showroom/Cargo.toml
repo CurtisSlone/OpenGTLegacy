@@ -1,0 +1,26 @@
+[package]
+name = "showroom"
+description = "The Showroom's own window: a thin binary over the Showroom screen (systems/screens): every installed car of every title from the OVol catalogs, drawn through the common renderer. A window, a headless script, or a sweep over every car."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "showroom"
+path = "src/main.rs"
+
+[features]
+default = ["window"]
+# The window (winit). Off: headless and sweep only.
+window = ["engine-ui/window"]
+
+[dependencies]
+screens.workspace = true
+engine-ui.workspace = true
+content-library.workspace = true
+engine-render.workspace = true
+draw.workspace = true
+
+[lints]
+workspace = true

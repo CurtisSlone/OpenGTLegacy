@@ -1,0 +1,28 @@
+{
+ "title": "gt3",
+ "name": "Gt3GcfNamed",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GcfNamed",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the name",
+   "unit": "bytes",
+   "evidence": "GcfNamed",
+   "path": "title.gameconf.gcf_named.name"
+  },
+  {
+   "name": "value",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "event: licence requirement; service: price; card demo: level; table 06: never read",
+   "unit": "",
+   "evidence": "T445 / T443 / T444 / T440",
+   "path": "title.gameconf.gcf_named.value"
+  }
+ ]
+}

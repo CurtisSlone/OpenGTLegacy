@@ -1,0 +1,5 @@
+version: 1
+id: endurance
+name: "Endurance League"
+# Master's physics, with the tire wear the game sets for endurance races.
+physics: master

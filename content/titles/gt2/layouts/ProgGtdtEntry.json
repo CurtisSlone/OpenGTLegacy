@@ -1,0 +1,28 @@
+{
+ "title": "gt2",
+ "name": "ProgGtdtEntry",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgGtdtEntry",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076A84 adds the file base in place; 80077E48 / 80077F48 record k = ptr + k x record size; a name-table entry with 0 is left 0 (no table)",
+   "role": "block or name-table offset",
+   "unit": "bytes",
+   "path": "title.program.prog_gtdt_entry.offset"
+  },
+  {
+   "name": "size",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076A84: block entries: count = size / record size (tables D_8009210C GT mode, D_80092194 arcade, D_8009221C licence, D_80092188 events), then +4 = record size, +6 = count in place; name-table entries: read only into 800769F8's return sum, which every caller drops",
+   "role": "bytes",
+   "unit": "bytes",
+   "path": "title.program.prog_gtdt_entry.size"
+  }
+ ]
+}

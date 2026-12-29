@@ -1,0 +1,21 @@
+version: 1
+id: gtl-event-amateur-fr
+name: "FR Trophy"
+entry:
+  drivetrain: FR
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [99, 104]
+races:
+  - laps: 3
+    courses: [gt2-sprint2, gt4-infineon, gt1-outbahn, gt3-trialmt]
+  - laps: 2
+    courses: [gt4-new-fisco, gt2-testline, gt1-testline, gt3-midfield]
+  - laps: 3
+    courses: [gt3-laguna, gt4-laguna, gt2-laguna, gt1-autumn]
+  - laps: 3
+    courses: [gt4-route5, gt3-route5-dry, gt2-highway, gt1-highway]
+  - laps: 3
+    courses: [gt1-rev-mountain, gt2-rev_mountain, gt3-r-trialmt, gt4-r-trialmt]
+prize:
+  cars: [gt2-t2ssn, gt4-toyt0006, gt3-ty0110]

@@ -1,0 +1,79 @@
+{
+ "title": "gt3",
+ "name": "Gt3CarFileHeader",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CarFileHeader",
+ "fields": [
+  {
+   "name": "self",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base",
+   "unit": "",
+   "evidence": "carmodelfile_relocate",
+   "path": "title.car_model.car_file_header.self"
+  },
+  {
+   "name": "info",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "GTCI offset",
+   "unit": "",
+   "evidence": "CarModelFile.info",
+   "path": "title.car_model.car_file_header.info"
+  },
+  {
+   "name": "body",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "GTM1 offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_model.car_file_header.body"
+  },
+  {
+   "name": "tire",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "GTTR offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_model.car_file_header.tire"
+  },
+  {
+   "name": "wheel",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "GTTW offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_model.car_file_header.wheel"
+  },
+  {
+   "name": "end",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "end of data (work area after it)",
+   "unit": "",
+   "evidence": "carmodelfile_work_area",
+   "path": "title.car_model.car_file_header.end"
+  },
+  {
+   "name": "pad_18",
+   "at": 24,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "Rev car_model.md: zero on every file",
+   "path": "",
+   "len": 40
+  }
+ ]
+}

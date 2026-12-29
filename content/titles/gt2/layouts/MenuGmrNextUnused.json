@@ -1,0 +1,16 @@
+{
+ "title": "gt2",
+ "name": "MenuGmrNextUnused",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGmrNextUnused",
+ "fields": [
+  {
+   "name": "next",
+   "at": 0,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78 copies a demo's blocks in link order: next = (s16) file[0x206 + 2 b]; links of blocks in no played demo, and the rest of the table up to the directory (+0x988); 0x3C0 fill",
+   "role": "unused link"
+  }
+ ]
+}

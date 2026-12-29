@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrwSectorLine",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrwSectorLine",
+ "fields": [
+  {
+   "name": "line",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "lap line crossing the sector (index into the lap lines; a ring, wraps past the last)",
+   "unit": "",
+   "evidence": "gt3-decomp T457 RunwaySector.lines / lineCount, runway_sector_lap_distance (GT3.md 2.6)",
+   "path": "title.course.gtrw_sector_line.line"
+  }
+ ]
+}

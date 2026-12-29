@@ -1,0 +1,46 @@
+{
+ "title": "gt4",
+ "name": "SpecdbGtdbHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbGtdbHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'GTDB'",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "path": "title.gt4.specdb.specdb_gtdb_header.magic"
+  },
+  {
+   "name": "flags",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "flags (0x80001; 0x80003 on the name and paint tables)",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "path": "title.gt4.specdb.specdb_gtdb_header.flags"
+  },
+  {
+   "name": "rows",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "row count",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "path": "title.gt4.specdb.specdb_gtdb_header.rows"
+  },
+  {
+   "name": "row_size",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "row bytes",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "unit": "bytes",
+   "path": "title.gt4.specdb.specdb_gtdb_header.row_size"
+  }
+ ],
+ "note": "specdb/*.dbt head; then rows x SpecdbGtdbIndex, the dictionary, the plain rows (the table's own row layout), the packed rows (compressed, excluded)"
+}

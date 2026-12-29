@@ -1,0 +1,163 @@
+{
+ "title": "gt4",
+ "name": "SpecdbDrivetrain",
+ "size": 21,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbDrivetrain",
+ "fields": [
+  {
+   "name": "engine_inertia",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "engine inertia",
+   "evidence": "0034ACA8",
+   "scale": 0.001,
+   "unit": "kg.m^2",
+   "path": "car.spec.gearbox.clutch.inertia_kgm2"
+  },
+  {
+   "name": "engine_drag",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "engine drag torque at the curve's top rpm point, linear in engine speed (quadratic with global D_00620E14)",
+   "evidence": "00441E28 -> spec +0xBA -> 0034EF30 at 0x34F210 (raw x 0.1 x 9.8 / omega_top) -> engine +0xD0 -> 0034EA08",
+   "scale": 0.98,
+   "unit": "N.m",
+   "path": "car.spec.engine.drag_nm"
+  },
+  {
+   "name": "wheel_inertia_front",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "one wheel",
+   "evidence": "00441E28 -> spec +0x174",
+   "scale": 0.01,
+   "unit": "kg.m^2",
+   "path": "car.spec.drivetrain.wheel_inertia_kgm2.0"
+  },
+  {
+   "name": "wheel_inertia_rear",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "one wheel",
+   "evidence": "spec +0x176",
+   "scale": 0.01,
+   "unit": "kg.m^2",
+   "path": "car.spec.drivetrain.wheel_inertia_kgm2.1"
+  },
+  {
+   "name": "driveline_inertia_front",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "reflected through the final",
+   "evidence": "spec +0x164",
+   "scale": 0.01,
+   "unit": "kg.m^2",
+   "path": "car.spec.drivetrain.drive_inertia_kgm2.0"
+  },
+  {
+   "name": "driveline_inertia_rear",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "spec +0x166",
+   "scale": 0.01,
+   "unit": "kg.m^2",
+   "path": "car.spec.drivetrain.drive_inertia_kgm2.1"
+  },
+  {
+   "name": "price",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_drivetrain.price"
+  },
+  {
+   "name": "stage",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage (0 stock)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_drivetrain.stage"
+  },
+  {
+   "name": "drivetrain_shown",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "1 = the car info shows the drivetrain type, 0 (12 concept / race rows) = shows \"--\"",
+   "evidence": "00445EB0 (getRow at 0x445EC4, == 1) <- 00145EF0 / 00145E50 (string D_0068F4F0 = \"--\"), 00170088",
+   "path": "title.gt4.specdb.specdb_drivetrain.drivetrain_shown"
+  },
+  {
+   "name": "layout",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "drive layout",
+   "evidence": "00441E28 -> spec +0x128",
+   "enum": {
+    "0": "fr",
+    "1": "ff",
+    "2": "awd",
+    "3": "mr",
+    "4": "rr"
+   },
+   "path": "car.spec.drivetrain.layout"
+  },
+  {
+   "name": "awd_mode",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "4WD mode, 254 none",
+   "evidence": "spec +0x129 -> 00466B28",
+   "path": "car.spec.drivetrain.awd_mode_raw",
+   "when": "raw(awd_mode) != 254"
+  },
+  {
+   "name": "awd_front_split_min",
+   "at": 18,
+   "ty": "u8",
+   "status": "p",
+   "role": "4WD front split range",
+   "evidence": "garage range",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_drivetrain.awd_front_split_min"
+  },
+  {
+   "name": "awd_front_split_max",
+   "at": 19,
+   "ty": "u8",
+   "status": "p",
+   "role": "as min",
+   "evidence": "garage range",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_drivetrain.awd_front_split_max"
+  },
+  {
+   "name": "awd_front_split_default",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default -> spec +0x12A",
+   "evidence": "00441E28",
+   "unit": "fraction",
+   "path": "car.spec.drivetrain.center_split",
+   "scale": 0.01,
+   "when": "raw(awd_mode) != 254"
+  }
+ ],
+ "tables": [
+  "DRIVETRAIN"
+ ]
+}

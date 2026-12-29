@@ -1,0 +1,166 @@
+{
+ "title": "gt4",
+ "name": "SpecdbArcadeInfo",
+ "size": 65,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbArcadeInfo",
+ "fields": [
+  {
+   "name": "row_0",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 0 (difficulty 0, dry course): RACE row",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.row_0"
+  },
+  {
+   "name": "table_0",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 0 (difficulty 0, dry course): RACE table (35 RACE, 38 ENEMY_CARS; 0xFFFFFFFF none)",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.table_0"
+  },
+  {
+   "name": "row_1",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 1 (difficulty 1, dry course): RACE row",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.row_1"
+  },
+  {
+   "name": "table_1",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 1 (difficulty 1, dry course): RACE table (35 RACE, 38 ENEMY_CARS; 0xFFFFFFFF none)",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.table_1"
+  },
+  {
+   "name": "row_2",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 2 (difficulty 2, dry course): RACE row",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.row_2"
+  },
+  {
+   "name": "table_2",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 2 (difficulty 2, dry course): RACE table (35 RACE, 38 ENEMY_CARS; 0xFFFFFFFF none)",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.table_2"
+  },
+  {
+   "name": "row_3",
+   "at": 24,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 3 (difficulty 0, dirt / snow / wet course): RACE row",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.row_3"
+  },
+  {
+   "name": "table_3",
+   "at": 28,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 3 (difficulty 0, dirt / snow / wet course): RACE table (35 RACE, 38 ENEMY_CARS; 0xFFFFFFFF none)",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.table_3"
+  },
+  {
+   "name": "row_4",
+   "at": 32,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 4 (difficulty 1, dirt / snow / wet course): RACE row",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.row_4"
+  },
+  {
+   "name": "table_4",
+   "at": 36,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 4 (difficulty 1, dirt / snow / wet course): RACE table (35 RACE, 38 ENEMY_CARS; 0xFFFFFFFF none)",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.table_4"
+  },
+  {
+   "name": "row_5",
+   "at": 40,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 5 (difficulty 2, dirt / snow / wet course): RACE row",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.row_5"
+  },
+  {
+   "name": "table_5",
+   "at": 44,
+   "ty": "u32",
+   "status": "p",
+   "role": "Arcade event 5 (difficulty 2, dirt / snow / wet course): RACE table (35 RACE, 38 ENEMY_CARS; 0xFFFFFFFF none)",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.table_5"
+  },
+  {
+   "name": "row_6",
+   "at": 48,
+   "ty": "u32",
+   "status": "p",
+   "role": "the car's dirt version: ENEMY_CARS row",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.row_6"
+  },
+  {
+   "name": "table_6",
+   "at": 52,
+   "ty": "u32",
+   "status": "p",
+   "role": "the car's dirt version: ENEMY_CARS table (35 RACE, 38 ENEMY_CARS; 0xFFFFFFFF none)",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.table_6"
+  },
+  {
+   "name": "row_7",
+   "at": 56,
+   "ty": "u32",
+   "status": "p",
+   "role": "the car's snow version: ENEMY_CARS row",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.row_7"
+  },
+  {
+   "name": "table_7",
+   "at": 60,
+   "ty": "u32",
+   "status": "p",
+   "role": "the car's snow version: ENEMY_CARS table (35 RACE, 38 ENEMY_CARS; 0xFFFFFFFF none)",
+   "evidence": "00448AD0 (car label -> row) -> 00448B48 copies row +0x00..+0x2F to output +0x00..+0x2F, +0x30 / +0x38 to output +0x38 / +0x40, +0x40 to output +0x30; readers: 0x12E150 (GetRaceCode: entries 0..5), 0x12E498 (IsDirtRunnable: output +0x38 not all FF), 0x12F8B8 (GetDirtCarCode: +0x38), 0x12FBB0 (GetSnowCarCode: +0x40); pass 8 census C2 (GT4 Revisited database.md:149 names)",
+   "path": "title.gt4.specdb.specdb_arcade_info.table_7"
+  },
+  {
+   "name": "tire_selectable",
+   "at": 64,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "arcade: the tire choice is offered (bool)",
+   "evidence": "ARCADEINFO_NORMAL is lazy table D_00623800 (name list D_00623560); its only reader 00448B48 (the only load of D_00623800 besides open/close) is called only by MCarGarage.isTireSelectable (0x13EE3C), which reads output +0x30 = row +0x40 only; isTireSelectable returns raw != 0",
+   "path": "title.gt4.specdb.specdb_arcade_info.tire_selectable"
+  }
+ ],
+ "note": "row id = GENERIC_CAR id; ARCADEINFO_TUNED (same reader, ENEMY_CARS ids) is empty",
+ "tables": [
+  "ARCADEINFO_NORMAL",
+  "ARCADEINFO_TUNED"
+ ]
+}

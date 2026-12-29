@@ -1,0 +1,124 @@
+{
+ "title": "gt1",
+ "name": "CourseCameraCubic",
+ "size": 56,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseCameraCubic",
+ "fields": [
+  {
+   "name": "length",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "cubic path 8001CE98: sums +0 over the points (8001CED8)",
+   "role": "segment length",
+   "unit": "course units"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "cubic path 8001CE98: base term of the x polynomial",
+   "role": "x",
+   "unit": "course units"
+  },
+  {
+   "name": "y",
+   "at": 8,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "cubic path 8001CE98: base term of y",
+   "role": "y",
+   "unit": "course units"
+  },
+  {
+   "name": "z",
+   "at": 12,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "cubic path 8001CE98: base term of z",
+   "role": "z",
+   "unit": "course units"
+  },
+  {
+   "name": "span",
+   "at": 16,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "cubic path 8001CE98: +0x10 enters each axis' sum (8001D068, 8001D154, 8001D240)",
+   "role": "segment term"
+  },
+  {
+   "name": "cx3",
+   "at": 20,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "cubic path 8001CE98: t^3, t^2, t terms of axis x (+0x14)",
+   "role": "x coefficient t^3"
+  },
+  {
+   "name": "cx2",
+   "at": 24,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "cubic path 8001CE98: t^3, t^2, t terms of axis x (+0x18)",
+   "role": "x coefficient t^2"
+  },
+  {
+   "name": "cx1",
+   "at": 28,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "cubic path 8001CE98: t^3, t^2, t terms of axis x (+0x1C)",
+   "role": "x coefficient t^1"
+  },
+  {
+   "name": "cy3",
+   "at": 32,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "cubic path 8001CE98: t^3, t^2, t terms of axis y (+0x20)",
+   "role": "y coefficient t^3"
+  },
+  {
+   "name": "cy2",
+   "at": 36,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "cubic path 8001CE98: t^3, t^2, t terms of axis y (+0x24)",
+   "role": "y coefficient t^2"
+  },
+  {
+   "name": "cy1",
+   "at": 40,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "cubic path 8001CE98: t^3, t^2, t terms of axis y (+0x28)",
+   "role": "y coefficient t^1"
+  },
+  {
+   "name": "cz3",
+   "at": 44,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "cubic path 8001CE98: t^3, t^2, t terms of axis z (+0x2C)",
+   "role": "z coefficient t^3"
+  },
+  {
+   "name": "cz2",
+   "at": 48,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "cubic path 8001CE98: t^3, t^2, t terms of axis z (+0x30)",
+   "role": "z coefficient t^2"
+  },
+  {
+   "name": "cz1",
+   "at": 52,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "cubic path 8001CE98: t^3, t^2, t terms of axis z (+0x34)",
+   "role": "z coefficient t^1"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3CarColorCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CarColorCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "count word before the list area (1,370 codes, unread) or the color table (615, read)",
+   "unit": "",
+   "evidence": "findColor reads the table count; getColor indexes past the list total",
+   "path": "title.car_color.car_color_count.count"
+  }
+ ]
+}

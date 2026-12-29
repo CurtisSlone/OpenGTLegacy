@@ -1,0 +1,90 @@
+{
+ "title": "gt1",
+ "name": "SystemHeader",
+ "size": 72,
+ "samples": "$GTL_SAMPLES/gt1/samples/SystemHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "file tag",
+   "role": "\"@(#)GTENV\"",
+   "len": 10,
+   "path": "title.gt1.system_header.tag"
+  },
+  {
+   "name": "version",
+   "at": 10,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "1",
+   "role": "version",
+   "path": "title.gt1.system_header.version"
+  },
+  {
+   "name": "courses",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "loaders 80069FB8 / GTOS 80029BA4 size the sections",
+   "role": "course count",
+   "path": "title.gt1.system_header.courses"
+  },
+  {
+   "name": "bodies",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as courses",
+   "role": "car body count",
+   "path": "title.gt1.system_header.bodies"
+  },
+  {
+   "name": "arcade_cars",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as courses",
+   "role": "arcade car count",
+   "path": "title.gt1.system_header.arcade_cars"
+  },
+  {
+   "name": "music",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as courses",
+   "role": "music track count",
+   "path": "title.gt1.system_header.music"
+  },
+  {
+   "name": "streams",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as courses",
+   "role": "stream record count",
+   "path": "title.gt1.system_header.streams"
+  },
+  {
+   "name": "w16",
+   "at": 22,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "0; no loader reads it (GTOS 80029BA4 reads +0x0C..+0x14)",
+   "role": "unread"
+  },
+  {
+   "name": "slots",
+   "at": 24,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "twelve pointer words filled by the loaders",
+   "role": "pointer slots (0 in the file)",
+   "len": 48,
+   "path": "title.gt1.system_header.slots"
+  }
+ ]
+}

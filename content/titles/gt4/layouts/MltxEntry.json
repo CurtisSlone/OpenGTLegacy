@@ -1,0 +1,28 @@
+{
+ "title": "gt4",
+ "name": "MltxEntry",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/MltxEntry",
+ "fields": [
+  {
+   "name": "key",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the key text (from the file start)",
+   "evidence": "GT3 Revisited text.md:74-99 (MLTX, \"unchanged\" per GT4 Revisited FORMATS.md); GT4 has 11 pools (file size = pool offset + 11 x pool size)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.mltx_entry.key"
+  },
+  {
+   "name": "value",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the value inside each pool",
+   "evidence": "GT3 Revisited text.md:74-99 (MLTX, \"unchanged\" per GT4 Revisited FORMATS.md); GT4 has 11 pools (file size = pool offset + 11 x pool size)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.mltx_entry.value"
+  }
+ ]
+}

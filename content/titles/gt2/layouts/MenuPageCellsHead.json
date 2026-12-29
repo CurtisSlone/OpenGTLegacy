@@ -1,0 +1,26 @@
+{
+ "title": "gt2",
+ "name": "MenuPageCellsHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuPageCellsHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ovl4 80021270 skips the first word (copies from +4); \"GMLL\" in all",
+   "role": "tag",
+   "len": 4
+  },
+  {
+   "name": "cells",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021270 copies (n + 1) words to D_800529C0; 80022018 draws n cell words",
+   "role": "cell words",
+   "path": "title.menu.menu_page_cells_head.cells"
+  }
+ ]
+}

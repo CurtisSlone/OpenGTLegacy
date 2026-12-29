@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-open-compact
+name: "Compact Cup"
+entry:
+  tags: [compact]
+  power_hp: { max: 170 }
+opponents:
+  pace_s: [109, 122]
+races:
+  - laps: 2
+    courses: [gt4-paris-tarmac, gt2-roma_short, gt3-rome, gt1-short]
+  - laps: 2
+    courses: [gt4-mini, gt1-mini, gt2-short, gt3-midfield]
+  - laps: 2
+    courses: [gt4-highspeedring, gt2-testline, gt1-testline, gt3-trialmt]
+  - laps: 2
+    courses: [gt1-short, gt4-grandvalley-east, gt3-deepforest, gt2-short]
+  - laps: 2
+    courses: [gt2-rshortway, gt1-rev-shortway, gt4-r-route5-club, gt3-r-deepforest]
+pays: [1500, 900, 600, 400, 300, 200]
+title_bonus: 6000
+prize:
+  cars: [gt4-niss0020, gt2-n2man, gt3-ty0138]

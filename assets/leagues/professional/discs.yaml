@@ -1,0 +1,15 @@
+# The league of each disc event: by the license it asks for, by its ID, or by its kind.
+version: 1
+licenses: [ib]
+events:
+  - id: "gt3-event-d*-0002"
+    reason: "the set's second race"
+  # moved one league by the pace of the cars it is raced against
+  - id: "gt1-event-16"
+    reason: "sports cars faster than most of Professional"
+  - id: "gt4-event-usrusa-0500"
+    reason: "race cars faster than most of Master"
+  - id: "gt2-event-msc*"
+    reason: "muscle cars"
+  - id: "gt3-event-gff-h-*"
+    reason: "front-wheel drive road cars"

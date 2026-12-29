@@ -1,0 +1,22 @@
+version: 1
+id: gtl-event-pro-gt
+name: "Grand Touring Trophy"
+entry:
+  car_kind: road
+  tags: [granturismo]
+  power_hp: { max: 500 }
+opponents:
+  pace_s: [92.5, 96.5]
+races:
+  - laps: 4
+    courses: [gt3-rome, gt2-roma, gt1-circuit, gt4-seoul]
+  - laps: 3
+    courses: [gt4-grandvalley, gt1-circuit, gt2-circuit, gt3-grandvalley]
+  - laps: 4
+    courses: [gt2-tahiti_t, gt1-mountain, gt3-apricot, gt4-trialmt]
+  - laps: 4
+    courses: [gt1-outbahn, gt3-route11, gt2-sprint2, gt4-route5]
+pays: [9000, 5400, 3600, 2500, 1800, 1100]
+title_bonus: 30000
+prize:
+  cars: [gt4-asmt0005, gt2-ld7vn, gt3-am0008]

@@ -1,0 +1,33 @@
+{
+ "title": "gt2",
+ "name": "ProgGtdtHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgGtdtHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader: 800769F8, 80076A84, 80077C98, 800780F0, 8007807C read +6 and the index; nothing reads +0..+3; \"GTDT\"",
+   "role": "container tag"
+  },
+  {
+   "name": "version",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "80076C84 / 80076C08 copy it to D_801C8F44, which nothing reads (grep of src and asm-c); 108 in every file",
+   "role": "version (dead copy)"
+  },
+  {
+   "name": "n_entries",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800769F8: n = v >> 1 blocks; 80076A84 / 80077C98 / 800780F0: entry n + k is block k's name table",
+   "role": "index entries (2 x blocks)",
+   "path": "title.program.prog_gtdt_head.n_entries"
+  }
+ ]
+}

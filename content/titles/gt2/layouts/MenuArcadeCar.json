@@ -1,0 +1,268 @@
+{
+ "title": "gt2",
+ "name": "MenuArcadeCar",
+ "size": 60,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcadeCar",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; binary search key (80077E64)",
+   "role": "car ID (key)",
+   "path": "title.menu.menu_arcade_car.id"
+  },
+  {
+   "name": "part_brake",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "brake part index (row of part table 0)",
+   "path": "title.menu.menu_arcade_car.part_brake"
+  },
+  {
+   "name": "part_brake_controller",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "brake_controller part index (row of part table 1)",
+   "path": "title.menu.menu_arcade_car.part_brake_controller"
+  },
+  {
+   "name": "part_steer",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "steer part index (row of part table 2)",
+   "path": "title.menu.menu_arcade_car.part_steer"
+  },
+  {
+   "name": "part_chassis",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "chassis part index (row of part table 3)",
+   "path": "title.menu.menu_arcade_car.part_chassis"
+  },
+  {
+   "name": "part_lightweight",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "lightweight part index (row of part table 4)",
+   "path": "title.menu.menu_arcade_car.part_lightweight"
+  },
+  {
+   "name": "part_racing_modify",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "racing_modify part index (row of part table 5)",
+   "path": "title.menu.menu_arcade_car.part_racing_modify"
+  },
+  {
+   "name": "part_engine",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "engine part index (row of part table 6)",
+   "path": "title.menu.menu_arcade_car.part_engine"
+  },
+  {
+   "name": "part_port_polish",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "port_polish part index (row of part table 7)",
+   "path": "title.menu.menu_arcade_car.part_port_polish"
+  },
+  {
+   "name": "part_engine_balance",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "engine_balance part index (row of part table 8)",
+   "path": "title.menu.menu_arcade_car.part_engine_balance"
+  },
+  {
+   "name": "part_displacement",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "displacement part index (row of part table 9)",
+   "path": "title.menu.menu_arcade_car.part_displacement"
+  },
+  {
+   "name": "part_computer",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "computer part index (row of part table 10)",
+   "path": "title.menu.menu_arcade_car.part_computer"
+  },
+  {
+   "name": "part_na_tune",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "na_tune part index (row of part table 11)",
+   "path": "title.menu.menu_arcade_car.part_na_tune"
+  },
+  {
+   "name": "part_turbo_kit",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "turbo_kit part index (row of part table 12)",
+   "path": "title.menu.menu_arcade_car.part_turbo_kit"
+  },
+  {
+   "name": "part_drivetrain",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "drivetrain part index (row of part table 13)",
+   "path": "title.menu.menu_arcade_car.part_drivetrain"
+  },
+  {
+   "name": "part_flywheel",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "flywheel part index (row of part table 14)",
+   "path": "title.menu.menu_arcade_car.part_flywheel"
+  },
+  {
+   "name": "part_clutch",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "clutch part index (row of part table 15)",
+   "path": "title.menu.menu_arcade_car.part_clutch"
+  },
+  {
+   "name": "part_propeller_shaft",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "propeller_shaft part index (row of part table 16)",
+   "path": "title.menu.menu_arcade_car.part_propeller_shaft"
+  },
+  {
+   "name": "part_lsd",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "lsd part index (row of part table 17)",
+   "path": "title.menu.menu_arcade_car.part_lsd"
+  },
+  {
+   "name": "part_gear",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "gear part index (row of part table 18)",
+   "path": "title.menu.menu_arcade_car.part_gear"
+  },
+  {
+   "name": "part_suspension",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "suspension part index (row of part table 19)",
+   "path": "title.menu.menu_arcade_car.part_suspension"
+  },
+  {
+   "name": "part_intercooler",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "intercooler part index (row of part table 20)",
+   "path": "title.menu.menu_arcade_car.part_intercooler"
+  },
+  {
+   "name": "part_muffler",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "muffler part index (row of part table 21)",
+   "path": "title.menu.menu_arcade_car.part_muffler"
+  },
+  {
+   "name": "part_tires_front",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "tires_front part index (row of part table 22)",
+   "path": "title.menu.menu_arcade_car.part_tires_front"
+  },
+  {
+   "name": "part_tires_rear",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "tires_rear part index (row of part table 23)",
+   "path": "title.menu.menu_arcade_car.part_tires_rear"
+  },
+  {
+   "name": "part_asc",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "asc part index (row of part table 24)",
+   "path": "title.menu.menu_arcade_car.part_asc"
+  },
+  {
+   "name": "part_tcs",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "tcs part index (row of part table 25)",
+   "path": "title.menu.menu_arcade_car.part_tcs"
+  },
+  {
+   "name": "part_wheel",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 descriptor 0x800928AC (+0x04..+0x39 to the set-up)",
+   "role": "wheel part index (row of part table 26)",
+   "path": "title.menu.menu_arcade_car.part_wheel"
+  },
+  {
+   "name": "w3a",
+   "at": 58,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "arcade database block 32 (record size 60 from D_80092194): resident 80076864 (modes 1 and 3) searches D_8009256C + 264 = entry 32 by id (80077E64) and hands the record to 80076ED0; 80076ED0 copies byte +0x3A only when D_80092570 == 2 (GT mode); this table is read in mode 1 only; values 9..11",
+   "role": "unread (the GT-mode maker slot)"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "title": "gt3",
+ "name": "Gt3Vls0Header",
+ "size": 56,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Vls0Header",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"Vls0\"",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.vls0_header.tag",
+   "len": 4
+  },
+  {
+   "name": "base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0)",
+   "unit": "",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_header.base"
+  },
+  {
+   "name": "w08",
+   "at": 8,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950): unk_08[8], no access (P4)",
+   "path": "",
+   "len": 8
+  },
+  {
+   "name": "nx",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "cells x",
+   "unit": "",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_header.nx"
+  },
+  {
+   "name": "nz",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "cells z",
+   "unit": "",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_header.nz"
+  },
+  {
+   "name": "cells",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "cell table offset ([nz][nx] point lists)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_header.cells"
+  },
+  {
+   "name": "x0",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "grid origin x",
+   "unit": "m",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_header.x0"
+  },
+  {
+   "name": "z0",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "grid origin z",
+   "unit": "m",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_header.z0"
+  },
+  {
+   "name": "ex",
+   "at": 32,
+   "ty": "f32",
+   "status": "unread",
+   "role": "grid extent x (the reader uses 1 / extent at +0x28)",
+   "unit": "m",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950): unk_20[8], no access (P4)",
+   "path": ""
+  },
+  {
+   "name": "ez",
+   "at": 36,
+   "ty": "f32",
+   "status": "unread",
+   "role": "grid extent z",
+   "unit": "m",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950): unk_20",
+   "path": ""
+  },
+  {
+   "name": "inv_ex",
+   "at": 40,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "1 / extent x",
+   "unit": "1/m",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_header.inv_ex"
+  },
+  {
+   "name": "inv_ez",
+   "at": 44,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "1 / extent z",
+   "unit": "1/m",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_header.inv_ez"
+  },
+  {
+   "name": "point_count",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "view points",
+   "unit": "",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_header.point_count"
+  },
+  {
+   "name": "points",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "view point table offset",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_header.points"
+  }
+ ]
+}

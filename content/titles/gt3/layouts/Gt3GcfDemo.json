@@ -1,0 +1,58 @@
+{
+ "title": "gt3",
+ "name": "Gt3GcfDemo",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GcfDemo",
+ "fields": [
+  {
+   "name": "race",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the race code",
+   "unit": "bytes",
+   "evidence": "GcfDemo",
+   "path": "title.gameconf.gcf_demo.race"
+  },
+  {
+   "name": "course",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the course code",
+   "unit": "bytes",
+   "evidence": "",
+   "path": "title.gameconf.gcf_demo.course"
+  },
+  {
+   "name": "shop_car",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of a car code or 0",
+   "unit": "bytes",
+   "evidence": "",
+   "path": "title.gameconf.gcf_demo.shop_car"
+  },
+  {
+   "name": "shop_car_pos",
+   "at": 12,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "RaceArcadeDemoInformation::shopCarPos",
+   "path": "title.gameconf.gcf_demo.shop_car_pos"
+  },
+  {
+   "name": "requirement",
+   "at": 16,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "shown once isLicenseSPassed() >= it",
+   "unit": "",
+   "evidence": "",
+   "path": "title.gameconf.gcf_demo.requirement"
+  }
+ ]
+}

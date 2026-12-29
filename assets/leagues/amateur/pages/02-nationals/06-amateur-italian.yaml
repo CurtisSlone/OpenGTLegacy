@@ -1,0 +1,21 @@
+version: 1
+id: gtl-event-amateur-italian
+name: "Italian Nationals"
+entry:
+  countries: [IT]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [100, 110]
+races:
+  - laps: 3
+    courses: [gt2-roma, gt3-rome, gt4-montecarlo, gt1-circuit]
+  - laps: 3
+    courses: [gt2-rev_autumn, gt4-r-autumn, gt1-rev-autumn, gt3-deepforest]
+  - laps: 3
+    courses: [gt4-midfield, gt3-midfield, gt2-parma, gt1-testline]
+  - laps: 2
+    courses: [gt1-rev-circuit, gt2-rev_circuit, gt3-r-grandvalley, gt4-r-grandvalley]
+  - laps: 3
+    courses: [gt3-deepforest, gt1-test-in2, gt2-test_in2, gt4-deepforest]
+prize:
+  cars: [gt4-alfa0004, gt2-iag4n, gt3-fi0008]

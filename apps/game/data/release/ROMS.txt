@@ -1,0 +1,10 @@
+Put the disc images of your own games in this folder. Then open Library in the game, choose which file is Gran Turismo 2,
+Gran Turismo, Gran Turismo 3 or Gran Turismo 4 (left and right on its row), and choose Install.
+
+The game does not check the files: it reads each one as the game you say it is. What it cannot read it tells you, and what
+was installed before stays as it was. Nothing has to be named in a special way.
+
+A .cue goes with its .bin files; a .iso is fine as it is. Folders inside this one are looked in too.
+It was made and tried with the USA discs of 1, 2 (Simulation Mode) and 4 and the European disc of 3. Others may work in
+full, in part or not at all. The Arcade Mode disc of 2 does not have all the files the game needs.
+The images are only read. The game does not need them after the install.

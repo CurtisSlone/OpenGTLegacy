@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-master-british
+name: "British GT Series"
+entry:
+  tags: [gtcar]
+  countries: [GB]
+opponents:
+  pace_s: [80, 88.5]
+races:
+  - laps: 3
+    courses: [gt3-grandvalley, gt1-circuit, gt2-circuit, gt4-grandvalley]
+  - laps: 5
+    courses: [gt1-mountain, gt2-mountain, gt3-trialmt, gt4-trialmt]
+  - laps: 5
+    courses: [gt2-laguna, gt3-laguna, gt4-laguna, gt1-autumn]
+  - laps: 5
+    courses: [gt4-midfield, gt2-parma, gt3-midfield, gt1-short]
+  - laps: 5
+    courses: [gt1-rev-test-in2, gt2-rev_test_in2, gt3-r-deepforest, gt4-r-deepforest]
+pays: [16000, 9600, 6400, 4500, 3200, 2000]
+title_bonus: 70000
+prize:
+  cars: [gt4-list0001, gt2-v-rbr, gt3-ja0002]

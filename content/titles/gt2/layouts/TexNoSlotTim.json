@@ -1,0 +1,52 @@
+{
+ "title": "gt2",
+ "name": "TexNoSlotTim",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexNoSlotTim",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of TIM +0: no path in the slot table D_80090ED0 (229 paths); /arcade files are opened only through it (80010228), and the directory lookups (800100E4) name only /carobj, /carlogo, /carwheel, /engine and /crsmap: never loaded (arc_panels, topmenu_panels, title_arcade, title_gtmode, arc_topmenu, arc_topmenu_usa)",
+   "role": "TIM id (0x10 in every file)"
+  },
+  {
+   "name": "pmode",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 0-2 (8007BB2C, 8007BB68 and the custom loaders test bit 3 only; the header never reaches the GPU): no path in the slot table D_80090ED0 (229 paths); /arcade files are opened only through it (80010228), and the directory lookups (800100E4) name only /carobj, /carlogo, /carwheel, /engine and /crsmap: never loaded (arc_panels, topmenu_panels, title_arcade, title_gtmode, arc_topmenu, arc_topmenu_usa)",
+   "role": "TIM pixel mode",
+   "bits": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "has_clut",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no path in the slot table D_80090ED0 (229 paths); /arcade files are opened only through it (80010228), and the directory lookups (800100E4) name only /carobj, /carlogo, /carwheel, /engine and /crsmap: never loaded (arc_panels, topmenu_panels, title_arcade, title_gtmode, arc_topmenu, arc_topmenu_usa)",
+   "role": "TIM flag: a CLUT block follows the header",
+   "bits": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "flags_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 4-31: no path in the slot table D_80090ED0 (229 paths); /arcade files are opened only through it (80010228), and the directory lookups (800100E4) name only /carobj, /carlogo, /carwheel, /engine and /crsmap: never loaded (arc_panels, topmenu_panels, title_arcade, title_gtmode, arc_topmenu, arc_topmenu_usa)",
+   "role": "TIM flags, unused bits",
+   "bits": [
+    4,
+    28
+   ]
+  }
+ ]
+}

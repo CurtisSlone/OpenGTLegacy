@@ -1,0 +1,56 @@
+{
+ "title": "gt2",
+ "name": "MenuGmrDirEntry",
+ "size": 92,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGmrDirEntry",
+ "fields": [
+  {
+   "name": "names",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); no reader of +0..+79 (save name \"Demo 01\", car name)",
+   "role": "save and car names",
+   "len": 80,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ]
+  },
+  {
+   "name": "first_block",
+   "at": 80,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); +80",
+   "role": "first block",
+   "path": "title.menu.menu_gmr_dir_entry.first_block"
+  },
+  {
+   "name": "blocks",
+   "at": 82,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); +82: blocks to copy (128 bytes each)",
+   "role": "block count",
+   "path": "title.menu.menu_gmr_dir_entry.blocks"
+  },
+  {
+   "name": "w84",
+   "at": 84,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); no reader",
+   "role": "unknown (size-like)"
+  },
+  {
+   "name": "w88",
+   "at": 88,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); no reader",
+   "role": "unknown (check-like)"
+  }
+ ]
+}

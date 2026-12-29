@@ -1,0 +1,34 @@
+{
+ "title": "gt2",
+ "name": "TrackColorWord",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/TrackColorWord",
+ "fields": [
+  {
+   "name": "color",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "renderers: rec[2] into the GPU packet / GTE RGBC: GP0 color BBGGRR",
+   "role": "face color (corner 0)",
+   "bits": [
+    0,
+    24
+   ],
+   "path": "title.course.track_color_word.color"
+  },
+  {
+   "name": "gpu_code",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GP0 command byte, taken from the first color word only",
+   "role": "GPU primitive code",
+   "bits": [
+    24,
+    8
+   ],
+   "path": "title.course.track_color_word.gpu_code"
+  }
+ ]
+}

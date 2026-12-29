@@ -1,0 +1,131 @@
+{
+ "title": "gt3",
+ "name": "Gt3LoggerMapHeader",
+ "size": 56,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3LoggerMapHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"LGM0\" (LoggerCourseMap.unk_00; not checked)",
+   "unit": "",
+   "evidence": "gt3-decomp T088 LoggerCourseMap (relocate, draw, toMap)",
+   "path": "title.logger.logger_map_header.magic",
+   "len": 4
+  },
+  {
+   "name": "base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0 in the file)",
+   "unit": "",
+   "evidence": "relocate: base = this",
+   "path": "title.logger.logger_map_header.base"
+  },
+  {
+   "name": "unused_08",
+   "at": 8,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "LoggerCourseMap.unk_08: no access",
+   "path": "",
+   "len": 8
+  },
+  {
+   "name": "width",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "picture width",
+   "unit": "px",
+   "evidence": "draw",
+   "path": "title.logger.logger_map_header.width"
+  },
+  {
+   "name": "height",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "picture height",
+   "unit": "px",
+   "evidence": "draw",
+   "path": "title.logger.logger_map_header.height"
+  },
+  {
+   "name": "origin_x",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "subtracted from the rotated x",
+   "unit": "px",
+   "evidence": "toMap",
+   "path": "title.logger.logger_map_header.origin_x"
+  },
+  {
+   "name": "origin_z",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "subtracted from the rotated z",
+   "unit": "px",
+   "evidence": "toMap",
+   "path": "title.logger.logger_map_header.origin_z"
+  },
+  {
+   "name": "scale",
+   "at": 32,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "map pixels per meter",
+   "unit": "px/m",
+   "evidence": "toMap",
+   "path": "title.logger.logger_map_header.scale"
+  },
+  {
+   "name": "rotation",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "world to map rotation",
+   "unit": "deg",
+   "evidence": "toMap",
+   "path": "title.logger.logger_map_header.rotation"
+  },
+  {
+   "name": "unused_28",
+   "at": 40,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "LoggerCourseMap.unk_28: no access",
+   "path": "",
+   "len": 8
+  },
+  {
+   "name": "tex",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the Tex1 picture (64-byte aligned after the points)",
+   "unit": "bytes",
+   "evidence": "relocate; tex1_relocate",
+   "path": "title.logger.logger_map_header.tex"
+  },
+  {
+   "name": "point_count",
+   "at": 52,
+   "ty": "u32",
+   "status": "unread",
+   "role": "outline points that follow (GT3 declares only the header)",
+   "unit": "",
+   "evidence": "past LoggerCourseMap; legacy COURSE-FORMAT 16.6 uses them",
+   "path": ""
+  }
+ ]
+}

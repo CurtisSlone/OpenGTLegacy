@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3Vls0CellPoint",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Vls0CellPoint",
+ "fields": [
+  {
+   "name": "point",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "view point offset of the cell list (0 ends the list)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T453 VisionList / VisionPoint (vision_relocate 0x00226860, vision_nearest 0x00226950)",
+   "path": "title.course.vls0_cell_point.point"
+  }
+ ]
+}

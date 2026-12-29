@@ -1,0 +1,19 @@
+version: 1
+id: gtl-event-amateur-rx7
+name: "RX-7 Trophy"
+entry:
+  tags: [rx7]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [99, 105]
+races:
+  - laps: 3
+    courses: [gt4-r-apricot, gt2-new_parmas_rev, gt3-r-apricot, gt1-rev-mountain]
+  - laps: 3
+    courses: [gt3-route5-dry, gt4-route5, gt2-highway, gt1-highway]
+  - laps: 3
+    courses: [gt2-rev_testline, gt4-r-highspeedring, gt1-rev-testline, gt3-r-midfield]
+  - laps: 3
+    courses: [gt1-rev-short, gt2-rev_short, gt4-r-grandvalley-east, gt3-r-deepforest]
+prize:
+  cars: [gt4-mazd0023, gt2-a28rn, gt3-ma0093]

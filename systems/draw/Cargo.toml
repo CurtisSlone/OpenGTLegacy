@@ -1,0 +1,17 @@
+[package]
+name = "draw"
+description = "OVol drawing records (Car visual, Course head and cells, TexSet) to engine-render's meshes, materials and textures, for every title. Reads only through the typed read path (Ovol::read_record)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+ovol.workspace = true
+engine-render.workspace = true
+# BC1 / BC4 / BC7 blocks (GT3, GT4) decoded on the CPU to RGBA8 (every adapter, software ones included); the
+# workspace's pin, decoders only.
+block_compression.workspace = true
+
+[lints]
+workspace = true

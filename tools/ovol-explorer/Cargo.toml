@@ -1,0 +1,29 @@
+[package]
+name = "ovol-explorer"
+description = "The OVol explorer: browse every v2 entry as its typed record (field, Rust type, value), see which fields each title fills, and read source files as hex. Read only. An engine-ui tool: its own window, or a screen inside the game."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "ovol-explorer"
+path = "src/main.rs"
+
+[features]
+default = ["window"]
+# The window (engine-ui's winit loop). Off: --check and --coverage only (and the library for the game).
+window = ["engine-ui/window"]
+
+[dependencies]
+ovol.workspace = true
+egui.workspace = true
+engine-ui.workspace = true
+engine-render.workspace = true
+draw.workspace = true
+
+[lints]
+workspace = true

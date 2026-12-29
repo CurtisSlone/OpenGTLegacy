@@ -1,0 +1,678 @@
+{
+ "title": "gt3",
+ "name": "Gt3BgmMarkers",
+ "size": 268,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BgmMarkers",
+ "fields": [
+  {
+   "name": "base",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0)",
+   "unit": "",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.base"
+  },
+  {
+   "name": "rate",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "sample rate of the marker times (44100)",
+   "unit": "Hz",
+   "evidence": "T130: time = times[ch][i] / rate",
+   "path": "title.bgm.bgm_markers.rate"
+  },
+  {
+   "name": "length",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "stream length in samples",
+   "unit": "samples",
+   "evidence": "BgmMarkers.length",
+   "path": "title.bgm.bgm_markers.length"
+  },
+  {
+   "name": "count_0",
+   "at": 12,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 0",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_0"
+  },
+  {
+   "name": "count_1",
+   "at": 16,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 1",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_1"
+  },
+  {
+   "name": "count_2",
+   "at": 20,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 2",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_2"
+  },
+  {
+   "name": "count_3",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 3",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_3"
+  },
+  {
+   "name": "count_4",
+   "at": 28,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 4",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_4"
+  },
+  {
+   "name": "count_5",
+   "at": 32,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 5",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_5"
+  },
+  {
+   "name": "count_6",
+   "at": 36,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 6",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_6"
+  },
+  {
+   "name": "count_7",
+   "at": 40,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 7",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_7"
+  },
+  {
+   "name": "count_8",
+   "at": 44,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 8",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_8"
+  },
+  {
+   "name": "count_9",
+   "at": 48,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 9",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_9"
+  },
+  {
+   "name": "count_10",
+   "at": 52,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 10",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_10"
+  },
+  {
+   "name": "count_11",
+   "at": 56,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 11",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_11"
+  },
+  {
+   "name": "count_12",
+   "at": 60,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 12",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_12"
+  },
+  {
+   "name": "count_13",
+   "at": 64,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 13",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_13"
+  },
+  {
+   "name": "count_14",
+   "at": 68,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 14",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_14"
+  },
+  {
+   "name": "count_15",
+   "at": 72,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 15",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_15"
+  },
+  {
+   "name": "count_16",
+   "at": 76,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 16",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_16"
+  },
+  {
+   "name": "count_17",
+   "at": 80,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 17",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_17"
+  },
+  {
+   "name": "count_18",
+   "at": 84,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 18",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_18"
+  },
+  {
+   "name": "count_19",
+   "at": 88,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 19",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_19"
+  },
+  {
+   "name": "count_20",
+   "at": 92,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 20",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_20"
+  },
+  {
+   "name": "count_21",
+   "at": 96,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 21",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_21"
+  },
+  {
+   "name": "count_22",
+   "at": 100,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 22",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_22"
+  },
+  {
+   "name": "count_23",
+   "at": 104,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 23",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_23"
+  },
+  {
+   "name": "count_24",
+   "at": 108,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 24",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_24"
+  },
+  {
+   "name": "count_25",
+   "at": 112,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 25",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_25"
+  },
+  {
+   "name": "count_26",
+   "at": 116,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 26",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_26"
+  },
+  {
+   "name": "count_27",
+   "at": 120,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 27",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_27"
+  },
+  {
+   "name": "count_28",
+   "at": 124,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 28",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_28"
+  },
+  {
+   "name": "count_29",
+   "at": 128,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 29",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_29"
+  },
+  {
+   "name": "count_30",
+   "at": 132,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 30",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_30"
+  },
+  {
+   "name": "count_31",
+   "at": 136,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "markers of channel 31",
+   "unit": "",
+   "evidence": "T130 RacePS2Base marker walk",
+   "path": "title.bgm.bgm_markers.count_31"
+  },
+  {
+   "name": "times_0",
+   "at": 140,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 0's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_0"
+  },
+  {
+   "name": "times_1",
+   "at": 144,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 1's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_1"
+  },
+  {
+   "name": "times_2",
+   "at": 148,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 2's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_2"
+  },
+  {
+   "name": "times_3",
+   "at": 152,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 3's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_3"
+  },
+  {
+   "name": "times_4",
+   "at": 156,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 4's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_4"
+  },
+  {
+   "name": "times_5",
+   "at": 160,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 5's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_5"
+  },
+  {
+   "name": "times_6",
+   "at": 164,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 6's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_6"
+  },
+  {
+   "name": "times_7",
+   "at": 168,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 7's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_7"
+  },
+  {
+   "name": "times_8",
+   "at": 172,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 8's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_8"
+  },
+  {
+   "name": "times_9",
+   "at": 176,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 9's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_9"
+  },
+  {
+   "name": "times_10",
+   "at": 180,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 10's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_10"
+  },
+  {
+   "name": "times_11",
+   "at": 184,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 11's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_11"
+  },
+  {
+   "name": "times_12",
+   "at": 188,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 12's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_12"
+  },
+  {
+   "name": "times_13",
+   "at": 192,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 13's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_13"
+  },
+  {
+   "name": "times_14",
+   "at": 196,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 14's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_14"
+  },
+  {
+   "name": "times_15",
+   "at": 200,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 15's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_15"
+  },
+  {
+   "name": "times_16",
+   "at": 204,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 16's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_16"
+  },
+  {
+   "name": "times_17",
+   "at": 208,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 17's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_17"
+  },
+  {
+   "name": "times_18",
+   "at": 212,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 18's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_18"
+  },
+  {
+   "name": "times_19",
+   "at": 216,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 19's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_19"
+  },
+  {
+   "name": "times_20",
+   "at": 220,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 20's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_20"
+  },
+  {
+   "name": "times_21",
+   "at": 224,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 21's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_21"
+  },
+  {
+   "name": "times_22",
+   "at": 228,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 22's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_22"
+  },
+  {
+   "name": "times_23",
+   "at": 232,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 23's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_23"
+  },
+  {
+   "name": "times_24",
+   "at": 236,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 24's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_24"
+  },
+  {
+   "name": "times_25",
+   "at": 240,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 25's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_25"
+  },
+  {
+   "name": "times_26",
+   "at": 244,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 26's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_26"
+  },
+  {
+   "name": "times_27",
+   "at": 248,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 27's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_27"
+  },
+  {
+   "name": "times_28",
+   "at": 252,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 28's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_28"
+  },
+  {
+   "name": "times_29",
+   "at": 256,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 29's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_29"
+  },
+  {
+   "name": "times_30",
+   "at": 260,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 30's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_30"
+  },
+  {
+   "name": "times_31",
+   "at": 264,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of channel 31's marker times, from this block",
+   "unit": "bytes",
+   "evidence": "bgm_markers_relocate",
+   "path": "title.bgm.bgm_markers.times_31"
+  }
+ ]
+}

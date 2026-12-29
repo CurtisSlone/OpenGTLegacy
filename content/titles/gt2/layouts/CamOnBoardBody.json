@@ -1,0 +1,26 @@
+{
+ "title": "gt2",
+ "name": "CamOnBoardBody",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/CamOnBoardBody",
+ "fields": [
+  {
+   "name": "view",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800113C0: row of D_8002F324",
+   "role": "on-board view",
+   "path": "title.tv_cameras.cam_on_board_body.view"
+  },
+  {
+   "name": "zoom",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80011378",
+   "role": "zoom H",
+   "path": "title.tv_cameras.cam_on_board_body.zoom"
+  }
+ ]
+}

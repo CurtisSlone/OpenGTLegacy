@@ -1,0 +1,18 @@
+version: 1
+id: gtl-event-pro-tvr
+name: "TVR Trophy"
+entry:
+  car_kind: road
+  tags: [tvr]
+  power_hp: { max: 420 }
+opponents:
+  pace_s: [92.5, 96.7]
+races:
+  - laps: 4
+    courses: [gt2-new_parmas, gt3-apricot, gt4-apricot, gt1-mountain]
+  - laps: 5
+    courses: [gt4-grandvalley-east, gt1-short, gt2-short, gt3-deepforest]
+  - laps: 5
+    courses: [gt1-rev-shortway, gt2-rshortway, gt4-r-route5-club, gt3-r-deepforest]
+prize:
+  cars: [gt4-tvr-0007, gt2-vst6n, gt3-tv0017]

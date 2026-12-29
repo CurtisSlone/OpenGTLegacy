@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-amateur-historic
+name: "Historic Cup"
+entry:
+  year: { max: 1975 }
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [101, 112]
+races:
+  - laps: 3
+    courses: [gt2-parma_rev, gt4-r-midfield, gt3-r-midfield, gt1-rev-testline]
+  - laps: 3
+    courses: [gt2-rev_roma_short, gt3-r-rome, gt4-r-paris-tarmac, gt1-rev-short]
+  - laps: 3
+    courses: [gt4-laguna, gt2-laguna, gt3-laguna, gt1-autumn]
+  - laps: 3
+    courses: [gt1-testline, gt2-testline, gt4-highspeedring, gt3-apricot]
+  - laps: 3
+    courses: [gt3-r-route5-dry, gt1-rev-highway, gt2-rhighway, gt4-r-route5]
+pays: [6000, 3600, 2400, 1700, 1200, 800]
+title_bonus: 20000
+prize:
+  cars: [gt4-lnca0003, gt2-t22gn]

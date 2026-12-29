@@ -1,0 +1,106 @@
+{
+ "title": "gt3",
+ "name": "Gt3EngineTune",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3EngineTune",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.engine_tune.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.engine_tune.car"
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.engine_tune.stage"
+  },
+  {
+   "name": "curve_rpm_add",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "added to every curve rpm point",
+   "unit": "rpm",
+   "evidence": "rpm_tune",
+   "path": "title.paramdb.engine_tune.curve_rpm_add",
+   "scale": 100.0
+  },
+  {
+   "name": "fuel_cut_add",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "added to the fuel cut",
+   "unit": "rpm",
+   "evidence": "",
+   "path": "title.paramdb.engine_tune.fuel_cut_add",
+   "scale": 100.0
+  },
+  {
+   "name": "top_pct",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "torque factor top",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.engine_tune.top_pct"
+  },
+  {
+   "name": "bottom_pct",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "torque factor bottom",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.engine_tune.bottom_pct"
+  },
+  {
+   "name": "unused_15",
+   "at": 21,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "EngineTuneRecord.unk_15",
+   "path": "",
+   "len": 7
+  },
+  {
+   "name": "price",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.engine_tune.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t08",
+  "t11"
+ ]
+}

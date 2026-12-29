@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-open-mr
+name: "MR Challenge"
+entry:
+  drivetrain: MR
+  power_hp: { max: 250 }
+opponents:
+  pace_s: [103, 114]
+races:
+  - laps: 2
+    courses: [gt3-trialmt, gt4-trialmt, gt2-mountain, gt1-mountain]
+  - laps: 2
+    courses: [gt4-motegi-east, gt2-roma_short, gt3-rome, gt1-circuit]
+  - laps: 2
+    courses: [gt4-autumn, gt1-autumn, gt2-autumn, gt3-apricot]
+  - laps: 2
+    courses: [gt1-rev-circuit, gt2-rev_circuit, gt3-r-grandvalley, gt4-r-grandvalley]
+  - laps: 2
+    courses: [gt2-grindel, gt3-apricot, gt1-short, gt4-apricot]
+pays: [2500, 1500, 1000, 700, 500, 300]
+title_bonus: 10000
+prize:
+  cars: [gt4-lotu0002, gt2-ioeln, gt3-lo0009]

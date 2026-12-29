@@ -1,0 +1,16 @@
+{
+ "title": "gt2",
+ "name": "MenuArcFontKernPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcFontKernPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "kerning table (font +4), read only by resident 8007DB88 (kept asm): value = bits at row * stride + column * width, width bits wide, subtracted from the advance; bytes after the last row (font 0: 2, font 3: 1): reached only as the high bytes of the 4-byte load at the end of the last row and masked off",
+   "role": "alignment pad"
+  }
+ ]
+}

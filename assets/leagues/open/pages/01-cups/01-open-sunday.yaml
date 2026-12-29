@@ -1,0 +1,22 @@
+version: 1
+id: gtl-event-open-sunday
+name: "Sunday Cup"
+entry:
+  power_hp: { max: 150 }
+opponents:
+  pace_s: [113, 124]
+races:
+  - laps: 2
+    courses: [gt4-mini, gt1-mini, gt2-short, gt3-deepforest]
+  - laps: 2
+    courses: [gt2-testline, gt4-highspeedring, gt1-testline, gt3-midfield]
+  - laps: 2
+    courses: [gt2-short, gt4-grandvalley-east, gt1-short, gt3-trialmt]
+  - laps: 2
+    courses: [gt1-highway, gt2-highway, gt3-route5-dry, gt4-route5]
+  - laps: 2
+    courses: [gt3-rome, gt2-roma, gt1-circuit, gt4-seoul]
+pays: [1500, 900, 600, 400, 300, 200]
+title_bonus: 5000
+prize:
+  cars: [gt2-brmcn, gt3-mr0001, gt4-mini0003]

@@ -1,0 +1,22 @@
+version: 1
+id: gtl-event-open-kcar
+name: "K-Car Cup"
+entry:
+  tags: [kcar]
+opponents:
+  pace_s: [117, 134]
+races:
+  - laps: 2
+    courses: [gt4-mini, gt1-mini, gt2-short, gt3-midfield]
+  - laps: 2
+    courses: [gt4-tsukuba, gt2-autumn, gt1-autumn, gt3-deepforest]
+  - laps: 2
+    courses: [gt4-motegi-west, gt2-testline, gt1-testline, gt3-apricot]
+  - laps: 2
+    courses: [gt1-shortway, gt2-shortway, gt4-route5-club, gt3-deepforest]
+  - laps: 2
+    courses: [gt2-roma_short, gt3-deepforest, gt1-shortway, gt4-hongkong]
+pays: [1500, 900, 600, 400, 300, 200]
+title_bonus: 5000
+prize:
+  cars: [gt4-suzk0007, gt4-suzk0001]

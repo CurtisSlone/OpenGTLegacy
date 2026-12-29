@@ -1,0 +1,4433 @@
+{
+ "title": "gt2",
+ "name": "MenuRaceText",
+ "size": 5759,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuRaceText",
+ "fields": [
+  {
+   "name": "s_0000",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 0) is read by ovl0 80028C4C 8002C718 80049018 8004B450",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 7,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0000"
+  },
+  {
+   "name": "s_0007",
+   "at": 7,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 7) is read by ovl0 8002C718",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0007"
+  },
+  {
+   "name": "s_0020",
+   "at": 20,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 20) is read by ovl0 80013824 8002C718",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0020"
+  },
+  {
+   "name": "s_0034",
+   "at": 34,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 34) is read by ovl0 8002D2B4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0034"
+  },
+  {
+   "name": "s_0055",
+   "at": 55,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 55) is read by ovl0 8002D004 8002D1B8 800491E4 8004B450 80058D98",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0055"
+  },
+  {
+   "name": "s_0066",
+   "at": 66,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 66) is read by ovl0 8002A148",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 9,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0066"
+  },
+  {
+   "name": "s_0075",
+   "at": 75,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 75) is read by ovl0 8002AB0C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 7,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0075"
+  },
+  {
+   "name": "s_0082",
+   "at": 82,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 82) is read by ovl0 8002B11C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0082"
+  },
+  {
+   "name": "s_0093",
+   "at": 93,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 93) is read by ovl0 8002AC8C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 30,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0093"
+  },
+  {
+   "name": "s_0123",
+   "at": 123,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 123) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 18,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0123"
+  },
+  {
+   "name": "s_0141",
+   "at": 141,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 141) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 30,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0141"
+  },
+  {
+   "name": "s_0171",
+   "at": 171,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 171) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 38,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0171"
+  },
+  {
+   "name": "s_0209",
+   "at": 209,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 209) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 29,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0209"
+  },
+  {
+   "name": "s_0238",
+   "at": 238,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 238) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 34,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0238"
+  },
+  {
+   "name": "s_0272",
+   "at": 272,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 272) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0272"
+  },
+  {
+   "name": "s_0293",
+   "at": 293,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 293) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0293"
+  },
+  {
+   "name": "s_0308",
+   "at": 308,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 308) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0308"
+  },
+  {
+   "name": "s_0318",
+   "at": 318,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 318) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 9,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0318"
+  },
+  {
+   "name": "s_0327",
+   "at": 327,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 327) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 30,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0327"
+  },
+  {
+   "name": "s_0357",
+   "at": 357,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 357) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 34,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0357"
+  },
+  {
+   "name": "s_0391",
+   "at": 391,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 391) is read by ovl0 8002E1B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0391"
+  },
+  {
+   "name": "s_0411",
+   "at": 411,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 411) is read by pointer at ovl0 8002F58C 8005AD18 8005AD28",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0411"
+  },
+  {
+   "name": "s_0421",
+   "at": 421,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 421) is read by pointer at ovl0 8002F590 8005ACE0 8005AD00 +4 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0421"
+  },
+  {
+   "name": "s_0429",
+   "at": 429,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 429) is read by pointer at ovl0 8005B238 8005B520 8005D3E4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 24,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0429"
+  },
+  {
+   "name": "s_0453",
+   "at": 453,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 453) is read by pointer at ovl0 8005B23C 8005B524 8005D3E8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 12,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0453"
+  },
+  {
+   "name": "s_0465",
+   "at": 465,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 465) is read by pointer at ovl0 8005B240 8005B528 8005B550 +2 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0465"
+  },
+  {
+   "name": "s_0476",
+   "at": 476,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 476) is read by ovl0 80049CB0 80057CE4; pointer at ovl0 8005ADD4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 39,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0476"
+  },
+  {
+   "name": "s_0515",
+   "at": 515,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 515) is read by ovl0 8002E7C4; pointer at ovl0 8005ACC8 8005ACE8 8005AD08 +5 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0515"
+  },
+  {
+   "name": "s_0528",
+   "at": 528,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 528) is read by pointer at ovl0 8005ACD0 8005AF9C 8005D230",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 47,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0528"
+  },
+  {
+   "name": "s_0575",
+   "at": 575,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 575) is read by pointer at ovl0 8005ACD8 8005ACF8 8005AD10 +4 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 22,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0575"
+  },
+  {
+   "name": "s_0597",
+   "at": 597,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 597) is read by pointer at ovl0 8005B49C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 23,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0597"
+  },
+  {
+   "name": "s_0620",
+   "at": 620,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 620) is read by pointer at ovl0 8005B4E4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0620"
+  },
+  {
+   "name": "s_0640",
+   "at": 640,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 640) is read by pointer at ovl0 8005B508",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 22,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0640"
+  },
+  {
+   "name": "s_0662",
+   "at": 662,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 662) is read by pointer at ovl0 8005ABC8 8005B584 8005B744 +2 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0662"
+  },
+  {
+   "name": "s_0673",
+   "at": 673,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 673) is read by pointer at ovl0 8005AC08 8005B658",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0673"
+  },
+  {
+   "name": "s_0693",
+   "at": 693,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 693) is read by ovl0 80050EF0; pointer at ovl0 8005ABE8 8005B618",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0693"
+  },
+  {
+   "name": "s_0706",
+   "at": 706,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 706) is read by pointer at ovl0 8005B698",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0706"
+  },
+  {
+   "name": "s_0723",
+   "at": 723,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 723) is read by ovl0 80049CB0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0723"
+  },
+  {
+   "name": "s_0738",
+   "at": 738,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 738) is read by pointer at ovl0 8005AACC 8005ABD0 8005AC30 +4 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 4,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0738"
+  },
+  {
+   "name": "s_0742",
+   "at": 742,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 742) is read by pointer at ovl0 8005AAD0 8005AD68 8005C418 +1 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 4,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0742"
+  },
+  {
+   "name": "s_0746",
+   "at": 746,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 746) is read by pointer at ovl0 8005AAD4 8005AD6C 8005C41C +1 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 4,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0746"
+  },
+  {
+   "name": "s_0750",
+   "at": 750,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 750) is read by pointer at ovl0 8005AAD8 8005AD70 8005C420 +1 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 4,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0750"
+  },
+  {
+   "name": "s_0754",
+   "at": 754,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 754) is read by pointer at ovl0 8005AADC 8005AD74 8005C424 +1 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 4,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0754"
+  },
+  {
+   "name": "s_0758",
+   "at": 758,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 758) is read by pointer at ovl0 8005AAE0 8005AD78 8005C428 +1 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 4,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0758"
+  },
+  {
+   "name": "s_0762",
+   "at": 762,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 762) is read by pointer at ovl0 8005AAE4 8005C42C 8005C530",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 4,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0762"
+  },
+  {
+   "name": "s_0766",
+   "at": 766,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 766) is read by ovl0 80056104; pointer at ovl0 8005C540",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 34,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0766"
+  },
+  {
+   "name": "s_0800",
+   "at": 800,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 800) is read by ovl0 8004B450",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0800"
+  },
+  {
+   "name": "s_0811",
+   "at": 811,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 811) is read by ovl0 8004B450",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 28,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0811"
+  },
+  {
+   "name": "s_0839",
+   "at": 839,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 839) is read by pointer at ovl0 8005AE60",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 19,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0839"
+  },
+  {
+   "name": "s_0858",
+   "at": 858,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 858) is read by pointer at ovl0 8005AE80",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0858"
+  },
+  {
+   "name": "s_0878",
+   "at": 878,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 878) is read by ovl0 8004AD28; pointer at ovl0 8005AEA0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0878"
+  },
+  {
+   "name": "s_0889",
+   "at": 889,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 889) is read by pointer at ovl0 8005AEC0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 7,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0889"
+  },
+  {
+   "name": "s_0896",
+   "at": 896,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 896) is read by pointer at ovl0 8005B064 8005B768",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 22,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0896"
+  },
+  {
+   "name": "s_0918",
+   "at": 918,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 918) is read by pointer at ovl0 8005B088",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0918"
+  },
+  {
+   "name": "s_0943",
+   "at": 943,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 943) is read by pointer at ovl0 8005B0AC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0943"
+  },
+  {
+   "name": "s_0960",
+   "at": 960,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 960) is read by ovl0 800520E0; pointer at ovl0 8005B45C 8005D334",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0960"
+  },
+  {
+   "name": "s_0968",
+   "at": 968,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 968) is read by ovl0 8004F7D4 80058D98",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 18,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0968"
+  },
+  {
+   "name": "s_0986",
+   "at": 986,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 986) is read by ovl0 8004F394",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_0986"
+  },
+  {
+   "name": "s_1006",
+   "at": 1006,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1006) is read by ovl0 8002B11C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1006"
+  },
+  {
+   "name": "s_1027",
+   "at": 1027,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1027) is read by ovl0 8002B11C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1027"
+  },
+  {
+   "name": "s_1047",
+   "at": 1047,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1047) is read by ovl0 8002B11C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 50,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1047"
+  },
+  {
+   "name": "s_1097",
+   "at": 1097,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1097) is read by ovl0 8005872C; pointer at ovl0 8005B2E4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1097"
+  },
+  {
+   "name": "s_1107",
+   "at": 1107,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1107) is read by pointer at ovl0 8005AFB4 8005B2EC 8005D240",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 12,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1107"
+  },
+  {
+   "name": "s_1119",
+   "at": 1119,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1119) is read by pointer at ovl0 8005B2FC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 54,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1119"
+  },
+  {
+   "name": "s_1173",
+   "at": 1173,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1173) is read by ovl0 8004D6F0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 5,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1173"
+  },
+  {
+   "name": "s_1178",
+   "at": 1178,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1178) is read by ovl0 8004D6F0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 60,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1178"
+  },
+  {
+   "name": "s_1238",
+   "at": 1238,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1238) is read by pointer at ovl0 8005B1CC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1238"
+  },
+  {
+   "name": "s_1259",
+   "at": 1259,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1259) is read by pointer at ovl0 8005B1EC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1259"
+  },
+  {
+   "name": "s_1279",
+   "at": 1279,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1279) is read by pointer at ovl0 8005D140",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 22,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1279"
+  },
+  {
+   "name": "s_1301",
+   "at": 1301,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1301) is read by pointer at ovl0 8005D164",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1301"
+  },
+  {
+   "name": "s_1322",
+   "at": 1322,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1322) is read by ovl0 80053C18",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 33,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1322"
+  },
+  {
+   "name": "s_1355",
+   "at": 1355,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1355) is read by pointer at ovl0 8005B8F0 8005B92C 8005B974 +16 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1355"
+  },
+  {
+   "name": "s_1363",
+   "at": 1363,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1363) is read by pointer at ovl0 8005B8FC 8005B980 8005B9EC +3 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1363"
+  },
+  {
+   "name": "s_1374",
+   "at": 1374,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1374) is read by pointer at ovl0 8005B908 8005BADC 8005BC80",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1374"
+  },
+  {
+   "name": "s_1387",
+   "at": 1387,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1387) is read by pointer at ovl0 8005B938 8005BAE8 8005BB30 +2 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1387"
+  },
+  {
+   "name": "s_1400",
+   "at": 1400,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1400) is read by ovl0 80054D90 80055298; pointer at ovl0 8005B9A4 8005BA10",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1400"
+  },
+  {
+   "name": "s_1413",
+   "at": 1413,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1413) is read by pointer at ovl0 8005B998 8005BA04",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1413"
+  },
+  {
+   "name": "s_1424",
+   "at": 1424,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1424) is read by ovl0 80055298; pointer at ovl0 8005B98C 8005B9F8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1424"
+  },
+  {
+   "name": "s_1434",
+   "at": 1434,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1434) is read by pointer at ovl0 8005B95C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1434"
+  },
+  {
+   "name": "s_1445",
+   "at": 1445,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1445) is read by ovl0 80054D90 80055298; pointer at ovl0 8005BA58",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1445"
+  },
+  {
+   "name": "s_1453",
+   "at": 1453,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1453) is read by pointer at ovl0 8005BA64",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 23,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1453"
+  },
+  {
+   "name": "s_1476",
+   "at": 1476,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1476) is read by pointer at ovl0 8005BA94",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1476"
+  },
+  {
+   "name": "s_1490",
+   "at": 1490,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1490) is read by pointer at ovl0 8005BAA0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1490"
+  },
+  {
+   "name": "s_1504",
+   "at": 1504,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1504) is read by pointer at ovl0 8005BAAC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1504"
+  },
+  {
+   "name": "s_1518",
+   "at": 1518,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1518) is read by pointer at ovl0 8005BB0C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 12,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1518"
+  },
+  {
+   "name": "s_1530",
+   "at": 1530,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1530) is read by pointer at ovl0 8005BD7C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1530"
+  },
+  {
+   "name": "s_1545",
+   "at": 1545,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1545) is read by pointer at ovl0 8005BD88",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1545"
+  },
+  {
+   "name": "s_1559",
+   "at": 1559,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1559) is read by pointer at ovl0 8005BD94",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 9,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1559"
+  },
+  {
+   "name": "s_1568",
+   "at": 1568,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1568) is read by pointer at ovl0 8005BB9C 8005BBFC 8005BCB0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1568"
+  },
+  {
+   "name": "s_1576",
+   "at": 1576,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1576) is read by pointer at ovl0 8005BBA8 8005BC08 8005BCBC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1576"
+  },
+  {
+   "name": "s_1584",
+   "at": 1584,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1584) is read by pointer at ovl0 8005BBB4 8005BC14 8005BCC8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1584"
+  },
+  {
+   "name": "s_1592",
+   "at": 1592,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1592) is read by pointer at ovl0 8005BC20",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1592"
+  },
+  {
+   "name": "s_1600",
+   "at": 1600,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1600) is read by pointer at ovl0 8005BB54 8005BB78 8005BBD8 +3 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 7,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1600"
+  },
+  {
+   "name": "s_1607",
+   "at": 1607,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1607) is read by pointer at ovl0 8005BD34 8005C264 8005C5A0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 5,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1607"
+  },
+  {
+   "name": "s_1612",
+   "at": 1612,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1612) is read by pointer at ovl0 8005BD58 8005C274 8005C5B0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1612"
+  },
+  {
+   "name": "s_1622",
+   "at": 1622,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1622) is read by pointer at ovl0 8005B9B0 8005BA1C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1622"
+  },
+  {
+   "name": "s_1639",
+   "at": 1639,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1639) is read by pointer at ovl0 8005B9C8 8005BA34",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1639"
+  },
+  {
+   "name": "s_1656",
+   "at": 1656,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1656) is read by pointer at ovl0 8005B9BC 8005BA28",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1656"
+  },
+  {
+   "name": "s_1670",
+   "at": 1670,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1670) is read by pointer at ovl0 8005BDC4 8005C5C0 8005C650",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 12,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1670"
+  },
+  {
+   "name": "s_1682",
+   "at": 1682,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1682) is read by pointer at ovl0 8005BDC8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1682"
+  },
+  {
+   "name": "s_1707",
+   "at": 1707,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1707) is read by pointer at ovl0 8005BE54",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1707"
+  },
+  {
+   "name": "s_1720",
+   "at": 1720,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1720) is read by pointer at ovl0 8005BE58",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1720"
+  },
+  {
+   "name": "s_1740",
+   "at": 1740,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1740) is read by pointer at ovl0 8005BEE4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1740"
+  },
+  {
+   "name": "s_1748",
+   "at": 1748,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1748) is read by pointer at ovl0 8005BEE8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1748"
+  },
+  {
+   "name": "s_1769",
+   "at": 1769,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1769) is read by pointer at ovl0 8005BF74",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 22,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1769"
+  },
+  {
+   "name": "s_1791",
+   "at": 1791,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1791) is read by pointer at ovl0 8005BF78",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 36,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1791"
+  },
+  {
+   "name": "s_1827",
+   "at": 1827,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1827) is read by pointer at ovl0 8005C004 8005C094",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1827"
+  },
+  {
+   "name": "s_1844",
+   "at": 1844,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1844) is read by pointer at ovl0 8005C008 8005C098",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1844"
+  },
+  {
+   "name": "s_1864",
+   "at": 1864,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1864) is read by pointer at ovl0 8005C124",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 6,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1864"
+  },
+  {
+   "name": "s_1870",
+   "at": 1870,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1870) is read by pointer at ovl0 8005C128",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1870"
+  },
+  {
+   "name": "s_1885",
+   "at": 1885,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1885) is read by pointer at ovl0 8005C1B4 8005C1C4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 29,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1885"
+  },
+  {
+   "name": "s_1914",
+   "at": 1914,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1914) is read by pointer at ovl0 8005C1B8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 41,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1914"
+  },
+  {
+   "name": "s_1955",
+   "at": 1955,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1955) is read by pointer at ovl0 8005C244 8005CFE0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1955"
+  },
+  {
+   "name": "s_1969",
+   "at": 1969,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 1969) is read by pointer at ovl0 8005C248",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 31,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_1969"
+  },
+  {
+   "name": "s_2000",
+   "at": 2000,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2000) is read by pointer at ovl0 8005BE64",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 23,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2000"
+  },
+  {
+   "name": "s_2023",
+   "at": 2023,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2023) is read by pointer at ovl0 8005BE74",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 23,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2023"
+  },
+  {
+   "name": "s_2046",
+   "at": 2046,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2046) is read by pointer at ovl0 8005BDD4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 88,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2046"
+  },
+  {
+   "name": "s_2134",
+   "at": 2134,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2134) is read by pointer at ovl0 8005BEF4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2134"
+  },
+  {
+   "name": "s_2144",
+   "at": 2144,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2144) is read by pointer at ovl0 8005BF04 8005C4B0 8005C6E0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 24,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2144"
+  },
+  {
+   "name": "s_2168",
+   "at": 2168,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2168) is read by pointer at ovl0 8005BF84",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2168"
+  },
+  {
+   "name": "s_2179",
+   "at": 2179,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2179) is read by pointer at ovl0 8005BF94",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2179"
+  },
+  {
+   "name": "s_2189",
+   "at": 2189,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2189) is read by pointer at ovl0 8005BFA4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 22,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2189"
+  },
+  {
+   "name": "s_2211",
+   "at": 2211,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2211) is read by pointer at ovl0 8005BFB4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2211"
+  },
+  {
+   "name": "s_2226",
+   "at": 2226,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2226) is read by pointer at ovl0 8005C254",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2226"
+  },
+  {
+   "name": "s_2251",
+   "at": 2251,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2251) is read by pointer at ovl0 8005C134",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2251"
+  },
+  {
+   "name": "s_2264",
+   "at": 2264,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2264) is read by pointer at ovl0 8005C144",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2264"
+  },
+  {
+   "name": "s_2291",
+   "at": 2291,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2291) is read by pointer at ovl0 8005C014 8005C0A4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2291"
+  },
+  {
+   "name": "s_2311",
+   "at": 2311,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2311) is read by pointer at ovl0 8005C034 8005C0B4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 35,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2311"
+  },
+  {
+   "name": "s_2346",
+   "at": 2346,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2346) is read by pointer at ovl0 8005C044 8005C0C4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2346"
+  },
+  {
+   "name": "s_2371",
+   "at": 2371,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2371) is read by pointer at ovl0 8005C024",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 33,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2371"
+  },
+  {
+   "name": "s_2404",
+   "at": 2404,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2404) is read by pointer at ovl0 8005C054 8005C0D4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2404"
+  },
+  {
+   "name": "s_2417",
+   "at": 2417,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2417) is read by pointer at ovl0 8005C284",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 22,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2417"
+  },
+  {
+   "name": "s_2439",
+   "at": 2439,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2439) is read by pointer at ovl0 8005C294",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2439"
+  },
+  {
+   "name": "s_2466",
+   "at": 2466,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2466) is read by ovl0 80056104",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2466"
+  },
+  {
+   "name": "s_2476",
+   "at": 2476,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2476) is read by ovl0 80056104",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2476"
+  },
+  {
+   "name": "s_2487",
+   "at": 2487,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2487) is read by pointer at ovl0 8005C430",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 18,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2487"
+  },
+  {
+   "name": "s_2505",
+   "at": 2505,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2505) is read by pointer at ovl0 8005C438",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2505"
+  },
+  {
+   "name": "s_2513",
+   "at": 2513,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2513) is read by pointer at ovl0 8005C440",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 18,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2513"
+  },
+  {
+   "name": "s_2531",
+   "at": 2531,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2531) is read by pointer at ovl0 8005C448 8005C498",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 4,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2531"
+  },
+  {
+   "name": "s_2535",
+   "at": 2535,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2535) is read by pointer at ovl0 8005C450",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2535"
+  },
+  {
+   "name": "s_2550",
+   "at": 2550,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2550) is read by pointer at ovl0 8005C460",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2550"
+  },
+  {
+   "name": "s_2577",
+   "at": 2577,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2577) is read by pointer at ovl0 8005C470",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 26,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2577"
+  },
+  {
+   "name": "s_2603",
+   "at": 2603,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2603) is read by pointer at ovl0 8005C458 8005C468 8005C478 +2 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 8,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2603"
+  },
+  {
+   "name": "s_2611",
+   "at": 2611,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2611) is read by pointer at ovl0 8005C480",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 12,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2611"
+  },
+  {
+   "name": "s_2623",
+   "at": 2623,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2623) is read by pointer at ovl0 8005C4A0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 22,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2623"
+  },
+  {
+   "name": "s_2645",
+   "at": 2645,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2645) is read by pointer at ovl0 8005C490",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2645"
+  },
+  {
+   "name": "s_2655",
+   "at": 2655,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2655) is read by pointer at ovl0 8005C550",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 18,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2655"
+  },
+  {
+   "name": "s_2673",
+   "at": 2673,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2673) is read by pointer at ovl0 8005CF50",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2673"
+  },
+  {
+   "name": "s_2687",
+   "at": 2687,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2687) is read by pointer at ovl0 8005C5C4 8005C654",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2687"
+  },
+  {
+   "name": "s_2712",
+   "at": 2712,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2712) is read by pointer at ovl0 8005C770 8005C800 8005C890 +11 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2712"
+  },
+  {
+   "name": "s_2722",
+   "at": 2722,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2722) is read by pointer at ovl0 8005C774 8005C804 8005C894 +11 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 35,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2722"
+  },
+  {
+   "name": "s_2757",
+   "at": 2757,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2757) is read by pointer at ovl0 8005CF54",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 32,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2757"
+  },
+  {
+   "name": "s_2789",
+   "at": 2789,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2789) is read by pointer at ovl0 8005C6E4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 19,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2789"
+  },
+  {
+   "name": "s_2808",
+   "at": 2808,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2808) is read by pointer at ovl0 8005CFE4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 26,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2808"
+  },
+  {
+   "name": "s_2834",
+   "at": 2834,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2834) is read by ovl0 8002D610",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2834"
+  },
+  {
+   "name": "s_2849",
+   "at": 2849,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2849) is read by ovl0 8002D610",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 45,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2849"
+  },
+  {
+   "name": "s_2894",
+   "at": 2894,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2894) is read by pointer at ovl0 8005C4C0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2894"
+  },
+  {
+   "name": "s_2919",
+   "at": 2919,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2919) is read by pointer at ovl0 8005AFCC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 19,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2919"
+  },
+  {
+   "name": "s_2938",
+   "at": 2938,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2938) is read by pointer at ovl0 8005AFC0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 23,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2938"
+  },
+  {
+   "name": "s_2961",
+   "at": 2961,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2961) is read by pointer at ovl0 8005AFA8 8005D1C4 8005D238",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2961"
+  },
+  {
+   "name": "s_2978",
+   "at": 2978,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2978) is read by pointer at ovl0 8005AFE4 8005D1DC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 18,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2978"
+  },
+  {
+   "name": "s_2996",
+   "at": 2996,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 2996) is read by ovl0 8002B11C 80050EF0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 48,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_2996"
+  },
+  {
+   "name": "s_3044",
+   "at": 3044,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3044) is read by ovl0 80049CB0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3044"
+  },
+  {
+   "name": "s_3059",
+   "at": 3059,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3059) is read by pointer at ovl0 8005AC28",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 12,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3059"
+  },
+  {
+   "name": "s_3071",
+   "at": 3071,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3071) is read by pointer at ovl0 8005AC48",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 12,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3071"
+  },
+  {
+   "name": "s_3083",
+   "at": 3083,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3083) is read by pointer at ovl0 8005B4C0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 24,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3083"
+  },
+  {
+   "name": "s_3107",
+   "at": 3107,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3107) is read by pointer at ovl0 8002F468",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3107"
+  },
+  {
+   "name": "s_3117",
+   "at": 3117,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3117) is read by pointer at ovl0 8002F46C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3117"
+  },
+  {
+   "name": "s_3127",
+   "at": 3127,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3127) is read by pointer at ovl0 8002F470",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3127"
+  },
+  {
+   "name": "s_3137",
+   "at": 3137,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3137) is read by pointer at ovl0 8002F474",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 10,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3137"
+  },
+  {
+   "name": "s_3147",
+   "at": 3147,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3147) is read by pointer at ovl0 8005D1D4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3147"
+  },
+  {
+   "name": "s_3167",
+   "at": 3167,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3167) is read by ovl0 8002AF38",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 9,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3167"
+  },
+  {
+   "name": "s_3176",
+   "at": 3176,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3176) is read by ovl0 8002B11C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3176"
+  },
+  {
+   "name": "s_3193",
+   "at": 3193,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3193) is read by ovl0 8002B11C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 7,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3193"
+  },
+  {
+   "name": "s_3200",
+   "at": 3200,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3200) is read by ovl0 80057CE4; pointer at ovl0 8005D2EC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 12,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3200"
+  },
+  {
+   "name": "s_3212",
+   "at": 3212,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3212) is read by pointer at ovl0 8005D1BC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 18,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3212"
+  },
+  {
+   "name": "s_3230",
+   "at": 3230,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3230) is read by ovl0 80049CB0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3230"
+  },
+  {
+   "name": "s_3244",
+   "at": 3244,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3244) is read by pointer at ovl0 8005ACF0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3244"
+  },
+  {
+   "name": "s_3264",
+   "at": 3264,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3264) is read by pointer at ovl0 8005AC64",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3264"
+  },
+  {
+   "name": "s_3289",
+   "at": 3289,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3289) is read by pointer at ovl0 8005B438 8005D38C 8005D46C +2 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3289"
+  },
+  {
+   "name": "s_3303",
+   "at": 3303,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3303) is read by ovl0 8004E7AC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 39,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3303"
+  },
+  {
+   "name": "s_3342",
+   "at": 3342,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3342) is read by pointer at ovl0 8005B414",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3342"
+  },
+  {
+   "name": "s_3353",
+   "at": 3353,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3353) is read by pointer at ovl0 8005B35C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3353"
+  },
+  {
+   "name": "s_3378",
+   "at": 3378,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3378) is read by pointer at ovl0 8005B360",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3378"
+  },
+  {
+   "name": "s_3398",
+   "at": 3398,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3398) is read by pointer at ovl0 8005B364",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3398"
+  },
+  {
+   "name": "s_3418",
+   "at": 3418,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3418) is read by pointer at ovl0 8005B368",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3418"
+  },
+  {
+   "name": "s_3438",
+   "at": 3438,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3438) is read by pointer at ovl0 8005B36C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 19,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3438"
+  },
+  {
+   "name": "s_3457",
+   "at": 3457,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3457) is read by pointer at ovl0 8005B370",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 19,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3457"
+  },
+  {
+   "name": "s_3476",
+   "at": 3476,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3476) is read by pointer at ovl0 8005AAE8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 4,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3476"
+  },
+  {
+   "name": "s_3480",
+   "at": 3480,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3480) is read by pointer at ovl0 8005AAEC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 4,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3480"
+  },
+  {
+   "name": "s_3484",
+   "at": 3484,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3484) is read by pointer at ovl0 8005AAF0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 5,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3484"
+  },
+  {
+   "name": "s_3489",
+   "at": 3489,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3489) is read by ovl0 800520E0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3489"
+  },
+  {
+   "name": "s_3504",
+   "at": 3504,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3504) is read by pointer at ovl0 8005D310",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 18,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3504"
+  },
+  {
+   "name": "s_3522",
+   "at": 3522,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3522) is read by pointer at ovl0 8005C560",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 12,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3522"
+  },
+  {
+   "name": "s_3534",
+   "at": 3534,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3534) is read by pointer at ovl0 8005C570",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3534"
+  },
+  {
+   "name": "s_3545",
+   "at": 3545,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3545) is read by pointer at ovl0 8005C580",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3545"
+  },
+  {
+   "name": "s_3556",
+   "at": 3556,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3556) is read by pointer at ovl0 8005BDAC 8005C590",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 12,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3556"
+  },
+  {
+   "name": "s_3568",
+   "at": 3568,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3568) is read by pointer at ovl0 8005B984 8005B9F0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3568"
+  },
+  {
+   "name": "s_3583",
+   "at": 3583,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3583) is read by pointer at ovl0 8005B9B4 8005BA20",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 35,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3583"
+  },
+  {
+   "name": "s_3618",
+   "at": 3618,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3618) is read by pointer at ovl0 8005B9A8 8005BA14",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3618"
+  },
+  {
+   "name": "s_3645",
+   "at": 3645,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3645) is read by pointer at ovl0 8005B99C 8005BA08",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 31,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3645"
+  },
+  {
+   "name": "s_3676",
+   "at": 3676,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3676) is read by pointer at ovl0 8005B990 8005B9FC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3676"
+  },
+  {
+   "name": "s_3703",
+   "at": 3703,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3703) is read by pointer at ovl0 8005B9CC 8005BA38",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3703"
+  },
+  {
+   "name": "s_3720",
+   "at": 3720,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3720) is read by pointer at ovl0 8005B9C0 8005BA2C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 19,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3720"
+  },
+  {
+   "name": "s_3739",
+   "at": 3739,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3739) is read by pointer at ovl0 8005B918 8005BA74 8005BDA4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3739"
+  },
+  {
+   "name": "s_3766",
+   "at": 3766,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3766) is read by pointer at ovl0 8005B8F4 8005B930 8005B978 +11 more",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 9,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3766"
+  },
+  {
+   "name": "s_3775",
+   "at": 3775,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3775) is read by pointer at ovl0 8005B900",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3775"
+  },
+  {
+   "name": "s_3800",
+   "at": 3800,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3800) is read by pointer at ovl0 8005B90C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 31,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3800"
+  },
+  {
+   "name": "s_3831",
+   "at": 3831,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3831) is read by pointer at ovl0 8005B93C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3831"
+  },
+  {
+   "name": "s_3858",
+   "at": 3858,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3858) is read by pointer at ovl0 8005B954 8005BD2C 8005BD50",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 5,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3858"
+  },
+  {
+   "name": "s_3863",
+   "at": 3863,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3863) is read by pointer at ovl0 8005B960",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 35,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3863"
+  },
+  {
+   "name": "s_3898",
+   "at": 3898,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3898) is read by pointer at ovl0 8005BA5C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3898"
+  },
+  {
+   "name": "s_3918",
+   "at": 3918,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3918) is read by pointer at ovl0 8005BA68",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3918"
+  },
+  {
+   "name": "s_3945",
+   "at": 3945,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3945) is read by pointer at ovl0 8005BA98",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3945"
+  },
+  {
+   "name": "s_3970",
+   "at": 3970,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3970) is read by pointer at ovl0 8005BAA4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3970"
+  },
+  {
+   "name": "s_3995",
+   "at": 3995,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 3995) is read by pointer at ovl0 8005BAB0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_3995"
+  },
+  {
+   "name": "s_4022",
+   "at": 4022,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4022) is read by pointer at ovl0 8005BAD4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4022"
+  },
+  {
+   "name": "s_4047",
+   "at": 4047,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4047) is read by pointer at ovl0 8005BAE0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 31,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4047"
+  },
+  {
+   "name": "s_4078",
+   "at": 4078,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4078) is read by pointer at ovl0 8005BAEC",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4078"
+  },
+  {
+   "name": "s_4105",
+   "at": 4105,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4105) is read by pointer at ovl0 8005BB10",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4105"
+  },
+  {
+   "name": "s_4132",
+   "at": 4132,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4132) is read by pointer at ovl0 8005BB34",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4132"
+  },
+  {
+   "name": "s_4157",
+   "at": 4157,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4157) is read by pointer at ovl0 8005BBA0 8005BC00",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4157"
+  },
+  {
+   "name": "s_4168",
+   "at": 4168,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4168) is read by pointer at ovl0 8005BBAC 8005BC0C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4168"
+  },
+  {
+   "name": "s_4179",
+   "at": 4179,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4179) is read by pointer at ovl0 8005BBB8 8005BC18",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4179"
+  },
+  {
+   "name": "s_4190",
+   "at": 4190,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4190) is read by pointer at ovl0 8005BC24",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4190"
+  },
+  {
+   "name": "s_4201",
+   "at": 4201,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4201) is read by pointer at ovl0 8005BC48",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4201"
+  },
+  {
+   "name": "s_4228",
+   "at": 4228,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4228) is read by pointer at ovl0 8005BC54",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 29,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4228"
+  },
+  {
+   "name": "s_4257",
+   "at": 4257,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4257) is read by pointer at ovl0 8005BC78",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 19,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4257"
+  },
+  {
+   "name": "s_4276",
+   "at": 4276,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4276) is read by pointer at ovl0 8005BC84",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4276"
+  },
+  {
+   "name": "s_4301",
+   "at": 4301,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4301) is read by pointer at ovl0 8005BC90",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4301"
+  },
+  {
+   "name": "s_4322",
+   "at": 4322,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4322) is read by pointer at ovl0 8005BD38 8005C268",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 39,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4322"
+  },
+  {
+   "name": "s_4361",
+   "at": 4361,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4361) is read by pointer at ovl0 8005BD5C 8005C278",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 27,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4361"
+  },
+  {
+   "name": "s_4388",
+   "at": 4388,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4388) is read by pointer at ovl0 8005BD80",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4388"
+  },
+  {
+   "name": "s_4409",
+   "at": 4409,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4409) is read by pointer at ovl0 8005BD8C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4409"
+  },
+  {
+   "name": "s_4430",
+   "at": 4430,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4430) is read by pointer at ovl0 8005BD98",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4430"
+  },
+  {
+   "name": "s_4455",
+   "at": 4455,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4455) is read by pointer at ovl0 8005BDB0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 29,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4455"
+  },
+  {
+   "name": "s_4484",
+   "at": 4484,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4484) is read by pointer at ovl0 8005BDD8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4484"
+  },
+  {
+   "name": "s_4505",
+   "at": 4505,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4505) is read by pointer at ovl0 8005BE68",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4505"
+  },
+  {
+   "name": "s_4520",
+   "at": 4520,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4520) is read by pointer at ovl0 8005BE78",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4520"
+  },
+  {
+   "name": "s_4531",
+   "at": 4531,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4531) is read by pointer at ovl0 8005BEF8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4531"
+  },
+  {
+   "name": "s_4546",
+   "at": 4546,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4546) is read by pointer at ovl0 8005BF08",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 29,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4546"
+  },
+  {
+   "name": "s_4575",
+   "at": 4575,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4575) is read by pointer at ovl0 8005BF88",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 11,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4575"
+  },
+  {
+   "name": "s_4586",
+   "at": 4586,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4586) is read by pointer at ovl0 8005BF98",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 9,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4586"
+  },
+  {
+   "name": "s_4595",
+   "at": 4595,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4595) is read by pointer at ovl0 8005BFA8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4595"
+  },
+  {
+   "name": "s_4612",
+   "at": 4612,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4612) is read by pointer at ovl0 8005BFB8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4612"
+  },
+  {
+   "name": "s_4627",
+   "at": 4627,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4627) is read by pointer at ovl0 8005C018 8005C0A8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4627"
+  },
+  {
+   "name": "s_4640",
+   "at": 4640,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4640) is read by pointer at ovl0 8005C028",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4640"
+  },
+  {
+   "name": "s_4657",
+   "at": 4657,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4657) is read by pointer at ovl0 8005C038 8005C0B8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 14,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4657"
+  },
+  {
+   "name": "s_4671",
+   "at": 4671,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4671) is read by pointer at ovl0 8005C048 8005C0C8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 23,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4671"
+  },
+  {
+   "name": "s_4694",
+   "at": 4694,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4694) is read by pointer at ovl0 8005C058 8005C0D8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4694"
+  },
+  {
+   "name": "s_4709",
+   "at": 4709,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4709) is read by pointer at ovl0 8005C138",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4709"
+  },
+  {
+   "name": "s_4724",
+   "at": 4724,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4724) is read by pointer at ovl0 8005C148",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4724"
+  },
+  {
+   "name": "s_4741",
+   "at": 4741,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4741) is read by pointer at ovl0 8005C1C8",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4741"
+  },
+  {
+   "name": "s_4766",
+   "at": 4766,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4766) is read by pointer at ovl0 8005C258",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4766"
+  },
+  {
+   "name": "s_4779",
+   "at": 4779,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4779) is read by pointer at ovl0 8005C288",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4779"
+  },
+  {
+   "name": "s_4796",
+   "at": 4796,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4796) is read by pointer at ovl0 8005C298",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 23,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4796"
+  },
+  {
+   "name": "s_4819",
+   "at": 4819,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4819) is read by pointer at ovl0 8005C434",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 29,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4819"
+  },
+  {
+   "name": "s_4848",
+   "at": 4848,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4848) is read by pointer at ovl0 8005C444",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4848"
+  },
+  {
+   "name": "s_4873",
+   "at": 4873,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4873) is read by pointer at ovl0 8005C454",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 37,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4873"
+  },
+  {
+   "name": "s_4910",
+   "at": 4910,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4910) is read by pointer at ovl0 8005C464",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 23,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4910"
+  },
+  {
+   "name": "s_4933",
+   "at": 4933,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4933) is read by pointer at ovl0 8005C474",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 23,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4933"
+  },
+  {
+   "name": "s_4956",
+   "at": 4956,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4956) is read by pointer at ovl0 8005C484",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 35,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4956"
+  },
+  {
+   "name": "s_4991",
+   "at": 4991,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 4991) is read by pointer at ovl0 8005C494",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 17,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_4991"
+  },
+  {
+   "name": "s_5008",
+   "at": 5008,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5008) is read by pointer at ovl0 8005C4A4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 37,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5008"
+  },
+  {
+   "name": "s_5045",
+   "at": 5045,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5045) is read by pointer at ovl0 8005C4B4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5045"
+  },
+  {
+   "name": "s_5070",
+   "at": 5070,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5070) is read by pointer at ovl0 8005C4C4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 34,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5070"
+  },
+  {
+   "name": "s_5104",
+   "at": 5104,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5104) is read by pointer at ovl0 8005C4D4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5104"
+  },
+  {
+   "name": "s_5119",
+   "at": 5119,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5119) is read by pointer at ovl0 8005C4E4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5119"
+  },
+  {
+   "name": "s_5134",
+   "at": 5134,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5134) is read by pointer at ovl0 8005C4F4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5134"
+  },
+  {
+   "name": "s_5149",
+   "at": 5149,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5149) is read by pointer at ovl0 8005C504",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5149"
+  },
+  {
+   "name": "s_5164",
+   "at": 5164,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5164) is read by pointer at ovl0 8005C514",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5164"
+  },
+  {
+   "name": "s_5179",
+   "at": 5179,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5179) is read by pointer at ovl0 8005C524",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5179"
+  },
+  {
+   "name": "s_5194",
+   "at": 5194,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5194) is read by pointer at ovl0 8005C534",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 15,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5194"
+  },
+  {
+   "name": "s_5209",
+   "at": 5209,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5209) is read by pointer at ovl0 8005C544",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 21,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5209"
+  },
+  {
+   "name": "s_5230",
+   "at": 5230,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5230) is read by pointer at ovl0 8005C554",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 43,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5230"
+  },
+  {
+   "name": "s_5273",
+   "at": 5273,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5273) is read by pointer at ovl0 8005C564",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 28,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5273"
+  },
+  {
+   "name": "s_5301",
+   "at": 5301,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5301) is read by pointer at ovl0 8005C574",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 33,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5301"
+  },
+  {
+   "name": "s_5334",
+   "at": 5334,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5334) is read by pointer at ovl0 8005C584",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 33,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5334"
+  },
+  {
+   "name": "s_5367",
+   "at": 5367,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5367) is read by pointer at ovl0 8005C594",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 29,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5367"
+  },
+  {
+   "name": "s_5396",
+   "at": 5396,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5396) is read by pointer at ovl0 8005C5A4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 37,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5396"
+  },
+  {
+   "name": "s_5433",
+   "at": 5433,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5433) is read by pointer at ovl0 8005C5B4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 37,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5433"
+  },
+  {
+   "name": "s_5470",
+   "at": 5470,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5470) is read by ovl0 80053C18",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 23,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5470"
+  },
+  {
+   "name": "s_5493",
+   "at": 5493,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5493) is read by ovl0 80056780",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 19,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5493"
+  },
+  {
+   "name": "s_5512",
+   "at": 5512,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5512) is read by pointer at ovl0 8005B914 8005BA70 8005BDA0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 19,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5512"
+  },
+  {
+   "name": "s_5531",
+   "at": 5531,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5531) is read by pointer at ovl0 8005B950 8005BD28 8005BD4C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 5,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5531"
+  },
+  {
+   "name": "s_5536",
+   "at": 5536,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5536) is read by ovl0 80053C18",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 25,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5536"
+  },
+  {
+   "name": "s_5561",
+   "at": 5561,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5561) is read by pointer at ovl0 8005AB98",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 3,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5561"
+  },
+  {
+   "name": "s_5564",
+   "at": 5564,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5564) is read by pointer at ovl0 8005AB9C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 3,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5564"
+  },
+  {
+   "name": "s_5567",
+   "at": 5567,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5567) is read by pointer at ovl0 8005AB94",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 13,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5567"
+  },
+  {
+   "name": "s_5580",
+   "at": 5580,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5580) is read by ovl0 80057CE4",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 39,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5580"
+  },
+  {
+   "name": "s_5619",
+   "at": 5619,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5619) is read by ovl0 8002B11C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 20,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5619"
+  },
+  {
+   "name": "s_5639",
+   "at": 5639,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5639) is read by pointer at ovl0 8005B000 8005D298",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 6,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5639"
+  },
+  {
+   "name": "s_5645",
+   "at": 5645,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5645) is read by pointer at ovl0 8005B004 8005D29C",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 6,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5645"
+  },
+  {
+   "name": "s_5651",
+   "at": 5651,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5651) is read by pointer at ovl0 8005B008 8005D2A0",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 99,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5651"
+  },
+  {
+   "name": "s_5750",
+   "at": 5750,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "ovl0 80028C4C copies the language block (save language byte x 5759) to D_801C6940; this slot (D_801C6940 + 5750) is read by pointer at ovl0 8005AFFC 8005D294",
+   "role": "text slot: NUL-terminated string (bytes after its NUL are padding or an unreferenced string)",
+   "len": 9,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ],
+   "path": "title.menu.menu_race_text.s_5750"
+  }
+ ]
+}

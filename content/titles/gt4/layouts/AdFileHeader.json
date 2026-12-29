@@ -1,0 +1,67 @@
+{
+ "title": "gt4",
+ "name": "AdFileHeader",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt4/samples/AdFileHeader",
+ "fields": [
+  {
+   "name": "word_00",
+   "at": 0,
+   "ty": "u32",
+   "status": "open",
+   "role": "not identified (0 on the census)",
+   "evidence": "census"
+  },
+  {
+   "name": "lines",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the line block (ADLN or the fixed-line table)",
+   "evidence": "samples.py ad() (the pass-1 framing)",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_file_header.lines"
+  },
+  {
+   "name": "class_0",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of class section 0 (AdClassParams, 0x80 bytes)",
+   "evidence": "as lines",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_file_header.class_0"
+  },
+  {
+   "name": "class_1",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of class section 1 (AdClassParams, 0x80 bytes)",
+   "evidence": "as lines",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_file_header.class_1"
+  },
+  {
+   "name": "class_2",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of class section 2 (AdClassParams, 0x80 bytes)",
+   "evidence": "as lines",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_file_header.class_2"
+  },
+  {
+   "name": "class_3",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of class section 3 (AdClassParams, 0x80 bytes)",
+   "evidence": "as lines",
+   "unit": "byte offset",
+   "path": "title.gt4.ai.ad_file_header.class_3"
+  }
+ ],
+ "note": "crs/<course>.ad head"
+}

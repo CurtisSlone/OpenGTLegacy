@@ -1,0 +1,17 @@
+version: 1
+id: gtl-event-amateur-dirt
+name: "Dirt Rally"
+entry:
+  tires: dirt
+  power_hp: { max: 340 }
+races:
+  - laps: 3
+    courses: [gt2-nn_dirt_3, gt4-yosemite-dirt, gt3-smtnorth]
+  - laps: 3
+    courses: [gt3-tahitimaze, gt2-tahiti_test7, gt4-tahiti-maze]
+  - laps: 3
+    courses: [gt2-tahiti_d_new, gt3-tahitidirt, gt4-grandcanyon]
+  - laps: 3
+    courses: [gt3-r-smtnorth, gt2-no_name_dirt_rev, gt4-yosemite-dirt]
+prize:
+  cars: [gt4-peug0006, gt2-ildvn, gt3-sb0081]

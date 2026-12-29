@@ -1,0 +1,53 @@
+{
+ "title": "gt2",
+ "name": "TexTrpTim",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexTrpTim",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of TIM +0: ovl0 80027254 (course .trp from 800273C8; sky .bsp from 800272F8): 8007BBB0(tim, 0, 0) per TIM; the buffer (ctx+0xB534 for .trp, scratch ctx+0xE5700 for .bsp) is overwritten by the .tro / next load and has no other reader",
+   "role": "TIM id (0x10 in every file)"
+  },
+  {
+   "name": "pmode",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 0-2 (8007BB2C, 8007BB68 and the custom loaders test bit 3 only; the header never reaches the GPU): ovl0 80027254 (course .trp from 800273C8; sky .bsp from 800272F8): 8007BBB0(tim, 0, 0) per TIM; the buffer (ctx+0xB534 for .trp, scratch ctx+0xE5700 for .bsp) is overwritten by the .tro / next load and has no other reader",
+   "role": "TIM pixel mode",
+   "bits": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "has_clut",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007BB2C bit 3 (set in all 15,242)",
+   "role": "TIM flag: a CLUT block follows the header",
+   "bits": [
+    3,
+    1
+   ],
+   "path": "title.texture.tex_trp_tim.has_clut"
+  },
+  {
+   "name": "flags_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 4-31: ovl0 80027254 (course .trp from 800273C8; sky .bsp from 800272F8): 8007BBB0(tim, 0, 0) per TIM; the buffer (ctx+0xB534 for .trp, scratch ctx+0xE5700 for .bsp) is overwritten by the .tro / next load and has no other reader",
+   "role": "TIM flags, unused bits",
+   "bits": [
+    4,
+    28
+   ]
+  }
+ ]
+}

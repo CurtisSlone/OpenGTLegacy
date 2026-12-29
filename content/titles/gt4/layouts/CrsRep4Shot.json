@@ -1,0 +1,265 @@
+{
+ "title": "gt4",
+ "name": "CrsRep4Shot",
+ "size": 124,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsRep4Shot",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "kind: bits 0x30 progress (0 by V through 003FD7E0 / 003FC8E8, 0x10 by time: frames / (v_to x 60), 003FC9A0); 0x100 zoom from the target distance; 0x200 tested; legacy: bits 0..1 mode, 0x4 look at the car",
+   "evidence": "replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00); legacy COURSE-FORMAT.md 12",
+   "path": "title.gt4.course.crs_rep4_shot.kind"
+  },
+  {
+   "name": "v_from",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "shot V range start",
+   "evidence": "replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) -> 003FC8E8; legacy COURSE-FORMAT.md 12",
+   "unit": "m",
+   "path": "title.gt4.course.crs_rep4_shot.v_from"
+  },
+  {
+   "name": "v_to",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "shot V range end (seconds when kind & 0x30 = 0x10)",
+   "evidence": "replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) -> 003FC8E8 / 003FC9A0; legacy COURSE-FORMAT.md 12",
+   "unit": "m",
+   "path": "title.gt4.course.crs_rep4_shot.v_to"
+  },
+  {
+   "name": "haze_flag",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "> 0 sets camera status bit 0x2000 (camera +0xEC); 1.0 on 227 shots, else 0; likely the heat haze switch (GT4 Revisited camera.md:342-345; pass 7: duration)",
+   "evidence": "replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) 0x37C8D0; legacy COURSE-FORMAT.md 13.4",
+   "path": "title.gt4.course.crs_rep4_shot.haze_flag"
+  },
+  {
+   "name": "flag_10",
+   "at": 16,
+   "ty": "f32",
+   "status": "p",
+   "role": "> 0 sets camera status bit 0x4000; 1.0 on 2,127 shots, else 0",
+   "evidence": "replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) 0x37C8E8",
+   "path": "title.gt4.course.crs_rep4_shot.flag_10"
+  },
+  {
+   "name": "flag_14",
+   "at": 20,
+   "ty": "f32",
+   "status": "p",
+   "role": "> 0 sets camera status bit 0x8000; 1.0 on 57 shots, else 0",
+   "evidence": "replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) 0x37C904",
+   "path": "title.gt4.course.crs_rep4_shot.flag_14"
+  },
+  {
+   "name": "dissolve",
+   "at": 24,
+   "ty": "f32",
+   "status": "p",
+   "role": "likely the seconds of dissolve when the shot ends: returned by the replay camera virtual +0xC8 (the base class returns 0); pass 7: haze (legacy label)",
+   "evidence": "0037C9C8 (vtable 0x67A820); pass 8 census C6: 0.5 on every slot-48 scenic shot; GT4 Revisited camera.md:342-345, 386-391",
+   "unit": "s",
+   "path": "title.gt4.course.crs_rep4_shot.dissolve"
+  },
+  {
+   "name": "f_number",
+   "at": 28,
+   "ty": "f32",
+   "status": "open",
+   "role": "8 / 2.8 / 5.6 / 1.4 / 4 / 0",
+   "evidence": "legacy COURSE-FORMAT.md 13.4 (no reader found in the replay camera)"
+  },
+  {
+   "name": "zero_20",
+   "at": 32,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on all 7,081 shots",
+   "evidence": "census (constant); not read by the replay camera",
+   "len": 20
+  },
+  {
+   "name": "cam_x",
+   "at": 52,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve {u32 n, n x (t, value)}: cam_x",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) -> 003FC7B0 (3 curves; 1.0 when none); legacy COURSE-FORMAT.md 13.4",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.cam_x"
+  },
+  {
+   "name": "cam_y",
+   "at": 56,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve {u32 n, n x (t, value)}: cam_y",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) -> 003FC7B0 (3 curves; 1.0 when none); legacy COURSE-FORMAT.md 13.4",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.cam_y"
+  },
+  {
+   "name": "cam_z",
+   "at": 60,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve {u32 n, n x (t, value)}: cam_z",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) -> 003FC7B0 (3 curves; 1.0 when none); legacy COURSE-FORMAT.md 13.4",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.cam_z"
+  },
+  {
+   "name": "target_x",
+   "at": 64,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve {u32 n, n x (t, value)}: target_x",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) -> 003FC7B0 (3 curves; 1.0 when none); legacy COURSE-FORMAT.md 13.4",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.target_x"
+  },
+  {
+   "name": "target_y",
+   "at": 68,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve {u32 n, n x (t, value)}: target_y",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) -> 003FC7B0 (3 curves; 1.0 when none); legacy COURSE-FORMAT.md 13.4",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.target_y"
+  },
+  {
+   "name": "target_z",
+   "at": 72,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve {u32 n, n x (t, value)}: target_z",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) -> 003FC7B0 (3 curves; 1.0 when none); legacy COURSE-FORMAT.md 13.4",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.target_z"
+  },
+  {
+   "name": "zoom",
+   "at": 76,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve {u32 n, n x (t, value)}: zoom",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) -> 003DDBC8, clamped to zoom_min / zoom_max; legacy COURSE-FORMAT.md 13.4",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.zoom"
+  },
+  {
+   "name": "curve_50",
+   "at": 80,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: component 0 of a pair (003FC860), smoothed into camera +0x498",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) 0x37C260",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.curve_50"
+  },
+  {
+   "name": "curve_54",
+   "at": 84,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: component 1 of a pair (003FC860), smoothed into camera +0x4bc",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) 0x37C260",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.curve_54"
+  },
+  {
+   "name": "curve_58",
+   "at": 88,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a 14th curve (nonzero on 220 of 7,081 shots); not read by the replay camera update",
+   "evidence": "003DDC70 relocates +0x34..+0x58 (legacy COURSE-FORMAT.md 13.4); census",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.curve_58"
+  },
+  {
+   "name": "zoom_min",
+   "at": 92,
+   "ty": "f32",
+   "status": "p",
+   "role": "zoom least (clamp of the zoom curve)",
+   "evidence": "replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) 0x37C4B4; legacy COURSE-FORMAT.md 13.4",
+   "path": "title.gt4.course.crs_rep4_shot.zoom_min"
+  },
+  {
+   "name": "zoom_max",
+   "at": 96,
+   "ty": "f32",
+   "status": "p",
+   "role": "zoom most (clamp of the zoom curve)",
+   "evidence": "replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) 0x37C4BC; legacy COURSE-FORMAT.md 13.4",
+   "path": "title.gt4.course.crs_rep4_shot.zoom_max"
+  },
+  {
+   "name": "curve_64",
+   "at": 100,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: component 0 of a pair (003FC860), smoothed into camera +0x450",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) 0x37C220",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.curve_64"
+  },
+  {
+   "name": "curve_68",
+   "at": 104,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: component 1 of a pair (003FC860), smoothed into camera +0x474",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) 0x37C220",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.curve_68"
+  },
+  {
+   "name": "curve_6c",
+   "at": 108,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of a curve: x camera +0x1A4, then the view z rotation (roll, 004A78D8)",
+   "evidence": "003DDC70 relocates; replay camera update 0x37C138 (shot = camera +0x198, stored by 0037BF00) 0x37C494",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_rep4_shot.curve_6c"
+  },
+  {
+   "name": "curve_70",
+   "at": 112,
+   "ty": "u32",
+   "status": "open",
+   "role": "offset of a curve (role not traced)",
+   "evidence": "003DDC70 relocates",
+   "unit": "byte offset from the section tag"
+  },
+  {
+   "name": "w74",
+   "at": 116,
+   "ty": "u32",
+   "status": "p",
+   "role": "returned by the replay camera virtual +0xF8 (0 on 7,079 shots, 1 and 2 once each)",
+   "evidence": "0037CBA0 (vtable 0x67A850)",
+   "path": "title.gt4.course.crs_rep4_shot.w74"
+  },
+  {
+   "name": "w78",
+   "at": 120,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 on all 7,081 shots",
+   "evidence": "census (constant); not read by the replay camera"
+  }
+ ]
+}

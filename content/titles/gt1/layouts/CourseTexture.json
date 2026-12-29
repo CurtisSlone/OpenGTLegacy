@@ -1,0 +1,192 @@
+{
+ "title": "gt1",
+ "name": "CourseTexture",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseTexture",
+ "fields": [
+  {
+   "name": "area",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): lhu +0 against the face's screen area |MAC0|: larger faces take level 0 (+4), others level 1 (+0x10)",
+   "role": "level switch area"
+  },
+  {
+   "name": "area_hi",
+   "at": 2,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "textured track draw (80010930, 800109D0) reads +0 as a halfword; 0 on all",
+   "role": "high half (not read)"
+  },
+  {
+   "name": "l0_u0",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 0 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3); billboards 800266BC read the level 0 words",
+   "role": "level 0 u0"
+  },
+  {
+   "name": "l0_v0",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 0 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3); billboards 800266BC read the level 0 words",
+   "role": "v0"
+  },
+  {
+   "name": "l0_clut",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 0 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3); billboards 800266BC read the level 0 words",
+   "role": "CLUT (GPU form)"
+  },
+  {
+   "name": "l0_u1",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 0 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3); billboards 800266BC read the level 0 words",
+   "role": "u1"
+  },
+  {
+   "name": "l0_v1",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 0 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3); billboards 800266BC read the level 0 words",
+   "role": "v1"
+  },
+  {
+   "name": "l0_tpage",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 0 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3); billboards 800266BC read the level 0 words",
+   "role": "texture page (GPU form)"
+  },
+  {
+   "name": "l0_u2",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 0 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3); billboards 800266BC read the level 0 words",
+   "role": "u2"
+  },
+  {
+   "name": "l0_v2",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 0 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3); billboards 800266BC read the level 0 words",
+   "role": "v2"
+  },
+  {
+   "name": "l0_u3",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 0 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3); billboards 800266BC read the level 0 words",
+   "role": "u3"
+  },
+  {
+   "name": "l0_v3",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 0 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3); billboards 800266BC read the level 0 words",
+   "role": "v3"
+  },
+  {
+   "name": "l1_u0",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 1 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3)",
+   "role": "level 1 u0"
+  },
+  {
+   "name": "l1_v0",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 1 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3)",
+   "role": "v0"
+  },
+  {
+   "name": "l1_clut",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 1 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3)",
+   "role": "CLUT (GPU form)"
+  },
+  {
+   "name": "l1_u1",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 1 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3)",
+   "role": "u1"
+  },
+  {
+   "name": "l1_v1",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 1 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3)",
+   "role": "v1"
+  },
+  {
+   "name": "l1_tpage",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 1 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3)",
+   "role": "texture page (GPU form)"
+  },
+  {
+   "name": "l1_u2",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 1 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3)",
+   "role": "u2"
+  },
+  {
+   "name": "l1_v2",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 1 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3)",
+   "role": "v2"
+  },
+  {
+   "name": "l1_u3",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 1 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3)",
+   "role": "u3"
+  },
+  {
+   "name": "l1_v3",
+   "at": 27,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "textured track draw (80010930, 800109D0): level 1 words copied into the packet (uv0 | clut, uv1 | tpage, uv2 | uv3)",
+   "role": "v3"
+  },
+  {
+   "name": "w7",
+   "at": 28,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "textured track draw (80010930, 800109D0) reads +0, +4..+0xC or +0x10..+0x18 only; 0 on all",
+   "role": "unused word"
+  }
+ ]
+}

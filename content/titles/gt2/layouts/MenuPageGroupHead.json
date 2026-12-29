@@ -1,0 +1,26 @@
+{
+ "title": "gt2",
+ "name": "MenuPageGroupHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuPageGroupHead",
+ "fields": [
+  {
+   "name": "sprites",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; and 800220B4: sprite count of the group (12 bytes each)",
+   "role": "sprites",
+   "path": "title.menu.menu_page_group_head.sprites"
+  },
+  {
+   "name": "entries",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl4 800213B0 (page parser, from 800211E8 <- 8001D2CC / 8001D118) walks the inflated member; 800214F8 copies this many 76-byte entries; 800220B4 skips 76 x n",
+   "role": "entries",
+   "path": "title.menu.menu_page_group_head.entries"
+  }
+ ]
+}

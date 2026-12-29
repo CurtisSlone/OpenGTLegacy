@@ -1,0 +1,65 @@
+{
+ "title": "gt4",
+ "name": "EngnLayer",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/EngnLayer",
+ "fields": [
+  {
+   "name": "ref_rpm",
+   "at": 0,
+   "ty": "i16",
+   "status": "p",
+   "role": "reference engine speed",
+   "evidence": "GT2 player rules hold on all 3,574 GT4 banks (legacy OWN-ENGINE-SOUND.md 1, FORMULAS-SOUND \"ENGN file\"); GT4 reader not traced",
+   "unit": "rpm",
+   "path": "title.gt4.sound.engn_layer.ref_rpm"
+  },
+  {
+   "name": "lo_rpm",
+   "at": 2,
+   "ty": "i16",
+   "status": "p",
+   "role": "range low (0 on the first layer)",
+   "evidence": "GT2 player rules hold on all 3,574 GT4 banks (legacy OWN-ENGINE-SOUND.md 1, FORMULAS-SOUND \"ENGN file\"); GT4 reader not traced",
+   "unit": "rpm",
+   "path": "title.gt4.sound.engn_layer.lo_rpm"
+  },
+  {
+   "name": "hi_rpm",
+   "at": 4,
+   "ty": "i16",
+   "status": "p",
+   "role": "range high (32767 on the last)",
+   "evidence": "GT2 player rules hold on all 3,574 GT4 banks (legacy OWN-ENGINE-SOUND.md 1, FORMULAS-SOUND \"ENGN file\"); GT4 reader not traced",
+   "unit": "rpm",
+   "path": "title.gt4.sound.engn_layer.hi_rpm"
+  },
+  {
+   "name": "volume",
+   "at": 6,
+   "ty": "i16",
+   "status": "p",
+   "role": "volume, Q14",
+   "evidence": "GT2 player rules hold on all 3,574 GT4 banks (legacy OWN-ENGINE-SOUND.md 1, FORMULAS-SOUND \"ENGN file\"); GT4 reader not traced",
+   "path": "title.gt4.sound.engn_layer.volume"
+  },
+  {
+   "name": "pitch",
+   "at": 8,
+   "ty": "i32",
+   "status": "p",
+   "role": "pitch at ref_rpm (4096 = 1.0)",
+   "evidence": "GT2 player rules hold on all 3,574 GT4 banks (legacy OWN-ENGINE-SOUND.md 1, FORMULAS-SOUND \"ENGN file\"); GT4 reader not traced",
+   "path": "title.gt4.sound.engn_layer.pitch"
+  },
+  {
+   "name": "sample",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "sample offset after the header (moved to the sound RAM address at load)",
+   "evidence": "GT2 player rules hold on all 3,574 GT4 banks (legacy OWN-ENGINE-SOUND.md 1, FORMULAS-SOUND \"ENGN file\"); GT4 reader not traced",
+   "path": "title.gt4.sound.engn_layer.sample"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "title": "gt2",
+ "name": "ProgOvlEntry",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgOvlEntry",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 8005DA54(ctx, k): reads table +8k (ctx+12+8k) and inflates the gzip member at file + offset into 0x80010000 (80082EBC); boot 80010000 reads the whole file (ISO size) into RAM first",
+   "role": "overlay k gzip member offset",
+   "unit": "bytes",
+   "path": "title.program.prog_ovl_entry.offset"
+  },
+  {
+   "name": "size",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader: 8005DA54 reads only the offset word (the inflater stops at the member end); boot 80010000 reads the 48-byte table and the file by its ISO record size. Census: always the member length (the next offset rounded up to 4)",
+   "role": "overlay k gzip member size",
+   "unit": "bytes"
+  }
+ ]
+}

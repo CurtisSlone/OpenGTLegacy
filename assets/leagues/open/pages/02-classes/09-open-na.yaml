@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-open-na
+name: "NA Cup"
+entry:
+  aspiration: na
+  power_hp: { max: 250 }
+opponents:
+  pace_s: [103, 112]
+races:
+  - laps: 2
+    courses: [gt4-suzuka-east, gt2-laguna, gt3-laguna, gt1-short]
+  - laps: 2
+    courses: [gt3-midfield, gt4-midfield, gt2-testline, gt1-testline]
+  - laps: 2
+    courses: [gt4-motegi-east, gt2-circuit, gt1-circuit, gt3-grandvalley]
+  - laps: 2
+    courses: [gt1-rev-highway, gt2-rhighway, gt3-r-route5-dry, gt4-r-route5]
+  - laps: 2
+    courses: [gt2-new_parmas, gt3-apricot, gt4-apricot, gt1-mountain]
+pays: [3000, 1800, 1200, 800, 600, 400]
+title_bonus: 12000
+prize:
+  cars: [gt4-toyt0004, gt3-ty0037, gt2-t2cyn]

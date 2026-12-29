@@ -1,0 +1,18 @@
+[package]
+name = "modern-core"
+description = "The modern physics core: one car model in f64 and real units (engine, gearbox, tires, suspension, aero, collisions) stepped at a chosen rate, with its settings as named fields. The Amateur, Professional and Master profiles are this core with their own settings"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+profile-classic.workspace = true
+race.workspace = true
+classic-core.workspace = true
+engine-storage.workspace = true
+course.workspace = true
+libm.workspace = true
+
+[lints]
+workspace = true

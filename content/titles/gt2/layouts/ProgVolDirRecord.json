@@ -1,0 +1,73 @@
+{
+ "title": "gt2",
+ "name": "ProgVolDirRecord",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgVolDirRecord",
+ "fields": [
+  {
+   "name": "mtime",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "boot 80010228 (slot fill) and 800100E4 (path lookup) read +4, +6, +7..; no reader of +0..+3",
+   "role": "file time (Unix seconds)"
+  },
+  {
+   "name": "index",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "boot 80010228 (slot fill) and 800100E4 (path lookup) read +4, +6, +7..; a file: its index entry (the slot value); a directory: the record where its listing starts (800100E4: (index << 5) + D_800A94D0)",
+   "role": "entry or listing start",
+   "path": "title.program.prog_vol_dir_record.index"
+  },
+  {
+   "name": "is_dir",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "boot 80010228 (slot fill) and 800100E4 (path lookup) read +4, +6, +7..; 80010228 / 800100E4 test bit 0",
+   "role": "directory flag",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.program.prog_vol_dir_record.is_dir"
+  },
+  {
+   "name": "flags_mid",
+   "at": 6,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "boot 80010228 (slot fill) and 800100E4 (path lookup) read +4, +6, +7..; only bits 0 and 7 are tested; 0 in all records",
+   "role": "unused flag bits",
+   "bits": [
+    1,
+    6
+   ]
+  },
+  {
+   "name": "is_last",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "boot 80010228 (slot fill) and 800100E4 (path lookup) read +4, +6, +7..; 800100E4 stops the listing scan at bit 7",
+   "role": "last record of its listing",
+   "bits": [
+    7,
+    1
+   ],
+   "path": "title.program.prog_vol_dir_record.is_last"
+  },
+  {
+   "name": "name",
+   "at": 7,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "boot 80010228 (slot fill) and 800100E4 (path lookup) read +4, +6, +7..; 800100E4 compares +7 with the path part (8008CE10, up to the NUL); the zeros after the NUL are never compared",
+   "role": "name, NUL padded",
+   "len": 25,
+   "path": "title.program.prog_vol_dir_record.name"
+  }
+ ]
+}

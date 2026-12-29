@@ -1,0 +1,59 @@
+{
+ "title": "gt3",
+ "name": "Gt3StdbHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3StdbHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "\"STDB\": checkMagic is empty",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase StringsDataBase.unk_00",
+   "path": "",
+   "len": 4
+  },
+  {
+   "name": "count",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "strings",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase",
+   "path": "title.database.stdb_header.count"
+  },
+  {
+   "name": "char_size",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "bytes per character (1; 0xFFFF on the multi-byte tables)",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase getLength",
+   "path": "title.database.stdb_header.char_size"
+  },
+  {
+   "name": "w0a",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase unk_0A: no access",
+   "path": ""
+  },
+  {
+   "name": "size",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "database size",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase getDataBaseSize",
+   "path": "title.database.stdb_header.size"
+  }
+ ]
+}

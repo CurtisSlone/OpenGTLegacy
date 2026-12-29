@@ -1,0 +1,67 @@
+{
+ "title": "gt2",
+ "name": "ProgDbSlots",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgDbSlots",
+ "fields": [
+  {
+   "name": "w564",
+   "at": 0,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "D_80092564..D_8009257F: resident globals next to the copy-descriptor lists; 0 in the file except as listed; no access found in this pass",
+   "role": "unknown"
+  },
+  {
+   "name": "db_main",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "D_80092564..D_8009257F: resident globals next to the copy-descriptor lists; 0 in the file except as listed; D_80092568: the loaded GTDT database; readers dereference it with the GTDT head shape (S_80092568_0: u16 +6 block count, s32 +8 offsets) and take +16 (ovl0 8004C6C0, ovl1 800101C4, ovl2 80010238)",
+   "role": "database address (runtime)",
+   "path": "title.program.prog_db_slots.db_main"
+  },
+  {
+   "name": "db_arcade",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "D_80092564..D_8009257F: resident globals next to the copy-descriptor lists; 0 in the file except as listed; D_8009256C: the arcade database pointer (80076864)",
+   "role": "arcade database address (runtime)",
+   "path": "title.program.prog_db_slots.db_arcade"
+  },
+  {
+   "name": "mode",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "D_80092564..D_8009257F: resident globals next to the copy-descriptor lists; 0 in the file except as listed; D_80092570: 80076ED0 compares it with 2 (then sets set-up +122 bit 6 and +121)",
+   "role": "database mode (runtime)",
+   "path": "title.program.prog_db_slots.mode"
+  },
+  {
+   "name": "w574",
+   "at": 16,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "D_80092564..D_8009257F: resident globals next to the copy-descriptor lists; 0 in the file except as listed; no access found in this pass",
+   "role": "unknown"
+  },
+  {
+   "name": "w578",
+   "at": 20,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "D_80092564..D_8009257F: resident globals next to the copy-descriptor lists; 0 in the file except as listed; no access found in this pass",
+   "role": "unknown"
+  },
+  {
+   "name": "w57c",
+   "at": 24,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "D_80092564..D_8009257F: resident globals next to the copy-descriptor lists; 0 in the file except as listed; no access found in this pass",
+   "role": "unknown"
+  }
+ ]
+}

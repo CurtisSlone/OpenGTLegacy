@@ -1,0 +1,89 @@
+{
+ "title": "gt3",
+ "name": "Gt3KanjiFileHeader",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3KanjiFileHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "\"KNJI\": not checked",
+   "unit": "",
+   "evidence": "gt3-decomp G001 kanjifile_relocate 0x00249CE8 (KanjiFontFile, KanjiFont), font_put_kanji 0x0024A6B0",
+   "path": "",
+   "len": 4
+  },
+  {
+   "name": "self",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0)",
+   "unit": "",
+   "evidence": "gt3-decomp G001 kanjifile_relocate 0x00249CE8 (KanjiFontFile, KanjiFont), font_put_kanji 0x0024A6B0",
+   "path": "title.font.kanji_file_header.self"
+  },
+  {
+   "name": "w08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "offset relocated when non-zero; 0",
+   "unit": "",
+   "evidence": "gt3-decomp G001 kanjifile_relocate 0x00249CE8 (KanjiFontFile, KanjiFont), font_put_kanji 0x0024A6B0",
+   "path": ""
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp G001 kanjifile_relocate 0x00249CE8 (KanjiFontFile, KanjiFont), font_put_kanji 0x0024A6B0 unk_0C: no access",
+   "path": ""
+  },
+  {
+   "name": "count",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "kanji font records",
+   "unit": "",
+   "evidence": "gt3-decomp G001 kanjifile_relocate 0x00249CE8 (KanjiFontFile, KanjiFont), font_put_kanji 0x0024A6B0",
+   "path": "title.font.kanji_file_header.count"
+  },
+  {
+   "name": "w12",
+   "at": 18,
+   "ty": "u16",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp G001 kanjifile_relocate 0x00249CE8 (KanjiFontFile, KanjiFont), font_put_kanji 0x0024A6B0 unk_12",
+   "path": ""
+  },
+  {
+   "name": "fonts",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "record offset table",
+   "unit": "bytes",
+   "evidence": "gt3-decomp G001 kanjifile_relocate 0x00249CE8 (KanjiFontFile, KanjiFont), font_put_kanji 0x0024A6B0",
+   "path": "title.font.kanji_file_header.fonts"
+  },
+  {
+   "name": "cluts",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "16-color CLUTs, 0x40 bytes each",
+   "unit": "bytes",
+   "evidence": "gt3-decomp G001 kanjifile_relocate 0x00249CE8 (KanjiFontFile, KanjiFont), font_put_kanji 0x0024A6B0",
+   "path": "title.font.kanji_file_header.cluts"
+  }
+ ]
+}

@@ -1,0 +1,646 @@
+{
+ "title": "gt2",
+ "name": "TexArcLogoIndex",
+ "size": 256,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexArcLogoIndex",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "no reader found: 80016CA4 indexes the offsets directly; 800136DC streams the file whole (slot 10)",
+   "role": "member count (63)"
+  },
+  {
+   "name": "offset0",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 0",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset0"
+  },
+  {
+   "name": "offset1",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 1",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset1"
+  },
+  {
+   "name": "offset2",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 2",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset2"
+  },
+  {
+   "name": "offset3",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 3",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset3"
+  },
+  {
+   "name": "offset4",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 4",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset4"
+  },
+  {
+   "name": "offset5",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 5",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset5"
+  },
+  {
+   "name": "offset6",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 6",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset6"
+  },
+  {
+   "name": "offset7",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 7",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset7"
+  },
+  {
+   "name": "offset8",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 8",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset8"
+  },
+  {
+   "name": "offset9",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 9",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset9"
+  },
+  {
+   "name": "offset10",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 10",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset10"
+  },
+  {
+   "name": "offset11",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 11",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset11"
+  },
+  {
+   "name": "offset12",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 12",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset12"
+  },
+  {
+   "name": "offset13",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 13",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset13"
+  },
+  {
+   "name": "offset14",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 14",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset14"
+  },
+  {
+   "name": "offset15",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 15",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset15"
+  },
+  {
+   "name": "offset16",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 16",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset16"
+  },
+  {
+   "name": "offset17",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 17",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset17"
+  },
+  {
+   "name": "offset18",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 18",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset18"
+  },
+  {
+   "name": "offset19",
+   "at": 80,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 19",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset19"
+  },
+  {
+   "name": "offset20",
+   "at": 84,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 20",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset20"
+  },
+  {
+   "name": "offset21",
+   "at": 88,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 21",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset21"
+  },
+  {
+   "name": "offset22",
+   "at": 92,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 22",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset22"
+  },
+  {
+   "name": "offset23",
+   "at": 96,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 23",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset23"
+  },
+  {
+   "name": "offset24",
+   "at": 100,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 24",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset24"
+  },
+  {
+   "name": "offset25",
+   "at": 104,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 25",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset25"
+  },
+  {
+   "name": "offset26",
+   "at": 108,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 26",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset26"
+  },
+  {
+   "name": "offset27",
+   "at": 112,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 27",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset27"
+  },
+  {
+   "name": "offset28",
+   "at": 116,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 28",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset28"
+  },
+  {
+   "name": "offset29",
+   "at": 120,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 29",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset29"
+  },
+  {
+   "name": "offset30",
+   "at": 124,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 30",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset30"
+  },
+  {
+   "name": "offset31",
+   "at": 128,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 31",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset31"
+  },
+  {
+   "name": "offset32",
+   "at": 132,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 32",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset32"
+  },
+  {
+   "name": "offset33",
+   "at": 136,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 33",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset33"
+  },
+  {
+   "name": "offset34",
+   "at": 140,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 34",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset34"
+  },
+  {
+   "name": "offset35",
+   "at": 144,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 35",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset35"
+  },
+  {
+   "name": "offset36",
+   "at": 148,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 36",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset36"
+  },
+  {
+   "name": "offset37",
+   "at": 152,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 37",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset37"
+  },
+  {
+   "name": "offset38",
+   "at": 156,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 38",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset38"
+  },
+  {
+   "name": "offset39",
+   "at": 160,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 39",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset39"
+  },
+  {
+   "name": "offset40",
+   "at": 164,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 40",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset40"
+  },
+  {
+   "name": "offset41",
+   "at": 168,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 41",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset41"
+  },
+  {
+   "name": "offset42",
+   "at": 172,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 42",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset42"
+  },
+  {
+   "name": "offset43",
+   "at": 176,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 43",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset43"
+  },
+  {
+   "name": "offset44",
+   "at": 180,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 44",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset44"
+  },
+  {
+   "name": "offset45",
+   "at": 184,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 45",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset45"
+  },
+  {
+   "name": "offset46",
+   "at": 188,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 46",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset46"
+  },
+  {
+   "name": "offset47",
+   "at": 192,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 47",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset47"
+  },
+  {
+   "name": "offset48",
+   "at": 196,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 48",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset48"
+  },
+  {
+   "name": "offset49",
+   "at": 200,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 49",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset49"
+  },
+  {
+   "name": "offset50",
+   "at": 204,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 50",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset50"
+  },
+  {
+   "name": "offset51",
+   "at": 208,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 51",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset51"
+  },
+  {
+   "name": "offset52",
+   "at": 212,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 52",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset52"
+  },
+  {
+   "name": "offset53",
+   "at": 216,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 53",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset53"
+  },
+  {
+   "name": "offset54",
+   "at": 220,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 54",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset54"
+  },
+  {
+   "name": "offset55",
+   "at": 224,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 55",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset55"
+  },
+  {
+   "name": "offset56",
+   "at": 228,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 56",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset56"
+  },
+  {
+   "name": "offset57",
+   "at": 232,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 57",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset57"
+  },
+  {
+   "name": "offset58",
+   "at": 236,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 58",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset58"
+  },
+  {
+   "name": "offset59",
+   "at": 240,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 59",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset59"
+  },
+  {
+   "name": "offset60",
+   "at": 244,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 60",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset60"
+  },
+  {
+   "name": "offset61",
+   "at": 248,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 61",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset61"
+  },
+  {
+   "name": "offset62",
+   "at": 252,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl2 80016CA4: tim = base + base[1 + member]",
+   "role": "byte offset of logo TIM 62",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_logo_index.offset62"
+  }
+ ]
+}

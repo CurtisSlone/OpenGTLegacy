@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "SystemPaintCount",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/SystemPaintCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 80069FB8 fills the header slots +0x18..+0x44 with the sections (legacy COURSE-FORMAT.md 13); +0x28 one paint list per body: u8 n, n x 2 bytes (CAR-FORMAT.md 2.5; GTMENU 800320C0)",
+   "role": "paints of this body",
+   "path": "title.gt1.system.system_paint_count.count"
+  }
+ ]
+}

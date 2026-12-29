@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "ReplayFreeBlock",
+ "size": 128,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayFreeBlock",
+ "fields": [
+  {
+   "name": "data",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "FAT entry 1024 (free); no walk reaches it; 37 of 547 hold stale bytes",
+   "role": "free data block",
+   "len": 128
+  }
+ ]
+}

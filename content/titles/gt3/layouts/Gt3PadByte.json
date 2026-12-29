@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3PadByte",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3PadByte",
+ "fields": [
+  {
+   "name": "zero",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "zero padding to a 4-, 16- or 64-byte boundary (or after a program's end op)",
+   "unit": "",
+   "evidence": "no reader: every structure's reader stops before it (offsets and counts skip it); 0 everywhere",
+   "path": ""
+  }
+ ]
+}

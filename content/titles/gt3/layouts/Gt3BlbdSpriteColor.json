@@ -1,0 +1,168 @@
+{
+ "title": "gt3",
+ "name": "Gt3BlbdSpriteColor",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BlbdSpriteColor",
+ "fields": [
+  {
+   "name": "r0",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.r0"
+  },
+  {
+   "name": "g0",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.g0"
+  },
+  {
+   "name": "b0",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.b0"
+  },
+  {
+   "name": "a0",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.a0"
+  },
+  {
+   "name": "r1",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.r1"
+  },
+  {
+   "name": "g1",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.g1"
+  },
+  {
+   "name": "b1",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.b1"
+  },
+  {
+   "name": "a1",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.a1"
+  },
+  {
+   "name": "r2",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.r2"
+  },
+  {
+   "name": "g2",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.g2"
+  },
+  {
+   "name": "b2",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.b2"
+  },
+  {
+   "name": "a2",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.a2"
+  },
+  {
+   "name": "r3",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.r3"
+  },
+  {
+   "name": "g3",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.g3"
+  },
+  {
+   "name": "b3",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.b3"
+  },
+  {
+   "name": "a3",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner color (0x80 = 1.0)",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.blbd_sprite_color.a3"
+  }
+ ]
+}

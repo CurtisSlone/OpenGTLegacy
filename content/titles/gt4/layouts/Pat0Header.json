@@ -1,0 +1,62 @@
+{
+ "title": "gt4",
+ "name": "Pat0Header",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt4/samples/Pat0Header",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Pat0",
+   "evidence": "census",
+   "path": "title.gt4.car.pat0_header.magic"
+  },
+  {
+   "name": "base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load address (0 on disc)",
+   "evidence": "00458238",
+   "path": "title.gt4.car.pat0_header.base"
+  },
+  {
+   "name": "zero_08",
+   "at": 8,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every file",
+   "evidence": "census (constant on every instance)",
+   "len": 8
+  },
+  {
+   "name": "paints",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "paint count",
+   "evidence": "00458238 (n = paints x patches)",
+   "path": "title.gt4.car.pat0_header.paints"
+  },
+  {
+   "name": "patches",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "patches per paint; offsets (u32, 0 none) follow at +0x20",
+   "evidence": "00458238",
+   "path": "title.gt4.car.pat0_header.patches"
+  },
+  {
+   "name": "zero_14",
+   "at": 20,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every file",
+   "evidence": "census (constant on every instance)",
+   "len": 12
+  }
+ ]
+}

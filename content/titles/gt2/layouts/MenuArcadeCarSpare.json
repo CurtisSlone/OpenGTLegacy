@@ -1,0 +1,240 @@
+{
+ "title": "gt2",
+ "name": "MenuArcadeCarSpare",
+ "size": 60,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcadeCarSpare",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "car ID (key)"
+  },
+  {
+   "name": "part_brake",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "brake part index (row of part table 0)"
+  },
+  {
+   "name": "part_brake_controller",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "brake_controller part index (row of part table 1)"
+  },
+  {
+   "name": "part_steer",
+   "at": 8,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "steer part index (row of part table 2)"
+  },
+  {
+   "name": "part_chassis",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "chassis part index (row of part table 3)"
+  },
+  {
+   "name": "part_lightweight",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "lightweight part index (row of part table 4)"
+  },
+  {
+   "name": "part_racing_modify",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "racing_modify part index (row of part table 5)"
+  },
+  {
+   "name": "part_engine",
+   "at": 16,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "engine part index (row of part table 6)"
+  },
+  {
+   "name": "part_port_polish",
+   "at": 18,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "port_polish part index (row of part table 7)"
+  },
+  {
+   "name": "part_engine_balance",
+   "at": 20,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "engine_balance part index (row of part table 8)"
+  },
+  {
+   "name": "part_displacement",
+   "at": 22,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "displacement part index (row of part table 9)"
+  },
+  {
+   "name": "part_computer",
+   "at": 24,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "computer part index (row of part table 10)"
+  },
+  {
+   "name": "part_na_tune",
+   "at": 26,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "na_tune part index (row of part table 11)"
+  },
+  {
+   "name": "part_turbo_kit",
+   "at": 28,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "turbo_kit part index (row of part table 12)"
+  },
+  {
+   "name": "part_drivetrain",
+   "at": 30,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "drivetrain part index (row of part table 13)"
+  },
+  {
+   "name": "part_flywheel",
+   "at": 32,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "flywheel part index (row of part table 14)"
+  },
+  {
+   "name": "part_clutch",
+   "at": 34,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "clutch part index (row of part table 15)"
+  },
+  {
+   "name": "part_propeller_shaft",
+   "at": 36,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "propeller_shaft part index (row of part table 16)"
+  },
+  {
+   "name": "part_lsd",
+   "at": 38,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "lsd part index (row of part table 17)"
+  },
+  {
+   "name": "part_gear",
+   "at": 40,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "gear part index (row of part table 18)"
+  },
+  {
+   "name": "part_suspension",
+   "at": 42,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "suspension part index (row of part table 19)"
+  },
+  {
+   "name": "part_intercooler",
+   "at": 44,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "intercooler part index (row of part table 20)"
+  },
+  {
+   "name": "part_muffler",
+   "at": 46,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "muffler part index (row of part table 21)"
+  },
+  {
+   "name": "part_tires_front",
+   "at": 48,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "tires_front part index (row of part table 22)"
+  },
+  {
+   "name": "part_tires_rear",
+   "at": 50,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "tires_rear part index (row of part table 23)"
+  },
+  {
+   "name": "part_asc",
+   "at": 52,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "asc part index (row of part table 24)"
+  },
+  {
+   "name": "part_tcs",
+   "at": 54,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "tcs part index (row of part table 25)"
+  },
+  {
+   "name": "part_wheel",
+   "at": 56,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "wheel part index (row of part table 26)"
+  },
+  {
+   "name": "w3a",
+   "at": 58,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader: arcade database block 33; holders of the arcade database pointer D_8009256C are 80076864 (entry 32 only), 800767D0 (block 31), 80076D14 / 80076D98 (set) and 80076E2C (getter, no caller); part tables go through D_80092574 (80076E3C, types 0..29). Same cars as block 32; differs at +0x30 / +0x32 (tire parts) in 37 of 63 records",
+   "role": "unread (the GT-mode maker slot)"
+  }
+ ]
+}

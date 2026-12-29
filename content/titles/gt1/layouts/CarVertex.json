@@ -1,0 +1,46 @@
+{
+ "title": "gt1",
+ "name": "CarVertex",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/CarVertex",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): lwc2 of the vertex words by the 9-bit face indices; 8001FCA0 / the box give the unit",
+   "role": "vertex x",
+   "unit": "model units (LOD scale)",
+   "path": "title.car_lod.vertex.x"
+  },
+  {
+   "name": "y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): lwc2 of the vertex words by the 9-bit face indices; 8001FCA0 / the box give the unit",
+   "role": "vertex y",
+   "unit": "model units (LOD scale)",
+   "path": "title.car_lod.vertex.y"
+  },
+  {
+   "name": "z",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN body draw face loops 80072528 (near-clip copy 800743A0): lwc2 of the vertex words by the 9-bit face indices; 8001FCA0 / the box give the unit",
+   "role": "vertex z",
+   "unit": "model units (LOD scale)",
+   "path": "title.car_lod.vertex.z"
+  },
+  {
+   "name": "w",
+   "at": 6,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "loaded as two words into a GTE vector (lwc2 VXY / VZ): the GTE takes VZ from the low half only; 0 on all",
+   "role": "unread"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "title": "gt4",
+ "name": "PmbElement",
+ "size": 108,
+ "samples": "$GTL_SAMPLES/gt4/samples/PmbElement",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "role": "name, NUL padded",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "len": 64,
+   "path": "title.gt4.misc.pmb_element.name"
+  },
+  {
+   "name": "kind",
+   "at": 64,
+   "ty": "u16",
+   "status": "p",
+   "role": "parts: bit 0 image, 1 colors, 2 text, 3 alternative, more bits blend / bevel / focus",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_element.kind"
+  },
+  {
+   "name": "flags",
+   "at": 66,
+   "ty": "u16",
+   "status": "p",
+   "role": "flags (bits 0..1 a widget)",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_element.flags"
+  },
+  {
+   "name": "x",
+   "at": 68,
+   "ty": "f32",
+   "status": "p",
+   "role": "x",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_element.x"
+  },
+  {
+   "name": "y",
+   "at": 72,
+   "ty": "f32",
+   "status": "p",
+   "role": "y",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_element.y"
+  },
+  {
+   "name": "z",
+   "at": 76,
+   "ty": "f32",
+   "status": "p",
+   "role": "z",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_element.z"
+  },
+  {
+   "name": "w",
+   "at": 80,
+   "ty": "f32",
+   "status": "p",
+   "role": "w",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_element.w"
+  },
+  {
+   "name": "h",
+   "at": 84,
+   "ty": "f32",
+   "status": "p",
+   "role": "h",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.misc.pmb_element.h"
+  },
+  {
+   "name": "widget_class",
+   "at": 88,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the widget class word",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_element.widget_class"
+  },
+  {
+   "name": "alt",
+   "at": 92,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the alternative element",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_element.alt"
+  },
+  {
+   "name": "image",
+   "at": 96,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the image reference",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_element.image"
+  },
+  {
+   "name": "colors",
+   "at": 100,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the corner colors",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_element.colors"
+  },
+  {
+   "name": "text",
+   "at": 104,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the text style",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_element.text"
+  }
+ ]
+}

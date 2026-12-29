@@ -1,0 +1,84 @@
+{
+ "title": "gt4",
+ "name": "Rnw4Table4",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4Table4",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "lamp kind 0..3: selects the Env0 lamp parameters at +0x11C + 0x80 kind (cone, falloff)",
+   "evidence": "0038E7C8 (car lighting from course lamps; the env pointer is its $17) 0x38E9B0 (sll 7, + 0x120)",
+   "path": "title.gt4.runway.rnw4_table4.kind"
+  },
+  {
+   "name": "dir_x",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp axis (dot with the lamp-to-car vector, against the kind cone; (0, 1, 0) on the records seen)",
+   "evidence": "0038E7C8 (car lighting from course lamps; the env pointer is its $17) 0x38EA7C..0x38EA98",
+   "path": "title.gt4.runway.rnw4_table4.dir_x"
+  },
+  {
+   "name": "dir_y",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp axis (dot with the lamp-to-car vector, against the kind cone; (0, 1, 0) on the records seen)",
+   "evidence": "0038E7C8 (car lighting from course lamps; the env pointer is its $17) 0x38EA7C..0x38EA98",
+   "path": "title.gt4.runway.rnw4_table4.dir_y"
+  },
+  {
+   "name": "dir_z",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp axis (dot with the lamp-to-car vector, against the kind cone; (0, 1, 0) on the records seen)",
+   "evidence": "0038E7C8 (car lighting from course lamps; the env pointer is its $17) 0x38EA7C..0x38EA98",
+   "path": "title.gt4.runway.rnw4_table4.dir_z"
+  },
+  {
+   "name": "pos_x",
+   "at": 16,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "lamp position",
+   "evidence": "0038E7C8 (car lighting from course lamps; the env pointer is its $17) 0x38E9D8..0x38E9F4 (car - lamp)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_table4.pos_x"
+  },
+  {
+   "name": "pos_y",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "lamp position",
+   "evidence": "0038E7C8 (car lighting from course lamps; the env pointer is its $17) 0x38E9D8..0x38E9F4 (car - lamp)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_table4.pos_y"
+  },
+  {
+   "name": "pos_z",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "lamp position",
+   "evidence": "0038E7C8 (car lighting from course lamps; the env pointer is its $17) 0x38E9D8..0x38E9F4 (car - lamp)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_table4.pos_z"
+  },
+  {
+   "name": "on",
+   "at": 28,
+   "ty": "f32",
+   "status": "p",
+   "role": "0 = the lamp adds full strength (1.0) without the distance law; 1.0 on every record",
+   "evidence": "0038E7C8 (car lighting from course lamps; the env pointer is its $17) 0x38E9B4 (c.eq.s 0)",
+   "path": "title.gt4.runway.rnw4_table4.on"
+  }
+ ],
+ "note": "course lamps (lasvegas, paris_rally x2, route5 x4, ss_fremont, ss_shibuya), lit onto the cars near them"
+}

@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "AdCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/AdCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "record count of the list that follows",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "path": "title.gt4.ai.ad_count.count"
+  }
+ ]
+}

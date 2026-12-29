@@ -1,0 +1,182 @@
+# The makers of cars an edition adds (another disc's cars beside GT2's own) where no rule names them. Read when an
+# edition is installed and by the lists that show its cars. GT2's own cars, the installed Makers record and the
+# dealers do not use it.
+#
+# Sections (schema: content/assets/src/insert.rs): new_makers (the makers makers.yaml does not have: id, name,
+# kind, parent, country, note), makers (an edition's car, gt2-<code>~<tag>, to its maker: a maker of makers.yaml
+# or of new_makers).
+#
+# The two Vision K/2 cars of A-Spec have no maker ("Other"): who made them is not known.
+
+version: 1
+
+new_makers:
+  - id: arrows
+    name: Arrows
+    kind: maker
+    country: gb
+
+  - id: bar
+    name: BAR
+    kind: maker
+    country: gb
+
+  - id: benetton
+    name: Benetton
+    kind: maker
+    country: it
+
+  - id: bitter
+    name: Bitter
+    kind: maker
+    country: de
+
+  - id: brun
+    name: Brun
+    kind: maker
+    country: ch
+
+  - id: ferrari
+    name: Ferrari
+    kind: maker
+    country: it
+
+  - id: gm
+    name: GM
+    kind: maker
+    country: us
+
+  - id: jordan
+    name: Jordan
+    kind: maker
+    country: ie
+
+  - id: lamborghini
+    name: Lamborghini
+    kind: maker
+    country: it
+
+  - id: lotec
+    name: Lotec
+    kind: maker
+    country: de
+
+  - id: mclaren
+    name: McLaren
+    kind: maker
+    country: gb
+
+  - id: minardi
+    name: Minardi
+    kind: maker
+    country: it
+
+  - id: nimrod
+    name: Nimrod
+    kind: maker
+    country: gb
+
+  - id: porsche
+    name: Porsche
+    kind: maker
+    country: de
+
+  - id: prost
+    name: Prost
+    kind: maker
+    country: fr
+
+  - id: quaife
+    name: Quaife
+    kind: maker
+    country: gb
+
+  - id: sauber
+    name: Sauber
+    kind: maker
+    country: ch
+
+  - id: sintura
+    name: Sintura
+    kind: maker
+    country: gb
+
+  - id: stewart
+    name: Stewart
+    kind: maker
+    country: gb
+
+  - id: williams
+    name: Williams
+    kind: maker
+    country: gb
+
+makers:
+  gt2-a442r~aspec: alpine  # Renault-Alpine A442B
+  gt2-aa20r~aspec: arrows  # Arrows A20
+  gt2-ld12n~aspec: aston-martin  # DB7 V12 Vantage
+  gt2-ld12r~aspec: aston-martin  # DB7 V12 Vantage
+  gt2-ld1vn~aspec: aston-martin  # DB7 V12 Vantage Volante
+  gt2-ld1vr~aspec: aston-martin  # DB7 V12 Vantage Volante
+  gt2-ld7lr~aspec: aston-martin  # DB7 GT1 LM '95
+  gt2-ldtwn~aspec: aston-martin  # TWR DB7 V12
+  gt2-br01r~aspec: bar  # BAR 01
+  gt2-frb9r~aspec: benetton  # Benetton B199
+  gt2-iobtr~aspec: bitter  # Bitter GT1 '98
+  gt2-gbbpr~aspec: bmw  # BP-Trampio BMW
+  gt2-gbbps~aspec: bmw  # BP-Trampio BMW
+  gt2-gbgbr~aspec: bmw  # Garage Du Bac M3 ST
+  gt2-sb91r~aspec: brun  # Brun C91
+  gt2-ccaar~aspec: chevrolet  # Advance Auto Camaro GT
+  gt2-ccspr~aspec: chevrolet  # Speedway Corvette
+  gt2-if35n~aspec: ferrari  # Ferrari 355 F1 Berlinetta
+  gt2-if40n~aspec: ferrari  # Ferrari F40
+  gt2-if50n~aspec: ferrari  # Ferrari F50
+  gt2-if99r~aspec: ferrari  # Ferrari F399
+  gt2-ifjgr~aspec: ferrari  # Jim Gainer F355
+  gt2-ifymr~aspec: ferrari  # Yellow Magic F355 GT
+  gt2-efzcr~aspec: ford  # Zakspeed Capri Turbo
+  gt2-uftvr~aspec: ford  # Valvoline Taurus Stock Car
+  gt2-uev1n~aspec: gm  # GM EV1
+  gt2-hj99r~aspec: jordan  # Jordan 199
+  gt2-gtcln~aspec: lamborghini  # Lamborghini Cala
+  gt2-gtd9r~aspec: lamborghini  # JLOC Diablo GT-1
+  gt2-il03r~aspec: lancia  # Rosso Lancia 037
+  gt2-gmc1n~aspec: lotec  # Lotec C1000
+  gt2-a2crr~aspec: mazda  # Castrol SFR RX-7
+  gt2-a2okr~aspec: mazda  # Okura RX-7
+  gt2-a767r~aspec: mazda  # NWB Mazda 767B
+  gt2-amikr~aspec: mazda  # Kageisen RE MX-5 Miata
+  gt2-gm14r~aspec: mclaren  # Mercedes-McLaren MP4/14
+  gt2-umf1r~aspec: mclaren  # McLaren F1 GTR Race Car
+  gt2-umskr~aspec: mclaren  # SOK McLaren F1 GTR
+  gt2-um01r~aspec: minardi  # Minardi M01
+  gt2-m2emr~aspec: mitsubishi  # Eimei Auto Mirage
+  gt2-ldnmr~aspec: nimrod  # Nimrod NRA/C2
+  gt2-n10an~aspec: nissan  # Datsun 100A Cherry Deluxe
+  gt2-n2alr~aspec: nissan  # ALTA Racing Team Silvia
+  gt2-n2ger~aspec: nissan  # Endless Advan GT-R
+  gt2-n2hrr~aspec: nissan  # Hirano MS BP R32 GTS-M
+  gt2-n2iar~aspec: nissan  # I.A.Tec Silvia
+  gt2-gtp9r~aspec: porsche  # STP Taisan Advan GT3R
+  gt2-fp02r~aspec: prost  # Prost AP02
+  gt2-bqr4n~aspec: quaife  # Quaife R4 GTS Road Car
+  gt2-bqr4r~aspec: quaife  # Quaife R4 GTS
+  gt2-frsfr~aspec: renault  # SiFo Spider Ver.GT
+  gt2-buppr~aspec: ruf  # S.Beddor CTR 2 Sport
+  gt2-gsm9r~aspec: sauber  # Kouros Sauber C9
+  gt2-sc18r~aspec: sauber  # Sauber C18
+  gt2-bs99r~aspec: sintura  # Sintura S99 GT1
+  gt2-bsf3r~aspec: stewart  # Stewart SF3
+  gt2-cultr~aspec: suzuki  # Cultus Pikes Peak Version
+  gt2-escur~aspec: suzuki  # Escudo Pikes Peak Version
+  gt2-t2atr~aspec: toyota  # Auto Let TOM'S Celica
+  gt2-t2ksr~aspec: toyota  # Kosei Celica
+  gt2-t2nsr~aspec: toyota  # ESSO Tiger Supra
+  gt2-t2rmr~aspec: toyota  # RMK Reitoumen Supra
+  gt2-t2ser~aspec: toyota  # ESSO Tiger Supra
+  gt2-t2skr~aspec: toyota  # Matsukiyo TOM'S Supra
+  gt2-t2smr~aspec: toyota  # FK/Massimo Cerumo Supra
+  gt2-tccar~aspec: toyota  # Wise Sports Cavalier
+  gt2-tscdr~aspec: toyota  # cdmaOne Cerumo Supra
+  gt2-fw21r~aspec: williams  # Williams FW21

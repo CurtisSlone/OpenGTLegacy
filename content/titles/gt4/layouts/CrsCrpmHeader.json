@@ -1,0 +1,240 @@
+{
+ "title": "gt4",
+ "name": "CrsCrpmHeader",
+ "size": 192,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsCrpmHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'CRPM'",
+   "evidence": "003C65E8 (CRPM relocate)",
+   "path": "title.gt4.course.crs_crpm_header.tag"
+  },
+  {
+   "name": "load_base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load base (0 on disc)",
+   "evidence": "003C65E8 (CRPM relocate)",
+   "unit": "address",
+   "path": "title.gt4.course.crs_crpm_header.load_base"
+  },
+  {
+   "name": "word_08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 on all 15",
+   "evidence": "census (constant on every instance)"
+  },
+  {
+   "name": "used",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "bytes used",
+   "evidence": "census",
+   "path": "title.gt4.course.crs_crpm_header.used"
+  },
+  {
+   "name": "zero_10",
+   "at": 16,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 on all 15",
+   "evidence": "census (constant on every instance)"
+  },
+  {
+   "name": "model_set",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of an MDLS",
+   "evidence": "003C65E8 (CRPM relocate): +0x14 -> 00454410, then 0x454798",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_crpm_header.model_set"
+  },
+  {
+   "name": "table_a_n",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table A count",
+   "evidence": "003C65E8 (CRPM relocate) (loop bound +0x18)",
+   "path": "title.gt4.course.crs_crpm_header.table_a_n"
+  },
+  {
+   "name": "table_a",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of table A (64-byte records, each relocated by 0x3C6718)",
+   "evidence": "003C65E8 (CRPM relocate)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_crpm_header.table_a"
+  },
+  {
+   "name": "table_b_n",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table B count",
+   "evidence": "003C65E8 (CRPM relocate) (loop bound +0x20)",
+   "path": "title.gt4.course.crs_crpm_header.table_b_n"
+  },
+  {
+   "name": "table_b",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of table B (16-byte records, each relocated by 0x3C67A8)",
+   "evidence": "003C65E8 (CRPM relocate)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_crpm_header.table_b"
+  },
+  {
+   "name": "area_x0",
+   "at": 40,
+   "ty": "f32",
+   "status": "p",
+   "role": "photo area box: x min (an empty box means +-500 m)",
+   "evidence": "00370640 / 00370960 (photo mode: +0x28..+0x34 a box, replaced by +-500 when x1 <= x0 or z1 <= z0, then clamped by +0x4C..+0x58)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.area_x0"
+  },
+  {
+   "name": "area_z0",
+   "at": 44,
+   "ty": "f32",
+   "status": "p",
+   "role": "photo area box: z min",
+   "evidence": "00370640 / 00370960 (photo mode: +0x28..+0x34 a box, replaced by +-500 when x1 <= x0 or z1 <= z0, then clamped by +0x4C..+0x58)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.area_z0"
+  },
+  {
+   "name": "area_x1",
+   "at": 48,
+   "ty": "f32",
+   "status": "p",
+   "role": "photo area box: x max",
+   "evidence": "00370640 / 00370960 (photo mode: +0x28..+0x34 a box, replaced by +-500 when x1 <= x0 or z1 <= z0, then clamped by +0x4C..+0x58)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.area_x1"
+  },
+  {
+   "name": "area_z1",
+   "at": 52,
+   "ty": "f32",
+   "status": "p",
+   "role": "photo area box: z max",
+   "evidence": "00370640 / 00370960 (photo mode: +0x28..+0x34 a box, replaced by +-500 when x1 <= x0 or z1 <= z0, then clamped by +0x4C..+0x58)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.area_z1"
+  },
+  {
+   "name": "start_x",
+   "at": 56,
+   "ty": "f32",
+   "status": "p",
+   "role": "start pose: point a x",
+   "evidence": "0036FAE8 (photo mode setup: reads +0x38 / +0x3C, +0x40 / +0x44 as two points, +0x48 alone)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.start_x"
+  },
+  {
+   "name": "start_z",
+   "at": 60,
+   "ty": "f32",
+   "status": "p",
+   "role": "start pose: point a z",
+   "evidence": "0036FAE8 (photo mode setup: reads +0x38 / +0x3C, +0x40 / +0x44 as two points, +0x48 alone)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.start_z"
+  },
+  {
+   "name": "look_x",
+   "at": 64,
+   "ty": "f32",
+   "status": "p",
+   "role": "start pose: point b x",
+   "evidence": "0036FAE8 (photo mode setup: reads +0x38 / +0x3C, +0x40 / +0x44 as two points, +0x48 alone)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.look_x"
+  },
+  {
+   "name": "look_z",
+   "at": 68,
+   "ty": "f32",
+   "status": "p",
+   "role": "start pose: point b z",
+   "evidence": "0036FAE8 (photo mode setup: reads +0x38 / +0x3C, +0x40 / +0x44 as two points, +0x48 alone)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.look_z"
+  },
+  {
+   "name": "start_heading",
+   "at": 72,
+   "ty": "f32",
+   "status": "p",
+   "role": "start pose: angle (-177 .. 179)",
+   "evidence": "0036FAE8 (photo mode setup: reads +0x38 / +0x3C, +0x40 / +0x44 as two points, +0x48 alone)",
+   "unit": "deg",
+   "path": "title.gt4.course.crs_crpm_header.start_heading"
+  },
+  {
+   "name": "bound_x0",
+   "at": 76,
+   "ty": "f32",
+   "status": "p",
+   "role": "clamp box: x min",
+   "evidence": "003702E8 (returns (+0x4C, +0x54) or (+0x50, +0x58) by its flag), 00370640, 0036FAE8",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.bound_x0"
+  },
+  {
+   "name": "bound_z0",
+   "at": 80,
+   "ty": "f32",
+   "status": "p",
+   "role": "clamp box: z min",
+   "evidence": "003702E8 (returns (+0x4C, +0x54) or (+0x50, +0x58) by its flag), 00370640, 0036FAE8",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.bound_z0"
+  },
+  {
+   "name": "bound_x1",
+   "at": 84,
+   "ty": "f32",
+   "status": "p",
+   "role": "clamp box: x max",
+   "evidence": "003702E8 (returns (+0x4C, +0x54) or (+0x50, +0x58) by its flag), 00370640, 0036FAE8",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.bound_x1"
+  },
+  {
+   "name": "bound_z1",
+   "at": 88,
+   "ty": "f32",
+   "status": "p",
+   "role": "clamp box: z max",
+   "evidence": "003702E8 (returns (+0x4C, +0x54) or (+0x50, +0x58) by its flag), 00370640, 0036FAE8",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_header.bound_z1"
+  },
+  {
+   "name": "zero_5c",
+   "at": 92,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on all 15",
+   "evidence": "census (constant on every instance)",
+   "len": 100
+  }
+ ],
+ "note": "15 photo stages; table A starts at 0xC0"
+}

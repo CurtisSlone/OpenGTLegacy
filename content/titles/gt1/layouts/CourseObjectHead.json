@@ -1,0 +1,24 @@
+{
+ "title": "gt1",
+ "name": "CourseObjectHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseObjectHead",
+ "fields": [
+  {
+   "name": "levels",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "object LODs 80024830 / 80024884 and the LOD pick 80070810 lhu +0",
+   "role": "LOD level count"
+  },
+  {
+   "name": "hi",
+   "at": 2,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "every reader takes +0 as a halfword (80024858, 8006EA28, 800248D4, 80070854); 0 on all",
+   "role": "high half (not read)"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "title": "gt2",
+ "name": "TroVisEntry",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroVisEntry",
+ "fields": [
+  {
+   "name": "section",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002009C (& 0x3FFF)",
+   "role": "visible section",
+   "bits": [
+    0,
+    14
+   ],
+   "path": "title.course.tro_vis_entry.section"
+  },
+  {
+   "name": "level",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002009C (>> 14: 0..2 full, 3 glows only unless replay)",
+   "role": "level",
+   "bits": [
+    14,
+    2
+   ],
+   "path": "title.course.tro_vis_entry.level"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtseHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtseHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "\"GTSE\"",
+   "unit": "",
+   "evidence": "gt3-decomp T469 sound effects (the se.inf codes index the INST zones; T468 SoundProgram); Rev sound.md \"GTSE\"",
+   "path": "",
+   "len": 4
+  },
+  {
+   "name": "version",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "role": "1",
+   "unit": "",
+   "evidence": "gt3-decomp T469 sound effects (the se.inf codes index the INST zones; T468 SoundProgram); Rev sound.md \"GTSE\"",
+   "path": ""
+  },
+  {
+   "name": "base",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0)",
+   "unit": "",
+   "evidence": "gt3-decomp T469 sound effects (the se.inf codes index the INST zones; T468 SoundProgram); Rev sound.md \"GTSE\"",
+   "path": "title.sound.gtse_header.base"
+  },
+  {
+   "name": "count",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "effects (42)",
+   "unit": "",
+   "evidence": "gt3-decomp T469 sound effects (the se.inf codes index the INST zones; T468 SoundProgram); Rev sound.md \"GTSE\"",
+   "path": "title.sound.gtse_header.count"
+  }
+ ]
+}

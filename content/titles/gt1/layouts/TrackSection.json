@@ -1,0 +1,423 @@
+{
+ "title": "gt1",
+ "name": "TrackSection",
+ "size": 164,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackSection",
+ "fields": [
+  {
+   "name": "prev",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800246D4 (800247B8): prev index -> +4 pointer, 0xFFFF = none",
+   "role": "previous section index"
+  },
+  {
+   "name": "next",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800246D4 (800247DC): next index -> +8 pointer, 0xFFFF = none",
+   "role": "next section index"
+  },
+  {
+   "name": "prev_slot",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "filled by 800246D4; read 80023F54",
+   "role": "pointer slot: previous section"
+  },
+  {
+   "name": "next_slot",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "filled by 800246D4; read 80023F48, 80023FB0",
+   "role": "pointer slot: next section"
+  },
+  {
+   "name": "group_mask",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "scene draw 800251FC ORs it over the visible sections; 8002F76C draws instance group i when bit i is set",
+   "role": "instance groups shown with this section"
+  },
+  {
+   "name": "distance",
+   "at": 16,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "track distance 80023F74 80024114: the section's track distance at its start plane",
+   "role": "track distance at the start plane",
+   "unit": "course units"
+  },
+  {
+   "name": "weight_a",
+   "at": 20,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "track distance 80023F74 8002408C: weights the next plane's distance",
+   "role": "along-track weight (next plane)",
+   "unit": "1/4096"
+  },
+  {
+   "name": "weight_b",
+   "at": 22,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "track distance 80023F74 80023FF4: weights this plane's distance",
+   "role": "along-track weight (this plane)",
+   "unit": "1/4096"
+  },
+  {
+   "name": "plane_x",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "track distance 80023F74 80023FAC; 80023C9C copies it",
+   "role": "start plane point x",
+   "path": "",
+   "unit": "course units"
+  },
+  {
+   "name": "plane_y",
+   "at": 28,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "track distance 80023F74 80023FAC; 80023C9C copies it",
+   "role": "start plane point y",
+   "path": "",
+   "unit": "course units"
+  },
+  {
+   "name": "plane_z",
+   "at": 32,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "track distance 80023F74 80023FAC; 80023C9C copies it",
+   "role": "start plane point z",
+   "path": "",
+   "unit": "course units"
+  },
+  {
+   "name": "normal_x",
+   "at": 36,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80023EDC lh +0x24 / +0x26 / +0x28; 80023FD8 hands +0x24 to the dot 8006E9AC",
+   "role": "start plane normal x",
+   "unit": "1/4096"
+  },
+  {
+   "name": "normal_y",
+   "at": 38,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as normal_x",
+   "role": "start plane normal y",
+   "unit": "1/4096"
+  },
+  {
+   "name": "normal_z",
+   "at": 40,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as normal_x",
+   "role": "start plane normal z",
+   "unit": "1/4096"
+  },
+  {
+   "name": "normal_pad",
+   "at": 42,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the normal's readers take +0x24..+0x28 only: 80023EDC lh x3, the dot 8006E9AC lh +0 / +2 / +4; 0 on all",
+   "role": "pad"
+  },
+  {
+   "name": "radius",
+   "at": 44,
+   "ty": "i32",
+   "status": "p",
+   "evidence": "GT2 section radius; GT1 reader not found in this pass",
+   "role": "bounding radius",
+   "unit": "course units"
+  },
+  {
+   "name": "center_x",
+   "at": 48,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "nearest-section search 80023D0C (+0x30 / +0x34 / +0x38, >> 16 each); & 0xFFF00000 is the vertex origin (walls 800241FC)",
+   "role": "center x",
+   "path": "",
+   "unit": "course units"
+  },
+  {
+   "name": "center_y",
+   "at": 52,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "nearest-section search 80023D0C (+0x30 / +0x34 / +0x38, >> 16 each); & 0xFFF00000 is the vertex origin (walls 800241FC)",
+   "role": "center y",
+   "path": "",
+   "unit": "course units"
+  },
+  {
+   "name": "center_z",
+   "at": 56,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "nearest-section search 80023D0C (+0x30 / +0x34 / +0x38, >> 16 each); & 0xFFF00000 is the vertex origin (walls 800241FC)",
+   "role": "center z",
+   "path": "",
+   "unit": "course units"
+  },
+  {
+   "name": "lateral_0",
+   "at": 60,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "legacy (x, 0, z, 0) across the track; GT1 reader not found in this pass",
+   "role": "lateral vector 0"
+  },
+  {
+   "name": "lateral_1",
+   "at": 62,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "legacy (x, 0, z, 0) across the track; GT1 reader not found in this pass",
+   "role": "lateral vector 1"
+  },
+  {
+   "name": "lateral_2",
+   "at": 64,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "legacy (x, 0, z, 0) across the track; GT1 reader not found in this pass",
+   "role": "lateral vector 2"
+  },
+  {
+   "name": "lateral_3",
+   "at": 66,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "legacy (x, 0, z, 0) across the track; GT1 reader not found in this pass",
+   "role": "lateral vector 3"
+  },
+  {
+   "name": "box_hi_c0_x",
+   "at": 68,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "main view culling box corner 0 x",
+   "unit": "course units"
+  },
+  {
+   "name": "box_hi_c0_z",
+   "at": 72,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "main view culling box corner 0 z",
+   "unit": "course units"
+  },
+  {
+   "name": "box_hi_c1_x",
+   "at": 76,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "main view culling box corner 1 x",
+   "unit": "course units"
+  },
+  {
+   "name": "box_hi_c1_z",
+   "at": 80,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "main view culling box corner 1 z",
+   "unit": "course units"
+  },
+  {
+   "name": "box_hi_c2_x",
+   "at": 84,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "main view culling box corner 2 x",
+   "unit": "course units"
+  },
+  {
+   "name": "box_hi_c2_z",
+   "at": 88,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "main view culling box corner 2 z",
+   "unit": "course units"
+  },
+  {
+   "name": "box_hi_c3_x",
+   "at": 92,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "main view culling box corner 3 x",
+   "unit": "course units"
+  },
+  {
+   "name": "box_hi_c3_z",
+   "at": 96,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "main view culling box corner 3 z",
+   "unit": "course units"
+  },
+  {
+   "name": "box_hi_y0",
+   "at": 100,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "main view culling box y low",
+   "unit": "course units"
+  },
+  {
+   "name": "box_hi_y1",
+   "at": 104,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "main view culling box y high",
+   "unit": "course units"
+  },
+  {
+   "name": "box_lo_c0_x",
+   "at": 108,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "mirror view culling box corner 0 x",
+   "unit": "course units"
+  },
+  {
+   "name": "box_lo_c0_z",
+   "at": 112,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "mirror view culling box corner 0 z",
+   "unit": "course units"
+  },
+  {
+   "name": "box_lo_c1_x",
+   "at": 116,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "mirror view culling box corner 1 x",
+   "unit": "course units"
+  },
+  {
+   "name": "box_lo_c1_z",
+   "at": 120,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "mirror view culling box corner 1 z",
+   "unit": "course units"
+  },
+  {
+   "name": "box_lo_c2_x",
+   "at": 124,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "mirror view culling box corner 2 x",
+   "unit": "course units"
+  },
+  {
+   "name": "box_lo_c2_z",
+   "at": 128,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "mirror view culling box corner 2 z",
+   "unit": "course units"
+  },
+  {
+   "name": "box_lo_c3_x",
+   "at": 132,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "mirror view culling box corner 3 x",
+   "unit": "course units"
+  },
+  {
+   "name": "box_lo_c3_z",
+   "at": 136,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "mirror view culling box corner 3 z",
+   "unit": "course units"
+  },
+  {
+   "name": "box_lo_y0",
+   "at": 140,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "mirror view culling box y low",
+   "unit": "course units"
+  },
+  {
+   "name": "box_lo_y1",
+   "at": 144,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "scene draw 80025214 / 80025218 (+0x44 main pass, +0x6C mirror pass): corners k&3 as (x, z) i32 pairs, y from +0x20 (k&4 = 0) or +0x24, projected by 8006EB94 to pick the draw list",
+   "role": "mirror view culling box y high",
+   "unit": "course units"
+  },
+  {
+   "name": "low_mesh_slot",
+   "at": 148,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "800246D4 stores the low mesh address; 80010188 draws it on the mirror pass",
+   "role": "pointer slot: low mesh"
+  },
+  {
+   "name": "walls_slot",
+   "at": 152,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "800246D4; walls 800241DC",
+   "role": "pointer slot: walls"
+  },
+  {
+   "name": "grid_slot",
+   "at": 156,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "800246D4",
+   "role": "pointer slot: collision grid"
+  },
+  {
+   "name": "vis_slot",
+   "at": 160,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "800246D4",
+   "role": "pointer slot: visibility list"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "title": "gt2",
+ "name": "TexLogoPixels",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexLogoPixels",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8007BB68 returns nothing to its callers (8001AC20, 80016CA4)",
+   "role": "image block length in bytes (header + data)"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: the loaders pass their own x, y (8001AC20: 576, 164 / 165; 80016CA4: tpage column, row)",
+   "role": "image VRAM x"
+  },
+  {
+   "name": "y",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: the loaders pass their own x, y (8001AC20: 576, 164 / 165; 80016CA4: tpage column, row)",
+   "role": "image VRAM y"
+  },
+  {
+   "name": "w",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "read by the loader into its rect (LoadImage size, rule 2); also w << 2 = sprite width in pixels (p0+24 / +10)",
+   "role": "image width",
+   "unit": "16-bit VRAM words",
+   "path": "title.texture.tex_logo_pixels.w"
+  },
+  {
+   "name": "h",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "read by the loader into its rect (LoadImage size, rule 2); also the sprite height (p0+26 / +14)",
+   "role": "image height",
+   "unit": "lines",
+   "path": "title.texture.tex_logo_pixels.h"
+  }
+ ]
+}

@@ -1,0 +1,513 @@
+{
+ "title": "gt2",
+ "name": "MenuPageLinkEntry",
+ "size": 76,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuPageLinkEntry",
+ "fields": [
+  {
+   "name": "x0",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; hit test 8001D954 (x0 < x < x1), cursor center (x0 + x1) / 2 (8001E924, 8001E9D0, 8001D754), text placement (8001B9AC)",
+   "role": "left",
+   "unit": "px",
+   "path": "title.menu.menu_page_link_entry.x0"
+  },
+  {
+   "name": "y0",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; as x0 (rows)",
+   "role": "top",
+   "unit": "px",
+   "path": "title.menu.menu_page_link_entry.y0"
+  },
+  {
+   "name": "x1",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; as x0",
+   "role": "right",
+   "unit": "px",
+   "path": "title.menu.menu_page_link_entry.x1"
+  },
+  {
+   "name": "y1",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; as x0",
+   "role": "bottom",
+   "unit": "px",
+   "path": "title.menu.menu_page_link_entry.y1"
+  },
+  {
+   "name": "action",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; +8 & 0xFFFF: 8001B9AC draw switch (0..208), 80014380 action switch, 8001B6F0 enabled test, 8001D2CC (9 car list, 80 used-car list, 20..70 set an option), 8001D4E8 (9), 8001D554 (80)",
+   "role": "action code",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.menu.menu_page_link_entry.action"
+  },
+  {
+   "name": "flags_lo",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no holder tests bits 16-17 (the low 16 are masked off with 0xFFFF); 0 in all",
+   "role": "unused",
+   "bits": [
+    16,
+    2
+   ]
+  },
+  {
+   "name": "needs_unlock",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; action 0 only: 8001B680, 8001B6F0, 8001B9AC L29 test the unlock rule picked by +74 (8001915C)",
+   "role": "entry enabled only when unlocked (mode at +74)",
+   "bits": [
+    18,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.needs_unlock"
+  },
+  {
+   "name": "show_count",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 8001B9AC: draws the 8005DB00 count of the car code at +12 (badge 4 - n from D_8005090C, or a number); 8001B6F0: with bit 27 set the entry is disabled",
+   "role": "draw a count badge for the car code",
+   "bits": [
+    19,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.show_count"
+  },
+  {
+   "name": "show_mark",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 8001B9AC: mark from 80019634(code) (D_80050990 table); 8001B6F0 disables with bit 27",
+   "role": "draw the car code's mark",
+   "bits": [
+    20,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.show_mark"
+  },
+  {
+   "name": "show_value",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 8001B9AC: 800196C8(code) x 1000 / 1014 drawn as a number; 8001B6F0 disables with bit 27",
+   "role": "draw the car code's value",
+   "bits": [
+    21,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.show_value"
+  },
+  {
+   "name": "show_item",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 8001B9AC: 800196EC(code, byte +75 - 1) drawn as text; 8001B6F0 disables with bit 27",
+   "role": "draw item (+75) of the car code",
+   "bits": [
+    22,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.show_item"
+  },
+  {
+   "name": "show_owned",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 8001B9AC: 8005DB00 count == 1 draws the D_800509F0 badge, else a number; 8001B6F0 disables with bit 27",
+   "role": "draw the owned badge",
+   "bits": [
+    23,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.show_owned"
+  },
+  {
+   "name": "link",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 80014380: res = word +12 -> menu state +0x1BC (next page; 8001B3AC -> 8001D2CC); 8001D754 tests byte +11 bit 0 (the same bit) when moving the cursor",
+   "role": "selecting goes to the page at +12",
+   "bits": [
+    24,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.link"
+  },
+  {
+   "name": "default",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 8001D6CC: the first entry with bit 25 gets the cursor on page entry",
+   "role": "initial cursor",
+   "bits": [
+    25,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.default"
+  },
+  {
+   "name": "bit26",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no holder tests bit 26 (every test of +8 listed in the evidence above: bits 18-25, 27-31 and the low 16)",
+   "role": "unused flag (set on 3,037 entries)",
+   "bits": [
+    26,
+    1
+   ]
+  },
+  {
+   "name": "car_code",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; +12 is a car code text: 8001B9AC 800188B0 (strcmp against D_80050CA0), 80014380 80018608 / 8001973C / 80019B88 then strcpy to D_800C1900",
+   "role": "the entry names a car code at +12",
+   "bits": [
+    27,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.car_code"
+  },
+  {
+   "name": "event_code",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 80014380: 80013A28(+12) parses a code (2 letters matched in D_80050898, 3 digits, letter at +6) -> menu state +0x1C8",
+   "role": "the entry names an event code at +12",
+   "bits": [
+    28,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.event_code"
+  },
+  {
+   "name": "no_price",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; action 6 only: 8001B9AC L112 draws the price (800177D4(+16)) when bit 29 is clear",
+   "role": "hide the price",
+   "bits": [
+    29,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.no_price"
+  },
+  {
+   "name": "message",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 80014380: with bit 27, strcpy(+12) to D_800C1900 and message kind 3 (no car check)",
+   "role": "show the text at +12 as a message",
+   "bits": [
+    30,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.message"
+  },
+  {
+   "name": "dim",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 8001B9AC: r_s4 = bit 31, passed to every text draw (8001FC28, 8001FC64, 8001FBEC)",
+   "role": "text style flag",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.menu.menu_page_link_entry.dim"
+  },
+  {
+   "name": "page",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 80014380 (bit 24): *(s32 *)(+12) -> menu state +0x1BC, the next page (8001B3AC -> 8001D2CC -> 800211E8 member index)",
+   "role": "target page (gtmenudat member)",
+   "path": "title.menu.menu_page_link_entry.page"
+  },
+  {
+   "name": "rest_0",
+   "at": 16,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 0)"
+  },
+  {
+   "name": "rest_1",
+   "at": 18,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 1)"
+  },
+  {
+   "name": "rest_2",
+   "at": 20,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 2)"
+  },
+  {
+   "name": "rest_3",
+   "at": 22,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 3)"
+  },
+  {
+   "name": "rest_4",
+   "at": 24,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 4)"
+  },
+  {
+   "name": "rest_5",
+   "at": 26,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 5)"
+  },
+  {
+   "name": "rest_6",
+   "at": 28,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 6)"
+  },
+  {
+   "name": "rest_7",
+   "at": 30,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 7)"
+  },
+  {
+   "name": "rest_8",
+   "at": 32,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 8)"
+  },
+  {
+   "name": "rest_9",
+   "at": 34,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 9)"
+  },
+  {
+   "name": "rest_10",
+   "at": 36,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 10)"
+  },
+  {
+   "name": "rest_11",
+   "at": 38,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 11)"
+  },
+  {
+   "name": "rest_12",
+   "at": 40,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 12)"
+  },
+  {
+   "name": "rest_13",
+   "at": 42,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 13)"
+  },
+  {
+   "name": "rest_14",
+   "at": 44,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 14)"
+  },
+  {
+   "name": "rest_15",
+   "at": 46,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 15)"
+  },
+  {
+   "name": "rest_16",
+   "at": 48,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 16)"
+  },
+  {
+   "name": "rest_17",
+   "at": 50,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 17)"
+  },
+  {
+   "name": "rest_18",
+   "at": 52,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 18)"
+  },
+  {
+   "name": "rest_19",
+   "at": 54,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 19)"
+  },
+  {
+   "name": "rest_20",
+   "at": 56,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 20)"
+  },
+  {
+   "name": "rest_21",
+   "at": 58,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 21)"
+  },
+  {
+   "name": "rest_22",
+   "at": 60,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 22)"
+  },
+  {
+   "name": "rest_23",
+   "at": 62,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 23)"
+  },
+  {
+   "name": "rest_24",
+   "at": 64,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 24)"
+  },
+  {
+   "name": "rest_25",
+   "at": 66,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 25)"
+  },
+  {
+   "name": "rest_26",
+   "at": 68,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 26)"
+  },
+  {
+   "name": "rest_27",
+   "at": 70,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 27)"
+  },
+  {
+   "name": "rest_28",
+   "at": 72,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; no reader for these actions: +16 is read only for action 6 (MenuPageCarEntry), +12 as text only with bits 27 / 28 / 30 (not set here); action 1 entries carry a copy of a 12-byte sprite item here (writer left-over)",
+   "role": "unused (u16 28)"
+  },
+  {
+   "name": "unlock_mode",
+   "at": 74,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 8001B680 / 8001B6F0 / 8001B9AC, only for action 0 with bit 18 (10 link entries in data): 0 -> 8001915C(1), 1 -> 8001915C(0), other values disable; 0 elsewhere",
+   "role": "unlock rule",
+   "path": "title.menu.menu_page_link_entry.unlock_mode"
+  },
+  {
+   "name": "item",
+   "at": 75,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "the 76-byte entries go to D_801C2E40[0..63] (800214F8; at most 42 per page in data, the cap of 64 is never hit); holders: 800215B4 -> 8001B9AC (draw), 8001D2CC (page enter), 8001D4E8 / 8001D554 (find action 9 / 80), 8001D6CC (default cursor), 8001D754 / 8001D954 (cursor moves, hit test), 8001B6F0 / 8001B680 (enabled test); the selected entry -> 8001E328 -> 80014380 (action); stored entries D_800A8A58 + 4 / D_800A8A60 + 4 (800204EC, 80020A0C) and the cursor (8001E924, 8001E9D0) read the rectangle only; 8001B9AC (bit 22): 800196EC(code, item - 1), nothing drawn when 0; read only under bit 22 (set only on text entries); 0 elsewhere",
+   "role": "item number of the car code (1-based; 0 = none)",
+   "path": "title.menu.menu_page_link_entry.item"
+  }
+ ]
+}

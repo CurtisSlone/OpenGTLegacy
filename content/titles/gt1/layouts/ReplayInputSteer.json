@@ -1,0 +1,18 @@
+{
+ "title": "gt1",
+ "name": "ReplayInputSteer",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayInputSteer",
+ "fields": [
+  {
+   "name": "steer",
+   "at": 0,
+   "ty": "i8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) -> pad +0x53; 80020CC0: with flags bit 0, C+2 = -(v << 6) (Q12 steering command, 4096 = full: v = -64..64); the mapper 80028D18 computes v from the stick (x 64 / range, signed by side); 128 (-128) on all 29 (digital pads: the byte is not used)",
+   "role": "analog steering",
+   "unit": "1/64 of full steer",
+   "path": "title.replay.replay_input_steer.steer"
+  }
+ ]
+}

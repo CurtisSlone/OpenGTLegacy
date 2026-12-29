@@ -1,0 +1,17 @@
+[package]
+name = "engine-render"
+description = "The common renderer: title-neutral meshes, textures, materials, cameras and passes behind one drawing interface (`Renderer`); a wgpu backend that runs on hardware and on software adapters (lavapipe / llvmpipe, WARP). Knows nothing of OVol or titles."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-core.workspace = true
+wgpu.workspace = true
+engine-crt.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+
+[lints]
+workspace = true

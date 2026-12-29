@@ -1,0 +1,17 @@
+[package]
+name = "modern-host"
+description = "The modern core behind the physics contract: a race in Classic's world with the core's car physics in place of GT2's, built from typed settings. The PhysicsModel the Amateur, Professional and Master profiles share"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+physics.workspace = true
+modern-core.workspace = true
+profile-classic.workspace = true
+profile-classic-model.workspace = true
+classic-core.workspace = true
+
+[lints]
+workspace = true

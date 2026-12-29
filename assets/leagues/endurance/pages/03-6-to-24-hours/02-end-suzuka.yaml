@@ -1,0 +1,15 @@
+version: 1
+id: gtl-event-end-suzuka
+name: "Suzuka 1000 km"
+entry:
+  car_kind: race
+opponents:
+  level: ia
+  pace_s: [82, 84.5]
+races:
+  - laps: 170
+    courses: [gt4-suzuka, gt3-route11, gt2-circuit, gt1-circuit]
+    stand_in_laps: { gt3-route11: 220, gt2-circuit: 202, gt1-circuit: 202 }
+pays: [380000, 228000, 152000, 106400, 76000, 45600]
+prize:
+  cars: [gt4-pnoz0001, gt3-pa0001, gt2-h2ncr]

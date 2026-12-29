@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3FontOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3FontOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "face / texture / kanji record offset (0 none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc; kanjifile_relocate",
+   "path": "title.font.font_offset.offset"
+  }
+ ]
+}

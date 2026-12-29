@@ -1,0 +1,193 @@
+{
+ "title": "gt1",
+ "name": "CarLodHeader",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt1/samples/CarLodHeader",
+ "fields": [
+  {
+   "name": "vertices",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN model loader 80071388 / LOD loader 80071284 (GTMENU 80036E1C / 80036D18, GTOS 8002CD9C / 8002CC98): lhu record +0x28, the normals start 8n later; every face index is inside it (CAR-FORMAT.md 2.2)",
+   "role": "vertex count",
+   "path": "title.car_lod.vertices"
+  },
+  {
+   "name": "normals",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80071284: lhu record +0x2A, the faces start 8n later",
+   "role": "normal count",
+   "path": "title.car_lod.normals"
+  },
+  {
+   "name": "faces_f3",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80071284 sizes list 0 with the table 8008E294; the face loops 80072528 / 800743A0 run lhu record +0x2C times",
+   "role": "F3 face count",
+   "path": "title.car_lod.faces.f3"
+  },
+  {
+   "name": "faces_f4",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80071284 sizes list 1 with the table 8008E294; the face loops 80072528 / 800743A0 run lhu record +0x2E times",
+   "role": "F4 face count",
+   "path": "title.car_lod.faces.f4"
+  },
+  {
+   "name": "faces_g3",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80071284 sizes list 2 with the table 8008E294; the face loops 80072528 / 800743A0 run lhu record +0x30 times",
+   "role": "G3 face count",
+   "path": "title.car_lod.faces.g3"
+  },
+  {
+   "name": "faces_g4",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80071284 sizes list 3 with the table 8008E294; the face loops 80072528 / 800743A0 run lhu record +0x32 times",
+   "role": "G4 face count",
+   "path": "title.car_lod.faces.g4"
+  },
+  {
+   "name": "faces_ft3",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80071284 sizes list 4 with the table 8008E294; the face loops 80072528 / 800743A0 run lhu record +0x34 times",
+   "role": "FT3 face count",
+   "path": "title.car_lod.faces.ft3"
+  },
+  {
+   "name": "faces_ft4",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80071284 sizes list 5 with the table 8008E294; the face loops 80072528 / 800743A0 run lhu record +0x36 times",
+   "role": "FT4 face count",
+   "path": "title.car_lod.faces.ft4"
+  },
+  {
+   "name": "faces_gt3",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80071284 sizes list 6 with the table 8008E294; the face loops 80072528 / 800743A0 run lhu record +0x38 times (0 on all)",
+   "role": "GT3 face count",
+   "path": "title.car_lod.faces.gt3"
+  },
+  {
+   "name": "faces_gt4",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80071284 sizes list 7 with the table 8008E294; the face loops 80072528 / 800743A0 run lhu record +0x3A times (0 on all)",
+   "role": "GT4 face count",
+   "path": "title.car_lod.faces.gt4"
+  },
+  {
+   "name": "box_lo_x",
+   "at": 20,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "body draw 8006CB7C builds 8 box corners from record +0x3C..+0x48 and clips the car by them (8006EB94); 8001FCA0 reads LOD 0's z pair for SPEC +0x08 / +0x0A ((z << (scale - 16)) x 125 >> 9 mm); equal to the vertices' min / max on every LOD",
+   "role": "vertex box low x",
+   "unit": "model units (scale)",
+   "path": "title.car_lod.box.lo.x"
+  },
+  {
+   "name": "box_lo_y",
+   "at": 22,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "body draw 8006CB7C builds 8 box corners from record +0x3C..+0x48 and clips the car by them (8006EB94); 8001FCA0 reads LOD 0's z pair for SPEC +0x08 / +0x0A ((z << (scale - 16)) x 125 >> 9 mm); equal to the vertices' min / max on every LOD",
+   "role": "vertex box low y",
+   "unit": "model units (scale)",
+   "path": "title.car_lod.box.lo.y"
+  },
+  {
+   "name": "box_lo_z",
+   "at": 24,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "body draw 8006CB7C builds 8 box corners from record +0x3C..+0x48 and clips the car by them (8006EB94); 8001FCA0 reads LOD 0's z pair for SPEC +0x08 / +0x0A ((z << (scale - 16)) x 125 >> 9 mm); equal to the vertices' min / max on every LOD",
+   "role": "vertex box low z",
+   "unit": "model units (scale)",
+   "path": "title.car_lod.box.lo.z"
+  },
+  {
+   "name": "box_lo_w",
+   "at": 26,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "8006CB7C splits the words +0x14 / +0x1C into x, y and loads z with lh +0x18 / +0x20; nothing reads +0x1A / +0x22; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "box_hi_x",
+   "at": 28,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "body draw 8006CB7C builds 8 box corners from record +0x3C..+0x48 and clips the car by them (8006EB94); 8001FCA0 reads LOD 0's z pair for SPEC +0x08 / +0x0A ((z << (scale - 16)) x 125 >> 9 mm); equal to the vertices' min / max on every LOD",
+   "role": "vertex box high x",
+   "unit": "model units (scale)",
+   "path": "title.car_lod.box.hi.x"
+  },
+  {
+   "name": "box_hi_y",
+   "at": 30,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "body draw 8006CB7C builds 8 box corners from record +0x3C..+0x48 and clips the car by them (8006EB94); 8001FCA0 reads LOD 0's z pair for SPEC +0x08 / +0x0A ((z << (scale - 16)) x 125 >> 9 mm); equal to the vertices' min / max on every LOD",
+   "role": "vertex box high y",
+   "unit": "model units (scale)",
+   "path": "title.car_lod.box.hi.y"
+  },
+  {
+   "name": "box_hi_z",
+   "at": 32,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "body draw 8006CB7C builds 8 box corners from record +0x3C..+0x48 and clips the car by them (8006EB94); 8001FCA0 reads LOD 0's z pair for SPEC +0x08 / +0x0A ((z << (scale - 16)) x 125 >> 9 mm); equal to the vertices' min / max on every LOD",
+   "role": "vertex box high z",
+   "unit": "model units (scale)",
+   "path": "title.car_lod.box.hi.z"
+  },
+  {
+   "name": "box_hi_w",
+   "at": 34,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "8006CB7C splits the words +0x14 / +0x1C into x, y and loads z with lh +0x18 / +0x20; nothing reads +0x1A / +0x22; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "scale",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8006CB7C lh record +0x4C sets the draw shift; 8001FCA0 (z << (scale - 16)) x 125 >> 9 = mm, so one unit = 2^(scale - 16) / 4096 m; 18 on all",
+   "role": "unit exponent",
+   "path": "title.car_lod.scale"
+  },
+  {
+   "name": "radius",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN camera 8001D4DC: (distance x 41 << 8 >> (scale - 16)) / lh LOD 0 record +0x4E; census: round(max vertex distance from the origin) within 1 on all 2,064 LODs",
+   "role": "bounding radius",
+   "unit": "model units (scale)",
+   "path": "title.car_lod.radius"
+  }
+ ]
+}

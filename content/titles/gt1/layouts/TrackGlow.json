@@ -1,0 +1,110 @@
+{
+ "title": "gt1",
+ "name": "TrackGlow",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackGlow",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "track glow draw 800267B4 (from 80011D68): word 0 to GTE V0",
+   "role": "x",
+   "unit": "vertex units"
+  },
+  {
+   "name": "z",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as x",
+   "role": "z",
+   "unit": "vertex units"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "track glow draw 800267B4 (from 80011D68): low half of word 1 to VZ0",
+   "role": "height",
+   "unit": "vertex units"
+  },
+  {
+   "name": "size",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "track glow draw 800267B4 (from 80011D68): w1 >> 16 scaled by the depth (800268DC)",
+   "role": "size"
+  },
+  {
+   "name": "normal_x",
+   "at": 8,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "track glow draw 800267B4 (from 80011D68): +8 / +0xC to GTE V1; the glow is skipped when the camera is behind its plane (legacy COURSE-FORMAT.md 13 for 800267B4)",
+   "role": "facing normal x",
+   "unit": "1/4096"
+  },
+  {
+   "name": "normal_z",
+   "at": 10,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as normal_x",
+   "role": "facing normal z",
+   "unit": "1/4096"
+  },
+  {
+   "name": "normal_y",
+   "at": 12,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as normal_x",
+   "role": "facing normal y",
+   "unit": "1/4096"
+  },
+  {
+   "name": "normal_pad",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "track glow draw 800267B4 (from 80011D68): VZ1 keeps the low 16 bits of word +0xC; 0 on all",
+   "role": "pad"
+  },
+  {
+   "name": "c_r",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "track glow draw 800267B4 (from 80011D68): lw +0x10 | 0x33000000 (the code is forced)",
+   "role": "red"
+  },
+  {
+   "name": "c_g",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "as c_r",
+   "role": "green"
+  },
+  {
+   "name": "c_b",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "as c_r",
+   "role": "blue"
+  },
+  {
+   "name": "c_code",
+   "at": 19,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "track glow draw 800267B4 (from 80011D68): ORed with 0x33 before use; 0 on all",
+   "role": "code byte (overwritten)"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "title": "gt3",
+ "name": "Gt3CrssHeader",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CrssHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"CRSS\"",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.crss_header.tag",
+   "len": 4
+  },
+  {
+   "name": "self",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0)",
+   "unit": "",
+   "evidence": "gt3-decomp T458 CourseSound.self",
+   "path": "title.course.crss_header.self"
+  },
+  {
+   "name": "w08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp T458 CourseSound.unk_08[0xC]: no access (P4)",
+   "path": ""
+  },
+  {
+   "name": "size",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.crss_header.size"
+  },
+  {
+   "name": "version",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "1",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.crss_header.version"
+  },
+  {
+   "name": "channel_air",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "source group offset (from the CRSS header; 0 = none)",
+   "unit": "bytes",
+   "evidence": "RaceAmbientSound (T177); gt3-decomp T458 CourseSound.groups[5]",
+   "path": "title.course.crss_header.channel_air",
+   "link": {
+    "to": "Gt3CrssGroup",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.crss.air"
+   }
+  },
+  {
+   "name": "channel_city",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "source group offset (from the CRSS header; 0 = none)",
+   "unit": "bytes",
+   "evidence": "RaceAmbientSound (T177); gt3-decomp T458 CourseSound.groups[5]",
+   "path": "title.course.crss_header.channel_city",
+   "link": {
+    "to": "Gt3CrssGroup",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.crss.city"
+   }
+  },
+  {
+   "name": "channel_unused",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "source group offset (from the CRSS header; 0 = none)",
+   "unit": "bytes",
+   "evidence": "RaceAmbientSound (T177); gt3-decomp T458 CourseSound.groups[5]",
+   "path": "title.course.crss_header.channel_unused",
+   "link": {
+    "to": "Gt3CrssGroup",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.crss.unused"
+   }
+  },
+  {
+   "name": "channel_crowds",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "source group offset (from the CRSS header; 0 = none)",
+   "unit": "bytes",
+   "evidence": "RaceAmbientSound (T177); gt3-decomp T458 CourseSound.groups[5]",
+   "path": "title.course.crss_header.channel_crowds",
+   "link": {
+    "to": "Gt3CrssGroup",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.crss.crowds"
+   }
+  },
+  {
+   "name": "channel_sea",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "source group offset (from the CRSS header; 0 = none)",
+   "unit": "bytes",
+   "evidence": "RaceAmbientSound (T177); gt3-decomp T458 CourseSound.groups[5]",
+   "path": "title.course.crss_header.channel_sea",
+   "link": {
+    "to": "Gt3CrssGroup",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.crss.sea"
+   }
+  }
+ ]
+}

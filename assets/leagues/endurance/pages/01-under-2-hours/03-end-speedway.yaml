@@ -1,0 +1,13 @@
+version: 1
+id: gtl-event-end-speedway
+name: "Super Speedway 150 Miles"
+opponents:
+  level: ic
+  pace_s: [94, 96]
+races:
+  - laps: 100
+    courses: [gt3-super, gt4-oval, gt2-s_speed, gt1-outbahn]
+    stand_in_laps: { gt1-outbahn: 49 }
+pays: [140000, 84000, 56000, 39200, 28000, 16800]
+prize:
+  cars: [gt2-ufs9r, gt3-cv0024]

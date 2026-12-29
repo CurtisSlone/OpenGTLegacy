@@ -1,0 +1,288 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrwSector",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrwSector",
+ "fields": [
+  {
+   "name": "vertex_count",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "runway_query",
+   "path": "title.course.gtrw_sector.vertex_count"
+  },
+  {
+   "name": "triangle_count",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.triangle_count"
+  },
+  {
+   "name": "vertices",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.vertices"
+  },
+  {
+   "name": "triangles",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.triangles"
+  },
+  {
+   "name": "unk_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "zero on all",
+   "unit": "",
+   "evidence": "RunwaySector.unk_0C",
+   "path": ""
+  },
+  {
+   "name": "lines",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the u16 lap-line index list",
+   "unit": "",
+   "evidence": "runway_sector_lap_distance (GT3.md 2.6)",
+   "path": "title.course.gtrw_sector.lines"
+  },
+  {
+   "name": "line_count",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "lap lines crossing the sector",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.line_count"
+  },
+  {
+   "name": "neighbour_count",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "runway_is_neighbour",
+   "path": "title.course.gtrw_sector.neighbour_count"
+  },
+  {
+   "name": "neighbour_0",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_0"
+  },
+  {
+   "name": "neighbour_1",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_1"
+  },
+  {
+   "name": "neighbour_2",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_2"
+  },
+  {
+   "name": "neighbour_3",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_3"
+  },
+  {
+   "name": "neighbour_4",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_4"
+  },
+  {
+   "name": "neighbour_5",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_5"
+  },
+  {
+   "name": "neighbour_6",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_6"
+  },
+  {
+   "name": "neighbour_7",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_7"
+  },
+  {
+   "name": "neighbour_8",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_8"
+  },
+  {
+   "name": "neighbour_9",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_9"
+  },
+  {
+   "name": "neighbour_10",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_10"
+  },
+  {
+   "name": "neighbour_11",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_11"
+  },
+  {
+   "name": "neighbour_12",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_12"
+  },
+  {
+   "name": "neighbour_13",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_13"
+  },
+  {
+   "name": "neighbour_14",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_14"
+  },
+  {
+   "name": "neighbour_15",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_15"
+  },
+  {
+   "name": "neighbour_16",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_16"
+  },
+  {
+   "name": "neighbour_17",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_17"
+  },
+  {
+   "name": "neighbour_18",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_18"
+  },
+  {
+   "name": "neighbour_19",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "neighbour sector (past the count: 0)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_sector.neighbour_19"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"title": "fixture", "name": "FixTire", "size": 2, "samples": "../samples/FixTire", "key": "id",
+ "fields": [
+  {"name": "id", "at": 0, "ty": "u8", "status": "decoded", "role": "row key"},
+  {"name": "width", "at": 1, "ty": "u8", "scale": 0.005, "unit": "m", "path": ".size.width_m", "status": "decoded", "role": "tire width"}
+ ]}

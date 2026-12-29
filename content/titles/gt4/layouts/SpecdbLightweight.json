@@ -1,0 +1,50 @@
+{
+ "title": "gt4",
+ "name": "SpecdbLightweight",
+ "size": 6,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbLightweight",
+ "fields": [
+  {
+   "name": "mass_factor",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "mass x raw/1000",
+   "evidence": "004421D0",
+   "scale": 0.001,
+   "path": "title.gt4.specdb.specdb_lightweight.mass_factor"
+  },
+  {
+   "name": "price",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_lightweight.price"
+  },
+  {
+   "name": "stage",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_lightweight.stage"
+  },
+  {
+   "name": "yaw_factor",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "yaw inertia factor",
+   "evidence": "004421D0",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_lightweight.yaw_factor"
+  }
+ ],
+ "tables": [
+  "LIGHTWEIGHT"
+ ]
+}

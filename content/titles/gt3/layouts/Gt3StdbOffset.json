@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3StdbOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3StdbOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "string record offset",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase getString 0x00231740",
+   "path": "title.database.stdb_offset.offset"
+  }
+ ]
+}

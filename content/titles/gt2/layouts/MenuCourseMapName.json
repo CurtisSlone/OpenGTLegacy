@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuCourseMapName",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCourseMapName",
+ "fields": [
+  {
+   "name": "byte",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl2 80013BC8 loads slot 27 whole (80013620) and hands it to 80017B60 (map object +4); its only readers are 80017B60, 80017CB8 and 80017CFC (no other user of the map object +4 in ovl2); resident 80082F14 reads each byte up to and including the NUL: h = rol(h, 6) + c; every byte of the name area (+0x4E4 .. end) belongs to one of the 78 names",
+   "role": "course name byte (ASCII; NUL ends a name)",
+   "path": "title.menu.menu_course_map_name.byte"
+  }
+ ]
+}

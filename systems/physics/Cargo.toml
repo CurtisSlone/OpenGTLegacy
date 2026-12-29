@@ -1,0 +1,27 @@
+[package]
+name = "physics"
+description = "The physics contract: PhysicsModel with its inputs and outputs in real units, the choice of physics as data and the profiles' names, the race world's physics columns, saved races and big grids. The models are the profile crates under profiles/"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+cardb.workspace = true
+profile-classic.workspace = true
+modern-core.workspace = true
+race.workspace = true
+classic-core.workspace = true
+engine-storage.workspace = true
+course.workspace = true
+ovol.workspace = true
+vehicle.workspace = true
+race-state.workspace = true
+libm.workspace = true
+
+[dev-dependencies]
+profiles.workspace = true
+profile-classic-model.workspace = true
+
+[lints]
+workspace = true

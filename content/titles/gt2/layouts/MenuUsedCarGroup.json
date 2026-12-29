@@ -1,0 +1,27 @@
+{
+ "title": "gt2",
+ "name": "MenuUsedCarGroup",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuUsedCarGroup",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl4 8002249C: list k = block + offset",
+   "role": "list offset in the week block",
+   "unit": "bytes",
+   "path": "title.menu.menu_used_car_group.offset"
+  },
+  {
+   "name": "count",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl4 800224CC (filtered in place, 80060A80 region test) and 80022620 -> 80020A0C (cursor limit)",
+   "role": "cars in list k",
+   "path": "title.menu.menu_used_car_group.count"
+  }
+ ]
+}

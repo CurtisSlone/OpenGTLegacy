@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "ProgFaultySector",
+ "size": 2048,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgFaultySector",
+ "fields": [
+  {
+   "name": "data",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no reader: the name is in neither the exe nor the 6 overlays; the game finds disc files only by ISO directory lookups of gt2.ovl (boot 80010000 via 8001146C, string 0x80011D30), gt2.vol, music.dat, stream.dat (boot 80011494); every byte is zero on the disc (13,500 sectors). Filler.",
+   "role": "disc filler",
+   "len": 2048
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "title": "gt2",
+ "name": "CarFaceTexTri",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt2/samples/CarFaceTexTri",
+ "fields": [
+  {
+   "name": "v0",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "800616A8 / 80063E04 (MV0)",
+   "role": "vertex 0",
+   "path": "title.car_model.car_face_tex_tri.v0"
+  },
+  {
+   "name": "v1",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "MV1",
+   "role": "vertex 1",
+   "path": "title.car_model.car_face_tex_tri.v1"
+  },
+  {
+   "name": "v2",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "MV2",
+   "role": "vertex 2",
+   "path": "title.car_model.car_face_tex_tri.v2"
+  },
+  {
+   "name": "v3",
+   "at": 3,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "triangles: no 4th index read; 0 in all",
+   "role": "pad"
+  },
+  {
+   "name": "sort_far",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "pick_z: 1 = farthest corner, 0 = nearest",
+   "role": "OT key corner",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.car_model.car_face_tex_tri.sort_far"
+  },
+  {
+   "name": "ot_offset",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ot_slot: (w1<<1)&0x3C - 0x20 bytes = -8..+7 entries of 1/8 m",
+   "role": "OT offset + 8",
+   "bits": [
+    1,
+    4
+   ],
+   "path": "title.car_model.car_face_tex_tri.ot_offset"
+  },
+  {
+   "name": "normal0",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "env pass: (w1>>4)&0x3FE",
+   "role": "corner 0 normal index",
+   "bits": [
+    5,
+    9
+   ],
+   "path": "title.car_model.car_face_tex_tri.normal0"
+  },
+  {
+   "name": "w1_14_29",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "untextured: no reader; textured: (w1>>14)&(palette<<16) keeps only bits 30-31; 0 in all",
+   "role": "unused",
+   "bits": [
+    14,
+    16
+   ]
+  },
+  {
+   "name": "brake",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "textured UV0: CLUT x + 1 (next sub-palette) while DrawInfo+2 = 1",
+   "role": "brake lamp",
+   "bits": [
+    30,
+    1
+   ],
+   "path": "title.car_model.car_face_tex_tri.brake"
+  },
+  {
+   "name": "reflective",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "(w1 & (s8)scratch[0x399]) < 0: additive sphere-map pass (800615D4)",
+   "role": "reflective",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.car_model.car_face_tex_tri.reflective"
+  },
+  {
+   "name": "w2_0",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "read through & 0x3FE only; 0 in all",
+   "role": "pad",
+   "bits": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "normal1",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "env pass: w2 & 0x3FE",
+   "role": "corner 1 normal index",
+   "bits": [
+    1,
+    9
+   ],
+   "path": "title.car_model.car_face_tex_tri.normal1"
+  },
+  {
+   "name": "normal2",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "(w2>>9)&0x3FE",
+   "role": "corner 2 normal index",
+   "bits": [
+    10,
+    9
+   ],
+   "path": "title.car_model.car_face_tex_tri.normal2"
+  },
+  {
+   "name": "normal3",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "(w2>>18)&0x3FE",
+   "role": "corner 3 normal index",
+   "bits": [
+    19,
+    9
+   ],
+   "path": "title.car_model.car_face_tex_tri.normal3"
+  },
+  {
+   "name": "w2_28_31",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader; 0 in all",
+   "role": "unused",
+   "bits": [
+    28,
+    4
+   ]
+  },
+  {
+   "name": "color",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "copied into the GPU primitive (prim[1] = rec[3]): GP0 color BBGGRR; raw-texture codes ignore it, 0x2C (t002n) modulates by it",
+   "role": "flat color / texture modulation",
+   "bits": [
+    0,
+    24
+   ],
+   "path": "title.car_model.car_face_tex_tri.color"
+  },
+  {
+   "name": "gpu_code",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GP0 command byte copied from the file (subdivided quads code-8): 0x20 F3, 0x28 F4, 0x25 FT3, 0x2D FT4, 0x2C (8 faces of t002n)",
+   "role": "GPU primitive code",
+   "bits": [
+    24,
+    8
+   ],
+   "path": "title.car_model.car_face_tex_tri.gpu_code"
+  },
+  {
+   "name": "u0",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "draw: UV0",
+   "role": "u0",
+   "path": "title.car_model.car_face_tex_tri.u0"
+  },
+  {
+   "name": "v0t",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UV0",
+   "role": "v0",
+   "path": "title.car_model.car_face_tex_tri.v0t"
+  },
+  {
+   "name": "clut",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80060F2C adds the slot; draws add light rows and brake; GP0 CLUT word",
+   "role": "sub-palette s as (s>>2)<<6|(s&3)",
+   "path": "title.car_model.car_face_tex_tri.clut"
+  },
+  {
+   "name": "u1",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UV1",
+   "role": "u1",
+   "path": "title.car_model.car_face_tex_tri.u1"
+  },
+  {
+   "name": "v1t",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UV1",
+   "role": "v1",
+   "path": "title.car_model.car_face_tex_tri.v1t"
+  },
+  {
+   "name": "tpage_slot",
+   "at": 22,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "80060F2C replaces bits 0-4 with the VRAM slot; dead: 80060F2C rewrites bits 0-4 at load before any draw",
+   "role": "tpage x (file 0)",
+   "bits": [
+    0,
+    5
+   ]
+  },
+  {
+   "name": "tpage_hi",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "bits 5-15 reach the GPU tpage word (ABR, depth); 0 in all",
+   "role": "tpage mode",
+   "bits": [
+    5,
+    11
+   ],
+   "path": "title.car_model.car_face_tex_tri.tpage_hi"
+  },
+  {
+   "name": "u2",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UV2",
+   "role": "u2",
+   "path": "title.car_model.car_face_tex_tri.u2"
+  },
+  {
+   "name": "v2t",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UV2",
+   "role": "v2",
+   "path": "title.car_model.car_face_tex_tri.v2t"
+  },
+  {
+   "name": "uv_pad",
+   "at": 26,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied into POLY_FT3 word 7 high half (GPU pad); 0 in all",
+   "role": "pad"
+  }
+ ]
+}

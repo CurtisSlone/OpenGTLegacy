@@ -1,0 +1,9 @@
+# What every event of this league takes, unless its page or its own file says otherwise.
+version: 1
+format: series
+entry:
+  car_kind: road
+opponents:
+  level: a
+part_tier: 1
+pays: [5000, 3000, 2000, 1400, 1000, 600]

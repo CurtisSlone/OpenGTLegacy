@@ -1,0 +1,88 @@
+{
+ "title": "gt2",
+ "name": "ModelUvTri",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/ModelUvTri",
+ "fields": [
+  {
+   "name": "u0",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet uv0",
+   "role": "u0",
+   "path": "title.course.model_uv_tri.u0"
+  },
+  {
+   "name": "v0",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "v0",
+   "path": "title.course.model_uv_tri.v0"
+  },
+  {
+   "name": "clut",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GP0 CLUT word",
+   "role": "CLUT",
+   "path": "title.course.model_uv_tri.clut"
+  },
+  {
+   "name": "u1",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "u1",
+   "path": "title.course.model_uv_tri.u1"
+  },
+  {
+   "name": "v1",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "v1",
+   "path": "title.course.model_uv_tri.v1"
+  },
+  {
+   "name": "tpage",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GP0 tpage word",
+   "role": "texture page",
+   "path": "title.course.model_uv_tri.tpage"
+  },
+  {
+   "name": "u2",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "u2",
+   "path": "title.course.model_uv_tri.u2"
+  },
+  {
+   "name": "v2",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "packet",
+   "role": "v2",
+   "path": "title.course.model_uv_tri.v2"
+  },
+  {
+   "name": "uv_pad",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "copied whole into the FT3/GT3 packet uv2 word, whose high half the GPU ignores; subdivision keeps the low half (SP16 0xCE); nonzero in 19,090",
+   "role": "pad (tool leftover)"
+  }
+ ]
+}

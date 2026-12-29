@@ -1,0 +1,76 @@
+{
+ "title": "gt2",
+ "name": "DbTiresRear",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbTiresRear",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "record key",
+   "role": "owner car ID",
+   "path": "title.cardb.db_tires_rear.owner"
+  },
+  {
+   "name": "stage",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "stage readers",
+   "role": "stage",
+   "path": "title.cardb.db_tires_rear.stage"
+  },
+  {
+   "name": "unread_05",
+   "at": 5,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "size",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800762F8",
+   "role": "tire_size index",
+   "link": {
+    "to": "DbTireSize",
+    "base": "car.spec.tires.1"
+   },
+   "path": "title.cardb.db_tires_rear.size"
+  },
+  {
+   "name": "compound",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800762F8",
+   "role": "tire_compound index",
+   "link": {
+    "to": "DbTireCompound",
+    "base": "car.spec.tires.1"
+   },
+   "path": "title.cardb.db_tires_rear.compound"
+  },
+  {
+   "name": "unread_0a",
+   "at": 10,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "unread_0b",
+   "at": 11,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  }
+ ]
+}

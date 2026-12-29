@@ -1,0 +1,52 @@
+{
+ "title": "gt2",
+ "name": "CamTrackBody",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/CamTrackBody",
+ "fields": [
+  {
+   "name": "zoom_max",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80011568 (clamp, upper first)",
+   "role": "zoom max",
+   "path": "title.tv_cameras.cam_track_body.zoom_max"
+  },
+  {
+   "name": "zoom_min",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80011568",
+   "role": "zoom min",
+   "path": "title.tv_cameras.cam_track_body.zoom_min"
+  },
+  {
+   "name": "zoom_scale",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80011568: (dist*13824 >> (scale-16)) / car bound_radius * v >> 12",
+   "role": "zoom scale",
+   "unit": "4.12",
+   "path": "title.tv_cameras.cam_track_body.zoom_scale"
+  },
+  {
+   "name": "pad16",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader; 0",
+   "role": "pad"
+  },
+  {
+   "name": "pad18",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader; 0",
+   "role": "pad"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3CrssSourceOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CrssSourceOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "sound source offset (from the CRSS header)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T458 SoundSourceList (u059 tests count for groups 0 and 1).items",
+   "path": "title.course.crss_source_offset.offset"
+  }
+ ]
+}

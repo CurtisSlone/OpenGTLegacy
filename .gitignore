@@ -1,0 +1,53 @@
+# Build output
+/target/
+/target-*/
+**/*.rs.bk
+
+# Disc images and anything read from a disc: never in the repository
+*.iso
+*.bin
+*.cue
+*.img
+*.chd
+*.mdf
+*.mds
+*.ecm
+*.pbp
+
+# Installed content and game files the game or installer writes when run from the repository root
+/content/game/
+/content/gt1/
+/content/gt2/
+/content/gt3/
+/content/gt4/
+*.ovf
+*.ovi
+/game.cfg
+/saves/
+/MODS/
+/ROMS/
+/shots/
+/logs/
+/out/
+*.log
+*.gtmod
+*.gt2s
+state-dump.txt
+game-error.txt
+
+# Staged release folders
+/stage*/
+/dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors and systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

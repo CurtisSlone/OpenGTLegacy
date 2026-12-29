@@ -1,0 +1,26 @@
+{
+ "title": "gt4",
+ "name": "SpecdbListHeader",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbListHeader",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "entry count (16 bytes each follow)",
+   "evidence": "samples.py specdb_dirs (file size = 8 + 16 x count on all 1,632)",
+   "path": "title.gt4.specdb.specdb_list_header.count"
+  },
+  {
+   "name": "zero_4",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  }
+ ],
+ "note": "specdb CARS/<car> and RACES/<race> head"
+}

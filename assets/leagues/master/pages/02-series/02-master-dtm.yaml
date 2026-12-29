@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-master-dtm
+name: "German Touring Car Masters"
+entry:
+  tags: [touring]
+  countries: [DE]
+opponents:
+  pace_s: [84.5, 91]
+races:
+  - laps: 4
+    courses: [gt4-new-fisco-gt, gt2-circuit, gt1-circuit, gt3-grandvalley]
+  - laps: 5
+    courses: [gt2-roma_short, gt3-rome, gt1-short, gt4-seoul]
+  - laps: 5
+    courses: [gt1-test-in2, gt2-test_in2, gt3-deepforest, gt4-deepforest]
+  - laps: 5
+    courses: [gt3-apricot, gt2-new_parmas, gt4-apricot, gt1-mountain]
+  - laps: 5
+    courses: [gt2-autumn, gt4-motegi-east, gt1-autumn, gt3-trialmt]
+pays: [16000, 9600, 6400, 4500, 3200, 2000]
+title_bonus: 70000
+prize:
+  cars: [gt4-mbnz0006, gt2-gocdr, gt3-op0003]

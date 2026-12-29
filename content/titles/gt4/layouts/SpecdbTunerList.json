@@ -1,0 +1,21 @@
+{
+ "title": "gt4",
+ "name": "SpecdbTunerList",
+ "size": 10,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbTunerList",
+ "fields": [
+  {
+   "name": "brands",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "up to 10 brand ids",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "len": 10,
+   "path": "title.gt4.specdb.specdb_tuner_list.brands"
+  }
+ ],
+ "tables": [
+  "TUNER_LIST"
+ ]
+}

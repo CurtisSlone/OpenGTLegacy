@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "ReplayInputRunByte",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayInputRunByte",
+ "fields": [
+  {
+   "name": "b",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17) 8002D4B4..8002D524: n = b0; if b0 & 0x80: n = (n & 0x7F) << 8 | b1; if n & 0x4000: n = (n & 0x3FFF) << 8 | b2; if n & 0x200000: n = (n & 0x1FFFFF) << 8 | b3; run = n << 3 | entry & 7; writer 8002D570 the inverse (1 to 4 bytes); 2,457 bytes",
+   "role": "run length varint byte (run >> 3, big-endian; prefix 0 / 10 / 110 / 1110)",
+   "path": "title.replay.replay_input_run_byte.b"
+  }
+ ]
+}

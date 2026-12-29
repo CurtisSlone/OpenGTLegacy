@@ -1,0 +1,120 @@
+{
+ "title": "gt4",
+ "name": "SpecdbFrontTire",
+ "size": 59,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbFrontTire",
+ "fields": [
+  {
+   "name": "size_row",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "TIRESIZE row",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "link": {
+    "to": "SpecdbTireSize",
+    "table": "TIRESIZE",
+    "base": "car.spec.tires.0"
+   }
+  },
+  {
+   "name": "size_table",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "31",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_front_tire.size_table"
+  },
+  {
+   "name": "compound_0_row",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "TIRECOMPOUND row, surface class 0 (the main tire; class 1 is the dirt tire)",
+   "evidence": "00442218 (one tire item per axle x class)",
+   "link": {
+    "to": "SpecdbTireCompound",
+    "table": "TIRECOMPOUND",
+    "base": "car.spec.tires.0.compound"
+   }
+  },
+  {
+   "name": "compound_0_table",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 32",
+   "evidence": "00442218 (one tire item per axle x class)",
+   "path": "title.gt4.specdb.specdb_front_tire.compound_0_table"
+  },
+  {
+   "name": "compound_1_row",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "TIRECOMPOUND row, surface class 1",
+   "evidence": "00442218 (one tire item per axle x class)",
+   "path": "title.gt4.specdb.specdb_front_tire.compound_1_row"
+  },
+  {
+   "name": "compound_1_table",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 32",
+   "evidence": "00442218 (one tire item per axle x class)",
+   "path": "title.gt4.specdb.specdb_front_tire.compound_1_table"
+  },
+  {
+   "name": "compound_2_row",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "TIRECOMPOUND row, surface class 2",
+   "evidence": "00442218 (one tire item per axle x class)",
+   "path": "title.gt4.specdb.specdb_front_tire.compound_2_row"
+  },
+  {
+   "name": "compound_2_table",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 32",
+   "evidence": "00442218 (one tire item per axle x class)",
+   "path": "title.gt4.specdb.specdb_front_tire.compound_2_table"
+  },
+  {
+   "name": "forcevol_refs",
+   "at": 32,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "3 x {TIREFORCEVOL row, 33}",
+   "evidence": "00442218",
+   "len": 24,
+   "path": "title.gt4.specdb.specdb_front_tire.forcevol_refs"
+  },
+  {
+   "name": "price",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "pair price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_front_tire.price"
+  },
+  {
+   "name": "stage",
+   "at": 58,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "grade 0..10",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_front_tire.stage"
+  }
+ ],
+ "tables": [
+  "FRONTTIRE"
+ ]
+}

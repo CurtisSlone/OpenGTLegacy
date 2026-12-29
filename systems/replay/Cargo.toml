@@ -1,0 +1,13 @@
+[package]
+name = "replay"
+description = "Recordings of what was driven: the pose track, one car's body and wheel poses per simulation step with a compact versioned coding, interpolation and cuts. Title-neutral, real units; the byte reader and the file header are engine-storage's."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-storage.workspace = true
+
+[lints]
+workspace = true

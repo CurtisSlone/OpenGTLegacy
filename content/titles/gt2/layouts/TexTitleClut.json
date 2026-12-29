@@ -1,0 +1,64 @@
+{
+ "title": "gt2",
+ "name": "TexTitleClut",
+ "size": 524,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexTitleClut",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl1 800111DC (title, slot D_800233FC[language] = 41 / 42): image block = CLUT block + len",
+   "role": "CLUT block length in bytes (header + data)",
+   "unit": "bytes",
+   "path": "title.texture.tex_title_clut.len"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 800111DC uploads the CLUT to (384, 511) and the image to (384, 0)",
+   "role": "CLUT VRAM x"
+  },
+  {
+   "name": "y",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 800111DC uploads the CLUT to (384, 511) and the image to (384, 0)",
+   "role": "CLUT VRAM y"
+  },
+  {
+   "name": "w",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "copied into the rect (rule 2)",
+   "role": "CLUT width",
+   "unit": "16-bit VRAM words",
+   "path": "title.texture.tex_title_clut.w"
+  },
+  {
+   "name": "h",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as w",
+   "role": "CLUT height",
+   "unit": "lines",
+   "path": "title.texture.tex_title_clut.h"
+  },
+  {
+   "name": "colors",
+   "at": 12,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "uploaded by 8007BAE4 (rule 2)",
+   "role": "CLUT: 256 colors",
+   "len": 512,
+   "path": "title.texture.tex_title_clut.colors"
+  }
+ ]
+}

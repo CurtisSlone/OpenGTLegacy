@@ -1,0 +1,163 @@
+{
+ "title": "gt3",
+ "name": "Gt3Tires",
+ "size": 96,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Tires",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.tires.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.tires.car"
+  },
+  {
+   "name": "kind",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "tire stage: 0 normal 1 sports 2..8 racing 9 control 10/11 arcade 12 dirt 13..24 the wet set (front stage + 13)",
+   "unit": "",
+   "evidence": "Rev course_tires",
+   "path": "title.paramdb.tires.kind"
+  },
+  {
+   "name": "unused_11",
+   "at": 17,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "TiresRecord.unk_11",
+   "path": "",
+   "len": 3
+  },
+  {
+   "name": "price",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.tires.price"
+  },
+  {
+   "name": "size",
+   "at": 24,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "tire size row (table 25)",
+   "unit": "",
+   "evidence": "specTiresFront",
+   "path": "title.paramdb.tires.size",
+   "len": 8
+  },
+  {
+   "name": "compound_0",
+   "at": 32,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "compound (table 27) for surface slot 0",
+   "unit": "",
+   "evidence": "specTiresFront",
+   "path": "title.paramdb.tires.compound_0",
+   "len": 8
+  },
+  {
+   "name": "compound_1",
+   "at": 40,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "compound (table 27) for surface slot 1",
+   "unit": "",
+   "evidence": "specTiresFront",
+   "path": "title.paramdb.tires.compound_1",
+   "len": 8
+  },
+  {
+   "name": "compound_2",
+   "at": 48,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "compound (table 27) for surface slot 2",
+   "unit": "",
+   "evidence": "specTiresFront",
+   "path": "title.paramdb.tires.compound_2",
+   "len": 8
+  },
+  {
+   "name": "compound_3",
+   "at": 56,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "fourth compound id, equal to slots 1 / 2",
+   "unit": "",
+   "evidence": "TiresRecord.unk_38: read by neither",
+   "path": "",
+   "len": 8
+  },
+  {
+   "name": "surface_grip_0",
+   "at": 64,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "surface grip row (table 26)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.tires.surface_grip_0",
+   "len": 8
+  },
+  {
+   "name": "surface_grip_1",
+   "at": 72,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "surface grip row (table 26)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.tires.surface_grip_1",
+   "len": 8
+  },
+  {
+   "name": "surface_grip_2",
+   "at": 80,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "surface grip row (table 26)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.tires.surface_grip_2",
+   "len": 8
+  },
+  {
+   "name": "surface_grip_3",
+   "at": 88,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "fourth surface grip id (constant)",
+   "unit": "",
+   "evidence": "specTiresFront reads three",
+   "path": "",
+   "len": 8
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t28",
+  "t29"
+ ]
+}

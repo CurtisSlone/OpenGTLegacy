@@ -1,0 +1,18 @@
+version: 1
+id: gtl-event-amateur-tarmac
+name: "Tarmac Rally"
+entry:
+  power_hp: { max: 340 }
+races:
+  - laps: 3
+    courses: [gt2-grindel, gt3-rome, gt1-mountain, gt4-assisi]
+  - laps: 3
+    courses: [gt3-montecarlo, gt4-montecarlo, gt2-roma_short, gt1-shortway]
+  - laps: 3
+    courses: [gt2-tahiti_t, gt3-apricot, gt1-outbahn, gt4-capri]
+  - laps: 5
+    courses: [gt1-mini, gt2-mini, gt4-mini, gt3-super]
+  - laps: 4
+    courses: [gt2-seatt_s_r, gt1-rev-highway, gt3-r-deepforest, gt4-r-hongkong]
+prize:
+  cars: [gt4-mits0027, gt3-mi0089, gt2-m2g6n]

@@ -1,0 +1,111 @@
+{
+ "title": "gt2",
+ "name": "MenuPageCell",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuPageCell",
+ "fields": [
+  {
+   "name": "col",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80022018 (bit 7 clear -> 80021DD4): SPRT 16 x 8, 4-bit tpage: x = (w & 0xFF) << 4 (bit 7 is 0 here)",
+   "role": "screen column (16 px)",
+   "bits": [
+    0,
+    7
+   ],
+   "path": "title.menu.menu_page_cell.col"
+  },
+  {
+   "name": "flat",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80022018: bit 7 picks 80021D1C (flat TILE) or 80021DD4; 0 in all 9,021,688 page cells (no flat cells in pages)",
+   "role": "flat cell flag",
+   "bits": [
+    7,
+    1
+   ],
+   "path": "title.menu.menu_page_cell.flat"
+  },
+  {
+   "name": "row",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80022018 (bit 7 clear -> 80021DD4): SPRT 16 x 8, 4-bit tpage: y = (w >> 5) & 0x7F8",
+   "role": "screen row (8 px)",
+   "bits": [
+    8,
+    8
+   ],
+   "path": "title.menu.menu_page_cell.row"
+  },
+  {
+   "name": "u",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80022018 (bit 7 clear -> 80021DD4): SPRT 16 x 8, 4-bit tpage: u = bits 16-19 << 4",
+   "role": "image cell column in the texture page (16 px)",
+   "bits": [
+    16,
+    4
+   ],
+   "path": "title.menu.menu_page_cell.u"
+  },
+  {
+   "name": "tpage",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80022018 (bit 7 clear -> 80021DD4): SPRT 16 x 8, 4-bit tpage: tpage 0xE100001A | bit 20 (x 640 or 704, y 256, 4-bit)",
+   "role": "texture page (0 = 640, 1 = 704)",
+   "bits": [
+    20,
+    1
+   ],
+   "path": "title.menu.menu_page_cell.tpage"
+  },
+  {
+   "name": "v",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80022018 (bit 7 clear -> 80021DD4): SPRT 16 x 8, 4-bit tpage: v = (w >> 18) & 0xF8",
+   "role": "image cell row (8 px)",
+   "bits": [
+    21,
+    5
+   ],
+   "path": "title.menu.menu_page_cell.v"
+  },
+  {
+   "name": "bit26",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl4 80022018 (bit 7 clear -> 80021DD4): SPRT 16 x 8, 4-bit tpage: reads bits 0-25 and 27-31 only; 0 in all",
+   "role": "unused",
+   "bits": [
+    26,
+    1
+   ]
+  },
+  {
+   "name": "clut",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80022018 (bit 7 clear -> 80021DD4): SPRT 16 x 8, 4-bit tpage: CLUT (576 + 16 (t & 3), 248 + (t >> 2)), t = bits 27-31: one of the page's 32 CLUTs",
+   "role": "CLUT index",
+   "bits": [
+    27,
+    5
+   ],
+   "path": "title.menu.menu_page_cell.clut"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "Rnw4SectionRef",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4SectionRef",
+ "fields": [
+  {
+   "name": "section",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "role": "cross-section number (lists per cell)",
+   "evidence": "legacy COURSE-FORMAT.md 5; census < sections",
+   "path": "title.gt4.runway.rnw4_section_ref.section"
+  }
+ ]
+}

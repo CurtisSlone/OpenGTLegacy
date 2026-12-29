@@ -1,0 +1,1131 @@
+# The dealer exclusives: named parts made for one model line, sold at its maker's dealer.
+# The schema is in content/assets/src/exclusives.rs. A range is a modifier's amount at step 0 and at step 31.
+version: 1
+lines:
+  - key: "R34"
+    dealer: nissan
+    name: "Skyline GT-R (R34)"
+    cars:
+      - gt2-n24rn
+      - gt2-n24vn
+      - gt3-ni0137
+      - gt3-ni0160
+      - gt3-ni0162
+      - gt3-ni0165
+      - gt3-nm0006
+      - gt4-nism0004
+      - gt4-niss0021
+      - gt4-niss0029
+      - gt4-niss0045
+      - gt4-niss0046
+      - gt4-niss0047
+      - gt4-niss0048
+      - gt4-niss0049
+      - gt4-niss0050
+      - gt4-niss0051
+      - gt4-niss0052
+      - gt4-niss0053
+      - gt4-niss0054
+    parts:
+      - name: "Long Straight"
+        kind: turbo
+        stage: 4
+        license: "IA"
+        price: [135000, 222000]
+        mods:
+          - { key: "G", effect: boost, range: [900, 1000] }
+          - { key: "S", effect: spool_share, range: [-1300, -1500] }
+      - name: "Four Corner"
+        kind: lsd
+        stage: 4
+        license: "A"
+        price: [21000, 21000]
+        mods:
+          - { key: "Z", effect: lsd_lock, range: [1500, 1700] }
+          - { key: "J", effect: all_torque, range: [350, 400] }
+      - name: "Lean Coupe"
+        kind: weight_reduction
+        stage: 3
+        license: "A"
+        price: [75000, 75000]
+        mods:
+          - { key: "K", effect: weight, range: [-32000, -38000] }
+  - key: "S15"
+    dealer: nissan
+    name: "Silvia (S15)"
+    cars:
+      - gt2-n2sdn
+      - gt2-n2skn
+      - gt2-n2sqn
+      - gt2-n2sxn
+      - gt2-n2syn
+      - gt4-niss0056
+      - gt4-niss0057
+      - gt4-niss0058
+    parts:
+      - name: "Quick Light"
+        kind: turbo
+        stage: 4
+        license: "B"
+        price: [120000, 135000]
+        mods:
+          - { key: "N", effect: lag, range: [-2000, -2300] }
+          - { key: "S", effect: spool_share, range: [-1300, -1500] }
+      - name: "Snap Shift"
+        kind: flywheel
+        stage: 3
+        license: "A"
+        price: [3000, 3600]
+        mods:
+          - { key: "T", effect: rev_response, range: [1200, 1400] }
+          - { key: "F", effect: shift_time, range: [-1700, -2000] }
+      - name: "Sideways"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [54000, 60000]
+        mods:
+          - { key: "Y", effect: roll_stiffness, range: [900, 1000] }
+          - { key: "V", effect: setting_range, range: [2000, 2300] }
+  - key: "FD3"
+    dealer: mazda
+    name: "RX-7 (FD)"
+    cars:
+      - gt1-car-017
+      - gt1-car-019
+      - gt1-car-023
+      - gt1-car-026
+      - gt1-car-030
+      - gt2-a28bn
+      - gt2-a28rn
+      - gt2-a28sn
+      - gt2-a2gcn
+      - gt2-a2rbn
+      - gt2-a2rrn
+      - gt2-a2rsn
+      - gt2-a2rzn
+      - gt2-afa7n
+      - gt2-afb7n
+      - gt2-afd7n
+      - gt2-afo7n
+      - gt2-afx7n
+      - gt3-ma0066
+      - gt3-ma0093
+      - gt3-ma0113
+      - gt3-ma0114
+      - gt4-mazd0007
+      - gt4-mazd0023
+      - gt4-mazd0024
+      - gt4-mazd0025
+      - gt4-mazd0027
+      - gt4-mazd0066
+      - gt4-mazd0067
+      - gt4-mazd0068
+      - gt4-mazd0069
+      - gt4-mazd0070
+      - gt4-mazd0071
+      - gt4-mazd0072
+      - gt4-mazd0073
+      - gt4-mazd0074
+      - gt4-mazd0076
+      - gt4-mazd0077
+      - gt4-mazd0078
+      - gt4-mazd0079
+      - gt4-mazd0080
+      - gt4-mazd0081
+      - gt4-mazd0082
+      - gt4-mazd0083
+    parts:
+      - name: "Twin Apex"
+        kind: turbo
+        stage: 4
+        license: "IA"
+        price: [135000, 222000]
+        mods:
+          - { key: "H", effect: peak_power, range: [800, 900] }
+          - { key: "N", effect: lag, range: [-1800, -2100] }
+      - name: "Close Company"
+        kind: transmission
+        stage: 3
+        license: "A"
+        price: [33000, 33000]
+        mods:
+          - { key: "F", effect: shift_time, range: [-2000, -2300] }
+          - { key: "V", effect: setting_range, range: [1400, 1600] }
+      - name: "Low Nose"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [60000, 60000]
+        mods:
+          - { key: "0", effect: center_of_gravity, range: [-11000, -13000] }
+          - { key: "7", effect: unsprung_weight, range: [-1100, -1300] }
+  - key: "MX5"
+    dealer: mazda
+    name: "MX-5 Miata (NA)"
+    cars:
+      - gt1-car-004
+      - gt1-car-034
+      - gt1-car-035
+      - gt1-car-037
+      - gt1-car-039
+      - gt1-car-041
+      - gt1-car-044
+      - gt1-car-046
+      - gt2-aminn
+      - gt2-amisn
+      - gt2-amivn
+      - gt2-an16n
+      - gt2-as16n
+      - gt2-av16n
+      - gt3-ma0030
+      - gt3-ma0031
+      - gt3-ma0101
+      - gt3-ma0102
+      - gt3-ma0103
+      - gt3-ma0105
+      - gt3-ma0106
+      - gt3-ma0107
+      - gt3-ma0108
+      - gt3-ma0110
+      - gt3-ma0116
+      - gt3-ma1030
+      - gt3-ma1031
+      - gt3-ma1105
+      - gt3-ma1106
+      - gt3-ma1107
+      - gt3-ma1108
+      - gt3-ma1110
+      - gt3-ma1116
+      - gt3-ma2030
+      - gt3-ma2031
+      - gt3-ma2105
+      - gt3-ma2106
+      - gt3-ma2107
+      - gt3-ma2108
+      - gt3-ma2110
+      - gt3-ma2116
+      - gt4-mazd0010
+      - gt4-mazd0030
+      - gt4-mazd0031
+      - gt4-mazd0032
+      - gt4-mazd0033
+      - gt4-mazd0034
+      - gt4-mazd0035
+      - gt4-mazd0039
+      - gt4-mazd0041
+      - gt4-mazd0043
+      - gt4-mazd0045
+      - gt4-mazd0047
+      - gt4-mazd0051
+    parts:
+      - name: "Top Down"
+        kind: na_tune
+        stage: 3
+        license: "B"
+        price: [37500, 180000]
+        mods:
+          - { key: "R", effect: rev_limit_share, range: [500, 550] }
+          - { key: "T", effect: rev_response, range: [1200, 1400] }
+      - name: "Light Step"
+        kind: flywheel
+        stage: 3
+        license: "A"
+        price: [2700, 3600]
+        mods:
+          - { key: "T", effect: rev_response, range: [1300, 1500] }
+          - { key: "W", effect: weight, range: [-6000, -7000] }
+      - name: "Bare Roadster"
+        kind: weight_reduction
+        stage: 3
+        license: "A"
+        price: [60000, 75000]
+        mods:
+          - { key: "K", effect: weight, range: [-28000, -32000] }
+  - key: "NSX"
+    dealer: honda
+    name: "NSX"
+    cars:
+      - gt1-car-098
+      - gt1-car-101
+      - gt1-car-103
+      - gt1-car-105
+      - gt1-car-107
+      - gt2-h2a0n
+      - gt2-h2a2n
+      - gt2-hnann
+      - gt2-hnarn
+      - gt2-hnasn
+      - gt2-hnsbn
+      - gt2-hnsnn
+      - gt2-hnsrn
+      - gt2-hnssn
+      - gt2-hnsxn
+      - gt3-ha0010
+      - gt3-ha0011
+      - gt3-ho0062
+      - gt3-ho0064
+      - gt3-ho0098
+      - gt3-ho0099
+      - gt4-acra0003
+      - gt4-acra0004
+      - gt4-acra0014
+      - gt4-hond0004
+      - gt4-hond0031
+      - gt4-hond0037
+      - gt4-hond0073
+      - gt4-hond0074
+      - gt4-hond0075
+      - gt4-hond0076
+      - gt4-hond0077
+      - gt4-hond0078
+      - gt4-hond0079
+      - gt4-hond0080
+      - gt4-hond0087
+      - gt4-hond0088
+    parts:
+      - name: "Red Crown"
+        kind: na_tune
+        stage: 3
+        license: "IA"
+        price: [40500, 225000]
+        mods:
+          - { key: "P", effect: peak_power, range: [800, 900] }
+          - { key: "R", effect: rev_limit_share, range: [500, 550] }
+      - name: "Short Reach"
+        kind: transmission
+        stage: 3
+        license: "A"
+        price: [33000, 33000]
+        mods:
+          - { key: "F", effect: shift_time, range: [-2000, -2300] }
+          - { key: "J", effect: all_torque, range: [300, 350] }
+      - name: "Second Alloy"
+        kind: weight_reduction
+        stage: 3
+        license: "A"
+        price: [75000, 75000]
+        mods:
+          - { key: "K", effect: weight, range: [-35000, -40000] }
+  - key: "EK9"
+    dealer: honda
+    name: "Civic Type R (EK)"
+    cars:
+      - gt1-car-068
+      - gt2-h2crn
+      - gt2-h2mcn
+      - gt2-hcvrn
+      - gt3-ho0030
+      - gt4-hond0018
+      - gt4-hond0082
+    parts:
+      - name: "Nine Thousand"
+        kind: na_tune
+        stage: 3
+        license: "B"
+        price: [37500, 40500]
+        mods:
+          - { key: "R", effect: rev_limit_share, range: [550, 600] }
+          - { key: "P", effect: peak_power, range: [700, 800] }
+      - name: "Inside Line"
+        kind: lsd
+        stage: 4
+        license: "A"
+        price: [19500, 21000]
+        mods:
+          - { key: "Z", effect: lsd_lock, range: [1600, 1800] }
+          - { key: "W", effect: weight, range: [-6000, -7000] }
+      - name: "Late Marker"
+        kind: brakes
+        stage: 1
+        license: "A"
+        price: [14400, 15000]
+        mods:
+          - { key: "M", effect: brake_balance_range, range: [1300, 1500] }
+          - { key: "7", effect: unsprung_weight, range: [-1000, -1200] }
+  - key: "JZ8"
+    dealer: toyota
+    name: "Supra (JZA80)"
+    cars:
+      - gt1-car-284
+      - gt1-car-286
+      - gt1-car-318
+      - gt1-car-322
+      - gt1-car-325
+      - gt1-car-329
+      - gt2-t-rdn
+      - gt2-t2srn
+      - gt2-t2ssn
+      - gt2-t2t8n
+      - gt2-tsgtn
+      - gt2-tsorn
+      - gt2-tspnn
+      - gt2-tsprn
+      - gt3-ty0110
+      - gt3-ty0113
+      - gt3-ty0143
+      - gt4-toyt0006
+      - gt4-toyt0055
+    parts:
+      - name: "Deep Note"
+        kind: muffler
+        stage: 3
+        license: "B"
+        price: [14400, 15000]
+        mods:
+          - { key: "P", effect: peak_power, range: [800, 900] }
+          - { key: "W", effect: weight, range: [-5000, -6000] }
+      - name: "Long Pull"
+        kind: lsd
+        stage: 4
+        license: "A"
+        price: [19500, 21000]
+        mods:
+          - { key: "Z", effect: lsd_lock, range: [1400, 1600] }
+          - { key: "J", effect: all_torque, range: [350, 400] }
+      - name: "Wide Stance"
+        kind: suspension
+        stage: 3
+        license: "IA"
+        price: [54000, 60000]
+        mods:
+          - { key: "Y", effect: roll_stiffness, range: [1000, 1100] }
+          - { key: "0", effect: center_of_gravity, range: [-11000, -13000] }
+  - key: "AE8"
+    dealer: toyota
+    name: "Corolla Levin and Sprinter Trueno (AE86)"
+    cars:
+      - gt1-car-288
+      - gt1-car-304
+      - gt1-car-335
+      - gt2-tlv1n
+      - gt2-tlvon
+      - gt2-ttr1n
+      - gt2-ttron
+      - gt3-ty0125
+      - gt3-ty0139
+      - gt4-toyt0001
+      - gt4-toyt0005
+      - gt4-toyt0044
+    parts:
+      - name: "Hill Climber"
+        kind: na_tune
+        stage: 3
+        license: "B"
+        price: [37500, 40500]
+        mods:
+          - { key: "Q", effect: low_torque, range: [700, 800] }
+          - { key: "R", effect: rev_limit_share, range: [500, 550] }
+      - name: "Downhill"
+        kind: lsd
+        stage: 4
+        license: "A"
+        price: [18000, 21000]
+        mods:
+          - { key: "Z", effect: lsd_lock, range: [1500, 1700] }
+          - { key: "W", effect: weight, range: [-6000, -7000] }
+      - name: "Hairpin"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [45000, 60000]
+        mods:
+          - { key: "Y", effect: roll_stiffness, range: [900, 1000] }
+          - { key: "7", effect: unsprung_weight, range: [-1100, -1300] }
+  - key: "CP9"
+    dealer: mitsubishi
+    name: "Lancer Evolution V and VI"
+    cars:
+      - gt2-m2g5n
+      - gt2-m2g6n
+      - gt2-m2r5n
+      - gt2-m2r6n
+      - gt3-mi0050
+      - gt3-mi0052
+      - gt3-mi0053
+      - gt3-mi0089
+      - gt3-mi0092
+      - gt3-mi0097
+      - gt3-mi0098
+      - gt4-mits0009
+      - gt4-mits0019
+      - gt4-mits0025
+      - gt4-mits0027
+      - gt4-mits0028
+    parts:
+      - name: "Stage Start"
+        kind: turbo
+        stage: 4
+        license: "IA"
+        price: [135000, 135000]
+        mods:
+          - { key: "N", effect: lag, range: [-2100, -2400] }
+          - { key: "G", effect: boost, range: [800, 900] }
+      - name: "Dog Leg"
+        kind: transmission
+        stage: 3
+        license: "A"
+        price: [31500, 33000]
+        mods:
+          - { key: "F", effect: shift_time, range: [-2100, -2400] }
+          - { key: "J", effect: all_torque, range: [300, 350] }
+      - name: "Gravel Road"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [54000, 60000]
+        mods:
+          - { key: "V", effect: setting_range, range: [2100, 2400] }
+          - { key: "7", effect: unsprung_weight, range: [-1000, -1200] }
+  - key: "FTX"
+    dealer: mitsubishi
+    name: "FTO"
+    cars:
+      - gt1-car-132
+      - gt1-car-134
+      - gt1-car-136
+      - gt1-car-138
+      - gt1-car-140
+      - gt2-mftgn
+      - gt2-mftnn
+      - gt2-mfton
+      - gt2-mftrn
+      - gt2-mftxn
+      - gt3-mi0008
+      - gt3-mi0090
+      - gt4-mits0004
+      - gt4-mits0030
+      - gt4-mits0031
+      - gt4-mits0032
+      - gt4-mits0033
+      - gt4-mits0034
+      - gt4-mits0035
+    parts:
+      - name: "Two Liter Six"
+        kind: na_tune
+        stage: 3
+        license: "B"
+        price: [37500, 195000]
+        mods:
+          - { key: "P", effect: peak_power, range: [700, 800] }
+          - { key: "B", effect: band_share, range: [500, 600] }
+      - name: "Pull Straight"
+        kind: lsd
+        stage: 4
+        license: "A"
+        price: [19500, 19500]
+        mods:
+          - { key: "Z", effect: lsd_lock, range: [1600, 1800] }
+          - { key: "J", effect: all_torque, range: [300, 350] }
+      - name: "Flat Corner"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [54000, 54000]
+        mods:
+          - { key: "Y", effect: roll_stiffness, range: [1000, 1100] }
+          - { key: "0", effect: center_of_gravity, range: [-9000, -11000] }
+  - key: "GC8"
+    dealer: subaru
+    name: "Impreza (GC, GF)"
+    cars:
+      - gt1-car-243
+      - gt1-car-247
+      - gt1-car-249
+      - gt1-car-251
+      - gt1-car-253
+      - gt1-car-255
+      - gt1-car-257
+      - gt1-car-259
+      - gt1-car-261
+      - gt1-car-264
+      - gt2-s222n
+      - gt2-s2a6n
+      - gt2-s2i4n
+      - gt2-s2i5n
+      - gt2-s2i6n
+      - gt2-s2iwn
+      - gt2-s2nin
+      - gt2-s2nwn
+      - gt2-s2r4n
+      - gt2-s2r5n
+      - gt2-s2r6n
+      - gt2-s2w4n
+      - gt2-s2w5n
+      - gt2-s2w6n
+      - gt2-s2wwn
+      - gt2-sipan
+      - gt2-sipbn
+      - gt2-sipcn
+      - gt2-sipdn
+      - gt2-siprn
+      - gt2-sipsn
+      - gt2-siptn
+      - gt2-sipwn
+      - gt2-sipzn
+      - gt3-sb0007
+      - gt3-sb0021
+      - gt3-sb0030
+      - gt3-sb0099
+      - gt3-sb0100
+      - gt4-subr0004
+      - gt4-subr0005
+      - gt4-subr0017
+      - gt4-subr0018
+      - gt4-subr0019
+      - gt4-subr0024
+      - gt4-subr0025
+      - gt4-subr0026
+      - gt4-subr0027
+    parts:
+      - name: "Flat Out"
+        kind: turbo
+        stage: 4
+        license: "IA"
+        price: [43500, 135000]
+        mods:
+          - { key: "S", effect: spool_share, range: [-1300, -1500] }
+          - { key: "N", effect: lag, range: [-1800, -2100] }
+      - name: "Even Split"
+        kind: driveshaft
+        stage: 1
+        license: "A"
+        price: [10500, 10500]
+        mods:
+          - { key: "J", effect: all_torque, range: [400, 450] }
+          - { key: "T", effect: rev_response, range: [1100, 1300] }
+      - name: "Forest Road"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [54000, 60000]
+        mods:
+          - { key: "V", effect: setting_range, range: [2000, 2300] }
+          - { key: "Y", effect: roll_stiffness, range: [900, 1000] }
+  - key: "BD5"
+    dealer: subaru
+    name: "Legacy (second generation)"
+    cars:
+      - gt1-car-266
+      - gt1-car-268
+      - gt1-car-270
+      - gt1-car-272
+      - gt2-s2lbn
+      - gt2-s2lwn
+      - gt2-slgan
+      - gt2-slgbn
+      - gt2-slgnn
+      - gt2-slgwn
+      - gt4-subr0012
+    parts:
+      - name: "Cold Front"
+        kind: intercooler
+        stage: 2
+        license: "B"
+        price: [10500, 10500]
+        mods:
+          - { key: "G", effect: boost, range: [800, 900] }
+          - { key: "H", effect: peak_power, range: [600, 700] }
+      - name: "Long Haul Grip"
+        kind: clutch
+        stage: 3
+        license: "A"
+        price: [15000, 15000]
+        mods:
+          - { key: "J", effect: all_torque, range: [350, 400] }
+          - { key: "F", effect: shift_time, range: [-1600, -1800] }
+      - name: "Empty Wagon"
+        kind: weight_reduction
+        stage: 3
+        license: "A"
+        price: [75000, 75000]
+        mods:
+          - { key: "K", effect: weight, range: [-35000, -40000] }
+  - key: "CV4"
+    dealer: chevrolet
+    name: "Corvette (C4)"
+    cars:
+      - gt1-car-054
+      - gt1-car-056
+      - gt2-ccrcn
+      - gt2-ccrvn
+      - gt2-czr1n
+      - gt3-cv0013
+      - gt4-chev0006
+      - gt4-chev0013
+    parts:
+      - name: "Small Block Special"
+        kind: na_tune
+        stage: 3
+        license: "IA"
+        price: [40500, 225000]
+        mods:
+          - { key: "Q", effect: low_torque, range: [750, 850] }
+          - { key: "P", effect: peak_power, range: [600, 700] }
+      - name: "Both Tires"
+        kind: lsd
+        stage: 4
+        license: "A"
+        price: [21000, 21000]
+        mods:
+          - { key: "Z", effect: lsd_lock, range: [1500, 1700] }
+          - { key: "J", effect: all_torque, range: [300, 350] }
+      - name: "Glass Body"
+        kind: weight_reduction
+        stage: 3
+        license: "A"
+        price: [75000, 75000]
+        mods:
+          - { key: "K", effect: weight, range: [-35000, -42000] }
+  - key: "CM4"
+    dealer: chevrolet
+    name: "Camaro (fourth generation)"
+    cars:
+      - gt1-car-048
+      - gt1-car-052
+      - gt2-c-30n
+      - gt2-ccamn
+      - gt2-ccssn
+      - gt3-cv0004
+      - gt3-cv0023
+      - gt4-chev0005
+      - gt4-chev0009
+    parts:
+      - name: "Main Street"
+        kind: muffler
+        stage: 3
+        license: "B"
+        price: [14400, 15000]
+        mods:
+          - { key: "Q", effect: low_torque, range: [800, 870] }
+          - { key: "W", effect: weight, range: [-5000, -6000] }
+      - name: "Green Light"
+        kind: clutch
+        stage: 3
+        license: "A"
+        price: [14400, 15000]
+        mods:
+          - { key: "F", effect: shift_time, range: [-1800, -2100] }
+          - { key: "T", effect: rev_response, range: [1100, 1300] }
+      - name: "Back Road"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [54000, 60000]
+        mods:
+          - { key: "Y", effect: roll_stiffness, range: [1000, 1100] }
+          - { key: "W", effect: weight, range: [-5000, -6000] }
+  - key: "SN9"
+    dealer: ford
+    name: "Mustang (1998 to 2000)"
+    cars:
+      - gt2-ufc9n
+      - gt2-ufcrn
+      - gt2-ufm9n
+      - gt2-ufmun
+      - gt3-fo0026
+      - gt4-ford0008
+    parts:
+      - name: "Night Shift"
+        kind: na_tune
+        stage: 3
+        license: "IA"
+        price: [40500, 225000]
+        mods:
+          - { key: "Q", effect: low_torque, range: [700, 800] }
+          - { key: "T", effect: rev_response, range: [1100, 1300] }
+      - name: "Short Throw"
+        kind: transmission
+        stage: 3
+        license: "A"
+        price: [31500, 33000]
+        mods:
+          - { key: "F", effect: shift_time, range: [-2000, -2300] }
+          - { key: "V", effect: setting_range, range: [1400, 1600] }
+      - name: "County Line"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [54000, 60000]
+        mods:
+          - { key: "Y", effect: roll_stiffness, range: [1000, 1100] }
+          - { key: "0", effect: center_of_gravity, range: [-9000, -11000] }
+  - key: "FCS"
+    dealer: ford
+    name: "Focus (first generation)"
+    cars:
+      - gt2-effgn
+      - gt2-effzn
+      - gt4-fdeu0005
+      - gt4-fdeu0007
+    parts:
+      - name: "Commuter"
+        kind: computer
+        stage: 1
+        license: "B"
+        price: [4500, 6000]
+        mods:
+          - { key: "P", effect: peak_power, range: [600, 700] }
+          - { key: "Q", effect: low_torque, range: [500, 600] }
+      - name: "Quick Change"
+        kind: flywheel
+        stage: 3
+        license: "A"
+        price: [3000, 3600]
+        mods:
+          - { key: "T", effect: rev_response, range: [1200, 1400] }
+          - { key: "F", effect: shift_time, range: [-1700, -2000] }
+      - name: "Four Discs"
+        kind: brakes
+        stage: 1
+        license: "A"
+        price: [14400, 15000]
+        mods:
+          - { key: "7", effect: unsprung_weight, range: [-1200, -1400] }
+          - { key: "W", effect: weight, range: [-5000, -6000] }
+  - key: "VPR"
+    dealer: dodge
+    name: "Viper"
+    cars:
+      - gt1-car-061
+      - gt1-car-063
+      - gt2-dvpgn
+      - gt2-dvprn
+      - gt3-do0014
+      - gt4-dodg0002
+    parts:
+      - name: "Ten Trumpets"
+        kind: na_tune
+        stage: 3
+        license: "IA"
+        price: [40500, 225000]
+        mods:
+          - { key: "P", effect: peak_power, range: [700, 800] }
+          - { key: "W", effect: weight, range: [-6000, -7000] }
+      - name: "Snake Charmer"
+        kind: lsd
+        stage: 4
+        license: "A"
+        price: [21000, 21000]
+        mods:
+          - { key: "Z", effect: lsd_lock, range: [1600, 1800] }
+          - { key: "V", effect: setting_range, range: [1500, 1800] }
+      - name: "Big Stop"
+        kind: brakes
+        stage: 1
+        license: "A"
+        price: [15000, 15000]
+        mods:
+          - { key: "7", effect: unsprung_weight, range: [-1200, -1400] }
+          - { key: "M", effect: brake_balance_range, range: [1300, 1500] }
+  - key: "CHG"
+    dealer: dodge
+    name: "Charger (1968 to 1971)"
+    cars:
+      - gt2-dcc1n
+      - gt4-dodg0006
+      - gt4-dodg0007
+    parts:
+      - name: "Quiet Sunday"
+        kind: muffler
+        stage: 3
+        license: "B"
+        price: [14400, 15000]
+        mods:
+          - { key: "Q", effect: low_torque, range: [800, 870] }
+          - { key: "P", effect: peak_power, range: [600, 700] }
+      - name: "Straight Line"
+        kind: lsd
+        stage: 4
+        license: "A"
+        price: [19500, 21000]
+        mods:
+          - { key: "Z", effect: lsd_lock, range: [1400, 1600] }
+          - { key: "J", effect: all_torque, range: [350, 400] }
+      - name: "Drag Diet"
+        kind: weight_reduction
+        stage: 3
+        license: "A"
+        price: [67500, 75000]
+        mods:
+          - { key: "K", effect: weight, range: [-38000, -43000] }
+  - key: "ES1"
+    dealer: lotus
+    name: "Elise (first generation)"
+    cars:
+      - gt2-io11n
+      - gt2-io13n
+      - gt2-io19n
+      - gt2-ioeln
+      - gt2-iomsn
+      - gt3-lo0009
+      - gt3-lo0011
+      - gt3-lo0025
+      - gt4-lotu0002
+      - gt4-lotu0003
+      - gt4-lotu0005
+    parts:
+      - name: "Little Engine"
+        kind: na_tune
+        stage: 3
+        license: "B"
+        price: [15000, 40500]
+        mods:
+          - { key: "P", effect: peak_power, range: [700, 800] }
+          - { key: "T", effect: rev_response, range: [1200, 1400] }
+      - name: "Feather"
+        kind: flywheel
+        stage: 3
+        license: "A"
+        price: [3600, 3600]
+        mods:
+          - { key: "T", effect: rev_response, range: [1300, 1500] }
+          - { key: "W", effect: weight, range: [-7000, -8000] }
+      - name: "Fen Road"
+        kind: suspension
+        stage: 3
+        license: "IA"
+        price: [60000, 60000]
+        mods:
+          - { key: "7", effect: unsprung_weight, range: [-1200, -1400] }
+          - { key: "0", effect: center_of_gravity, range: [-9000, -11000] }
+  - key: "ESP"
+    dealer: lotus
+    name: "Esprit"
+    cars:
+      - gt2-ioesn
+      - gt2-iogtn
+      - gt2-iosen
+      - gt3-lo0017
+      - gt3-lo0019
+      - gt4-lotu0004
+      - gt4-lotu0006
+      - gt4-lotu0012
+      - gt4-lotu0013
+      - gt4-lotu0014
+    parts:
+      - name: "Wedge"
+        kind: turbo
+        stage: 4
+        license: "IA"
+        price: [135000, 222000]
+        mods:
+          - { key: "G", effect: boost, range: [800, 900] }
+          - { key: "N", effect: lag, range: [-1900, -2200] }
+      - name: "Long Gate"
+        kind: transmission
+        stage: 3
+        license: "A"
+        price: [33000, 33000]
+        mods:
+          - { key: "F", effect: shift_time, range: [-2100, -2400] }
+          - { key: "V", effect: setting_range, range: [1400, 1600] }
+      - name: "Late Entry"
+        kind: brakes
+        stage: 1
+        license: "A"
+        price: [15000, 15000]
+        mods:
+          - { key: "M", effect: brake_balance_range, range: [1300, 1500] }
+          - { key: "7", effect: unsprung_weight, range: [-1000, -1200] }
+  - key: "GRF"
+    dealer: tvr
+    name: "Griffith"
+    cars:
+      - gt1-car-340
+      - gt1-car-342
+      - gt2-vgr5n
+      - gt2-vgrfn
+      - gt3-tv0011
+      - gt3-tv0019
+      - gt4-tvr-0003
+    parts:
+      - name: "Seaside"
+        kind: na_tune
+        stage: 3
+        license: "B"
+        price: [40500, 225000]
+        mods:
+          - { key: "Q", effect: low_torque, range: [700, 800] }
+          - { key: "R", effect: rev_limit_share, range: [450, 500] }
+      - name: "Wet Road"
+        kind: lsd
+        stage: 4
+        license: "A"
+        price: [21000, 21000]
+        mods:
+          - { key: "Z", effect: lsd_lock, range: [1500, 1700] }
+          - { key: "W", effect: weight, range: [-7000, -8000] }
+      - name: "Promenade"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [60000, 60000]
+        mods:
+          - { key: "Y", effect: roll_stiffness, range: [900, 1000] }
+          - { key: "7", effect: unsprung_weight, range: [-1000, -1200] }
+  - key: "CRB"
+    dealer: tvr
+    name: "Cerbera"
+    cars:
+      - gt1-car-338
+      - gt2-vce5n
+      - gt2-vcrbn
+      - gt2-vcs6n
+      - gt4-tvr-0001
+    parts:
+      - name: "Flat Crank"
+        kind: engine_balance
+        stage: 1
+        license: "IA"
+        price: [48000, 48000]
+        mods:
+          - { key: "R", effect: rev_limit_share, range: [550, 600] }
+          - { key: "P", effect: peak_power, range: [700, 800] }
+      - name: "Three Heads"
+        kind: transmission
+        stage: 3
+        license: "A"
+        price: [33000, 33000]
+        mods:
+          - { key: "F", effect: shift_time, range: [-2000, -2300] }
+          - { key: "J", effect: all_torque, range: [350, 400] }
+      - name: "Thin Shell"
+        kind: weight_reduction
+        stage: 3
+        license: "A"
+        price: [75000, 75000]
+        mods:
+          - { key: "K", effect: weight, range: [-32000, -38000] }
+  - key: "TT8"
+    dealer: audi
+    name: "TT"
+    cars:
+      - gt2-gattn
+      - gt3-au0007
+      - gt3-au0012
+      - gt4-audi0002
+      - gt4-audi0014
+    parts:
+      - name: "Round Roof"
+        kind: turbo
+        stage: 4
+        license: "B"
+        price: [135000, 135000]
+        mods:
+          - { key: "S", effect: spool_share, range: [-1300, -1500] }
+          - { key: "H", effect: peak_power, range: [700, 800] }
+      - name: "Full Circle"
+        kind: driveshaft
+        stage: 1
+        license: "A"
+        price: [10500, 10500]
+        mods:
+          - { key: "J", effect: all_torque, range: [400, 450] }
+          - { key: "W", effect: weight, range: [-8000, -9000] }
+      - name: "Low Arch"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [60000, 60000]
+        mods:
+          - { key: "0", effect: center_of_gravity, range: [-11000, -13000] }
+          - { key: "Y", effect: roll_stiffness, range: [900, 1000] }
+  - key: "B5S"
+    dealer: audi
+    name: "S4 (B5)"
+    cars:
+      - gt2-gas4n
+      - gt3-au0005
+      - gt4-audi0010
+    parts:
+      - name: "Autobahn"
+        kind: intercooler
+        stage: 2
+        license: "B"
+        price: [10500, 10500]
+        mods:
+          - { key: "H", effect: peak_power, range: [800, 900] }
+          - { key: "N", effect: lag, range: [-1700, -1900] }
+      - name: "Snow Pass"
+        kind: lsd
+        stage: 4
+        license: "A"
+        price: [21000, 21000]
+        mods:
+          - { key: "Z", effect: lsd_lock, range: [1400, 1600] }
+          - { key: "J", effect: all_torque, range: [350, 400] }
+      - name: "Left Lane"
+        kind: weight_reduction
+        stage: 3
+        license: "IA"
+        price: [75000, 75000]
+        mods:
+          - { key: "K", effect: weight, range: [-38000, -43000] }
+  - key: "AWK"
+    dealer: suzuki
+    name: "Alto Works (1994 to 1998)"
+    cars:
+      - gt2-x2a8n
+      - gt2-x2asn
+      - gt2-x2azn
+      - gt3-sz0004
+      - gt3-sz0023
+      - gt4-suzk0002
+      - gt4-suzk0011
+    parts:
+      - name: "Pocket Rocket"
+        kind: turbo
+        stage: 4
+        license: "B"
+        price: [37500, 120000]
+        mods:
+          - { key: "G", effect: boost, range: [1000, 1100] }
+          - { key: "S", effect: spool_share, range: [-1300, -1500] }
+      - name: "City Block"
+        kind: clutch
+        stage: 3
+        license: "A"
+        price: [13500, 13500]
+        mods:
+          - { key: "F", effect: shift_time, range: [-1900, -2200] }
+          - { key: "T", effect: rev_response, range: [1100, 1300] }
+      - name: "Lunch Box"
+        kind: weight_reduction
+        stage: 3
+        license: "A"
+        price: [60000, 60000]
+        mods:
+          - { key: "0", effect: center_of_gravity, range: [-11000, -13000] }
+  - key: "CPP"
+    dealer: suzuki
+    name: "Cappuccino"
+    cars:
+      - gt2-x2cpn
+      - gt4-suzk0001
+      - gt4-suzk0007
+    parts:
+      - name: "Espresso"
+        kind: turbo
+        stage: 4
+        license: "B"
+        price: [37500, 120000]
+        mods:
+          - { key: "N", effect: lag, range: [-2200, -2500] }
+          - { key: "H", effect: peak_power, range: [700, 800] }
+      - name: "Small Cup"
+        kind: flywheel
+        stage: 3
+        license: "A"
+        price: [2700, 2700]
+        mods:
+          - { key: "T", effect: rev_response, range: [1300, 1500] }
+          - { key: "F", effect: shift_time, range: [-1800, -2100] }
+      - name: "Saucer"
+        kind: suspension
+        stage: 3
+        license: "A"
+        price: [45000, 45000]
+        mods:
+          - { key: "7", effect: unsprung_weight, range: [-1200, -1400] }
+          - { key: "Y", effect: roll_stiffness, range: [900, 1000] }

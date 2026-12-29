@@ -1,0 +1,48 @@
+{
+ "title": "gt2",
+ "name": "TexArcFixedPixels",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexArcFixedPixels",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8007BBB0 return value discarded by 8002EAB4",
+   "role": "image block length in bytes (header + data)"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 8002EAB4 passes fixed rects (element 1: CLUT 368, 510, 16, 1, image 624, 0, 12, 48; element 2: CLUT 352, 510, 16, 1, image 608, 0, 8, 32)",
+   "role": "image VRAM x"
+  },
+  {
+   "name": "y",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 8002EAB4 passes fixed rects (element 1: CLUT 368, 510, 16, 1, image 624, 0, 12, 48; element 2: CLUT 352, 510, 16, 1, image 608, 0, 8, 32)",
+   "role": "image VRAM y"
+  },
+  {
+   "name": "w",
+   "at": 8,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 8002EAB4 passes fixed rects (element 1: CLUT 368, 510, 16, 1, image 624, 0, 12, 48; element 2: CLUT 352, 510, 16, 1, image 608, 0, 8, 32)",
+   "role": "image width"
+  },
+  {
+   "name": "h",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 8002EAB4 passes fixed rects (element 1: CLUT 368, 510, 16, 1, image 624, 0, 12, 48; element 2: CLUT 352, 510, 16, 1, image 608, 0, 8, 32)",
+   "role": "image height"
+  }
+ ]
+}

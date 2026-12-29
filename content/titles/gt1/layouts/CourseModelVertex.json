@@ -1,0 +1,43 @@
+{
+ "title": "gt1",
+ "name": "CourseModelVertex",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseModelVertex",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "model draw 800150C4.. lwc2 VXY0",
+   "role": "x",
+   "unit": "model units"
+  },
+  {
+   "name": "y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as x",
+   "role": "y",
+   "unit": "model units"
+  },
+  {
+   "name": "z",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "lwc2 VZ0",
+   "role": "z",
+   "unit": "model units"
+  },
+  {
+   "name": "pad",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "VZ0 keeps the low 16 bits; 0 on all?",
+   "role": "pad"
+  }
+ ]
+}

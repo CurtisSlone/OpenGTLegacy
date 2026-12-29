@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrwCellWord",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrwCellWord",
+ "fields": [
+  {
+   "name": "word",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "stream {n, sector, item[n]} ended by n = 0",
+   "unit": "",
+   "evidence": "runway_for_each_tri / point",
+   "path": "title.course.gtrw_cell_word.word"
+  }
+ ]
+}

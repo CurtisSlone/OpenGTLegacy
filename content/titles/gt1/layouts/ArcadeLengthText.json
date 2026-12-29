@@ -1,0 +1,308 @@
+{
+ "title": "gt1",
+ "name": "ArcadeLengthText",
+ "size": 2400,
+ "samples": "$GTL_SAMPLES/gt1/samples/ArcadeLengthText",
+ "fields": [
+  {
+   "name": "text_0000",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80012D24, GTOS 8001331C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 33 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"1.926mi\" (lang 0)",
+   "len": 532,
+   "path": "title.text.arcade_length_text.text_0000"
+  },
+  {
+   "name": "text_0214",
+   "at": 532,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001942C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"Class\" (lang 0)",
+   "len": 7,
+   "path": "title.text.arcade_length_text.text_0214"
+  },
+  {
+   "name": "text_021b",
+   "at": 539,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80019190 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"Max Speed\" (lang 0)",
+   "len": 14,
+   "path": "title.text.arcade_length_text.text_021b"
+  },
+  {
+   "name": "text_0229",
+   "at": 553,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 800191AC, GTOS 80027D38 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"Acceleration\" (lang 0)",
+   "len": 13,
+   "path": "title.text.arcade_length_text.text_0229"
+  },
+  {
+   "name": "text_0236",
+   "at": 566,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 800191C4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 7 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Handling\" (lang 0)",
+   "len": 85,
+   "path": "title.text.arcade_length_text.text_0236"
+  },
+  {
+   "name": "text_028b",
+   "at": 651,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 8001A9A4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 13 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Change Color\" (lang 0)",
+   "len": 239,
+   "path": "title.text.arcade_length_text.text_028b"
+  },
+  {
+   "name": "text_037a",
+   "at": 890,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001AF9C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"TOTAL RECORD\" (lang 0)",
+   "len": 14,
+   "path": "title.text.arcade_length_text.text_037a"
+  },
+  {
+   "name": "text_0388",
+   "at": 904,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001AFC4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"FASTEST LAP\" (lang 0)",
+   "len": 14,
+   "path": "title.text.arcade_length_text.text_0388"
+  },
+  {
+   "name": "text_0396",
+   "at": 918,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001BDAC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"PLAYER 1\" (lang 0)",
+   "len": 16,
+   "path": "title.text.arcade_length_text.text_0396"
+  },
+  {
+   "name": "text_03a6",
+   "at": 934,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001BD5C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"PLAYER 2\" (lang 0)",
+   "len": 16,
+   "path": "title.text.arcade_length_text.text_03a6"
+  },
+  {
+   "name": "text_03b6",
+   "at": 950,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 8001AD58 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 17 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"No Records\" (lang 0)",
+   "len": 192,
+   "path": "title.text.arcade_length_text.text_03b6"
+  },
+  {
+   "name": "text_0476",
+   "at": 1142,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 8001D54C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Music/Sound Effects\" (lang 0)",
+   "len": 44,
+   "path": "title.text.arcade_length_text.text_0476"
+  },
+  {
+   "name": "text_04a2",
+   "at": 1186,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 8001D5D4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Dual Shock\" (lang 0)",
+   "len": 39,
+   "path": "title.text.arcade_length_text.text_04a2"
+  },
+  {
+   "name": "text_04c9",
+   "at": 1225,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 8001D6B8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 21 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"View Status\" (lang 0)",
+   "len": 230,
+   "path": "title.text.arcade_length_text.text_04c9"
+  },
+  {
+   "name": "text_05af",
+   "at": 1455,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001DB9C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"Hold Down START When Assigning D-pad\" (lang 0)",
+   "len": 50,
+   "path": "title.text.arcade_length_text.text_05af"
+  },
+  {
+   "name": "text_05e1",
+   "at": 1505,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8002604C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"Default\" (lang 0)",
+   "len": 15,
+   "path": "title.text.arcade_length_text.text_05e1"
+  },
+  {
+   "name": "text_05f0",
+   "at": 1520,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001DB2C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"1P\" (lang 0)",
+   "len": 5,
+   "path": "title.text.arcade_length_text.text_05f0"
+  },
+  {
+   "name": "text_05f5",
+   "at": 1525,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 8001DB40 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"2P\" (lang 0)",
+   "len": 5,
+   "path": "title.text.arcade_length_text.text_05f5"
+  },
+  {
+   "name": "text_05fa",
+   "at": 1530,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80025508, GTOS 800258F4 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Digital\" (lang 0)",
+   "len": 40,
+   "path": "title.text.arcade_length_text.text_05fa"
+  },
+  {
+   "name": "text_0622",
+   "at": 1570,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 800274F4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"Center\" (lang 0)",
+   "len": 8,
+   "path": "title.text.arcade_length_text.text_0622"
+  },
+  {
+   "name": "text_062a",
+   "at": 1578,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80027584, GTOS 800278E4 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Idle Position\" (lang 0)",
+   "len": 19,
+   "path": "title.text.arcade_length_text.text_062a"
+  },
+  {
+   "name": "text_063d",
+   "at": 1597,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80027648, GTOS 8002795C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"Max\" (lang 0)",
+   "len": 5,
+   "path": "title.text.arcade_length_text.text_063d"
+  },
+  {
+   "name": "text_0642",
+   "at": 1602,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80026EB4, GTOS 8002712C (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 9 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Steering\" (lang 0)",
+   "len": 155,
+   "path": "title.text.arcade_length_text.text_0642"
+  },
+  {
+   "name": "text_06dd",
+   "at": 1757,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80027ED8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"Push R BUTTON to Set Position\" (lang 0)",
+   "len": 49,
+   "path": "title.text.arcade_length_text.text_06dd"
+  },
+  {
+   "name": "text_070e",
+   "at": 1806,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80026F00, GTOS 8002717C, GTOS 800277D4 (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"N/A\" (lang 0)",
+   "len": 15,
+   "path": "title.text.arcade_length_text.text_070e"
+  },
+  {
+   "name": "text_071d",
+   "at": 1821,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80027B60 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"Turn Wheel to Far Right and Press R\" (lang 0)",
+   "len": 36,
+   "path": "title.text.arcade_length_text.text_071d"
+  },
+  {
+   "name": "text_0741",
+   "at": 1857,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80027BD4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 9 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Turn Wheel to Far Left and Press R\" (lang 0)",
+   "len": 358,
+   "path": "title.text.arcade_length_text.text_0741"
+  },
+  {
+   "name": "text_08a7",
+   "at": 2215,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 80023888, GTOS 800239B8, GTOS 80023AA8 (3 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"?\" (lang 0)",
+   "len": 2,
+   "path": "title.text.arcade_length_text.text_08a7"
+  },
+  {
+   "name": "text_08a9",
+   "at": 2217,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTOS 800239A0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940",
+   "role": "text slot: \"Ending Movie\" (lang 0)",
+   "len": 25,
+   "path": "title.text.arcade_length_text.text_08a9"
+  },
+  {
+   "name": "text_08c2",
+   "at": 2242,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTOS 80023A90 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTOS 80012D5C loads ARCADE.DAT entry 91 + 2 lang (ARCADE2 10 + 2 lang) to 80078940; holds up to 12 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Hi-res GT\" (lang 0)",
+   "len": 158,
+   "path": "title.text.arcade_length_text.text_08c2"
+  }
+ ]
+}

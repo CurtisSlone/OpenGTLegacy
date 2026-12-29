@@ -1,0 +1,123 @@
+{
+  "name": "gt2-classic",
+  "units": [320, 240],
+  "ui2d": "gt2-ui2d",
+  "font": "race-small",
+  "ink": [120, 64, 40],
+  "labels": {
+    "total_time": "Total Time",
+    "lap_time": "Lap Time",
+    "lap": "Lap",
+    "record": "Record",
+    "best_lap": "Best Lap",
+    "speed_unit": "mph",
+    "speed_unit_kmh": "km/h"
+  },
+  "bar": { "left": [130, 0, 0], "right": [80, 0, 0], "height": 5, "pad": 5 },
+  "clock": { "clock": { "cell": 7, "narrow": 5, "dot": 2 } },
+  "lap_block": {
+    "origin": [12, 16],
+    "badge": [68, 14],
+    "badge_pieces": ["place-1", "place-2", "place-3", "place-4", "place-5", "place-6"],
+    "total_label": [4, 38],
+    "total_bar": [2, 33],
+    "total_time": [70, 49],
+    "lap_time_label": [4, 64],
+    "lap_time_bar": [2, 59],
+    "laps_from": [70, 76],
+    "lap_step": 9,
+    "counter_label": [4, 8],
+    "counter": [12, 19],
+    "counter_step": 8,
+    "digit_pieces": ["digit-0", "digit-1", "digit-2", "digit-3", "digit-4", "digit-5", "digit-6", "digit-7", "digit-8", "digit-9"],
+    "slash_piece": "digit-slash",
+    "max_listed": 4
+  },
+  "record": {
+    "origin": [308, 16],
+    "record_label": [0, 20],
+    "record_bar": [-2, 15],
+    "record_time": [0, 32],
+    "best_label": [0, 58],
+    "best_bar": [-2, 53],
+    "best_time": [0, 70],
+    "time_shift": 3,
+    "speed_down": 9,
+    "speed_layout": { "tabular": { "spacing": 0, "nudge": 3, "extra": -1 } }
+  },
+  "tacho": {
+    "origin": [276, 180],
+    "face": { "color": [96, 96, 96], "blend": "add" },
+    "turn": 4096,
+    "start": 1274,
+    "sweep": 2412,
+    "segment_rpm": 250,
+    "sub": 16,
+    "outer": 641,
+    "inner": 516,
+    "segment_white": { "color": [80, 80, 80], "blend": "average" },
+    "segment_red": { "color": [244, 0, 0], "blend": "average" },
+    "bias": [-0.25, -1.0],
+    "needles": [
+      { "pts": [[-16, -22], [-16, 22], [-104, -8], [-104, 8]], "colors": [[188, 98, 78], [118, 0, 0]] },
+      { "pts": [[611, -8], [611, 8], [-16, -22], [-16, 22]], "colors": [[188, 98, 78], [118, 0, 0]] }
+    ],
+    "gear": {
+      "center": [23, 2],
+      "on": [120, 64, 40],
+      "off": [68, 38, 28],
+      "reverse": "digit-r",
+      "neutral": null,
+      "forward": ["digit-1", "digit-2", "digit-3", "digit-4", "digit-5", "digit-6", "digit-7", "digit-8", "digit-9"],
+      "box_rect": [16, -6, 14, 16],
+      "box_paint": { "color": [30, 30, 30], "blend": "subtract" }
+    },
+    "speed": {
+      "first": [2, 24],
+      "step": 12,
+      "pieces": ["speed-digit-0", "speed-digit-1", "speed-digit-2", "speed-digit-3", "speed-digit-4", "speed-digit-5", "speed-digit-6", "speed-digit-7", "speed-digit-8", "speed-digit-9"],
+      "color": [120, 64, 40],
+      "unit_piece": "mph",
+      "unit_center": [18, 40],
+      "unit_kmh": { "image": 2, "palette": 3, "rect": [192, 160, 40, 16] }
+    }
+  },
+  "boost": {
+    "origin": [224, 204],
+    "face_piece": "boost-face",
+    "face": { "color": [96, 96, 96], "blend": "add" },
+    "cap_piece": "boost-cap",
+    "cap": { "color": [40, 40, 40], "blend": "average" },
+    "start": 1706,
+    "span": 1365,
+    "bar_low": 2.0,
+    "bar_high": 4.0,
+    "high_from": 3.0,
+    "turn": 4096,
+    "sub": 16,
+    "bias": [-0.25, -1.0],
+    "needles": [
+      { "pts": [[-16, -22], [-16, 22], [-104, -8], [-104, 8]], "colors": [[188, 98, 78], [118, 0, 0]] },
+      { "pts": [[195, -4], [195, 4], [-16, -16], [-16, 16]], "colors": [[188, 98, 78], [118, 0, 0]] }
+    ]
+  },
+  "tires": {
+    "origin": [296, 124],
+    "rows": [-8, 8],
+    "wear": ["tire-wear-left", "tire-wear-right"],
+    "misalign": ["tire-misalign-left", "tire-misalign-right"],
+    "misalign_colors": [[0, 0, 0], [128, 0, 0]]
+  },
+  "map": {
+    "origin": [16, 144],
+    "piece": "minimap",
+    "color": [128, 128, 128],
+    "scale": [163, 12],
+    "center": [48, 48],
+    "dot": 2,
+    "outline": 4,
+    "own": [255, 0, 0],
+    "other": [0, 255, 0],
+    "outline_color": [0, 0, 0]
+  }
+}

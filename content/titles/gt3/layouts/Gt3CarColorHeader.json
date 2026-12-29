@@ -1,0 +1,69 @@
+{
+ "title": "gt3",
+ "name": "Gt3CarColorHeader",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CarColorHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"GT2K\"",
+   "unit": "",
+   "evidence": "gt3-decomp T485 CarColorDataBase (not checked)",
+   "path": "title.car_color.car_color_header.magic",
+   "len": 4
+  },
+  {
+   "name": "unused_04",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "CarColorHeader.unk_00[8]: no access",
+   "path": ""
+  },
+  {
+   "name": "car_count",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "cars (302)",
+   "unit": "",
+   "evidence": "findCar binary search",
+   "path": "title.car_color.car_color_header.car_count"
+  },
+  {
+   "name": "lists",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the color lists",
+   "unit": "bytes",
+   "evidence": "getColor",
+   "path": "title.car_color.car_color_header.lists"
+  },
+  {
+   "name": "table",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the color table",
+   "unit": "bytes",
+   "evidence": "findColor",
+   "path": "title.car_color.car_color_header.table"
+  },
+  {
+   "name": "size",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "file size",
+   "unit": "bytes",
+   "evidence": "loadFiles",
+   "path": "title.car_color.car_color_header.size"
+  }
+ ]
+}

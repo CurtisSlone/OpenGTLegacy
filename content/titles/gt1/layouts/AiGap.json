@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "AiGap",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/AiGap",
+ "fields": [
+  {
+   "name": "text",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no line offset reaches it (the walk); ASCII number text on courses 53, 54, 55, 57, 60",
+   "role": "build-tool text",
+   "len": 4
+  }
+ ]
+}

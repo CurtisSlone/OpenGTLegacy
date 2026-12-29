@@ -1,0 +1,488 @@
+{
+ "title": "gt3",
+ "name": "Gt3CourseSlots",
+ "size": 192,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CourseSlots",
+ "fields": [
+  {
+   "name": "slot_00",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_00"
+  },
+  {
+   "name": "slot_01",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_01"
+  },
+  {
+   "name": "slot_02",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_02"
+  },
+  {
+   "name": "slot_03",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_03"
+  },
+  {
+   "name": "slot_04",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_04"
+  },
+  {
+   "name": "slot_05",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_05"
+  },
+  {
+   "name": "slot_06",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_06"
+  },
+  {
+   "name": "slot_07",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_07"
+  },
+  {
+   "name": "slot_08",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_08"
+  },
+  {
+   "name": "slot_09",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_09"
+  },
+  {
+   "name": "slot_10",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_10"
+  },
+  {
+   "name": "slot_11",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_11"
+  },
+  {
+   "name": "slot_12",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_12"
+  },
+  {
+   "name": "slot_13",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_13"
+  },
+  {
+   "name": "slot_14",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_14"
+  },
+  {
+   "name": "slot_15",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_15"
+  },
+  {
+   "name": "slot_16",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_16"
+  },
+  {
+   "name": "slot_17",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_17"
+  },
+  {
+   "name": "slot_18",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_18"
+  },
+  {
+   "name": "slot_19",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_19"
+  },
+  {
+   "name": "slot_20",
+   "at": 80,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_20"
+  },
+  {
+   "name": "slot_21",
+   "at": 84,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_21"
+  },
+  {
+   "name": "slot_22",
+   "at": 88,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_22"
+  },
+  {
+   "name": "slot_23",
+   "at": 92,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_23"
+  },
+  {
+   "name": "slot_24",
+   "at": 96,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_24"
+  },
+  {
+   "name": "slot_25",
+   "at": 100,
+   "ty": "u32",
+   "status": "unread",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": ""
+  },
+  {
+   "name": "slot_26",
+   "at": 104,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_26"
+  },
+  {
+   "name": "slot_27",
+   "at": 108,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_27"
+  },
+  {
+   "name": "slot_28",
+   "at": 112,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_28"
+  },
+  {
+   "name": "slot_29",
+   "at": 116,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_29"
+  },
+  {
+   "name": "slot_30",
+   "at": 120,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_30"
+  },
+  {
+   "name": "slot_31",
+   "at": 124,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_31"
+  },
+  {
+   "name": "slot_32",
+   "at": 128,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_32"
+  },
+  {
+   "name": "slot_33",
+   "at": 132,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_33"
+  },
+  {
+   "name": "slot_34",
+   "at": 136,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_34"
+  },
+  {
+   "name": "slot_35",
+   "at": 140,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_35"
+  },
+  {
+   "name": "slot_36",
+   "at": 144,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_36"
+  },
+  {
+   "name": "slot_37",
+   "at": 148,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_37"
+  },
+  {
+   "name": "slot_38",
+   "at": 152,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_38"
+  },
+  {
+   "name": "slot_39",
+   "at": 156,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_39"
+  },
+  {
+   "name": "slot_40",
+   "at": 160,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_40"
+  },
+  {
+   "name": "slot_41",
+   "at": 164,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_41"
+  },
+  {
+   "name": "slot_42",
+   "at": 168,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_42"
+  },
+  {
+   "name": "slot_43",
+   "at": 172,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_43"
+  },
+  {
+   "name": "slot_44",
+   "at": 176,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_44"
+  },
+  {
+   "name": "slot_45",
+   "at": 180,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_45"
+  },
+  {
+   "name": "slot_46",
+   "at": 184,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_46"
+  },
+  {
+   "name": "slot_47",
+   "at": 188,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "section offset (0 = absent)",
+   "unit": "",
+   "evidence": "course_data_relocate; slot 25 relocated only (GT3.md 5)",
+   "path": "title.course.course_slots.slot_47"
+  }
+ ]
+}

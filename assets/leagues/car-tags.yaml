@@ -1,0 +1,41 @@
+# What the cars of a tag are called in an event's rules. The tags are those of the car themes file.
+# An entry with two tags is for an event that takes both.
+version: 1
+tags:
+  - { tags: [kcar], words: "K cars" }
+  - { tags: [compact], words: "compacts" }
+  - { tags: [hothatch], words: "hot hatches" }
+  - { tags: [open], words: "open cars" }
+  - { tags: [wagon], words: "station wagons" }
+  - { tags: [mx5], words: "Mazda MX-5 and Roadster" }
+  - { tags: [civic], words: "Honda Civic" }
+  - { tags: [mini], words: "Mini" }
+  - { tags: [vwsmall], words: "Volkswagen Beetle and Golf" }
+  - { tags: [vitz], words: "Toyota Vitz and Yaris" }
+  - { tags: [sports], words: "sports cars" }
+  - { tags: [luxury], words: "luxury sedans" }
+  - { tags: [silvia], words: "Nissan Silvia, 180SX, 200SX and 240SX" }
+  - { tags: [rx7], words: "Mazda RX-7" }
+  - { tags: [elise], words: "Lotus Elise" }
+  - { tags: [lancerevo], words: "Evolution" }
+  - { tags: [impreza], words: "Impreza" }
+  - { tags: [mustang], words: "Mustang" }
+  - { tags: [camaro], words: "Camaro" }
+  - { tags: [muscle], words: "muscle cars" }
+  - { tags: [granturismo], words: "grand tourers" }
+  - { tags: [tuner], words: "tuned cars" }
+  - { tags: [touring], words: "touring cars" }
+  - { tags: [gt300], words: "GT300 cars" }
+  - { tags: [gtr], words: "Skyline GT-R" }
+  - { tags: [nsx], words: "NSX" }
+  - { tags: [corvette], words: "Corvette" }
+  - { tags: [tvr], words: "TVR" }
+  - { tags: [supercar], words: "supercars" }
+  - { tags: [gt500], words: "GT500 cars" }
+  - { tags: [gtcar], words: "GT race cars" }
+  - { tags: [groupc], words: "Group C cars and older prototypes" }
+  - { tags: [lmp], words: "Le Mans prototypes" }
+  - { tags: [formula], words: "formula cars" }
+  - { tags: [rally], words: "rally cars" }
+  - { tags: [groupc, lmp], words: "Group C cars or prototypes" }
+  - { tags: [lmp, gtcar], words: "prototypes or GT race cars" }

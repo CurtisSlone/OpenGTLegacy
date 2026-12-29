@@ -1,0 +1,22 @@
+[package]
+name = "engine-audio"
+description = "The engine's sound output: a mixer of voices (a source, a pitch, left and right levels, ramped between updates) fed by commands over a channel, and the audio device (cpal) behind the `device` feature. Knows no title and no game; the mixer is plain code and testable without a device."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[features]
+# The audio device (WASAPI through cpal on Windows; the sound server's own protocol on Linux, pulse.rs). Off: the mixer
+# only, and `Output::open_later` says no device was built in.
+device = ["dep:cpal", "dep:pulseaudio", "dep:futures-executor"]
+
+[target.'cfg(not(target_os = "linux"))'.dependencies]
+cpal = { workspace = true, optional = true }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+pulseaudio = { workspace = true, optional = true }
+futures-executor = { workspace = true, optional = true }
+
+[lints]
+workspace = true

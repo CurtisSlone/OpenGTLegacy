@@ -1,0 +1,89 @@
+{
+ "title": "gt3",
+ "name": "Gt3FontSetHeader",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3FontSetHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "\"FT01\": not checked",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "",
+   "len": 4
+  },
+  {
+   "name": "self",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0)",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_set_header.self"
+  },
+  {
+   "name": "w08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "offset relocated when non-zero; 0",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc unk_08",
+   "path": ""
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc unk_0C: no access",
+   "path": ""
+  },
+  {
+   "name": "count",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "faces and textures",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_set_header.count"
+  },
+  {
+   "name": "w12",
+   "at": 18,
+   "ty": "u16",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc unk_12: no access",
+   "path": ""
+  },
+  {
+   "name": "fonts",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "face offset table",
+   "unit": "bytes",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_set_header.fonts"
+  },
+  {
+   "name": "textures",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Tex1 offset table",
+   "unit": "bytes",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_set_header.textures"
+  }
+ ]
+}

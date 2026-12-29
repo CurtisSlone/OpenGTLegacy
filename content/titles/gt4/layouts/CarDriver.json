@@ -1,0 +1,101 @@
+{
+ "title": "gt4",
+ "name": "CarDriver",
+ "size": 256,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarDriver",
+ "fields": [
+  {
+   "name": "seat_x",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "driver seat x, m (left of center on most US / European cars)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_driver.seat_x"
+  },
+  {
+   "name": "open_04",
+   "at": 4,
+   "ty": "bytes",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "no reader identified in CORE.GT4 (see GT4.md)",
+   "len": 64
+  },
+  {
+   "name": "zero_44",
+   "at": 68,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every car",
+   "evidence": "census (constant); no reader found besides 004533A8",
+   "len": 8
+  },
+  {
+   "name": "open_4c",
+   "at": 76,
+   "ty": "bytes",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "no reader identified in CORE.GT4 (see GT4.md)",
+   "len": 132
+  },
+  {
+   "name": "wing_x",
+   "at": 208,
+   "ty": "f32",
+   "status": "p",
+   "role": "rear wing mount point x, y, z (where a fitted wing goes; pass 3 called it model_x / y / z)",
+   "evidence": "004533A8: info +0x50 driver block; +0xD0..+0xD8 a translation and +0xDC x 0.5 a uniform scale for the model set at object +0x5BC (set by 00453488; the car slot +0x28 when none), drawn with lights 14 / 19; pass 8 census C4: on all 1,696 CAR4 x = 0, y median 1.08 m, z median +1.81 m (+z rearward), width median 1.6 m; GT4 Revisited model.md:282-338",
+   "unit": "m",
+   "path": "title.gt4.car.car_driver.wing_x"
+  },
+  {
+   "name": "wing_y",
+   "at": 212,
+   "ty": "f32",
+   "status": "p",
+   "role": "rear wing mount point x, y, z (where a fitted wing goes; pass 3 called it model_x / y / z)",
+   "evidence": "004533A8: info +0x50 driver block; +0xD0..+0xD8 a translation and +0xDC x 0.5 a uniform scale for the model set at object +0x5BC (set by 00453488; the car slot +0x28 when none), drawn with lights 14 / 19; pass 8 census C4: on all 1,696 CAR4 x = 0, y median 1.08 m, z median +1.81 m (+z rearward), width median 1.6 m; GT4 Revisited model.md:282-338",
+   "unit": "m",
+   "path": "title.gt4.car.car_driver.wing_y"
+  },
+  {
+   "name": "wing_z",
+   "at": 216,
+   "ty": "f32",
+   "status": "p",
+   "role": "rear wing mount point x, y, z (where a fitted wing goes; pass 3 called it model_x / y / z)",
+   "evidence": "004533A8: info +0x50 driver block; +0xD0..+0xD8 a translation and +0xDC x 0.5 a uniform scale for the model set at object +0x5BC (set by 00453488; the car slot +0x28 when none), drawn with lights 14 / 19; pass 8 census C4: on all 1,696 CAR4 x = 0, y median 1.08 m, z median +1.81 m (+z rearward), width median 1.6 m; GT4 Revisited model.md:282-338",
+   "unit": "m",
+   "path": "title.gt4.car.car_driver.wing_z"
+  },
+  {
+   "name": "wing_width",
+   "at": 220,
+   "ty": "f32",
+   "status": "p",
+   "role": "rear wing width (the wing model is drawn at x 0.5 of it; pass 3: model_size)",
+   "evidence": "004533A8: info +0x50 driver block; +0xD0..+0xD8 a translation and +0xDC x 0.5 a uniform scale for the model set at object +0x5BC (set by 00453488; the car slot +0x28 when none), drawn with lights 14 / 19; pass 8 census C4: on all 1,696 CAR4 x = 0, y median 1.08 m, z median +1.81 m (+z rearward), width median 1.6 m; GT4 Revisited model.md:282-338",
+   "unit": "m",
+   "path": "title.gt4.car.car_driver.wing_width"
+  },
+  {
+   "name": "fill_e0",
+   "at": 224,
+   "ty": "u32",
+   "status": "open",
+   "role": "0xD8D8D8D8 on 1,649 of 1,696 (a fill pattern), 10 other values",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)"
+  },
+  {
+   "name": "zero_e4",
+   "at": 228,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every car",
+   "evidence": "census (constant); no reader found besides 004533A8",
+   "len": 28
+  }
+ ]
+}

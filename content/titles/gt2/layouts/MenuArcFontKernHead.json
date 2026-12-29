@@ -1,0 +1,60 @@
+{
+ "title": "gt2",
+ "name": "MenuArcFontKernHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcFontKernHead",
+ "fields": [
+  {
+   "name": "stride",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "kerning table (font +4), read only by resident 8007DB88 (kept asm): value = bits at row * stride + column * width, width bits wide, subtracted from the advance; head & 0xFF = row stride",
+   "role": "row stride",
+   "bits": [
+    0,
+    8
+   ],
+   "unit": "bytes",
+   "path": "title.menu.menu_arc_font_kern_head.stride"
+  },
+  {
+   "name": "rows",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "kerning table (font +4), read only by resident 8007DB88 (kept asm): value = bits at row * stride + column * width, width bits wide, subtracted from the advance; bits 8-15 not read; equal to the largest left class + 1 in all four fonts",
+   "role": "row count",
+   "bits": [
+    8,
+    8
+   ]
+  },
+  {
+   "name": "width",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "kerning table (font +4), read only by resident 8007DB88 (kept asm): value = bits at row * stride + column * width, width bits wide, subtracted from the advance; cell width = bits 16-23 (column bit position = column x 4, + column if bit 16, + 2 x column if bit 17: 4..7 bits)",
+   "role": "cell width",
+   "bits": [
+    16,
+    8
+   ],
+   "unit": "bits",
+   "path": "title.menu.menu_arc_font_kern_head.width"
+  },
+  {
+   "name": "hi",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "kerning table (font +4), read only by resident 8007DB88 (kept asm): value = bits at row * stride + column * width, width bits wide, subtracted from the advance; bits 24-31 not read; 0",
+   "role": "unused",
+   "bits": [
+    24,
+    8
+   ]
+  }
+ ]
+}

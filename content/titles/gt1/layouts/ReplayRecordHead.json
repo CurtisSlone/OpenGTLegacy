@@ -1,0 +1,1590 @@
+{
+ "title": "gt1",
+ "name": "ReplayRecordHead",
+ "size": 851,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayRecordHead",
+ "fields": [
+  {
+   "name": "total_ms",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "GTMAIN 8002AE08 writes it from 800CB910 (race end); 80028584 restores it to 800BDD34",
+   "role": "race total time?",
+   "unit": "ms",
+   "path": "title.replay.replay_record_head.total_ms"
+  },
+  {
+   "name": "laps",
+   "at": 4,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "8002AE38 clears it, 80028594 restores it to 800BDBA0 (0x190 B); u32 lap times, -1 unused",
+   "role": "lap times?",
+   "len": 400,
+   "path": "title.replay.replay_record_head.laps"
+  },
+  {
+   "name": "course",
+   "at": 404,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B63EC, the course number 8002ADA4 passes to the course loader 80024D18; restored by 80028560",
+   "role": "course (COURSE.DAT pair)",
+   "path": "title.replay.replay_record_head.course"
+  },
+  {
+   "name": "opponent1_body",
+   "at": 406,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6680 (u16 per opponent slot 1..5; 8001F5C8 builds it: 8001F0DC picks bodies, 8001F3D0 a paint from the body's SYSTEM.DAT paint list (800C0C48, 8006C2CC / 8006C344), 8001F564 packs body & 0x1FF | (paint & 0x7F) << 9; 8001EFAC clears it; 80020998 also holds 800B667E, the same array indexed from slot 1); restored by 80028560; values are SYSTEM.DAT body indices (CAR-FORMAT.md 2.5), 0 = none",
+   "role": "opponent 1 body (SYSTEM.DAT body / CAR.DAT pair)",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.replay.replay_record_head.opponent1_body"
+  },
+  {
+   "name": "opponent1_paint",
+   "at": 406,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6680 (u16 per opponent slot 1..5; 8001F5C8 builds it: 8001F0DC picks bodies, 8001F3D0 a paint from the body's SYSTEM.DAT paint list (800C0C48, 8006C2CC / 8006C344), 8001F564 packs body & 0x1FF | (paint & 0x7F) << 9; 8001EFAC clears it; 80020998 also holds 800B667E, the same array indexed from slot 1); restored by 80028560; which paint number (CTEX paint or color code) is not traced",
+   "role": "opponent 1 paint",
+   "bits": [
+    9,
+    7
+   ],
+   "path": "title.replay.replay_record_head.opponent1_paint"
+  },
+  {
+   "name": "opponent2_body",
+   "at": 408,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6680 (u16 per opponent slot 1..5; 8001F5C8 builds it: 8001F0DC picks bodies, 8001F3D0 a paint from the body's SYSTEM.DAT paint list (800C0C48, 8006C2CC / 8006C344), 8001F564 packs body & 0x1FF | (paint & 0x7F) << 9; 8001EFAC clears it; 80020998 also holds 800B667E, the same array indexed from slot 1); restored by 80028560; values are SYSTEM.DAT body indices (CAR-FORMAT.md 2.5), 0 = none",
+   "role": "opponent 2 body (SYSTEM.DAT body / CAR.DAT pair)",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.replay.replay_record_head.opponent2_body"
+  },
+  {
+   "name": "opponent2_paint",
+   "at": 408,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6680 (u16 per opponent slot 1..5; 8001F5C8 builds it: 8001F0DC picks bodies, 8001F3D0 a paint from the body's SYSTEM.DAT paint list (800C0C48, 8006C2CC / 8006C344), 8001F564 packs body & 0x1FF | (paint & 0x7F) << 9; 8001EFAC clears it; 80020998 also holds 800B667E, the same array indexed from slot 1); restored by 80028560; which paint number (CTEX paint or color code) is not traced",
+   "role": "opponent 2 paint",
+   "bits": [
+    9,
+    7
+   ],
+   "path": "title.replay.replay_record_head.opponent2_paint"
+  },
+  {
+   "name": "opponent3_body",
+   "at": 410,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6680 (u16 per opponent slot 1..5; 8001F5C8 builds it: 8001F0DC picks bodies, 8001F3D0 a paint from the body's SYSTEM.DAT paint list (800C0C48, 8006C2CC / 8006C344), 8001F564 packs body & 0x1FF | (paint & 0x7F) << 9; 8001EFAC clears it; 80020998 also holds 800B667E, the same array indexed from slot 1); restored by 80028560; values are SYSTEM.DAT body indices (CAR-FORMAT.md 2.5), 0 = none",
+   "role": "opponent 3 body (SYSTEM.DAT body / CAR.DAT pair)",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.replay.replay_record_head.opponent3_body"
+  },
+  {
+   "name": "opponent3_paint",
+   "at": 410,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6680 (u16 per opponent slot 1..5; 8001F5C8 builds it: 8001F0DC picks bodies, 8001F3D0 a paint from the body's SYSTEM.DAT paint list (800C0C48, 8006C2CC / 8006C344), 8001F564 packs body & 0x1FF | (paint & 0x7F) << 9; 8001EFAC clears it; 80020998 also holds 800B667E, the same array indexed from slot 1); restored by 80028560; which paint number (CTEX paint or color code) is not traced",
+   "role": "opponent 3 paint",
+   "bits": [
+    9,
+    7
+   ],
+   "path": "title.replay.replay_record_head.opponent3_paint"
+  },
+  {
+   "name": "opponent4_body",
+   "at": 412,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6680 (u16 per opponent slot 1..5; 8001F5C8 builds it: 8001F0DC picks bodies, 8001F3D0 a paint from the body's SYSTEM.DAT paint list (800C0C48, 8006C2CC / 8006C344), 8001F564 packs body & 0x1FF | (paint & 0x7F) << 9; 8001EFAC clears it; 80020998 also holds 800B667E, the same array indexed from slot 1); restored by 80028560; values are SYSTEM.DAT body indices (CAR-FORMAT.md 2.5), 0 = none",
+   "role": "opponent 4 body (SYSTEM.DAT body / CAR.DAT pair)",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.replay.replay_record_head.opponent4_body"
+  },
+  {
+   "name": "opponent4_paint",
+   "at": 412,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6680 (u16 per opponent slot 1..5; 8001F5C8 builds it: 8001F0DC picks bodies, 8001F3D0 a paint from the body's SYSTEM.DAT paint list (800C0C48, 8006C2CC / 8006C344), 8001F564 packs body & 0x1FF | (paint & 0x7F) << 9; 8001EFAC clears it; 80020998 also holds 800B667E, the same array indexed from slot 1); restored by 80028560; which paint number (CTEX paint or color code) is not traced",
+   "role": "opponent 4 paint",
+   "bits": [
+    9,
+    7
+   ],
+   "path": "title.replay.replay_record_head.opponent4_paint"
+  },
+  {
+   "name": "opponent5_body",
+   "at": 414,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6680 (u16 per opponent slot 1..5; 8001F5C8 builds it: 8001F0DC picks bodies, 8001F3D0 a paint from the body's SYSTEM.DAT paint list (800C0C48, 8006C2CC / 8006C344), 8001F564 packs body & 0x1FF | (paint & 0x7F) << 9; 8001EFAC clears it; 80020998 also holds 800B667E, the same array indexed from slot 1); restored by 80028560; values are SYSTEM.DAT body indices (CAR-FORMAT.md 2.5), 0 = none",
+   "role": "opponent 5 body (SYSTEM.DAT body / CAR.DAT pair)",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.replay.replay_record_head.opponent5_body"
+  },
+  {
+   "name": "opponent5_paint",
+   "at": 414,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6680 (u16 per opponent slot 1..5; 8001F5C8 builds it: 8001F0DC picks bodies, 8001F3D0 a paint from the body's SYSTEM.DAT paint list (800C0C48, 8006C2CC / 8006C344), 8001F564 packs body & 0x1FF | (paint & 0x7F) << 9; 8001EFAC clears it; 80020998 also holds 800B667E, the same array indexed from slot 1); restored by 80028560; which paint number (CTEX paint or color code) is not traced",
+   "role": "opponent 5 paint",
+   "bits": [
+    9,
+    7
+   ],
+   "path": "title.replay.replay_record_head.opponent5_paint"
+  },
+  {
+   "name": "body_slot0",
+   "at": 416,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B63F4; restored by 80028560; 8001E6D4 stores slot p's body at 800B63F4 + 2p (SPEC code -> SYSTEM.DAT body, CAR-FORMAT.md 2.5); 8001FA78 copies it to race car slot +0; 11..342",
+   "role": "player car body (SYSTEM.DAT body index)",
+   "path": "title.replay.replay_record_head.body_slot0"
+  },
+  {
+   "name": "body_slot1",
+   "at": 418,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B63F6 (slot 1, as body_slot0); restored by 80028560; 0 but one record (54: the two-player demo)",
+   "role": "player 2 car body (0 none)",
+   "path": "title.replay.replay_record_head.body_slot1"
+  },
+  {
+   "name": "slot0_car",
+   "at": 420,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.car: SPEC record (1-based), 8006BAB4 / 8001E6D4 mask 0xFFF; 0 = no car",
+   "role": "slot 0 car (SPEC record, 0 none)",
+   "bits": [
+    0,
+    12
+   ],
+   "path": "title.replay.replay_record_head.slot0_car"
+  },
+  {
+   "name": "slot0_color",
+   "at": 420,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; 8001FA78 stores (word >> 12) at race car slot +2, the slot's color (CAR-FORMAT.md 2.5); 0, 1, 4, 8",
+   "role": "slot 0 color",
+   "bits": [
+    12,
+    4
+   ],
+   "path": "title.replay.replay_record_head.slot0_color"
+  },
+  {
+   "name": "slot0_adjust",
+   "at": 422,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.adjust: 8006BAB4 slot 1 -> ADJUST record (1-based, 0 none)",
+   "role": "ADJUST record (1-based, 0 none)",
+   "path": "title.replay.replay_record_head.slot0_adjust"
+  },
+  {
+   "name": "slot0_part_balance",
+   "at": 424,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_balance: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted balance part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_balance"
+  },
+  {
+   "name": "slot0_part_brake",
+   "at": 426,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_brake: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted brake part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_brake"
+  },
+  {
+   "name": "slot0_part_brake_controller",
+   "at": 428,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_brake_controller: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted brake_controller part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_brake_controller"
+  },
+  {
+   "name": "slot0_part_clutch",
+   "at": 430,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_clutch: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted clutch part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_clutch"
+  },
+  {
+   "name": "slot0_part_compressor",
+   "at": 432,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_compressor: GTMAIN 8006BAB4 part table 80094108; COMPRES has no records, 0 on all 803",
+   "role": "fitted compressor part (record, 1-based; always 0)",
+   "path": "title.replay.replay_record_head.slot0_part_compressor"
+  },
+  {
+   "name": "slot0_part_computer",
+   "at": 434,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_computer: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted computer part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_computer"
+  },
+  {
+   "name": "slot0_part_displacement",
+   "at": 436,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_displacement: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted displacement part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_displacement"
+  },
+  {
+   "name": "slot0_part_flywheel",
+   "at": 438,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_flywheel: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted flywheel part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_flywheel"
+  },
+  {
+   "name": "slot0_part_gear",
+   "at": 440,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_gear: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted gear part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_gear"
+  },
+  {
+   "name": "slot0_part_intercooler",
+   "at": 442,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_intercooler: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted intercooler part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_intercooler"
+  },
+  {
+   "name": "slot0_part_lightweight",
+   "at": 444,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_lightweight: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted lightweight part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_lightweight"
+  },
+  {
+   "name": "slot0_part_muffler",
+   "at": 446,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_muffler: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted muffler part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_muffler"
+  },
+  {
+   "name": "slot0_part_na_tune",
+   "at": 448,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_na_tune: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted na_tune part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_na_tune"
+  },
+  {
+   "name": "slot0_part_port_polish",
+   "at": 450,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_port_polish: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted port_polish part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_port_polish"
+  },
+  {
+   "name": "slot0_part_propshaft",
+   "at": 452,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_propshaft: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted propshaft part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_propshaft"
+  },
+  {
+   "name": "slot0_part_racing",
+   "at": 454,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_racing: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted racing part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_racing"
+  },
+  {
+   "name": "slot0_part_stabilizer_front",
+   "at": 456,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_stabilizer_front: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted stabilizer_front part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_stabilizer_front"
+  },
+  {
+   "name": "slot0_part_stabilizer_rear",
+   "at": 458,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_stabilizer_rear: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted stabilizer_rear part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_stabilizer_rear"
+  },
+  {
+   "name": "slot0_part_suspension",
+   "at": 460,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_suspension: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted suspension part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_suspension"
+  },
+  {
+   "name": "slot0_part_tire",
+   "at": 462,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_tire: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted tire part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_tire"
+  },
+  {
+   "name": "slot0_part_turbine",
+   "at": 464,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_turbine: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted turbine part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot0_part_turbine"
+  },
+  {
+   "name": "slot0_gear_ratio_0",
+   "at": 466,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_0: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot0_gear_ratio_0"
+  },
+  {
+   "name": "slot0_gear_ratio_1",
+   "at": 468,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_1: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot0_gear_ratio_1"
+  },
+  {
+   "name": "slot0_gear_ratio_2",
+   "at": 470,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_2: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot0_gear_ratio_2"
+  },
+  {
+   "name": "slot0_gear_ratio_3",
+   "at": 472,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_3: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot0_gear_ratio_3"
+  },
+  {
+   "name": "slot0_gear_ratio_4",
+   "at": 474,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_4: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot0_gear_ratio_4"
+  },
+  {
+   "name": "slot0_gear_ratio_5",
+   "at": 476,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_5: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot0_gear_ratio_5"
+  },
+  {
+   "name": "slot0_gear_ratio_6",
+   "at": 478,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_6: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot0_gear_ratio_6"
+  },
+  {
+   "name": "slot0_gear_ratio_7",
+   "at": 480,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_7: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot0_gear_ratio_7"
+  },
+  {
+   "name": "slot0_gear_count",
+   "at": 482,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_count: equals the fitted GEAR record +0 on all 803; pass 4: written by GTMAIN 800428D8 (settings reset stores GEAR +0 here, with the ratios to +0x2E; GT1.md 15.D); the race reads the GEAR record itself",
+   "role": "fitted gearbox gears",
+   "path": "title.replay.replay_record_head.slot0_gear_count"
+  },
+  {
+   "name": "slot0_boost",
+   "at": 483,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.boost: -> spec+0x2D",
+   "role": "boost gauge setting",
+   "unit": "bar",
+   "scale": 0.1,
+   "path": "title.replay.replay_record_head.slot0_boost"
+  },
+  {
+   "name": "slot0_front_brake_balance",
+   "at": 484,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_brake_balance: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front brake_balance",
+   "path": "title.replay.replay_record_head.slot0_front_brake_balance"
+  },
+  {
+   "name": "slot0_front_downforce",
+   "at": 485,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_downforce: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front downforce",
+   "path": "title.replay.replay_record_head.slot0_front_downforce"
+  },
+  {
+   "name": "slot0_front_stabilizer",
+   "at": 486,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_stabilizer: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front stabilizer",
+   "path": "title.replay.replay_record_head.slot0_front_stabilizer"
+  },
+  {
+   "name": "slot0_front_camber",
+   "at": 487,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_camber: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front camber",
+   "path": "title.replay.replay_record_head.slot0_front_camber"
+  },
+  {
+   "name": "slot0_front_ride_height",
+   "at": 488,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_ride_height: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front ride_height",
+   "path": "title.replay.replay_record_head.slot0_front_ride_height"
+  },
+  {
+   "name": "slot0_front_spring",
+   "at": 489,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_spring: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front spring",
+   "path": "title.replay.replay_record_head.slot0_front_spring"
+  },
+  {
+   "name": "slot0_front_damper_bound_low",
+   "at": 490,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_damper_bound_low: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_bound_low",
+   "path": "title.replay.replay_record_head.slot0_front_damper_bound_low"
+  },
+  {
+   "name": "slot0_front_damper_rebound_low",
+   "at": 491,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_damper_rebound_low: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_rebound_low",
+   "path": "title.replay.replay_record_head.slot0_front_damper_rebound_low"
+  },
+  {
+   "name": "slot0_front_damper_bound_high",
+   "at": 492,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_damper_bound_high: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_bound_high",
+   "path": "title.replay.replay_record_head.slot0_front_damper_bound_high"
+  },
+  {
+   "name": "slot0_front_damper_rebound_high",
+   "at": 493,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_damper_rebound_high: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_rebound_high",
+   "path": "title.replay.replay_record_head.slot0_front_damper_rebound_high"
+  },
+  {
+   "name": "slot0_front_brake_balance_step",
+   "at": 494,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_brake_balance_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front brake_balance_step",
+   "path": "title.replay.replay_record_head.slot0_front_brake_balance_step"
+  },
+  {
+   "name": "slot0_front_stabilizer_step",
+   "at": 495,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_stabilizer_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front stabilizer_step",
+   "path": "title.replay.replay_record_head.slot0_front_stabilizer_step"
+  },
+  {
+   "name": "slot0_front_damper_step",
+   "at": 496,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_damper_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_step",
+   "path": "title.replay.replay_record_head.slot0_front_damper_step"
+  },
+  {
+   "name": "slot0_rear_brake_balance",
+   "at": 497,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_brake_balance: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear brake_balance",
+   "path": "title.replay.replay_record_head.slot0_rear_brake_balance"
+  },
+  {
+   "name": "slot0_rear_downforce",
+   "at": 498,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_downforce: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear downforce",
+   "path": "title.replay.replay_record_head.slot0_rear_downforce"
+  },
+  {
+   "name": "slot0_rear_stabilizer",
+   "at": 499,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_stabilizer: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear stabilizer",
+   "path": "title.replay.replay_record_head.slot0_rear_stabilizer"
+  },
+  {
+   "name": "slot0_rear_camber",
+   "at": 500,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_camber: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear camber",
+   "path": "title.replay.replay_record_head.slot0_rear_camber"
+  },
+  {
+   "name": "slot0_rear_ride_height",
+   "at": 501,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_ride_height: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear ride_height",
+   "path": "title.replay.replay_record_head.slot0_rear_ride_height"
+  },
+  {
+   "name": "slot0_rear_spring",
+   "at": 502,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_spring: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear spring",
+   "path": "title.replay.replay_record_head.slot0_rear_spring"
+  },
+  {
+   "name": "slot0_rear_damper_bound_low",
+   "at": 503,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_damper_bound_low: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_bound_low",
+   "path": "title.replay.replay_record_head.slot0_rear_damper_bound_low"
+  },
+  {
+   "name": "slot0_rear_damper_rebound_low",
+   "at": 504,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_damper_rebound_low: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_rebound_low",
+   "path": "title.replay.replay_record_head.slot0_rear_damper_rebound_low"
+  },
+  {
+   "name": "slot0_rear_damper_bound_high",
+   "at": 505,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_damper_bound_high: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_bound_high",
+   "path": "title.replay.replay_record_head.slot0_rear_damper_bound_high"
+  },
+  {
+   "name": "slot0_rear_damper_rebound_high",
+   "at": 506,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_damper_rebound_high: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_rebound_high",
+   "path": "title.replay.replay_record_head.slot0_rear_damper_rebound_high"
+  },
+  {
+   "name": "slot0_rear_brake_balance_step",
+   "at": 507,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_brake_balance_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear brake_balance_step",
+   "path": "title.replay.replay_record_head.slot0_rear_brake_balance_step"
+  },
+  {
+   "name": "slot0_rear_stabilizer_step",
+   "at": 508,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_stabilizer_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear stabilizer_step",
+   "path": "title.replay.replay_record_head.slot0_rear_stabilizer_step"
+  },
+  {
+   "name": "slot0_rear_damper_step",
+   "at": 509,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_damper_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_step",
+   "path": "title.replay.replay_record_head.slot0_rear_damper_step"
+  },
+  {
+   "name": "slot0_dirt",
+   "at": 510,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.dirt: car dirt: GTMAIN 800202B0 car+0x7D8 = v*600000/4096; reflection dullness ctx[0x39C] (80021A24, GTMENU 8001DF44); GTMENU CAR_WASH 80026D4C sets 0 for 50 Cr; GTMAIN 80027AB0 writes it back at race end",
+   "role": "car dirt (0 clean .. 4096)",
+   "path": "title.replay.replay_record_head.slot0_dirt"
+  },
+  {
+   "name": "slot0_race_slot_c",
+   "at": 512,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.race_slot_c: GTMAIN 8001E600 sets +0x5C..+0x5E from the entrant bytes 3..5",
+   "role": "race slot byte",
+   "path": "title.replay.replay_record_head.slot0_race_slot_c"
+  },
+  {
+   "name": "slot0_race_slot_d",
+   "at": 513,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.race_slot_d: as +0x5C",
+   "role": "race slot byte",
+   "path": "title.replay.replay_record_head.slot0_race_slot_d"
+  },
+  {
+   "name": "slot0_race_slot_e",
+   "at": 514,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.race_slot_e: as +0x5C",
+   "role": "race slot byte",
+   "path": "title.replay.replay_record_head.slot0_race_slot_e"
+  },
+  {
+   "name": "slot0_special_model",
+   "at": 515,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB7C0 (slot 0) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.special_model: GTMAIN 8004AB60 refuses all parts but tires when 1",
+   "role": "special model",
+   "path": "title.replay.replay_record_head.slot0_special_model"
+  },
+  {
+   "name": "slot1_car",
+   "at": 516,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.car: SPEC record (1-based), 8006BAB4 / 8001E6D4 mask 0xFFF; 0 = no car",
+   "role": "slot 1 car (SPEC record, 0 none)",
+   "bits": [
+    0,
+    12
+   ],
+   "path": "title.replay.replay_record_head.slot1_car"
+  },
+  {
+   "name": "slot1_color",
+   "at": 516,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; 8001FA78 stores (word >> 12) at race car slot +2, the slot's color (CAR-FORMAT.md 2.5); 0, 1, 4, 8",
+   "role": "slot 1 color",
+   "bits": [
+    12,
+    4
+   ],
+   "path": "title.replay.replay_record_head.slot1_color"
+  },
+  {
+   "name": "slot1_adjust",
+   "at": 518,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.adjust: 8006BAB4 slot 1 -> ADJUST record (1-based, 0 none)",
+   "role": "ADJUST record (1-based, 0 none)",
+   "path": "title.replay.replay_record_head.slot1_adjust"
+  },
+  {
+   "name": "slot1_part_balance",
+   "at": 520,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_balance: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted balance part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_balance"
+  },
+  {
+   "name": "slot1_part_brake",
+   "at": 522,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_brake: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted brake part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_brake"
+  },
+  {
+   "name": "slot1_part_brake_controller",
+   "at": 524,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_brake_controller: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted brake_controller part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_brake_controller"
+  },
+  {
+   "name": "slot1_part_clutch",
+   "at": 526,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_clutch: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted clutch part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_clutch"
+  },
+  {
+   "name": "slot1_part_compressor",
+   "at": 528,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_compressor: GTMAIN 8006BAB4 part table 80094108; COMPRES has no records, 0 on all 803",
+   "role": "fitted compressor part (record, 1-based; always 0)",
+   "path": "title.replay.replay_record_head.slot1_part_compressor"
+  },
+  {
+   "name": "slot1_part_computer",
+   "at": 530,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_computer: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted computer part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_computer"
+  },
+  {
+   "name": "slot1_part_displacement",
+   "at": 532,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_displacement: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted displacement part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_displacement"
+  },
+  {
+   "name": "slot1_part_flywheel",
+   "at": 534,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_flywheel: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted flywheel part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_flywheel"
+  },
+  {
+   "name": "slot1_part_gear",
+   "at": 536,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_gear: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted gear part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_gear"
+  },
+  {
+   "name": "slot1_part_intercooler",
+   "at": 538,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_intercooler: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted intercooler part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_intercooler"
+  },
+  {
+   "name": "slot1_part_lightweight",
+   "at": 540,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_lightweight: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted lightweight part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_lightweight"
+  },
+  {
+   "name": "slot1_part_muffler",
+   "at": 542,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_muffler: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted muffler part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_muffler"
+  },
+  {
+   "name": "slot1_part_na_tune",
+   "at": 544,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_na_tune: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted na_tune part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_na_tune"
+  },
+  {
+   "name": "slot1_part_port_polish",
+   "at": 546,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_port_polish: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted port_polish part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_port_polish"
+  },
+  {
+   "name": "slot1_part_propshaft",
+   "at": 548,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_propshaft: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted propshaft part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_propshaft"
+  },
+  {
+   "name": "slot1_part_racing",
+   "at": 550,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_racing: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted racing part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_racing"
+  },
+  {
+   "name": "slot1_part_stabilizer_front",
+   "at": 552,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_stabilizer_front: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted stabilizer_front part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_stabilizer_front"
+  },
+  {
+   "name": "slot1_part_stabilizer_rear",
+   "at": 554,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_stabilizer_rear: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted stabilizer_rear part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_stabilizer_rear"
+  },
+  {
+   "name": "slot1_part_suspension",
+   "at": 556,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_suspension: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted suspension part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_suspension"
+  },
+  {
+   "name": "slot1_part_tire",
+   "at": 558,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_tire: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted tire part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_tire"
+  },
+  {
+   "name": "slot1_part_turbine",
+   "at": 560,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.part_turbine: GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted turbine part (record, 1-based)",
+   "path": "title.replay.replay_record_head.slot1_part_turbine"
+  },
+  {
+   "name": "slot1_gear_ratio_0",
+   "at": 562,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_0: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot1_gear_ratio_0"
+  },
+  {
+   "name": "slot1_gear_ratio_1",
+   "at": 564,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_1: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot1_gear_ratio_1"
+  },
+  {
+   "name": "slot1_gear_ratio_2",
+   "at": 566,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_2: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot1_gear_ratio_2"
+  },
+  {
+   "name": "slot1_gear_ratio_3",
+   "at": 568,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_3: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot1_gear_ratio_3"
+  },
+  {
+   "name": "slot1_gear_ratio_4",
+   "at": 570,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_4: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot1_gear_ratio_4"
+  },
+  {
+   "name": "slot1_gear_ratio_5",
+   "at": 572,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_5: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot1_gear_ratio_5"
+  },
+  {
+   "name": "slot1_gear_ratio_6",
+   "at": 574,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_6: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot1_gear_ratio_6"
+  },
+  {
+   "name": "slot1_gear_ratio_7",
+   "at": 576,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_ratio_7: -> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.replay.replay_record_head.slot1_gear_ratio_7"
+  },
+  {
+   "name": "slot1_gear_count",
+   "at": 578,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.gear_count: equals the fitted GEAR record +0 on all 803; pass 4: written by GTMAIN 800428D8 (settings reset stores GEAR +0 here, with the ratios to +0x2E; GT1.md 15.D); the race reads the GEAR record itself",
+   "role": "fitted gearbox gears",
+   "path": "title.replay.replay_record_head.slot1_gear_count"
+  },
+  {
+   "name": "slot1_boost",
+   "at": 579,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.boost: -> spec+0x2D",
+   "role": "boost gauge setting",
+   "unit": "bar",
+   "scale": 0.1,
+   "path": "title.replay.replay_record_head.slot1_boost"
+  },
+  {
+   "name": "slot1_front_brake_balance",
+   "at": 580,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_brake_balance: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front brake_balance",
+   "path": "title.replay.replay_record_head.slot1_front_brake_balance"
+  },
+  {
+   "name": "slot1_front_downforce",
+   "at": 581,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_downforce: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front downforce",
+   "path": "title.replay.replay_record_head.slot1_front_downforce"
+  },
+  {
+   "name": "slot1_front_stabilizer",
+   "at": 582,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_stabilizer: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front stabilizer",
+   "path": "title.replay.replay_record_head.slot1_front_stabilizer"
+  },
+  {
+   "name": "slot1_front_camber",
+   "at": 583,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_camber: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front camber",
+   "path": "title.replay.replay_record_head.slot1_front_camber"
+  },
+  {
+   "name": "slot1_front_ride_height",
+   "at": 584,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_ride_height: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front ride_height",
+   "path": "title.replay.replay_record_head.slot1_front_ride_height"
+  },
+  {
+   "name": "slot1_front_spring",
+   "at": 585,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_spring: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front spring",
+   "path": "title.replay.replay_record_head.slot1_front_spring"
+  },
+  {
+   "name": "slot1_front_damper_bound_low",
+   "at": 586,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_damper_bound_low: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_bound_low",
+   "path": "title.replay.replay_record_head.slot1_front_damper_bound_low"
+  },
+  {
+   "name": "slot1_front_damper_rebound_low",
+   "at": 587,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_damper_rebound_low: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_rebound_low",
+   "path": "title.replay.replay_record_head.slot1_front_damper_rebound_low"
+  },
+  {
+   "name": "slot1_front_damper_bound_high",
+   "at": 588,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_damper_bound_high: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_bound_high",
+   "path": "title.replay.replay_record_head.slot1_front_damper_bound_high"
+  },
+  {
+   "name": "slot1_front_damper_rebound_high",
+   "at": 589,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_damper_rebound_high: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_rebound_high",
+   "path": "title.replay.replay_record_head.slot1_front_damper_rebound_high"
+  },
+  {
+   "name": "slot1_front_brake_balance_step",
+   "at": 590,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_brake_balance_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front brake_balance_step",
+   "path": "title.replay.replay_record_head.slot1_front_brake_balance_step"
+  },
+  {
+   "name": "slot1_front_stabilizer_step",
+   "at": 591,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_stabilizer_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front stabilizer_step",
+   "path": "title.replay.replay_record_head.slot1_front_stabilizer_step"
+  },
+  {
+   "name": "slot1_front_damper_step",
+   "at": 592,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.front_damper_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_step",
+   "path": "title.replay.replay_record_head.slot1_front_damper_step"
+  },
+  {
+   "name": "slot1_rear_brake_balance",
+   "at": 593,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_brake_balance: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear brake_balance",
+   "path": "title.replay.replay_record_head.slot1_rear_brake_balance"
+  },
+  {
+   "name": "slot1_rear_downforce",
+   "at": 594,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_downforce: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear downforce",
+   "path": "title.replay.replay_record_head.slot1_rear_downforce"
+  },
+  {
+   "name": "slot1_rear_stabilizer",
+   "at": 595,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_stabilizer: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear stabilizer",
+   "path": "title.replay.replay_record_head.slot1_rear_stabilizer"
+  },
+  {
+   "name": "slot1_rear_camber",
+   "at": 596,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_camber: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear camber",
+   "path": "title.replay.replay_record_head.slot1_rear_camber"
+  },
+  {
+   "name": "slot1_rear_ride_height",
+   "at": 597,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_ride_height: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear ride_height",
+   "path": "title.replay.replay_record_head.slot1_rear_ride_height"
+  },
+  {
+   "name": "slot1_rear_spring",
+   "at": 598,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_spring: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear spring",
+   "path": "title.replay.replay_record_head.slot1_rear_spring"
+  },
+  {
+   "name": "slot1_rear_damper_bound_low",
+   "at": 599,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_damper_bound_low: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_bound_low",
+   "path": "title.replay.replay_record_head.slot1_rear_damper_bound_low"
+  },
+  {
+   "name": "slot1_rear_damper_rebound_low",
+   "at": 600,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_damper_rebound_low: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_rebound_low",
+   "path": "title.replay.replay_record_head.slot1_rear_damper_rebound_low"
+  },
+  {
+   "name": "slot1_rear_damper_bound_high",
+   "at": 601,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_damper_bound_high: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_bound_high",
+   "path": "title.replay.replay_record_head.slot1_rear_damper_bound_high"
+  },
+  {
+   "name": "slot1_rear_damper_rebound_high",
+   "at": 602,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_damper_rebound_high: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_rebound_high",
+   "path": "title.replay.replay_record_head.slot1_rear_damper_rebound_high"
+  },
+  {
+   "name": "slot1_rear_brake_balance_step",
+   "at": 603,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_brake_balance_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear brake_balance_step",
+   "path": "title.replay.replay_record_head.slot1_rear_brake_balance_step"
+  },
+  {
+   "name": "slot1_rear_stabilizer_step",
+   "at": 604,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_stabilizer_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear stabilizer_step",
+   "path": "title.replay.replay_record_head.slot1_rear_stabilizer_step"
+  },
+  {
+   "name": "slot1_rear_damper_step",
+   "at": 605,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.rear_damper_step: CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_step",
+   "path": "title.replay.replay_record_head.slot1_rear_damper_step"
+  },
+  {
+   "name": "slot1_dirt",
+   "at": 606,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.dirt: car dirt: GTMAIN 800202B0 car+0x7D8 = v*600000/4096; reflection dullness ctx[0x39C] (80021A24, GTMENU 8001DF44); GTMENU CAR_WASH 80026D4C sets 0 for 50 Cr; GTMAIN 80027AB0 writes it back at race end",
+   "role": "car dirt (0 clean .. 4096)",
+   "path": "title.replay.replay_record_head.slot1_dirt"
+  },
+  {
+   "name": "slot1_race_slot_c",
+   "at": 608,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.race_slot_c: GTMAIN 8001E600 sets +0x5C..+0x5E from the entrant bytes 3..5",
+   "role": "race slot byte",
+   "path": "title.replay.replay_record_head.slot1_race_slot_c"
+  },
+  {
+   "name": "slot1_race_slot_d",
+   "at": 609,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.race_slot_d: as +0x5C",
+   "role": "race slot byte",
+   "path": "title.replay.replay_record_head.slot1_race_slot_d"
+  },
+  {
+   "name": "slot1_race_slot_e",
+   "at": 610,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.race_slot_e: as +0x5C",
+   "role": "race slot byte",
+   "path": "title.replay.replay_record_head.slot1_race_slot_e"
+  },
+  {
+   "name": "slot1_special_model",
+   "at": 611,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "race slot copy: 0x60 bytes of 800BB820 (slot 1) (GTMAIN race slots 800BB7C0 + 0x60 p, the EQUIP head; CAR-FORMAT.md 3.3); restored by 80028560; as Equip.special_model: GTMAIN 8004AB60 refuses all parts but tires when 1",
+   "role": "special model",
+   "path": "title.replay.replay_record_head.slot1_special_model"
+  },
+  {
+   "name": "handoff",
+   "at": 612,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "GTMAIN 8002AE08 writes it from 800CB828 (0xC2 B: the GT Mode race handoff from the event index on); restored by 80028560; for license replays byte 0 = class (0 B, 1 A, 2 IA) and byte 1 = test (0..7) on all 24",
+   "role": "race handoff block copy",
+   "len": 194,
+   "path": "title.replay.replay_record_head.handoff"
+  },
+  {
+   "name": "option0",
+   "at": 806,
+   "ty": "u8",
+   "status": "open",
+   "evidence": "GTMAIN 8002AE08 writes it from 800CB79C (kind 1) or 800CB7A8, a 9-byte block; restored by 80028560 only in mode 2: 8001F9B4 stores it at 80093C52; role not traced",
+   "role": "two-player block byte 0"
+  },
+  {
+   "name": "option1",
+   "at": 807,
+   "ty": "u8",
+   "status": "open",
+   "evidence": "as option0; 8001F9CC passes it to 80051ECC (1 / 2 / other set 80093C4C..4E); 1 on 28",
+   "role": "two-player block byte 1"
+  },
+  {
+   "name": "option2",
+   "at": 808,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "as option0; the only loads of the 9 bytes are 8001F9B4 (+0), 8001F9CC (+1), 8001F9B8 (+8); no load at record +0x328..+0x32D (offsets 0x328..0x32D or 800CBC38..800CBC3D in GTMAIN, GTOS, GTMENU, GTEND); 0 on all",
+   "role": "two-player block bytes 2..7 (unread)",
+   "len": 6
+  },
+  {
+   "name": "option8",
+   "at": 814,
+   "ty": "u8",
+   "status": "open",
+   "evidence": "as option0; 8001F9B8 passes it to 80051E04 (1 / 2 / 3 set 80093CAD..CB3)",
+   "role": "two-player block byte 8"
+  },
+  {
+   "name": "w32f",
+   "at": 815,
+   "ty": "u8",
+   "status": "open",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6348; restored by 80028560 (as a word); 800B6348 is set to 1 (80028484, license), 2 (800272D8) or a computed value (800279D4) and tested == 1 / < 2 by 8001D698, 8001FE64, 80020164, 80022074, 8002AA34; role not named; 2 on 28",
+   "role": "race setup word 800B6348"
+  },
+  {
+   "name": "kind",
+   "at": 816,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN 8002AE08 writes it from 800CB824 (handoff byte 0); restored by 80028560",
+   "role": "race kind byte",
+   "path": "title.replay.replay_record_head.kind"
+  },
+  {
+   "name": "mode",
+   "at": 817,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002AE08 writes it from 800CB825; restored by 80028560; 2 = a second record (player 2) follows (GTOS 80010EA8, GTMAIN 8002CC24), 4 = license (80028764 -> 8002A4C8), 5 -> 800239B0",
+   "role": "race mode",
+   "path": "title.replay.replay_record_head.mode"
+  },
+  {
+   "name": "w332",
+   "at": 818,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN 8002AE08 writes it from 800CB826; restored by 80028560; passed to 800239B0 in mode 5",
+   "role": "mode argument",
+   "path": "title.replay.replay_record_head.w332"
+  },
+  {
+   "name": "w333",
+   "at": 819,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "GTMAIN 8002AE08 writes it from 800CB829 (handoff byte 5); not restored by 80028560 and no load of record +0x333 / 800CBC43 in any program; equals the handoff's byte 1 (the license test) on the license records",
+   "role": "handoff byte 5 copy (unread)"
+  },
+  {
+   "name": "grid_slot0",
+   "at": 820,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B6400 (slot 0); restored by 80028560; 8001FA78 stores 800B6400[p] at race car slot +3, the grid place (CAR-FORMAT.md 2.5); 0 on 26, 5 on 3",
+   "role": "player grid place",
+   "path": "title.replay.replay_record_head.grid_slot0"
+  },
+  {
+   "name": "equip_block",
+   "at": 821,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "not written by 8002AE08: GTMAIN 8001E988 stores the opponents' EQUIP block at 800CBC45 (= record +0x335); 800287B0 passes it back for the event's later races (GT1.md 3); 3 on 26, 0, 11, 12",
+   "role": "opponents' EQUIP block",
+   "path": "title.replay.replay_record_head.equip_block"
+  },
+  {
+   "name": "w336",
+   "at": 822,
+   "ty": "u8",
+   "status": "open",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B63C4; restored by 80028560; set to 6 / 1 / 0 with the lap count (80022B58..80022BA4) and copied to 800BC1D6 (800221F0); 1 on the 24 license records, 6 on 3 race demos, 2 on the two-player demo: likely the car count, not proved",
+   "role": "race setup byte 800B63C4"
+  },
+  {
+   "name": "laps_count",
+   "at": 823,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN 8002AE08 writes it from 800B637C (the lap count, GT1.md 5); restored by 80028560",
+   "role": "lap count",
+   "path": "title.replay.replay_record_head.laps_count"
+  },
+  {
+   "name": "pad338",
+   "at": 824,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "between the head and the stream state: not written by 8002AE08, no load of record +0x338..+0x33B (offsets or 800CBC48..800CBC4B) in any program; 0 on all 29",
+   "role": "pad (unread)",
+   "len": 4
+  },
+  {
+   "name": "frames",
+   "at": 828,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "stream state S+0: the recorder 8002D69C adds 1 per tick; the playback init 8002D38C (mode 1) copies it to S+4 (ticks left) and the reader ends when that reaches 0; equals the ticks of the stream on all 29",
+   "role": "recorded ticks",
+   "unit": "ticks",
+   "path": "title.replay.replay_record_head.frames"
+  },
+  {
+   "name": "ticks_left",
+   "at": 832,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "S+4: the reader's count-down; the playback init overwrites it with S+0 before any read (8002D3D0); 0 on all",
+   "role": "ticks left at save (unread)"
+  },
+  {
+   "name": "run_pending",
+   "at": 836,
+   "ty": "i32",
+   "status": "unread",
+   "evidence": "S+8: run of the pending entry at save; the playback init sets -1 (8002D3D8); 0..150",
+   "role": "pending run (unread)"
+  },
+  {
+   "name": "ended",
+   "at": 840,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "S+0xC: 1 = full or finished (8002D7E4 sets it at the race end); the playback init clears it (8002D3C8); 1 on all 29",
+   "role": "end flag at save (unread)"
+  },
+  {
+   "name": "position",
+   "at": 842,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "S+0xE: write / read position; the playback init clears it (8002D3CC); = stream_bytes on all 29",
+   "role": "stream position at save (unread)"
+  },
+  {
+   "name": "stream_bytes",
+   "at": 844,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "S+0x10: bytes written (8002D680); GTOS 80010D74 / GTMAIN 8002CAF0: record size = (v + 0x356) & ~3",
+   "role": "input stream length",
+   "unit": "bytes",
+   "path": "title.replay.replay_record_head.stream_bytes"
+  },
+  {
+   "name": "pending_flags",
+   "at": 846,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "S+0x12: the pending entry's flag byte; the playback init clears S+0x12..+0x16 (8002D3B8 memset 5) before the first read",
+   "role": "pending entry flags (unread)"
+  },
+  {
+   "name": "pending_values",
+   "at": 847,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "S+0x13..+0x16: the last values (flags, buttons, steer, pedals); cleared by the playback init as pending_flags; equal the stream's final values on all 29",
+   "role": "last input values (unread)",
+   "len": 4
+  }
+ ]
+}

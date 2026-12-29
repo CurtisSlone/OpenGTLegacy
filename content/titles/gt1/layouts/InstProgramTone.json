@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "InstProgramTone",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/InstProgramTone",
+ "fields": [
+  {
+   "name": "tone",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002EC70: tone row = +0x1C table + 20 x v",
+   "role": "tone (InstTone row)",
+   "path": "title.inst_program_tone.tone"
+  }
+ ]
+}

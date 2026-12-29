@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3StdbChar",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3StdbChar",
+ "fields": [
+  {
+   "name": "char",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "string byte (NUL-terminated inside size)",
+   "unit": "",
+   "evidence": "gt3-decomp T481 CarDataBase / DataBlock / StringsDataBase getString",
+   "path": "title.database.stdb_char.char"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "title": "gt2",
+ "name": "TexTitlePixels",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexTitlePixels",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8007BAE4 return value discarded",
+   "role": "image block length in bytes (header + data)"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 800111DC uploads the CLUT to (384, 511) and the image to (384, 0)",
+   "role": "image VRAM x"
+  },
+  {
+   "name": "y",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 800111DC uploads the CLUT to (384, 511) and the image to (384, 0)",
+   "role": "image VRAM y"
+  },
+  {
+   "name": "w",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "copied into the rect (rule 2)",
+   "role": "image width",
+   "unit": "16-bit VRAM words",
+   "path": "title.texture.tex_title_pixels.w"
+  },
+  {
+   "name": "h",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as w",
+   "role": "image height",
+   "unit": "lines",
+   "path": "title.texture.tex_title_pixels.h"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "title": "gt1",
+ "name": "EngnHeader",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt1/samples/EngnHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "func 8007DC84 (= GT2 resident 80078F88) checks \"ENGN\"",
+   "role": "magic",
+   "len": 4,
+   "path": "title.gt1.engn_header.magic"
+  },
+  {
+   "name": "self",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated",
+   "role": "self pointer slot",
+   "path": "title.gt1.engn_header.self"
+  },
+  {
+   "name": "header_len",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "0x30 + 16 x layers",
+   "role": "header bytes",
+   "path": "title.gt1.engn_header.header_len"
+  },
+  {
+   "name": "spu_base",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocate base",
+   "role": "sound RAM base slot",
+   "path": "title.gt1.engn_header.spu_base"
+  },
+  {
+   "name": "spu_bytes",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "passed to the driver (80031EB4)",
+   "role": "sound RAM bytes",
+   "path": "title.gt1.engn_header.spu_bytes"
+  },
+  {
+   "name": "data_ptr",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated",
+   "role": "data pointer",
+   "path": "title.gt1.engn_header.data_ptr"
+  },
+  {
+   "name": "layers",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "table 0 count, 16-byte rows",
+   "role": "layer count",
+   "path": "title.gt1.engn_header.layers"
+  },
+  {
+   "name": "layer_table",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated (0x30)",
+   "role": "layer table offset",
+   "path": "title.gt1.engn_header.layer_table"
+  },
+  {
+   "name": "table1_count",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "table 1 count (0)",
+   "role": "second table count",
+   "path": "title.gt1.engn_header.table1_count"
+  },
+  {
+   "name": "table1",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated when non-zero",
+   "role": "second table offset",
+   "path": "title.gt1.engn_header.table1"
+  },
+  {
+   "name": "volume_l",
+   "at": 40,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "127 on all; GT2 layer volume terms",
+   "role": "volume left?",
+   "path": "title.gt1.engn_header.volume_l"
+  },
+  {
+   "name": "volume_r",
+   "at": 44,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "127 on all",
+   "role": "volume right?",
+   "path": "title.gt1.engn_header.volume_r"
+  }
+ ]
+}

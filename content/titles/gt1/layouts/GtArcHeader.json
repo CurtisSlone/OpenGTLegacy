@@ -1,0 +1,62 @@
+{
+ "title": "gt1",
+ "name": "GtArcHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt1/samples/GtArcHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMENU 8003114C / GTMAIN course loader 80024D18 read the table after it",
+   "role": "\"@(#)GT-ARC\"",
+   "len": 10,
+   "path": "title.gt1.gt_arc_header.tag"
+  },
+  {
+   "name": "pad",
+   "at": 10,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "0 on every archive",
+   "role": "zero",
+   "path": "title.gt1.gt_arc_header.pad"
+  },
+  {
+   "name": "kind",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "1 on every archive",
+   "role": "constant 1",
+   "bits": [
+    0,
+    15
+   ],
+   "path": "title.gt1.gt_arc_header.kind"
+  },
+  {
+   "name": "lz",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU 8003114C inflates every entry when set (GT1 LZ, COURSE-FORMAT.md 1-2)",
+   "role": "entries LZ-compressed",
+   "bits": [
+    15,
+    1
+   ],
+   "path": "title.gt1.gt_arc_header.lz"
+  },
+  {
+   "name": "count",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "entry loop count",
+   "role": "entry count",
+   "path": "title.gt1.gt_arc_header.count"
+  }
+ ]
+}

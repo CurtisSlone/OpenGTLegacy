@@ -1,0 +1,60 @@
+{
+ "title": "gt1",
+ "name": "TimHeader",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/TimHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "PS1 TIM: 0x10",
+   "role": "TIM id",
+   "path": "title.gt1.tim_header.magic"
+  },
+  {
+   "name": "bpp",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "TIM pixel mode (0 4-bit, 1 8-bit); course upload 800310E8",
+   "role": "pixel mode",
+   "bits": [
+    0,
+    3
+   ],
+   "enum": {
+    "0": "clut4",
+    "1": "clut8"
+   },
+   "path": "title.gt1.tim_header.bpp"
+  },
+  {
+   "name": "has_clut",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "TIM flag: a CLUT block follows",
+   "role": "CLUT present",
+   "bits": [
+    3,
+    1
+   ],
+   "path": "title.gt1.tim_header.has_clut"
+  },
+  {
+   "name": "rest",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "0 (TIM reserved bits)",
+   "role": "reserved",
+   "bits": [
+    4,
+    28
+   ],
+   "path": "title.gt1.tim_header.rest"
+  }
+ ]
+}

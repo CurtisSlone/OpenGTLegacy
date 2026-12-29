@@ -1,0 +1,298 @@
+{
+ "title": "gt1",
+ "name": "TrackGridHeader",
+ "size": 104,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackGridHeader",
+ "fields": [
+  {
+   "name": "x0",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "grid cell pick 80024EC8: cell x = ((point x - center & 0xFFF00000) >> 8 - x0) >> shift_x, z alike; outside 0..3 = no cell; cell = 4 z + x (lh +0)",
+   "role": "grid origin x",
+   "unit": "vertex units"
+  },
+  {
+   "name": "z0",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "grid cell pick 80024EC8: cell x = ((point x - center & 0xFFF00000) >> 8 - x0) >> shift_x, z alike; outside 0..3 = no cell; cell = 4 z + x (lh +2)",
+   "role": "grid origin z",
+   "unit": "vertex units"
+  },
+  {
+   "name": "shift_x",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "grid cell pick 80024EC8: cell x = ((point x - center & 0xFFF00000) >> 8 - x0) >> shift_x, z alike; outside 0..3 = no cell; cell = 4 z + x (lh +4)",
+   "role": "cell size shift x (cell = 2^shift vertex units)"
+  },
+  {
+   "name": "shift_z",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "grid cell pick 80024EC8: cell x = ((point x - center & 0xFFF00000) >> 8 - x0) >> shift_x, z alike; outside 0..3 = no cell; cell = 4 z + x (lh +6)",
+   "role": "cell size shift z"
+  },
+  {
+   "name": "cell_00",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 0 entry count"
+  },
+  {
+   "name": "cell_01",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 1 entry count"
+  },
+  {
+   "name": "cell_02",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 2 entry count"
+  },
+  {
+   "name": "cell_03",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 3 entry count"
+  },
+  {
+   "name": "cell_04",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 4 entry count"
+  },
+  {
+   "name": "cell_05",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 5 entry count"
+  },
+  {
+   "name": "cell_06",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 6 entry count"
+  },
+  {
+   "name": "cell_07",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 7 entry count"
+  },
+  {
+   "name": "cell_08",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 8 entry count"
+  },
+  {
+   "name": "cell_09",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 9 entry count"
+  },
+  {
+   "name": "cell_10",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 10 entry count"
+  },
+  {
+   "name": "cell_11",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 11 entry count"
+  },
+  {
+   "name": "cell_12",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 12 entry count"
+  },
+  {
+   "name": "cell_13",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 13 entry count"
+  },
+  {
+   "name": "cell_14",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 14 entry count"
+  },
+  {
+   "name": "cell_15",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "grid 80024610 lhu +8 + 2c: entries of cell c; collision 80024F50 reads the same count",
+   "role": "cell 15 entry count"
+  },
+  {
+   "name": "cell_slot_00",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 0"
+  },
+  {
+   "name": "cell_slot_01",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 1"
+  },
+  {
+   "name": "cell_slot_02",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 2"
+  },
+  {
+   "name": "cell_slot_03",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 3"
+  },
+  {
+   "name": "cell_slot_04",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 4"
+  },
+  {
+   "name": "cell_slot_05",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 5"
+  },
+  {
+   "name": "cell_slot_06",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 6"
+  },
+  {
+   "name": "cell_slot_07",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 7"
+  },
+  {
+   "name": "cell_slot_08",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 8"
+  },
+  {
+   "name": "cell_slot_09",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 9"
+  },
+  {
+   "name": "cell_slot_10",
+   "at": 80,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 10"
+  },
+  {
+   "name": "cell_slot_11",
+   "at": 84,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 11"
+  },
+  {
+   "name": "cell_slot_12",
+   "at": 88,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 12"
+  },
+  {
+   "name": "cell_slot_13",
+   "at": 92,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 13"
+  },
+  {
+   "name": "cell_slot_14",
+   "at": 96,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 14"
+  },
+  {
+   "name": "cell_slot_15",
+   "at": 100,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610 stores cell c's entry address at +0x28 + 4c; collision 80024F54",
+   "role": "pointer slot: cell 15"
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "title": "gt3",
+ "name": "Gt3PmbElement32",
+ "size": 76,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3PmbElement32",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "N = 32 (old Japanese files)",
+   "unit": "",
+   "evidence": "Rev menu.md (facts only)",
+   "path": "title.menu.pmb_element32.name",
+   "len": 32
+  },
+  {
+   "name": "has_image",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "Rev menu.md (facts only)",
+   "path": "title.menu.pmb_element32.has_image",
+   "bits": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "has_colors",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.has_colors",
+   "bits": [
+    1,
+    1
+   ]
+  },
+  {
+   "name": "has_text",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.has_text",
+   "bits": [
+    2,
+    1
+   ]
+  },
+  {
+   "name": "has_alt",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.has_alt",
+   "bits": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "blend",
+   "at": 32,
+   "ty": "u16",
+   "status": "p",
+   "role": "blend mode",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.blend",
+   "bits": [
+    4,
+    4
+   ]
+  },
+  {
+   "name": "bevel",
+   "at": 32,
+   "ty": "u16",
+   "status": "p",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.bevel",
+   "bits": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "focus",
+   "at": 32,
+   "ty": "u16",
+   "status": "p",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.focus",
+   "bits": [
+    12,
+    4
+   ]
+  },
+  {
+   "name": "widget",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "widget payload",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.widget",
+   "bits": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "gzip_image",
+   "at": 34,
+   "ty": "u16",
+   "status": "p",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.gzip_image",
+   "bits": [
+    2,
+    1
+   ]
+  },
+  {
+   "name": "item_flag",
+   "at": 34,
+   "ty": "u16",
+   "status": "open",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "",
+   "bits": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "fade_in",
+   "at": 34,
+   "ty": "u16",
+   "status": "p",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.fade_in",
+   "bits": [
+    4,
+    4
+   ]
+  },
+  {
+   "name": "fade_out",
+   "at": 34,
+   "ty": "u16",
+   "status": "p",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.fade_out",
+   "bits": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "flags_hi",
+   "at": 34,
+   "ty": "u16",
+   "status": "open",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "",
+   "bits": [
+    12,
+    4
+   ]
+  },
+  {
+   "name": "x",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "menu space 640 x 448, y up",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.x"
+  },
+  {
+   "name": "y",
+   "at": 40,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.y"
+  },
+  {
+   "name": "z",
+   "at": 44,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "draw order",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.z"
+  },
+  {
+   "name": "w",
+   "at": 48,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.w"
+  },
+  {
+   "name": "h",
+   "at": 52,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.h"
+  },
+  {
+   "name": "widget_class",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.widget_class"
+  },
+  {
+   "name": "alt",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.alt"
+  },
+  {
+   "name": "image",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.image"
+  },
+  {
+   "name": "colors",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "inline RGBA x 4? pointer",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.colors"
+  },
+  {
+   "name": "text",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_element32.text"
+  }
+ ]
+}

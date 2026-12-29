@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "TroCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroCount",
+ "fields": [
+  {
+   "name": "n",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the walker's count word, read by the loader named in the structure that follows (extract.py course())",
+   "role": "element count",
+   "path": "title.course.tro_count.n"
+  }
+ ]
+}

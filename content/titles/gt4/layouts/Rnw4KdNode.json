@@ -1,0 +1,40 @@
+{
+ "title": "gt4",
+ "name": "Rnw4KdNode",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4KdNode",
+ "fields": [
+  {
+   "name": "split",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "split at (raw + 0.5) / 64 of the box along the axis",
+   "evidence": "GT4Course__RunwayData__traverse",
+   "bits": [
+    0,
+    6
+   ],
+   "path": "title.gt4.runway.rnw4_kd_node.split"
+  },
+  {
+   "name": "axis",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "split axis",
+   "evidence": "traverse (node >> 6)",
+   "bits": [
+    6,
+    2
+   ],
+   "enum": {
+    "0": "x",
+    "1": "y",
+    "2": "z"
+   },
+   "path": "title.gt4.runway.rnw4_kd_node.axis"
+  }
+ ],
+ "note": "table 10: 2^depth - 1 nodes, children at off + 1 and off + 2^depth"
+}

@@ -1,0 +1,27 @@
+{
+ "title": "gt4",
+ "name": "SpecdbGtdbPlainHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbGtdbPlainHead",
+ "fields": [
+  {
+   "name": "size",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "plain block bytes from here (8 + rows x row size)",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "unit": "bytes",
+   "path": "title.gt4.specdb.specdb_gtdb_plain_head.size"
+  },
+  {
+   "name": "rows",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "plain row count (at most 64); each is a row of the table's own layout",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "path": "title.gt4.specdb.specdb_gtdb_plain_head.rows"
+  }
+ ]
+}

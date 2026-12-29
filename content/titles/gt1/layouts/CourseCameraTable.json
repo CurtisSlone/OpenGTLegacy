@@ -1,0 +1,24 @@
+{
+ "title": "gt1",
+ "name": "CourseCameraTable",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseCameraTable",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "cameras 80024A20 lhu +0; 8002444C",
+   "role": "camera count"
+  },
+  {
+   "name": "lap_mod",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80024444: lap - 1 folded modulo this (when non-zero and below the lap)",
+   "role": "lap modulus"
+  }
+ ]
+}

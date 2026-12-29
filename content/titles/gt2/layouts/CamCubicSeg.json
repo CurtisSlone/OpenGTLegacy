@@ -1,0 +1,137 @@
+{
+ "title": "gt2",
+ "name": "CamCubicSeg",
+ "size": 56,
+ "samples": "$GTL_SAMPLES/gt2/samples/CamCubicSeg",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "segment length",
+   "path": "title.tv_cameras.cam_cubic_seg.len"
+  },
+  {
+   "name": "p0",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "origin x",
+   "unit": "course units",
+   "path": "title.tv_cameras.cam_cubic_seg.p0"
+  },
+  {
+   "name": "p1",
+   "at": 8,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "origin y",
+   "unit": "course units",
+   "path": "title.tv_cameras.cam_cubic_seg.p1"
+  },
+  {
+   "name": "p2",
+   "at": 12,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "origin z",
+   "unit": "course units",
+   "path": "title.tv_cameras.cam_cubic_seg.p2"
+  },
+  {
+   "name": "scale",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80011A58: out = p + scale*(c0 u^3 + c1 u^2 + c2 u) >> 24",
+   "role": "scale",
+   "path": "title.tv_cameras.cam_cubic_seg.scale"
+  },
+  {
+   "name": "c0x",
+   "at": 20,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "cubic coefficient 0 x",
+   "path": "title.tv_cameras.cam_cubic_seg.c0x"
+  },
+  {
+   "name": "c0y",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "cubic coefficient 0 y",
+   "path": "title.tv_cameras.cam_cubic_seg.c0y"
+  },
+  {
+   "name": "c0z",
+   "at": 28,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "cubic coefficient 0 z",
+   "path": "title.tv_cameras.cam_cubic_seg.c0z"
+  },
+  {
+   "name": "c1x",
+   "at": 32,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "cubic coefficient 1 x",
+   "path": "title.tv_cameras.cam_cubic_seg.c1x"
+  },
+  {
+   "name": "c1y",
+   "at": 36,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "cubic coefficient 1 y",
+   "path": "title.tv_cameras.cam_cubic_seg.c1y"
+  },
+  {
+   "name": "c1z",
+   "at": 40,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "cubic coefficient 1 z",
+   "path": "title.tv_cameras.cam_cubic_seg.c1z"
+  },
+  {
+   "name": "c2x",
+   "at": 44,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "cubic coefficient 2 x",
+   "path": "title.tv_cameras.cam_cubic_seg.c2x"
+  },
+  {
+   "name": "c2y",
+   "at": 48,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "cubic coefficient 2 y",
+   "path": "title.tv_cameras.cam_cubic_seg.c2y"
+  },
+  {
+   "name": "c2z",
+   "at": 52,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80011A58",
+   "role": "cubic coefficient 2 z",
+   "path": "title.tv_cameras.cam_cubic_seg.c2z"
+  }
+ ]
+}

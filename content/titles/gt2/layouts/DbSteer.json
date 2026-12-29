@@ -1,0 +1,189 @@
+{
+ "title": "gt2",
+ "name": "DbSteer",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbSteer",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "steer is looked up by index only (not a shop kind)",
+   "role": "owner 00000"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "not a shop kind",
+   "role": "price 0"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "800129B8, 80011858",
+   "role": "stage",
+   "path": "title.cardb.db_steer.stage"
+  },
+  {
+   "name": "unread_09",
+   "at": 9,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "band_speed0",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x45..]; 80031954 v<<7 vs |speed|*461>>12 (8002FAC4)",
+   "role": "band 0 speed",
+   "unit": "km/h",
+   "path": "car.spec.steering.bands.0.speed_raw"
+  },
+  {
+   "name": "band_speed1",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x45..]; 80031954 v<<7 vs |speed|*461>>12 (8002FAC4)",
+   "role": "band 1 speed",
+   "unit": "km/h",
+   "path": "car.spec.steering.bands.1.speed_raw"
+  },
+  {
+   "name": "band_speed2",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x45..]; 80031954 v<<7 vs |speed|*461>>12 (8002FAC4)",
+   "role": "band 2 speed",
+   "unit": "km/h",
+   "path": "car.spec.steering.bands.2.speed_raw"
+  },
+  {
+   "name": "band_speed3",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x45..]; 80031954 v<<7 vs |speed|*461>>12 (8002FAC4)",
+   "role": "band 3 speed",
+   "unit": "km/h",
+   "path": "car.spec.steering.bands.3.speed_raw"
+  },
+  {
+   "name": "band_speed4",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x45..]; 80031954 v<<7 vs |speed|*461>>12 (8002FAC4)",
+   "role": "band 4 speed",
+   "unit": "km/h",
+   "path": "car.spec.steering.bands.4.speed_raw"
+  },
+  {
+   "name": "band_speed5",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x45..]; 80031954 v<<7 vs |speed|*461>>12 (8002FAC4)",
+   "role": "band 5 speed",
+   "unit": "km/h",
+   "path": "car.spec.steering.bands.5.speed_raw"
+  },
+  {
+   "name": "band_angle0",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x4B..]; car+0x80 = v<<12/1800",
+   "role": "band 0 lock angle",
+   "unit": "rad",
+   "path": "car.spec.steering.bands.0.angle_rad",
+   "scale": 0.003490658503988659
+  },
+  {
+   "name": "band_angle1",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x4B..]; car+0x80 = v<<12/1800",
+   "role": "band 1 lock angle",
+   "unit": "rad",
+   "path": "car.spec.steering.bands.1.angle_rad",
+   "scale": 0.003490658503988659
+  },
+  {
+   "name": "band_angle2",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x4B..]; car+0x80 = v<<12/1800",
+   "role": "band 2 lock angle",
+   "unit": "rad",
+   "path": "car.spec.steering.bands.2.angle_rad",
+   "scale": 0.003490658503988659
+  },
+  {
+   "name": "band_angle3",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x4B..]; car+0x80 = v<<12/1800",
+   "role": "band 3 lock angle",
+   "unit": "rad",
+   "path": "car.spec.steering.bands.3.angle_rad",
+   "scale": 0.003490658503988659
+  },
+  {
+   "name": "band_angle4",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x4B..]; car+0x80 = v<<12/1800",
+   "role": "band 4 lock angle",
+   "unit": "rad",
+   "path": "car.spec.steering.bands.4.angle_rad",
+   "scale": 0.003490658503988659
+  },
+  {
+   "name": "band_angle5",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092300[0x4B..]; car+0x80 = v<<12/1800",
+   "role": "band 5 lock angle",
+   "unit": "rad",
+   "path": "car.spec.steering.bands.5.angle_rad",
+   "scale": 0.003490658503988659
+  },
+  {
+   "name": "max_angle",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x5F<-0x16]; car+0x66 = v<<12/360",
+   "role": "max steering angle",
+   "unit": "rad",
+   "path": "car.spec.steering.max_angle_rad",
+   "scale": 0.017453292519943295
+  },
+  {
+   "name": "angle_b",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x5E<-0x17]; car+0x64 = v<<12/360",
+   "role": "second steering angle",
+   "unit": "rad",
+   "path": "car.spec.steering.angle_b_rad",
+   "scale": 0.017453292519943295
+  }
+ ]
+}

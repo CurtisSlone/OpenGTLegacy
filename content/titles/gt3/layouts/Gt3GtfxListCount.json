@@ -1,0 +1,26 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtfxListCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtfxListCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "lamps in the list",
+   "unit": "",
+   "evidence": "Rev course.md \"GTFX\" (facts only); gt3-decomp T195 course_submit_flares",
+   "path": "title.course.gtfx_list_count.count",
+   "link": {
+    "to": "Gt3GtfxLamp",
+    "at": true,
+    "after": true,
+    "count": "count",
+    "list": true,
+    "base": "title.course.gtfx.lamps"
+   }
+  }
+ ]
+}

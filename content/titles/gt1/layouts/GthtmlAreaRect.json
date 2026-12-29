@@ -1,0 +1,75 @@
+{
+ "title": "gt1",
+ "name": "GthtmlAreaRect",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt1/samples/GthtmlAreaRect",
+ "fields": [
+  {
+   "name": "op",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU 8001BE20 page interpreter: opcode byte at page+0x10, low 7 bits through the jump table 80053DF4, bit 7 = end tag: 0x05 -> 80025574 (AREA): shape byte, u16 read into a local (8002A4DC), coordinates by shape, then the link string",
+   "role": "tag AREA (0x05)",
+   "path": "title.menu.gthtml_area_rect.op"
+  },
+  {
+   "name": "shape",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80025574: 1 = rect (4 coordinates)",
+   "role": "shape 1 rect",
+   "path": "title.menu.gthtml_area_rect.shape"
+  },
+  {
+   "name": "coord_count",
+   "at": 2,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "4 on all; read past (the shape picks the count)",
+   "role": "coordinate count",
+   "path": "title.menu.gthtml_area_rect.coord_count"
+  },
+  {
+   "name": "x1",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80025690: w = x2 - x1",
+   "role": "left",
+   "unit": "px",
+   "path": "title.menu.gthtml_area_rect.x1"
+  },
+  {
+   "name": "y1",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "h = y2 - y1",
+   "role": "top",
+   "unit": "px",
+   "path": "title.menu.gthtml_area_rect.y1"
+  },
+  {
+   "name": "x2",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as x1",
+   "role": "right",
+   "unit": "px",
+   "path": "title.menu.gthtml_area_rect.x2"
+  },
+  {
+   "name": "y2",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as y1",
+   "role": "bottom",
+   "unit": "px",
+   "path": "title.menu.gthtml_area_rect.y2"
+  }
+ ]
+}

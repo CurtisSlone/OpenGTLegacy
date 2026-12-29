@@ -1,0 +1,20 @@
+{
+ "title": "gt4",
+ "name": "SpecdbWheel",
+ "size": 3,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbWheel",
+ "fields": [
+  {
+   "name": "wheel",
+   "at": 0,
+   "ty": "bytes",
+   "status": "open",
+   "role": "wheel row",
+   "evidence": "layout only",
+   "len": 3
+  }
+ ],
+ "tables": [
+  "WHEEL"
+ ]
+}

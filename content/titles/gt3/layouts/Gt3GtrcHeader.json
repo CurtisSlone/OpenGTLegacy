@@ -1,0 +1,159 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrcHeader",
+ "size": 60,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrcHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"GTRC\"",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrc_header.tag",
+   "len": 4
+  },
+  {
+   "name": "w04",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0 in the file)",
+   "unit": "",
+   "evidence": "CourseCamera::relocate: delta = this - base (gt3-decomp T172 CourseCamera / CourseCameraRecord (pass 3))",
+   "path": "title.course.gtrc_header.w04"
+  },
+  {
+   "name": "w08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "CourseCamera.unk_08[0x10] (+0x08..+0x17): no access",
+   "path": ""
+  },
+  {
+   "name": "size",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "bytes",
+   "evidence": "gt3-format course.rs RaceCamera (Rev RACE.md, facts only); CourseCamera (T179 +0x88)",
+   "path": "title.course.gtrc_header.size"
+  },
+  {
+   "name": "w10",
+   "at": 16,
+   "ty": "u32",
+   "status": "unread",
+   "role": "4 on all",
+   "unit": "",
+   "evidence": "CourseCamera.unk_08: no access",
+   "path": ""
+  },
+  {
+   "name": "course_id",
+   "at": 20,
+   "ty": "u32",
+   "status": "unread",
+   "role": "= GTRW +0x14 (our check; GT3 never reads it)",
+   "unit": "",
+   "evidence": "CourseCamera.unk_08: no access",
+   "path": ""
+  },
+  {
+   "name": "lap_length",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtrc_header.lap_length"
+  },
+  {
+   "name": "script_end",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "end of the script over its laps",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtrc_header.script_end"
+  },
+  {
+   "name": "w20",
+   "at": 32,
+   "ty": "u32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "CourseCamera.unk_20: no access",
+   "path": ""
+  },
+  {
+   "name": "record_count",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrc_header.record_count"
+  },
+  {
+   "name": "records",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrc_header.records"
+  },
+  {
+   "name": "still_count",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "course stills",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrc_header.still_count"
+  },
+  {
+   "name": "stills",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrc_header.stills"
+  },
+  {
+   "name": "zone_count",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrc_header.zone_count"
+  },
+  {
+   "name": "zones",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrc_header.zones"
+  }
+ ]
+}

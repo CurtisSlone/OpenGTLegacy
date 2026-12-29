@@ -1,0 +1,121 @@
+{
+ "title": "gt3",
+ "name": "Gt3RaceInfoSlot",
+ "size": 640,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3RaceInfoSlot",
+ "fields": [
+  {
+   "name": "equipment",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "role": "CarSaveEquipments: car, parts, settings",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value RaceInfoSlot",
+   "path": "title.replay.race_info_slot.equipment",
+   "len": 464,
+   "invert": true
+  },
+  {
+   "name": "condition",
+   "at": 464,
+   "ty": "bytes",
+   "status": "p",
+   "role": "CarCondition",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value",
+   "path": "title.replay.race_info_slot.condition",
+   "len": 32,
+   "invert": true
+  },
+  {
+   "name": "input_id",
+   "at": 496,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "input id",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value",
+   "path": "title.replay.race_info_slot.input_id",
+   "invert": true
+  },
+  {
+   "name": "order",
+   "at": 500,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "order",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value",
+   "path": "title.replay.race_info_slot.order",
+   "invert": true
+  },
+  {
+   "name": "transmission",
+   "at": 504,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "0 AT, 1 MT",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value",
+   "path": "title.replay.race_info_slot.transmission",
+   "invert": true
+  },
+  {
+   "name": "tyre",
+   "at": 505,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "stored inverted",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value",
+   "path": "title.replay.race_info_slot.tyre",
+   "invert": true
+  },
+  {
+   "name": "steering_assist",
+   "at": 506,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "stored inverted",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value",
+   "path": "title.replay.race_info_slot.steering_assist",
+   "invert": true
+  },
+  {
+   "name": "assist_asm",
+   "at": 507,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "stored inverted",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value",
+   "path": "title.replay.race_info_slot.assist_asm",
+   "invert": true
+  },
+  {
+   "name": "assist_tcs",
+   "at": 508,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "stored inverted",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value",
+   "path": "title.replay.race_info_slot.assist_tcs",
+   "invert": true
+  },
+  {
+   "name": "unk_1fd",
+   "at": 509,
+   "ty": "bytes",
+   "status": "p",
+   "role": "RaceInfoSlot.unk_1FD",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value",
+   "path": "title.replay.race_info_slot.unk_1fd",
+   "len": 131,
+   "invert": true
+  }
+ ]
+}

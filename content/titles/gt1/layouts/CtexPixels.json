@@ -1,0 +1,34 @@
+{
+ "title": "gt1",
+ "name": "CtexPixels",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/CtexPixels",
+ "fields": [
+  {
+   "name": "left",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 80070EA0 uploads CTEX +0x60 as a 64 x 256-halfword VRAM rect drawn as a 4-bit page (tpage depth 0): PS1 GPU 4-bit texels, low nibble = the left pixel",
+   "role": "left pixel (palette index)",
+   "bits": [
+    0,
+    4
+   ],
+   "path": "title.ctex.pixel.left"
+  },
+  {
+   "name": "right",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "as left: high nibble = the right pixel",
+   "role": "right pixel (palette index)",
+   "bits": [
+    4,
+    4
+   ],
+   "path": "title.ctex.pixel.right"
+  }
+ ]
+}

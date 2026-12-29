@@ -1,0 +1,173 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrwTriangle",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrwTriangle",
+ "fields": [
+  {
+   "name": "v0",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "vertex index",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_triangle.v0"
+  },
+  {
+   "name": "v1",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_triangle.v1"
+  },
+  {
+   "name": "v2",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_triangle.v2"
+  },
+  {
+   "name": "pad_06",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "RunwayTri.unk_06",
+   "path": ""
+  },
+  {
+   "name": "surface",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "surface code",
+   "unit": "",
+   "evidence": "ground_surface_type (GT3.md 2.1)",
+   "path": "title.course.gtrw_triangle.surface",
+   "enum": {
+    "0": "tarmac",
+    "1": "kerb",
+    "2": "grass",
+    "3": "gravel",
+    "4": "sand",
+    "5": "dirt",
+    "7": "paved section",
+    "8": "tarmac, no wet remap, no smoke",
+    "9": "tarmac 110 % grip"
+   }
+  },
+  {
+   "name": "pad_0a",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "",
+   "path": ""
+  },
+  {
+   "name": "pit",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "pit-lane ground (course-out rule)",
+   "unit": "",
+   "evidence": "chargePenaltyBySurface",
+   "path": "title.course.gtrw_triangle.pit",
+   "bits": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "wet",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "wet remap",
+   "unit": "",
+   "evidence": "ground_surface_type",
+   "path": "title.course.gtrw_triangle.wet",
+   "bits": [
+    1,
+    1
+   ]
+  },
+  {
+   "name": "stop_box",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "licence stop box",
+   "unit": "",
+   "evidence": "car_stopped_in_box",
+   "path": "title.course.gtrw_triangle.stop_box",
+   "bits": [
+    2,
+    1
+   ]
+  },
+  {
+   "name": "tunnel",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "tunnel ambience, reverb 0.5",
+   "unit": "",
+   "evidence": "RaceAmbientSound (T177)",
+   "path": "title.course.gtrw_triangle.tunnel",
+   "bits": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "tunnel2",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "tunnel2 ambience, reverb 0.25",
+   "unit": "",
+   "evidence": "RaceAmbientSound (T177)",
+   "path": "title.course.gtrw_triangle.tunnel2",
+   "bits": [
+    4,
+    1
+   ]
+  },
+  {
+   "name": "flags_hi",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "role": "zero on all",
+   "unit": "",
+   "evidence": "no reader",
+   "path": "",
+   "bits": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "pad_0e",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "",
+   "path": ""
+  }
+ ]
+}

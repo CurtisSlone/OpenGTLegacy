@@ -1,0 +1,148 @@
+{
+ "title": "gt2",
+ "name": "ProgExeHeader",
+ "size": 2048,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgExeHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "consumed by the console BIOS loader, not by GT2 code (role per the public PS-X EXE header description, psx-spx; whether the BIOS reads it is not proved here); \"PS-X EXE\" on both discs",
+   "role": "file id",
+   "len": 8,
+   "path": "title.program.prog_exe_header.magic"
+  },
+  {
+   "name": "w08",
+   "at": 8,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "no GT2 reader; 0x800 on both discs (not in the public header description)",
+   "role": "unknown"
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "no GT2 reader; nonzero on both discs (not in the public header description)",
+   "role": "unknown"
+  },
+  {
+   "name": "pc0",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "the decomp links the resident segment from this entry point (psx.json segments \"boot\" load..entry, \"resident\" entry..end); 0x8005D570 on the Simulation disc; the BIOS jumps here",
+   "role": "entry point",
+   "path": "title.program.prog_exe_header.pc0"
+  },
+  {
+   "name": "gp0",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "consumed by the console BIOS loader, not by GT2 code (role per the public PS-X EXE header description, psx-spx; whether the BIOS reads it is not proved here); 0 on both discs",
+   "role": "initial gp",
+   "path": "title.program.prog_exe_header.gp0"
+  },
+  {
+   "name": "t_addr",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "load address of the image: 0x80010000 = psx.json exe load address, where the boot segment starts",
+   "role": "load address",
+   "path": "title.program.prog_exe_header.t_addr"
+  },
+  {
+   "name": "t_size",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "image bytes after the 0x800 header: equals file size - 0x800 on both discs (the decomp splits exactly this range)",
+   "role": "image size",
+   "unit": "bytes",
+   "path": "title.program.prog_exe_header.t_size"
+  },
+  {
+   "name": "d_addr",
+   "at": 32,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "consumed by the console BIOS loader, not by GT2 code (role per the public PS-X EXE header description, psx-spx; whether the BIOS reads it is not proved here); 0x80090E80 on the Simulation disc, inside the image: the start of the linked data area (D_80090ED0, the file name table, follows)",
+   "role": "data section start",
+   "path": "title.program.prog_exe_header.d_addr"
+  },
+  {
+   "name": "d_size",
+   "at": 36,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "consumed by the console BIOS loader, not by GT2 code (role per the public PS-X EXE header description, psx-spx; whether the BIOS reads it is not proved here); ends at D_800A8A54 (Simulation), the overlay staging buffer of 8005DA54",
+   "role": "data section size",
+   "unit": "bytes",
+   "path": "title.program.prog_exe_header.d_size"
+  },
+  {
+   "name": "b_addr",
+   "at": 40,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "consumed by the console BIOS loader, not by GT2 code (role per the public PS-X EXE header description, psx-spx; whether the BIOS reads it is not proved here); 0 (no fill)",
+   "role": "zero-fill start",
+   "path": "title.program.prog_exe_header.b_addr"
+  },
+  {
+   "name": "b_size",
+   "at": 44,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "consumed by the console BIOS loader, not by GT2 code (role per the public PS-X EXE header description, psx-spx; whether the BIOS reads it is not proved here); 0",
+   "role": "zero-fill size",
+   "unit": "bytes",
+   "path": "title.program.prog_exe_header.b_size"
+  },
+  {
+   "name": "s_addr",
+   "at": 48,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "consumed by the console BIOS loader, not by GT2 code (role per the public PS-X EXE header description, psx-spx; whether the BIOS reads it is not proved here); 0: the stack comes from SYSTEM.CNF STACK",
+   "role": "stack base",
+   "path": "title.program.prog_exe_header.s_addr"
+  },
+  {
+   "name": "s_size",
+   "at": 52,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "consumed by the console BIOS loader, not by GT2 code (role per the public PS-X EXE header description, psx-spx; whether the BIOS reads it is not proved here); 0",
+   "role": "stack size",
+   "unit": "bytes",
+   "path": "title.program.prog_exe_header.s_size"
+  },
+  {
+   "name": "saved_regs",
+   "at": 56,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "consumed by the console BIOS loader, not by GT2 code (role per the public PS-X EXE header description, psx-spx; whether the BIOS reads it is not proved here); the BIOS saves sp, fp, gp, ra, s0 here at Exec; zeros in the file",
+   "role": "register save area",
+   "len": 20,
+   "path": "title.program.prog_exe_header.saved_regs"
+  },
+  {
+   "name": "marker",
+   "at": 76,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "consumed by the console BIOS loader, not by GT2 code (role per the public PS-X EXE header description, psx-spx; whether the BIOS reads it is not proved here); \"Sony Computer Entertainment Inc. for Japan area\" on both discs (US discs, Japan marker)",
+   "role": "region marker text",
+   "len": 1972,
+   "path": "title.program.prog_exe_header.marker"
+  }
+ ]
+}

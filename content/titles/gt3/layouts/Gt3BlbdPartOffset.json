@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3BlbdPartOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BlbdPartOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "part i (a visibility cell): offset from the BLBd header (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T454 SpriteModel.parts / SpritePart, spriteset_draw_part 0x00226EE8; Rev course.md \"BLBd\" (one list per visibility cell)",
+   "path": "title.course.blbd_part_offset.offset"
+  }
+ ]
+}

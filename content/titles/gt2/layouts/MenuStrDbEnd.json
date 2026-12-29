@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuStrDbEnd",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuStrDbEnd",
+ "fields": [
+  {
+   "name": "nul",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "WSDB string database (carparam <lang>_unistrdb, D_8009229C +6): resident 80076B50 (via 80076B24, from ovl4 8001B2F8, 8001B338, 8001B378, 800182FC, 800183B8) skips the 10-byte head and steps {s16 len, len UTF-16 units, u16 0} to string k and returns the units; ends the draw loop (8001F6CC); 0 in all 1,615",
+   "role": "terminator",
+   "path": "title.menu.menu_str_db_end.nul"
+  }
+ ]
+}

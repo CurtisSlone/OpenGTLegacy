@@ -1,0 +1,328 @@
+{
+ "title": "gt2",
+ "name": "CrsinfoEntry",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt2/samples/CrsinfoEntry",
+ "fields": [
+  {
+   "name": "name_off",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80011C70 (relocated), 8005E4A0, 8006A3F4",
+   "role": "display name offset",
+   "path": "title.crsinfo.crsinfo_entry.name_off"
+  },
+  {
+   "name": "hash",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80060DC4 (find by hash), 80027364 (minimap via 80060EC0)",
+   "role": "stem hash",
+   "path": "title.crsinfo.crsinfo_entry.hash"
+  },
+  {
+   "name": "night",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027460 (reflection map 5), 80028D88 (car model + 2)",
+   "role": "night",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.crsinfo.crsinfo_entry.night"
+  },
+  {
+   "name": "dusk",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027460 (map 4)",
+   "role": "dusk",
+   "bits": [
+    1,
+    1
+   ],
+   "path": "title.crsinfo.crsinfo_entry.dusk"
+  },
+  {
+   "name": "dirt",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80034050, 8003BA10, 800419D4, 80031954, 8004269C, 800377E0, 80041894, 80075F80",
+   "role": "dirt",
+   "bits": [
+    2,
+    1
+   ],
+   "path": "title.crsinfo.crsinfo_entry.dirt"
+  },
+  {
+   "name": "variant_2p",
+   "at": 8,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "only 80060E0C ((flags & 0x18) == p1), which has no caller on either disc",
+   "role": "name-derived 2-player mark",
+   "bits": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "variant_rev",
+   "at": 8,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "only 80060E0C (no caller)",
+   "role": "name-derived reverse mark",
+   "bits": [
+    4,
+    1
+   ]
+  },
+  {
+   "name": "point_to_point",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80036A78, 8001503C, 80038FEC, 80012CD4, 8003FA98, 80013824, 8003C6B8",
+   "role": "point-to-point",
+   "bits": [
+    5,
+    1
+   ],
+   "path": "title.crsinfo.crsinfo_entry.point_to_point"
+  },
+  {
+   "name": "no_boards",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027574",
+   "role": "no sponsor boards",
+   "bits": [
+    6,
+    1
+   ],
+   "path": "title.crsinfo.crsinfo_entry.no_boards"
+  },
+  {
+   "name": "flags_hi",
+   "at": 8,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader; 0",
+   "role": "unused",
+   "bits": [
+    7,
+    9
+   ]
+  },
+  {
+   "name": "sky",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800273C8 -> 800272F8",
+   "role": "/bgsobj pair index",
+   "path": "course.scene.sky.index"
+  },
+  {
+   "name": "light0_r",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80028D88 -> 80081444 (5 to 8 bits: (v << 3) | (v >> 2)) -> 80067870 (GTE INTPL far color); row selected by road shade {row} under the majority of the wheels (800140A4)",
+   "role": "car light row 0 tint, R (5 bits)",
+   "bits": [
+    0,
+    5
+   ],
+   "path": "course.scene.car_light.0.rgb.0",
+   "fill": "floor(raw(light0_r) * 33 / 4)"
+  },
+  {
+   "name": "light0_g",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80028D88 -> 80081444 (5 to 8 bits: (v << 3) | (v >> 2)) -> 80067870 (GTE INTPL far color); row selected by road shade {row} under the majority of the wheels (800140A4)",
+   "role": "car light row 0 tint, G (5 bits)",
+   "bits": [
+    5,
+    5
+   ],
+   "path": "course.scene.car_light.0.rgb.1",
+   "fill": "floor(raw(light0_g) * 33 / 4)"
+  },
+  {
+   "name": "light0_b",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80028D88 -> 80081444 (5 to 8 bits: (v << 3) | (v >> 2)) -> 80067870 (GTE INTPL far color); row selected by road shade {row} under the majority of the wheels (800140A4)",
+   "role": "car light row 0 tint, B (5 bits)",
+   "bits": [
+    10,
+    5
+   ],
+   "path": "course.scene.car_light.0.rgb.2",
+   "fill": "floor(raw(light0_b) * 33 / 4)"
+  },
+  {
+   "name": "light0_stp",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "80081444 expands 15 bits; 0 in all",
+   "role": "unused",
+   "bits": [
+    15,
+    1
+   ]
+  },
+  {
+   "name": "light0_factor",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80067870 (INTPL IR0)",
+   "role": "row 0 blend factor",
+   "unit": "4.12",
+   "path": "course.scene.car_light.0.factor_4_12"
+  },
+  {
+   "name": "light2_r",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80028D88 -> 80081444 (5 to 8 bits: (v << 3) | (v >> 2)) -> 80067870 (GTE INTPL far color); row selected by road shade {row} under the majority of the wheels (800140A4)",
+   "role": "car light row 2 tint, R (5 bits)",
+   "bits": [
+    0,
+    5
+   ],
+   "path": "course.scene.car_light.2.rgb.0",
+   "fill": "floor(raw(light2_r) * 33 / 4)"
+  },
+  {
+   "name": "light2_g",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80028D88 -> 80081444 (5 to 8 bits: (v << 3) | (v >> 2)) -> 80067870 (GTE INTPL far color); row selected by road shade {row} under the majority of the wheels (800140A4)",
+   "role": "car light row 2 tint, G (5 bits)",
+   "bits": [
+    5,
+    5
+   ],
+   "path": "course.scene.car_light.2.rgb.1",
+   "fill": "floor(raw(light2_g) * 33 / 4)"
+  },
+  {
+   "name": "light2_b",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80028D88 -> 80081444 (5 to 8 bits: (v << 3) | (v >> 2)) -> 80067870 (GTE INTPL far color); row selected by road shade {row} under the majority of the wheels (800140A4)",
+   "role": "car light row 2 tint, B (5 bits)",
+   "bits": [
+    10,
+    5
+   ],
+   "path": "course.scene.car_light.2.rgb.2",
+   "fill": "floor(raw(light2_b) * 33 / 4)"
+  },
+  {
+   "name": "light2_stp",
+   "at": 16,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "80081444 expands 15 bits; 0 in all",
+   "role": "unused",
+   "bits": [
+    15,
+    1
+   ]
+  },
+  {
+   "name": "light2_factor",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80067870 (INTPL IR0)",
+   "role": "row 2 blend factor",
+   "unit": "4.12",
+   "path": "course.scene.car_light.2.factor_4_12"
+  },
+  {
+   "name": "light1_r",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80028D88 -> 80081444 (5 to 8 bits: (v << 3) | (v >> 2)) -> 80067870 (GTE INTPL far color); row selected by road shade {row} under the majority of the wheels (800140A4)",
+   "role": "car light row 1 tint, R (5 bits)",
+   "bits": [
+    0,
+    5
+   ],
+   "path": "course.scene.car_light.1.rgb.0",
+   "fill": "floor(raw(light1_r) * 33 / 4)"
+  },
+  {
+   "name": "light1_g",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80028D88 -> 80081444 (5 to 8 bits: (v << 3) | (v >> 2)) -> 80067870 (GTE INTPL far color); row selected by road shade {row} under the majority of the wheels (800140A4)",
+   "role": "car light row 1 tint, G (5 bits)",
+   "bits": [
+    5,
+    5
+   ],
+   "path": "course.scene.car_light.1.rgb.1",
+   "fill": "floor(raw(light1_g) * 33 / 4)"
+  },
+  {
+   "name": "light1_b",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80028D88 -> 80081444 (5 to 8 bits: (v << 3) | (v >> 2)) -> 80067870 (GTE INTPL far color); row selected by road shade {row} under the majority of the wheels (800140A4)",
+   "role": "car light row 1 tint, B (5 bits)",
+   "bits": [
+    10,
+    5
+   ],
+   "path": "course.scene.car_light.1.rgb.2",
+   "fill": "floor(raw(light1_b) * 33 / 4)"
+  },
+  {
+   "name": "light1_stp",
+   "at": 20,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "80081444 expands 15 bits; 0 in all",
+   "role": "unused",
+   "bits": [
+    15,
+    1
+   ]
+  },
+  {
+   "name": "light1_factor",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80067870 (INTPL IR0)",
+   "role": "row 1 blend factor",
+   "unit": "4.12",
+   "path": "course.scene.car_light.1.factor_4_12"
+  }
+ ]
+}

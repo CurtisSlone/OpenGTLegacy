@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "SndInstProgramOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndInstProgramOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078884 relocates each of n_programs entries; 80079370 reads entry [channel program] (set by the SEQG program event, 80079654)",
+   "role": "offset of a program",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_inst_program_offset.offset"
+  }
+ ]
+}

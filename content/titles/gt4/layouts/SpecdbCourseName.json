@@ -1,0 +1,28 @@
+{
+ "title": "gt4",
+ "name": "SpecdbCourseName",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbCourseName",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "string id",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_course_name.name"
+  }
+ ],
+ "tables": [
+  "COURSE_NAME_american",
+  "COURSE_NAME_big5",
+  "COURSE_NAME_british",
+  "COURSE_NAME_french",
+  "COURSE_NAME_german",
+  "COURSE_NAME_italian",
+  "COURSE_NAME_japanese",
+  "COURSE_NAME_korean",
+  "COURSE_NAME_spanish"
+ ]
+}

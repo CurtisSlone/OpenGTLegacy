@@ -1,0 +1,78 @@
+{
+ "title": "gt1",
+ "name": "PartTireSize",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartTireSize",
+ "tables": [
+  "TIRESIZ"
+ ],
+ "fields": [
+  {
+   "name": "profile_front",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; sub-descriptor 8009408C (reached only through TIRE, 8006B9A4) -> spec+0x6A",
+   "role": "tire profile code front",
+   "path": "title.part_tire_size.profile.0"
+  },
+  {
+   "name": "rim_front",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; sub-descriptor 8009408C (reached only through TIRE, 8006B9A4) -> spec+0x66",
+   "role": "rim diameter front",
+   "unit": "m",
+   "path": "car.spec.tires.0.size.rim_m",
+   "scale": 0.0254
+  },
+  {
+   "name": "width_front",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; sub-descriptor 8009408C (reached only through TIRE, 8006B9A4) -> spec+0x68",
+   "role": "tire width code front",
+   "path": "title.part_tire_size.width_code.0"
+  },
+  {
+   "name": "profile_rear",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; sub-descriptor 8009408C (reached only through TIRE, 8006B9A4) -> spec+0x6B",
+   "role": "tire profile code rear",
+   "path": "title.part_tire_size.profile.1"
+  },
+  {
+   "name": "rim_rear",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; sub-descriptor 8009408C (reached only through TIRE, 8006B9A4) -> spec+0x67",
+   "role": "rim diameter rear",
+   "unit": "m",
+   "path": "car.spec.tires.1.size.rim_m",
+   "scale": 0.0254
+  },
+  {
+   "name": "width_rear",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; sub-descriptor 8009408C (reached only through TIRE, 8006B9A4) -> spec+0x69",
+   "role": "tire width code rear",
+   "path": "title.part_tire_size.width_code.1"
+  },
+  {
+   "name": "pad06",
+   "at": 6,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "sub-descriptor 8009408C (reached only through TIRE, 8006B9A4) stops at +0x05; no getter call with block 37 elsewhere",
+   "role": "zero (unread)",
+   "len": 2
+  }
+ ]
+}

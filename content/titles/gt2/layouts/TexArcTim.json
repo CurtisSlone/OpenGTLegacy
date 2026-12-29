@@ -1,0 +1,53 @@
+{
+ "title": "gt2",
+ "name": "TexArcTim",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexArcTim",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of TIM +0: ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2)",
+   "role": "TIM id (0x10 in every file)"
+  },
+  {
+   "name": "pmode",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 0-2 (8007BB2C, 8007BB68 and the custom loaders test bit 3 only; the header never reaches the GPU): ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2)",
+   "role": "TIM pixel mode",
+   "bits": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "has_clut",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007BBB0 -> 8007BB2C bit 3",
+   "role": "TIM flag: a CLUT block follows the header",
+   "bits": [
+    3,
+    1
+   ],
+   "path": "title.texture.tex_arc_tim.has_clut"
+  },
+  {
+   "name": "flags_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 4-31: ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2)",
+   "role": "TIM flags, unused bits",
+   "bits": [
+    4,
+    28
+   ]
+  }
+ ]
+}

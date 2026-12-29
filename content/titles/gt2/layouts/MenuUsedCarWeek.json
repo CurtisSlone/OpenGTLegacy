@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "MenuUsedCarWeek",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuUsedCarWeek",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 800224CC: w = p0 % 60; copies file + off[w] .. off[w+1] to D_800B923C; the 61st word is the file end",
+   "role": "week block offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_used_car_week.offset"
+  }
+ ]
+}

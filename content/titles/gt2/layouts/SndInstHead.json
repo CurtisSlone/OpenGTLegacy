@@ -1,0 +1,104 @@
+{
+ "title": "gt2",
+ "name": "SndInstHead",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndInstHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "80078884 returns 0 (no relocation) unless the word is INST (0x54534E49)",
+   "role": "file tag",
+   "len": 4,
+   "path": "title.sound.snd_inst_head.magic"
+  },
+  {
+   "name": "self",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078884: delta = header address - self, then self = header address; 0 in every file",
+   "role": "relocation base of the offsets",
+   "unit": "bytes",
+   "path": "title.sound.snd_inst_head.self"
+  },
+  {
+   "name": "header_bytes_copy",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "equals header_bytes in every file; the bank header pointer is held only by 80067FB0 (stream step: +0x10, +0x14 of the first sector), 800786DC (+0x10), 80078884 / 80078F88 (relocation), 800787F4 (+0x1C), 80078E20 (+0x18 / +0x1C), 80079370 (sequencer: +0x1C, +0x24); the slot users ovl0 800180C4 / 800145F4, boot 80011CE4, ovl0 80018734 / 800187B8, ovl4 80022700 / 80022780 and ovl2 8002566C pass the pointer on to these only; none reads +8",
+   "role": "header size (copy)"
+  },
+  {
+   "name": "sample_base",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078884 (80067FB0 passes the slot's sound RAM address, never 0): every sample address += (load address - sample_base) (INST: tone start += that / 8); 0 in every file",
+   "role": "sound RAM address the sample offsets are relative to",
+   "unit": "bytes",
+   "path": "title.sound.snd_inst_head.sample_base"
+  },
+  {
+   "name": "sample_bytes",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80067FB0 (stream block +0x1C: this many bytes after the header go to sound RAM by DMA, 8007C178 / 8007C230); 800786DC: upload cursor D_80092B6C += (v + 31) & ~15; header_bytes + sample_bytes = file size in every file",
+   "role": "ADPCM sample data size",
+   "unit": "bytes",
+   "path": "title.sound.snd_inst_head.sample_bytes"
+  },
+  {
+   "name": "header_bytes",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80067FB0 (stream block +0x0C / +0x10: bytes copied to the header buffer before the relocation); 8006821C returns it (80078750 header heap advance; ovl4 80022700 / ovl2 8002566C put the song after it); 80078884 turns it into a pointer that nothing reads",
+   "role": "header size (the sample data starts here)",
+   "unit": "bytes",
+   "path": "title.sound.snd_inst_head.header_bytes"
+  },
+  {
+   "name": "n_tones",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078884: tone start relocation loop count; 800787F4 / 80079370 index tones below it",
+   "role": "tone count",
+   "path": "title.sound.snd_inst_head.n_tones"
+  },
+  {
+   "name": "tones_offset",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078884 relocates it (+= load address - self); 800787F4 (tone k = +0x1C + 20k: one-shots and loops), 80079370 (sequencer)",
+   "role": "offset of the tone records",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_inst_head.tones_offset"
+  },
+  {
+   "name": "n_programs",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078884: program offset relocation loop count",
+   "role": "program count",
+   "path": "title.sound.snd_inst_head.n_programs"
+  },
+  {
+   "name": "programs_offset",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078884 relocates it; 80079370 reads program offset table[channel program]",
+   "role": "offset of the program offset table",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_inst_head.programs_offset"
+  }
+ ]
+}

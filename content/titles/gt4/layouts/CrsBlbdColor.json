@@ -1,0 +1,44 @@
+{
+ "title": "gt4",
+ "name": "CrsBlbdColor",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsBlbdColor",
+ "fields": [
+  {
+   "name": "rgba_0",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "corner 0 color 0xAABBGGRR (0x80 = 1.0)",
+   "evidence": "GT3 Revisited course.md:566-590 (BLBd, unchanged in GT4 per GT4 Revisited course.md:569); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_blbd_color.rgba_0"
+  },
+  {
+   "name": "rgba_1",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "corner 1 color 0xAABBGGRR (0x80 = 1.0)",
+   "evidence": "GT3 Revisited course.md:566-590 (BLBd, unchanged in GT4 per GT4 Revisited course.md:569); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_blbd_color.rgba_1"
+  },
+  {
+   "name": "rgba_2",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "corner 2 color 0xAABBGGRR (0x80 = 1.0)",
+   "evidence": "GT3 Revisited course.md:566-590 (BLBd, unchanged in GT4 per GT4 Revisited course.md:569); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_blbd_color.rgba_2"
+  },
+  {
+   "name": "rgba_3",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "corner 3 color 0xAABBGGRR (0x80 = 1.0)",
+   "evidence": "GT3 Revisited course.md:566-590 (BLBd, unchanged in GT4 per GT4 Revisited course.md:569); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_blbd_color.rgba_3"
+  }
+ ]
+}

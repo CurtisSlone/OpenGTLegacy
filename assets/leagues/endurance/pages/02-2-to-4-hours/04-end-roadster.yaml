@@ -1,0 +1,15 @@
+version: 1
+id: gtl-event-end-roadster
+name: "Roadster 4 Hours"
+entry:
+  tags: [mx5]
+opponents:
+  level: ib
+  pace_s: [106, 110]
+part_tier: 4
+races:
+  - minutes: 240
+    courses: [gt4-tsukuba, gt3-apricot, gt2-autumn, gt1-highway]
+pays: [280000, 168000, 112000, 78400, 56000, 33600]
+prize:
+  cars: [gt4-mazd0075, gt2-a2rcn]

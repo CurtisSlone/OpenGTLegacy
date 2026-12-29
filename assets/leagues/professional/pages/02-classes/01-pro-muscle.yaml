@@ -1,0 +1,22 @@
+version: 1
+id: gtl-event-pro-muscle
+name: "Muscle Car Cup"
+entry:
+  car_kind: road
+  tags: [muscle]
+  power_hp: { max: 450 }
+opponents:
+  pace_s: [99.5, 103]
+races:
+  - laps: 4
+    courses: [gt4-infineon, gt1-outbahn, gt2-sprint2, gt3-apricot]
+  - laps: 6
+    courses: [gt2-s_speed, gt3-super, gt4-oval, gt1-testline]
+  - laps: 4
+    courses: [gt3-seattle, gt2-seattle, gt4-seattle, gt1-highway]
+  - laps: 4
+    courses: [gt1-testline, gt2-testline, gt4-highspeedring, gt3-apricot]
+pays: [9000, 5400, 3600, 2500, 1800, 1100]
+title_bonus: 30000
+prize:
+  cars: [gt4-chev0003, gt2-ulsbn]

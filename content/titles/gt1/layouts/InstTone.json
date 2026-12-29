@@ -1,0 +1,137 @@
+{
+ "title": "gt1",
+ "name": "InstTone",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt1/samples/InstTone",
+ "fields": [
+  {
+   "name": "address",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "relocate 8007F0B0 adds (new base - old) >> 3; key-on start address (GTMENU note-on 8002EB9C (= GT2 80079370) 8002EDA8, GTMAIN one-shot 80070B44 80070BC8)",
+   "role": "sample start in sound RAM / 8 (from the bank base)",
+   "unit": "8 bytes",
+   "path": "title.inst_tone.address"
+  },
+  {
+   "name": "volume",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002ECF4: level x v >> 14; GTMAIN one-shot 80070B44 80070B74",
+   "role": "tone volume",
+   "scale": 6.103515625e-05,
+   "path": "title.inst_tone.volume"
+  },
+  {
+   "name": "base_note",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002EE04 / GTMAIN one-shot 80070B44 80070BA0: pitch = note_pitch(key << 8, v) (GT2 8007A43C: 4096 x 2^((key x 256 - v) / 3072))",
+   "role": "root note",
+   "unit": "1/256 semitone",
+   "path": "title.inst_tone.base_note"
+  },
+  {
+   "name": "length",
+   "at": 6,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "key-on request +0x0C; voice fill 8007F6E4: duration = v x the driver tick scale (800B5612)",
+   "role": "note length",
+   "unit": "ticks x scale",
+   "path": "title.inst_tone.length"
+  },
+  {
+   "name": "priority",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "key-on request +0x0E: voice allocate (GT2 8007A848) steals by it; GTMENU note-on 8002EB9C (= GT2 80079370) 8002EDB4",
+   "role": "voice priority",
+   "path": "title.inst_tone.priority"
+  },
+  {
+   "name": "pan",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002ECF8: clamp(channel pan + program pan + v - 128, 0, 127)",
+   "role": "tone pan (64 center)",
+   "path": "title.inst_tone.pan"
+  },
+  {
+   "name": "flag",
+   "at": 10,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "key-on request +0x0F; voice fill 8007F70C keeps v & 1 at voice +0x24 (GT2: \"flag from the entry\"); 0 / 1 on all",
+   "role": "voice flag (bit 0)",
+   "path": "title.inst_tone.flag"
+  },
+  {
+   "name": "pad0b",
+   "at": 11,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no load of +0x0B in the tone readers (note-on 8002EB9C, one-shot 80070B44, loops 800312B8, GTMENU 8001236C, GTOS 800299AC, GTEND 80013CEC); 0 on all 108",
+   "role": "zero (unread)"
+  },
+  {
+   "name": "key_low",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002EC8C: the tone plays when key >= v; GTMAIN one-shot 80070B44 80070B9C plays this key",
+   "role": "lowest key (one-shots: the key played)",
+   "path": "title.inst_tone.key_low"
+  },
+  {
+   "name": "key_high",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002ECA0: plays when key <= v",
+   "role": "highest key",
+   "path": "title.inst_tone.key_high"
+  },
+  {
+   "name": "bend_down",
+   "at": 14,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002EDEC: key x 256 += bend x v >> 5 when bend < 0",
+   "role": "pitch bend range down",
+   "path": "title.inst_tone.bend_down"
+  },
+  {
+   "name": "bend_up",
+   "at": 15,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002EDE0: the same when bend > 0",
+   "role": "pitch bend range up",
+   "path": "title.inst_tone.bend_up"
+  },
+  {
+   "name": "adsr1",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU note-on 8002EB9C (= GT2 80079370) 8002ED9C lw +0x10 -> key-on request +8 -> voice +0x10 (fill 8007F718); SPU ADSR register format (GT2 FORMULAS-SOUND: \"ADSR = the tone's\")",
+   "role": "SPU ADSR word 1 (attack, decay, sustain level)",
+   "path": "title.inst_tone.adsr1"
+  },
+  {
+   "name": "adsr2",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as adsr1 (high half of the word)",
+   "role": "SPU ADSR word 2 (sustain, release)",
+   "path": "title.inst_tone.adsr2"
+  }
+ ]
+}

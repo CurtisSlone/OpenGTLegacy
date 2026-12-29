@@ -1,0 +1,512 @@
+{
+ "title": "gt2",
+ "name": "RaceCar6",
+ "size": 224,
+ "samples": "$GTL_SAMPLES/gt2/samples/RaceCar6",
+ "fields": [
+  {
+   "name": "w00",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +0",
+   "path": "title.race.race_car6.w00"
+  },
+  {
+   "name": "w04",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +4",
+   "path": "title.race.race_car6.w04"
+  },
+  {
+   "name": "w08",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +8",
+   "path": "title.race.race_car6.w08"
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +12",
+   "path": "title.race.race_car6.w0c"
+  },
+  {
+   "name": "w10",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +16",
+   "path": "title.race.race_car6.w10"
+  },
+  {
+   "name": "w14",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +20",
+   "path": "title.race.race_car6.w14"
+  },
+  {
+   "name": "w18",
+   "at": 24,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +24",
+   "path": "title.race.race_car6.w18"
+  },
+  {
+   "name": "w1c",
+   "at": 28,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +28",
+   "path": "title.race.race_car6.w1c"
+  },
+  {
+   "name": "w20",
+   "at": 32,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +32",
+   "path": "title.race.race_car6.w20"
+  },
+  {
+   "name": "w24",
+   "at": 36,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +36",
+   "path": "title.race.race_car6.w24"
+  },
+  {
+   "name": "w28",
+   "at": 40,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +40",
+   "path": "title.race.race_car6.w28"
+  },
+  {
+   "name": "w2c",
+   "at": 44,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +44",
+   "path": "title.race.race_car6.w2c"
+  },
+  {
+   "name": "w30",
+   "at": 48,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +48",
+   "path": "title.race.race_car6.w30"
+  },
+  {
+   "name": "w34",
+   "at": 52,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +52",
+   "path": "title.race.race_car6.w34"
+  },
+  {
+   "name": "w38",
+   "at": 56,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +56",
+   "path": "title.race.race_car6.w38"
+  },
+  {
+   "name": "w3c",
+   "at": 60,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +60",
+   "path": "title.race.race_car6.w3c"
+  },
+  {
+   "name": "w40",
+   "at": 64,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +64",
+   "path": "title.race.race_car6.w40"
+  },
+  {
+   "name": "w44",
+   "at": 68,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +68",
+   "path": "title.race.race_car6.w44"
+  },
+  {
+   "name": "w48",
+   "at": 72,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +72",
+   "path": "title.race.race_car6.w48"
+  },
+  {
+   "name": "w4c",
+   "at": 76,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +76",
+   "path": "title.race.race_car6.w4c"
+  },
+  {
+   "name": "w50",
+   "at": 80,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +80",
+   "path": "title.race.race_car6.w50"
+  },
+  {
+   "name": "w54",
+   "at": 84,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +84",
+   "path": "title.race.race_car6.w54"
+  },
+  {
+   "name": "w58",
+   "at": 88,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +88",
+   "path": "title.race.race_car6.w58"
+  },
+  {
+   "name": "w5c",
+   "at": 92,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +92",
+   "path": "title.race.race_car6.w5c"
+  },
+  {
+   "name": "w60",
+   "at": 96,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +96",
+   "path": "title.race.race_car6.w60"
+  },
+  {
+   "name": "w64",
+   "at": 100,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +100",
+   "path": "title.race.race_car6.w64"
+  },
+  {
+   "name": "w68",
+   "at": 104,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +104",
+   "path": "title.race.race_car6.w68"
+  },
+  {
+   "name": "w6c",
+   "at": 108,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +108",
+   "path": "title.race.race_car6.w6c"
+  },
+  {
+   "name": "w70",
+   "at": 112,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +112",
+   "path": "title.race.race_car6.w70"
+  },
+  {
+   "name": "w74",
+   "at": 116,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +116",
+   "path": "title.race.race_car6.w74"
+  },
+  {
+   "name": "w78",
+   "at": 120,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +120",
+   "path": "title.race.race_car6.w78"
+  },
+  {
+   "name": "w7c",
+   "at": 124,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +124",
+   "path": "title.race.race_car6.w7c"
+  },
+  {
+   "name": "w80",
+   "at": 128,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +128",
+   "path": "title.race.race_car6.w80"
+  },
+  {
+   "name": "w84",
+   "at": 132,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +132",
+   "path": "title.race.race_car6.w84"
+  },
+  {
+   "name": "w88",
+   "at": 136,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +136",
+   "path": "title.race.race_car6.w88"
+  },
+  {
+   "name": "w8c",
+   "at": 140,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +140",
+   "path": "title.race.race_car6.w8c"
+  },
+  {
+   "name": "w90",
+   "at": 144,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +144",
+   "path": "title.race.race_car6.w90"
+  },
+  {
+   "name": "w94",
+   "at": 148,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +148",
+   "path": "title.race.race_car6.w94"
+  },
+  {
+   "name": "w98",
+   "at": 152,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +152",
+   "path": "title.race.race_car6.w98"
+  },
+  {
+   "name": "w9c",
+   "at": 156,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +156",
+   "path": "title.race.race_car6.w9c"
+  },
+  {
+   "name": "wa0",
+   "at": 160,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +160",
+   "path": "title.race.race_car6.wa0"
+  },
+  {
+   "name": "wa4",
+   "at": 164,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +164",
+   "path": "title.race.race_car6.wa4"
+  },
+  {
+   "name": "wa8",
+   "at": 168,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +168",
+   "path": "title.race.race_car6.wa8"
+  },
+  {
+   "name": "wac",
+   "at": 172,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +172",
+   "path": "title.race.race_car6.wac"
+  },
+  {
+   "name": "wb0",
+   "at": 176,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +176",
+   "path": "title.race.race_car6.wb0"
+  },
+  {
+   "name": "wb4",
+   "at": 180,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +180",
+   "path": "title.race.race_car6.wb4"
+  },
+  {
+   "name": "wb8",
+   "at": 184,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +184",
+   "path": "title.race.race_car6.wb8"
+  },
+  {
+   "name": "wbc",
+   "at": 188,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +188",
+   "path": "title.race.race_car6.wbc"
+  },
+  {
+   "name": "wc0",
+   "at": 192,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +192",
+   "path": "title.race.race_car6.wc0"
+  },
+  {
+   "name": "wc4",
+   "at": 196,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +196",
+   "path": "title.race.race_car6.wc4"
+  },
+  {
+   "name": "wc8",
+   "at": 200,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +200",
+   "path": "title.race.race_car6.wc8"
+  },
+  {
+   "name": "wcc",
+   "at": 204,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +204",
+   "path": "title.race.race_car6.wcc"
+  },
+  {
+   "name": "wd0",
+   "at": 208,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +208",
+   "path": "title.race.race_car6.wd0"
+  },
+  {
+   "name": "wd4",
+   "at": 212,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +212",
+   "path": "title.race.race_car6.wd4"
+  },
+  {
+   "name": "wd8",
+   "at": 216,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +216",
+   "path": "title.race.race_car6.wd8"
+  },
+  {
+   "name": "wdc",
+   "at": 220,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "race-type-6 car block head (224 bytes): 800699D4 copies it to save + 50856 + 4348 i for each car of a multi-car demo; no access in the decomp census at those offsets; role not followed",
+   "role": "car block word +220",
+   "path": "title.race.race_car6.wdc"
+  }
+ ]
+}

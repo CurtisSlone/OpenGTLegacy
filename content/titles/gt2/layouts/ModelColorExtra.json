@@ -1,0 +1,33 @@
+{
+ "title": "gt2",
+ "name": "ModelColorExtra",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/ModelColorExtra",
+ "fields": [
+  {
+   "name": "color",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "renderers: rec[3..5] (track) / rec[3..5], rec[6..8] (model) to the GTE RGB FIFO and packet vertex colors: BBGGRR",
+   "role": "Gouraud corner color",
+   "bits": [
+    0,
+    24
+   ],
+   "path": "title.course.model_color_extra.color"
+  },
+  {
+   "name": "high",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "GP0 reads the command from the first color word; a Gouraud vertex color word's high byte is ignored by the GPU",
+   "role": "pad",
+   "bits": [
+    24,
+    8
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "title": "gt4",
+ "name": "Rnw4Gadget",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4Gadget",
+ "fields": [
+  {
+   "name": "type",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "gadget type (index into GDGT types)",
+   "evidence": "00395B60 -> 003E4E50 (RigidBodyManager); legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.runway.rnw4_gadget.type"
+  },
+  {
+   "name": "zero_4",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 everywhere",
+   "evidence": "census"
+  },
+  {
+   "name": "x",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "position x",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_gadget.x"
+  },
+  {
+   "name": "y",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "position y (body foot)",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_gadget.y"
+  },
+  {
+   "name": "z",
+   "at": 16,
+   "ty": "f32",
+   "status": "p",
+   "role": "position z",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_gadget.z"
+  },
+  {
+   "name": "rot_a",
+   "at": 20,
+   "ty": "f32",
+   "status": "p",
+   "role": "Euler angle a",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "unit": "rad",
+   "path": "title.gt4.runway.rnw4_gadget.rot_a"
+  },
+  {
+   "name": "rot_b",
+   "at": 24,
+   "ty": "f32",
+   "status": "p",
+   "role": "Euler angle b",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "unit": "rad",
+   "path": "title.gt4.runway.rnw4_gadget.rot_b"
+  },
+  {
+   "name": "rot_c",
+   "at": 28,
+   "ty": "f32",
+   "status": "p",
+   "role": "Euler angle c",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "unit": "rad",
+   "path": "title.gt4.runway.rnw4_gadget.rot_c"
+  }
+ ],
+ "note": "RNW4 table 6 and sub-course +0x1C lists"
+}

@@ -1,0 +1,9 @@
+{"title": "fixture", "name": "FixGear", "size": 6, "samples": "../samples/FixGear",
+ "fields": [
+  {"name": "n", "at": 0, "ty": "u8", "status": "decoded", "role": "gear count"},
+  {"name": "g0", "at": 1, "ty": "u8", "scale": 0.1, "path": "car.spec.gearbox.ratios.0", "when": "n > 0", "status": "decoded", "role": "1st ratio x 10"},
+  {"name": "g1", "at": 2, "ty": "u8", "scale": 0.1, "path": "car.spec.gearbox.ratios.1", "when": "n > 1", "status": "decoded", "role": "2nd ratio x 10"},
+  {"name": "g2", "at": 3, "ty": "u8", "scale": 0.1, "path": "car.spec.gearbox.ratios.2", "when": "n > 2", "status": "decoded", "role": "3rd ratio x 10 (0 past the count)"},
+  {"name": "yaw", "at": 4, "ty": "u8", "scale": 10.0, "unit": "kg.m^2", "path": "car.spec.body.inertia.yaw_kgm2", "also": [{"path": "car.spec.body.inertia.pitch_kgm2"}, {"path": "car.spec.body.inertia.roll_kgm2", "fill": "yaw / 2"}], "status": "decoded", "role": "yaw inertia / 10; pitch = yaw, roll = yaw / 2"},
+  {"name": "split", "at": 5, "ty": "u8", "scale": 0.01, "path": "car.spec.drivetrain.center_split", "when": "raw(split) != 255", "status": "decoded", "role": "center split %, 255 = not 4WD"}
+ ]}

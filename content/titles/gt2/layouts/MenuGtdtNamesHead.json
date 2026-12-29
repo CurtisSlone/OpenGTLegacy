@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuGtdtNamesHead",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGtdtNamesHead",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80076B84 (name search loop bound); entries follow as {u8 len, chars, NUL} (80076AF4 steps len + 2); events find their ID by name (800780F0, ovl4 80021A58)",
+   "role": "name count",
+   "path": "title.menu.menu_gtdt_names_head.count"
+  }
+ ]
+}

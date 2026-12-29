@@ -1,0 +1,310 @@
+{
+ "title": "gt2",
+ "name": "ModelMeshHead",
+ "size": 88,
+ "samples": "$GTL_SAMPLES/gt2/samples/ModelMeshHead",
+ "fields": [
+  {
+   "name": "vertices_ptr",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80026D3C / 80020048 relocate; renderers, 80027974, 80027BFC, 80027F50",
+   "role": "vertices",
+   "path": "title.course.model_mesh_head.vertices_ptr"
+  },
+  {
+   "name": "f3_ptr",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "F3 list",
+   "path": "title.course.model_mesh_head.f3_ptr"
+  },
+  {
+   "name": "f4_ptr",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "F4 list",
+   "path": "title.course.model_mesh_head.f4_ptr"
+  },
+  {
+   "name": "g3_ptr",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "G3 list",
+   "path": "title.course.model_mesh_head.g3_ptr"
+  },
+  {
+   "name": "g4_ptr",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "G4 list",
+   "path": "title.course.model_mesh_head.g4_ptr"
+  },
+  {
+   "name": "ft3_ptr",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "FT3 list",
+   "path": "title.course.model_mesh_head.ft3_ptr"
+  },
+  {
+   "name": "ft4_ptr",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "FT4 list",
+   "path": "title.course.model_mesh_head.ft4_ptr"
+  },
+  {
+   "name": "gt3_ptr",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "GT3 list",
+   "path": "title.course.model_mesh_head.gt3_ptr"
+  },
+  {
+   "name": "gt4_ptr",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "GT4 list",
+   "path": "title.course.model_mesh_head.gt4_ptr"
+  },
+  {
+   "name": "billboards_ptr",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002009C / 8001F784",
+   "role": "billboards",
+   "path": "title.course.model_mesh_head.billboards_ptr"
+  },
+  {
+   "name": "glows_ptr",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002009C / 8001F784",
+   "role": "glows",
+   "path": "title.course.model_mesh_head.glows_ptr"
+  },
+  {
+   "name": "n_vertices",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "read by the scenery drawer ovl0 8001C108 (lhu 0x2C, low half only; same loop use); equals (list0 - vertices) / 8 in every file",
+   "role": "vertex count (transform loop bound)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.course.model_mesh_head.n_vertices"
+  },
+  {
+   "name": "n_vertices_hi",
+   "at": 44,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8001C108 loads the low half only (lhu); 80020FF8, 80019AE4, 80026D3C do not touch +0x2C; 0 in every file",
+   "role": "high half of the vertex count word",
+   "bits": [
+    16,
+    16
+   ]
+  },
+  {
+   "name": "n_f3",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "F3 count",
+   "path": "title.course.model_mesh_head.n_f3"
+  },
+  {
+   "name": "n_f4",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "F4 count",
+   "path": "title.course.model_mesh_head.n_f4"
+  },
+  {
+   "name": "n_g3",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "G3 count",
+   "path": "title.course.model_mesh_head.n_g3"
+  },
+  {
+   "name": "n_g4",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "G4 count",
+   "path": "title.course.model_mesh_head.n_g4"
+  },
+  {
+   "name": "n_ft3",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "FT3 count",
+   "path": "title.course.model_mesh_head.n_ft3"
+  },
+  {
+   "name": "n_ft4",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "FT4 count",
+   "path": "title.course.model_mesh_head.n_ft4"
+  },
+  {
+   "name": "n_gt3",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "GT3 count",
+   "path": "title.course.model_mesh_head.n_gt3"
+  },
+  {
+   "name": "n_gt4",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "GT4 count",
+   "path": "title.course.model_mesh_head.n_gt4"
+  },
+  {
+   "name": "n_billboards",
+   "at": 64,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002009C, 8001F784",
+   "role": "billboard count",
+   "path": "title.course.model_mesh_head.n_billboards"
+  },
+  {
+   "name": "n_glows",
+   "at": 66,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002009C, 8001F784",
+   "role": "glow count",
+   "path": "title.course.model_mesh_head.n_glows"
+  },
+  {
+   "name": "box_min_x",
+   "at": 68,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784 -> 8007B808",
+   "role": "box min x",
+   "path": "title.course.model_mesh_head.box_min_x"
+  },
+  {
+   "name": "box_min_y",
+   "at": 70,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808",
+   "role": "box min y",
+   "path": "title.course.model_mesh_head.box_min_y"
+  },
+  {
+   "name": "box_min_z",
+   "at": 72,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808",
+   "role": "box min z",
+   "path": "title.course.model_mesh_head.box_min_z"
+  },
+  {
+   "name": "box_min_pad",
+   "at": 74,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "8007B808 reads x, y, z only; 0",
+   "role": "pad"
+  },
+  {
+   "name": "box_max_x",
+   "at": 76,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808",
+   "role": "box max x",
+   "path": "title.course.model_mesh_head.box_max_x"
+  },
+  {
+   "name": "box_max_y",
+   "at": 78,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808",
+   "role": "box max y",
+   "path": "title.course.model_mesh_head.box_max_y"
+  },
+  {
+   "name": "box_max_z",
+   "at": 80,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8007B808",
+   "role": "box max z",
+   "path": "title.course.model_mesh_head.box_max_z"
+  },
+  {
+   "name": "box_max_pad",
+   "at": 82,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "8007B808; 0",
+   "role": "pad"
+  },
+  {
+   "name": "shift",
+   "at": 84,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8001F784 -> 8007B7B0(sc, 0x1000, shift, 12)",
+   "role": "vertex shift (16..26; 22 = track vertex units)",
+   "unit": "exponent",
+   "path": "title.course.model_mesh_head.shift"
+  },
+  {
+   "name": "pad",
+   "at": 86,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader; 0",
+   "role": "pad"
+  }
+ ]
+}

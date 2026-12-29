@@ -1,0 +1,43 @@
+{
+ "title": "gt2",
+ "name": "TrackVertex",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/TrackVertex",
+ "fields": [
+  {
+   "name": "a",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "renderers LWC2 VXY; 80027974; 80027BFC; 80027F50",
+   "role": "track: x = hi(centre.x) + a*1024, height = c, z = b (80020DC4 swaps columns)",
+   "path": "title.course.track_vertex.a"
+  },
+  {
+   "name": "b",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "LWC2 VXY",
+   "role": "second coordinate",
+   "path": "title.course.track_vertex.b"
+  },
+  {
+   "name": "c",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "LWC2 VZ",
+   "role": "third coordinate",
+   "path": "title.course.track_vertex.c"
+  },
+  {
+   "name": "pad",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "VZ upper half: ignored by the GTE; 0 in all",
+   "role": "pad"
+  }
+ ]
+}

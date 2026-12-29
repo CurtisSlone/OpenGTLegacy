@@ -1,0 +1,156 @@
+{
+ "title": "gt4",
+ "name": "Rnw4Triangle",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4Triangle",
+ "fields": [
+  {
+   "name": "v0",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "vertex",
+   "evidence": "checkHit",
+   "path": "title.gt4.runway.rnw4_triangle.v0"
+  },
+  {
+   "name": "v1",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "vertex",
+   "evidence": "checkHit",
+   "path": "title.gt4.runway.rnw4_triangle.v1"
+  },
+  {
+   "name": "v2",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "vertex",
+   "evidence": "checkHit",
+   "path": "title.gt4.runway.rnw4_triangle.v2"
+  },
+  {
+   "name": "surface",
+   "at": 6,
+   "ty": "u8",
+   "status": "p",
+   "role": "surface code (& 31); behavior per code in GT4.md",
+   "evidence": "GT4Course__RunwayData__checkHit; TIREFORCEVOL; D_00620CD8 tables",
+   "enum": {
+    "0": "tarmac",
+    "1": "curb",
+    "2": "grass",
+    "3": "gravel",
+    "4": "code4",
+    "5": "code5",
+    "7": "code7",
+    "8": "code8",
+    "9": "code9",
+    "10": "code10",
+    "11": "code11",
+    "12": "code12"
+   },
+   "path": "title.gt4.runway.rnw4_triangle.surface"
+  },
+  {
+   "name": "flag_pit",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "pit surface",
+   "evidence": "chargePenaltyBySurface",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.gt4.runway.rnw4_triangle.flag_pit"
+  },
+  {
+   "name": "flag_wet",
+   "at": 7,
+   "ty": "u8",
+   "status": "p",
+   "role": "remaps the code to 20/21/22",
+   "evidence": "legacy COURSE-FORMAT 5",
+   "bits": [
+    1,
+    1
+   ],
+   "path": "title.gt4.runway.rnw4_triangle.flag_wet"
+  },
+  {
+   "name": "flag_4",
+   "at": 7,
+   "ty": "u8",
+   "status": "unread",
+   "role": "bit 2 (116 triangles)",
+   "evidence": "no mask of 4 on contact +0x33, wheel +0x8B or hit +0x10 (all loads checked)",
+   "bits": [
+    2,
+    1
+   ]
+  },
+  {
+   "name": "sound_zone_8",
+   "at": 7,
+   "ty": "u8",
+   "status": "p",
+   "role": "course sound zone bit (flags & 0x18: 8, 16, 24 pick the zone)",
+   "evidence": "RaceCourseSound__playUpdate 0x398E3C (asm)",
+   "bits": [
+    3,
+    1
+   ],
+   "path": "title.gt4.runway.rnw4_triangle.sound_zone_8"
+  },
+  {
+   "name": "sound_zone_16",
+   "at": 7,
+   "ty": "u8",
+   "status": "p",
+   "role": "course sound zone bit",
+   "evidence": "RaceCourseSound__playUpdate",
+   "bits": [
+    4,
+    1
+   ],
+   "path": "title.gt4.runway.rnw4_triangle.sound_zone_16"
+  },
+  {
+   "name": "sparks",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "wheel contact makes sparks",
+   "evidence": "003667A8: contact +0x33 & 0x20 -> 00395C98 -> SparkParticle 003C2160",
+   "bits": [
+    5,
+    1
+   ],
+   "path": "title.gt4.runway.rnw4_triangle.sparks"
+  },
+  {
+   "name": "flag_hi",
+   "at": 7,
+   "ty": "u8",
+   "status": "unread",
+   "role": "bits 6, 7: zero on every triangle",
+   "evidence": "census",
+   "bits": [
+    6,
+    2
+   ]
+  },
+  {
+   "name": "wall_list",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "low 24 bits start in table 13, high 8 count",
+   "evidence": "003E6A58",
+   "path": "title.gt4.runway.rnw4_triangle.wall_list"
+  }
+ ]
+}

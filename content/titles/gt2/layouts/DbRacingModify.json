@@ -1,0 +1,164 @@
+{
+ "title": "gt2",
+ "name": "DbRacingModify",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbRacingModify",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "shop search 80076480 -> 80076658/80076728/80077D90",
+   "role": "owner car ID (key)",
+   "path": "title.cardb.db_racing_modify.owner"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076480 (UI price)",
+   "role": "price",
+   "unit": "credits",
+   "path": "title.cardb.db_racing_modify.price"
+  },
+  {
+   "name": "body_id",
+   "at": 8,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010A30, 80010078 and others: model swap",
+   "role": "racing body car ID",
+   "path": "title.cardb.db_racing_modify.body_id"
+  },
+  {
+   "name": "mass_factor",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x8009234C[0x57, /100]; 80077124 spec+0x5A",
+   "role": "weight and yaw factor",
+   "unit": "%",
+   "path": "title.cardb.db_racing_modify.mass_factor"
+  },
+  {
+   "name": "roll_factor",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x59<-0x0D, /100]",
+   "role": "roll factor",
+   "unit": "%",
+   "path": "title.cardb.db_racing_modify.roll_factor"
+  },
+  {
+   "name": "stage",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "shop, 8001A000, 80021B24, 80076410",
+   "role": "stage / fitted",
+   "path": "title.cardb.db_racing_modify.stage"
+  },
+  {
+   "name": "cd",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x62<-0x0F]",
+   "role": "Cd x100",
+   "path": "car.spec.aero.cd",
+   "scale": 0.01
+  },
+  {
+   "name": "cl_f_min",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI 8005FBAC",
+   "role": "front downforce min",
+   "path": "title.cardb.db_racing_modify.cl_f_min"
+  },
+  {
+   "name": "cl_f_max",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI 8005FBAC",
+   "role": "front downforce max",
+   "path": "title.cardb.db_racing_modify.cl_f_max"
+  },
+  {
+   "name": "cl_f",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x88<-0x12], set-up +0x52",
+   "role": "front Cl x100",
+   "path": "car.spec.aero.cl.0",
+   "scale": 0.01
+  },
+  {
+   "name": "cl_r_min",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "rear min",
+   "path": "title.cardb.db_racing_modify.cl_r_min"
+  },
+  {
+   "name": "cl_r_max",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "UI",
+   "role": "rear max",
+   "path": "title.cardb.db_racing_modify.cl_r_max"
+  },
+  {
+   "name": "cl_r",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x89<-0x15], set-up +0x53",
+   "role": "rear Cl x100",
+   "path": "car.spec.aero.cl.1",
+   "scale": 0.01
+  },
+  {
+   "name": "track_f",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "[0x14<-0x16]; replaced at race init by ovl0 80017E00 from the model",
+   "role": "front track",
+   "unit": "m",
+   "path": "car.spec.body.track_m.0",
+   "scale": 0.001
+  },
+  {
+   "name": "track_r",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "[0x16<-0x18]; replaced as the front",
+   "role": "rear track",
+   "unit": "m",
+   "path": "car.spec.body.track_m.1",
+   "scale": 0.001
+  },
+  {
+   "name": "width",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "[0x0C<-0x1A]; 8001AFA8",
+   "role": "width (95% = frontal width)",
+   "unit": "m",
+   "path": "car.spec.body.width_m",
+   "scale": 0.001
+  }
+ ]
+}

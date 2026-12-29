@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "SndSeqLoopEnd",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndSeqLoopEnd",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80079654 (per tick and track) reads the event stream; code byte 0..31 (bits 5-7 clear): switch on the code; code 2: jump back to the loop start or pop, by the stored count",
+   "role": "loop end (2)",
+   "path": "title.sound.snd_seq_loop_end.code"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+[package]
+name = "camera"
+description = "The cameras, title-neutral: a course's TV camera rows in real units, the choice of the live camera by the watched car's lap and distance, the camera paths, the four shots (follow, fixed, on-board, tracking), the car views (on-board mounts, chase with its lag spring), the director with the replay buttons and cuts, generated cameras for a course that stores none, and the race's player cameras on the race world (player views, look back, the start's fly-by, the mirror, split screen, the lens), and the tool and menu cameras (orbit, free flight, the menus' car view and turntable, the start grid, the film camera that runs a course's line). Pure code: no content, no title, no physics"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+race-state.workspace = true
+
+[dev-dependencies]
+# The tests read GT2's own camera rows (title_gt2::course::cameras) and the installed classic tables
+# (profile_classic::load).
+profile-classic.workspace = true
+title-gt2 = { path = "../../content/titles/gt2" }
+ovol.workspace = true
+title-disc.workspace = true
+
+[lints]
+workspace = true

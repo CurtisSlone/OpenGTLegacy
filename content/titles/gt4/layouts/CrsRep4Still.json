@@ -1,0 +1,115 @@
+{
+ "title": "gt4",
+ "name": "CrsRep4Still",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsRep4Still",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "u32",
+   "status": "open",
+   "role": "12 on most",
+   "evidence": "census"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "camera x",
+   "evidence": "003DDD70 (REP4 loader) / 003FF3E0 (legacy COURSE-FORMAT.md 11.5)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_rep4_still.x"
+  },
+  {
+   "name": "y",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "camera y",
+   "evidence": "003DDD70 (REP4 loader)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_rep4_still.y"
+  },
+  {
+   "name": "z",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "camera z",
+   "evidence": "003DDD70 (REP4 loader)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_rep4_still.z"
+  },
+  {
+   "name": "v_from",
+   "at": 16,
+   "ty": "f32",
+   "status": "p",
+   "role": "V range start (sorted by it)",
+   "evidence": "003DDD70 (REP4 loader) (legacy COURSE-FORMAT.md 11.5)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_rep4_still.v_from"
+  },
+  {
+   "name": "v_to",
+   "at": 20,
+   "ty": "f32",
+   "status": "p",
+   "role": "V range end",
+   "evidence": "003DDD70 (REP4 loader)",
+   "unit": "m",
+   "path": "title.gt4.course.crs_rep4_still.v_to"
+  },
+  {
+   "name": "f18",
+   "at": 24,
+   "ty": "f32",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "census"
+  },
+  {
+   "name": "f1c",
+   "at": 28,
+   "ty": "f32",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "census"
+  },
+  {
+   "name": "f20",
+   "at": 32,
+   "ty": "f32",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "census"
+  },
+  {
+   "name": "f24",
+   "at": 36,
+   "ty": "f32",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "census"
+  },
+  {
+   "name": "f28",
+   "at": 40,
+   "ty": "f32",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "census"
+  },
+  {
+   "name": "f2c",
+   "at": 44,
+   "ty": "f32",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "census"
+  }
+ ],
+ "note": "REP4 +0x2C / +0x30 camera nodes (legacy 13.4 calls them course stills, 11.5 TV camera nodes)"
+}

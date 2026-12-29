@@ -1,0 +1,19 @@
+{
+ "title": "gt3",
+ "name": "Gt3RaceInfoCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3RaceInfoCount",
+ "fields": [
+  {
+   "name": "records",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "input records after the block (1 single player)",
+   "unit": "",
+   "evidence": "gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value recordCount",
+   "path": "title.replay.race_info_count.records",
+   "invert": true
+  }
+ ]
+}

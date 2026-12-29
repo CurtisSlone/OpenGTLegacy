@@ -1,0 +1,45 @@
+{
+ "title": "gt2",
+ "name": "MenuCourseMapZipCopy",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCourseMapZipCopy",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80083C1C (kept asm; asm-c C passes the equivalence gate): LZ inflate of 18864 bytes from member + 16; every member ends exactly at its course_mapinfo size (78 of 78); copy length = byte + 3",
+   "role": "copy length - 3",
+   "unit": "bytes",
+   "path": "title.menu.menu_course_map_zip_copy.len"
+  },
+  {
+   "name": "dist",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80083C1C (kept asm; asm-c C passes the equivalence gate): LZ inflate of 18864 bytes from member + 16; every member ends exactly at its course_mapinfo size (78 of 78); distance = bits 0-6 + 1 (copy from out - distance)",
+   "role": "copy distance - 1",
+   "bits": [
+    0,
+    7
+   ],
+   "unit": "bytes",
+   "path": "title.menu.menu_course_map_zip_copy.dist"
+  },
+  {
+   "name": "long",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80083C1C (kept asm; asm-c C passes the equivalence gate): LZ inflate of 18864 bytes from member + 16; every member ends exactly at its course_mapinfo size (78 of 78); bit 7 clear: one distance byte",
+   "role": "long distance flag (0 here)",
+   "bits": [
+    7,
+    1
+   ],
+   "path": "title.menu.menu_course_map_zip_copy.long"
+  }
+ ]
+}

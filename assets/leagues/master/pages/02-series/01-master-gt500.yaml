@@ -1,0 +1,26 @@
+version: 1
+id: gtl-event-master-gt500
+name: "GT500 Championship"
+entry:
+  tags: [gt500]
+opponents:
+  pace_s: [81.3, 86.9]
+races:
+  - laps: 3
+    courses: [gt4-suzuka, gt1-circuit, gt2-circuit, gt3-grandvalley]
+  - laps: 4
+    courses: [gt4-fisco, gt2-testline, gt1-testline, gt3-apricot]
+  - laps: 4
+    courses: [gt2-new_parmas, gt3-apricot, gt4-apricot, gt1-mountain]
+  - laps: 4
+    courses: [gt1-autumn, gt2-autumn, gt4-autumn, gt3-trialmt]
+  - laps: 3
+    courses: [gt4-motegi, gt2-mountain, gt1-mountain, gt3-trialmt]
+  - laps: 4
+    courses: [gt3-midfield, gt2-parma, gt4-midfield, gt1-short]
+  - laps: 6
+    courses: [gt4-tsukuba-wet, gt3-route5, gt2-short, gt1-short]
+pays: [18000, 10800, 7200, 5000, 3600, 2200]
+title_bonus: 100000
+prize:
+  cars: [gt4-niss0024, gt2-n2gpr, gt3-ni0141]

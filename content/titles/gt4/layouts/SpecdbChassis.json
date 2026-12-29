@@ -1,0 +1,249 @@
+{
+ "title": "gt4",
+ "name": "SpecdbChassis",
+ "size": 37,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbChassis",
+ "fields": [
+  {
+   "name": "length",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "body length -> spec +0x10",
+   "evidence": "00441B20; legacy SPECDB.md (published figures / data)",
+   "unit": "m",
+   "path": "car.spec.body.length_m",
+   "scale": 0.001
+  },
+  {
+   "name": "height",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "body height (catalog; not read by the race)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "m",
+   "path": "car.spec.body.height_m",
+   "scale": 0.001
+  },
+  {
+   "name": "wheelbase",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "wheelbase -> spec +0x1A",
+   "evidence": "00441B20 -> 00361908 car+0x18 (x0.001 m)",
+   "unit": "m",
+   "path": "car.spec.body.wheelbase_m",
+   "scale": 0.001
+  },
+  {
+   "name": "mass",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "mass -> spec +0x20, +0x3A",
+   "evidence": "00441B20 -> 00361908 car+0x48",
+   "unit": "kg",
+   "path": "car.spec.body.mass_kg",
+   "scale": 1.0
+  },
+  {
+   "name": "shown_length",
+   "at": 8,
+   "ty": "u16",
+   "status": "p",
+   "role": "catalog length shown, 0 hidden",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_chassis.shown_length"
+  },
+  {
+   "name": "shown_height",
+   "at": 10,
+   "ty": "u16",
+   "status": "p",
+   "role": "catalog height shown",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_chassis.shown_height"
+  },
+  {
+   "name": "shown_mass",
+   "at": 12,
+   "ty": "u16",
+   "status": "p",
+   "role": "catalog mass shown",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "kg",
+   "path": "title.gt4.specdb.specdb_chassis.shown_mass"
+  },
+  {
+   "name": "grip_front",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "axle grip factor: race keeps (low byte + 124) mod 256, factor = (that + 900)/1000",
+   "evidence": "00441B20 (+0x7C), 00361908 mFD0",
+   "path": "car.spec.body.chassis_grip.0",
+   "fill": "(raw(grip_front) - 900 - 256 * floor((raw(grip_front) - 900) / 256) + 900) / 1000"
+  },
+  {
+   "name": "grip_rear",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "as grip_front",
+   "evidence": "00441B20, 00361908",
+   "path": "car.spec.body.chassis_grip.1",
+   "fill": "(raw(grip_rear) - 900 - 256 * floor((raw(grip_rear) - 900) / 256) + 900) / 1000"
+  },
+  {
+   "name": "axle_span_front",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "widest axle span; wider wheels pull the track in",
+   "evidence": "00441B20 -> spec+0x30 -> 00361908",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_chassis.axle_span_front"
+  },
+  {
+   "name": "axle_span_rear",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "00441B20",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_chassis.axle_span_rear"
+  },
+  {
+   "name": "modeled_tire_diameter_front",
+   "at": 22,
+   "ty": "u16",
+   "status": "p",
+   "role": "tire diameter the body was modeled for (= car file info +0x58 x1000)",
+   "evidence": "legacy DECODE-REST-GT4; copied to spec +0x34, no race use found",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_chassis.modeled_tire_diameter_front"
+  },
+  {
+   "name": "modeled_tire_diameter_rear",
+   "at": 24,
+   "ty": "u16",
+   "status": "p",
+   "role": "as front",
+   "evidence": "legacy DECODE-REST-GT4",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_chassis.modeled_tire_diameter_rear"
+  },
+  {
+   "name": "open_1a",
+   "at": 26,
+   "ty": "bytes",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "no reader identified in CORE.GT4 (see GT4.md)",
+   "len": 2
+  },
+  {
+   "name": "front_weight",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front weight share",
+   "evidence": "00441B20 -> 00361908 (x0.01)",
+   "unit": "fraction",
+   "path": "car.spec.body.front_weight",
+   "scale": 0.01
+  },
+  {
+   "name": "yaw_inertia",
+   "at": 29,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "yaw inertia; pitch = yaw, roll = (raw >> 1) x 100",
+   "evidence": "004413C8 at 0x441850 (spec +0x25 = +0x24, +0x26 = +0x24 >> 1) -> 00361908 (each x 100; 0 = 6000 / 4000 / 2000, no row is 0)",
+   "scale": 100.0,
+   "unit": "kg.m^2",
+   "path": "car.spec.body.inertia.yaw_kgm2",
+   "also": [
+    {
+     "path": "car.spec.body.inertia.pitch_kgm2"
+    },
+    {
+     "path": "car.spec.body.inertia.roll_kgm2",
+     "fill": "floor(raw(yaw_inertia) / 2) * 100"
+    }
+   ]
+  },
+  {
+   "name": "cg_height",
+   "at": 30,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "height term; load-transfer height = (this + ride-height mean)/2",
+   "evidence": "00361908 m27 x0.001 m",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_chassis.cg_height"
+  },
+  {
+   "name": "wheel_layout",
+   "at": 31,
+   "ty": "u8",
+   "status": "p",
+   "role": "hub WheelLayout -> spec +2",
+   "evidence": "00441B20 (0 on 720 rows)",
+   "path": "title.gt4.specdb.specdb_chassis.wheel_layout"
+  },
+  {
+   "name": "grow_inch",
+   "at": 32,
+   "ty": "u8",
+   "status": "p",
+   "role": "hub GrowInch: rim inches with larger wheels; spec +0x1E2/+0x1E4 when the wheel stage is 6..10",
+   "evidence": "00441B20",
+   "path": "title.gt4.specdb.specdb_chassis.grow_inch"
+  },
+  {
+   "name": "tire_width_rate",
+   "at": 33,
+   "ty": "u8",
+   "status": "p",
+   "role": "hub TireWidthR, % with larger wheels",
+   "evidence": "00441B20",
+   "path": "title.gt4.specdb.specdb_chassis.tire_width_rate"
+  },
+  {
+   "name": "stiffness_front",
+   "at": 34,
+   "ty": "u8",
+   "status": "p",
+   "role": "+ garage byte +0x168 -> car +0x1050; added to curve 1 output, the sum is the input of curve 2 (constant 0.5 in v1.01) and curve 3 (0..6 -> 0..0.45 deg cap of a per-wheel compliance angle); global D_00620AF0[0] = 1 in the data, never stored, so the pass is always on",
+   "evidence": "00441B20, 00361908, 003F7EA8 at 0x3F830C (asm)",
+   "path": "title.gt4.specdb.specdb_chassis.stiffness_front"
+  },
+  {
+   "name": "stiffness_rear",
+   "at": 35,
+   "ty": "u8",
+   "status": "p",
+   "role": "as front -> spec +0x39 -> car +0x1054",
+   "evidence": "00441B20",
+   "path": "title.gt4.specdb.specdb_chassis.stiffness_rear"
+  },
+  {
+   "name": "gas_capacity",
+   "at": 36,
+   "ty": "u8",
+   "status": "p",
+   "role": "hub GasCapacity (100 on 716 rows)",
+   "evidence": "not read by the race reader",
+   "path": "title.gt4.specdb.specdb_chassis.gas_capacity"
+  }
+ ],
+ "tables": [
+  "CHASSIS"
+ ]
+}

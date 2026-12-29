@@ -1,0 +1,28 @@
+{
+ "title": "gt4",
+ "name": "PmbImageEntry",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/PmbImageEntry",
+ "fields": [
+  {
+   "name": "size",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "image bytes",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "bytes",
+   "path": "title.gt4.misc.pmb_image_entry.size"
+  },
+  {
+   "name": "offset",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the image (excluded media)",
+   "evidence": "GT3 Revisited menu.md (.pmb, the shared engine's page layout; GT4 Revisited strobe.md:13: no reader in GT4); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.pmb_image_entry.offset"
+  }
+ ]
+}

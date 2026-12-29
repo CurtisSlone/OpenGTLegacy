@@ -1,0 +1,16 @@
+version: 1
+id: gtl-event-master-tarmac
+name: "World Rally: Tarmac"
+entry:
+  tags: [rally]
+races:
+  - laps: 4
+    courses: [gt2-grindel, gt1-mountain, gt3-apricot, gt4-apricot]
+  - laps: 4
+    courses: [gt3-montecarlo, gt4-montecarlo, gt2-roma_short, gt1-shortway]
+  - laps: 4
+    courses: [gt4-hongkong, gt1-highway, gt2-seatt_s, gt3-deepforest]
+  - laps: 4
+    courses: [gt1-rev-mountain, gt2-rev_mountain, gt3-r-trialmt, gt4-r-trialmt]
+prize:
+  cars: [gt4-lnca0001, gt2-t2clr, gt3-mi0063]

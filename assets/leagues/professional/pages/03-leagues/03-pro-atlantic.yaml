@@ -1,0 +1,20 @@
+version: 1
+id: gtl-event-pro-atlantic
+name: "Atlantic Challenge"
+entry:
+  countries: [US, GB, DE, FR, IT, SE, ES, BE, NL]
+  power_hp: { max: 500 }
+opponents:
+  pace_s: [88.5, 92.5]
+races:
+  - laps: 4
+    courses: [gt4-laguna, gt2-laguna, gt3-laguna, gt1-autumn]
+  - laps: 4
+    courses: [gt2-rev_roma, gt3-r-rome, gt1-rev-circuit, gt4-r-seoul]
+  - laps: 4
+    courses: [gt1-rev-mountain, gt2-rev_mountain, gt3-r-trialmt, gt4-r-trialmt]
+  - laps: 4
+    courses: [gt3-r-seattle, gt2-seattle_r, gt4-r-seattle, gt1-rev-highway]
+title_bonus: 35000
+prize:
+  cars: [gt4-slby0001, gt2-uscon, gt3-sh0001]

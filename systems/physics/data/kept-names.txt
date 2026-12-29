@@ -1,0 +1,673 @@
+Save.course
+Save.length
+Save.specs
+Save.modern_physics
+Save.own_drivers
+Save.state
+State.cars
+State.race
+State.tick
+State.runner
+State.modern
+State.drivers
+State.seen
+Aero.drag_coef i32
+Aero.downforce_coef PerAxle<i32>
+AeroForces.drag i32
+AeroForces.downforce [i32; 2]
+AiConstants.drive_class u8
+AiConstants.lateral_grip i32
+AiConstants.inv_lateral_grip i16
+AiConstants.inv_decel i16
+AiConstants.top_speed_estimate i32
+AiConstants.brake_decel_term i32
+AiLine.Line0
+AiLine.Passing1
+AiLine.Passing2
+AiLine.PitLine
+AiLine.PitLane
+AiLine.SideSelector
+AiLine.Main
+AiState.grid_rev bool
+AiState.pit_slow bool
+AiState.recovery Recovery
+AiState.line AiLine
+AiState.next_node u8
+AiState.mode SegmentMode
+AiState.next_kind NodeKind
+AiState.speed_here i32
+AiState.speed_next i32
+Alignment.camber PerAxle<i16>
+Alignment.toe PerAxle<i16>
+AssistMeasures.understeer i32
+AssistMeasures.slide i32
+Assists.tcs_target i32
+Assists.tcs_gain i16
+Assists.tcs_speed_term i16
+Assists.asc [i16; 2]
+AudioInputs.mix_load u8
+AudioInputs.mix_throttle u8
+AudioInputs.squeal PerWheel<[u8; 2]>
+AudioInputs.smoke PerWheel<[u8; 2]>
+AxleSuspension.bump_stop_start i32
+AxleSuspension.stroke_min i32
+AxleSuspension.stroke_max_droop i32
+AxleSuspension.stroke_ref i32
+AxleSuspension.static_deflection i32
+AxleSuspension.spring_rate i32
+AxleSuspension.bound DamperFit
+AxleSuspension.rebound DamperFit
+AxleSuspension.anti_roll_rate i32
+AxleSuspension.bump_rubber_rate i32
+AxleSuspension.unsprung_mass i32
+AxleSuspension.unsprung_weight i32
+AxleTire.lateral Curve<i16, i32>
+AxleTire.slip [SlipPoint]
+AxleTire.peak_slip_drive i32
+AxleTire.peak_slip_brake i32
+AxleTire.load Curve<i32, i32>
+AxleTire.camber Curve<i16, i32>
+Board.lap i16?
+Board.times [(u32, u16)]
+Board.shown u64
+BoostStage.rpm i32
+BoostStage.boost i32
+BoostStage.b i32
+BoostStage.curvature i32
+BoostStage.kind u8
+Brakes.max_torque PerAxle<i32>
+Brakes.handbrake_torque i32
+Brakes.abs_gain PerAxle<i32>
+Brakes.radius_ratio PerAxle<i16>
+CarDt.dt i32
+CarDt.inv_dt i32
+CarInputs.wheel_yaw [f64; 4]
+CarInputs.throttle f64
+CarInputs.brake [f64; 4]
+CarInputs.handbrake f64
+CarInputs.clutch_request bool
+CarInputs.gear_request GearRequest
+CarInputs.manual bool
+CarInputs.held bool
+CarInputs.pit_timer bool
+CarInputs.ai_assists bool
+CarInputs.lock_fraction f64
+CarInputs.time_scale f64
+CarInputs.shift_hold f64
+CarInputs.draft f64
+CarInputs.wear_on bool
+CarInputs.bump [f64; 4]
+CarRaceState.state RaceState
+CarRaceState.pit_timer u16
+CarRaceState.pit_box_node u8
+CarRaceState.pit_request bool
+CarSpec.geometry Geometry
+CarSpec.mass MassProps
+CarSpec.steering Steering
+CarSpec.engine EngineSpec
+CarSpec.suspension PerAxle<AxleSuspension>
+CarSpec.tires PerAxle<AxleTire>
+CarSpec.surface_grip SurfaceGrip
+CarSpec.alignment Alignment
+CarSpec.drivetrain DrivetrainSpec
+CarSpec.brakes Brakes
+CarSpec.aero Aero
+CarSpec.tire_wear TireWearSetup
+CarSpec.assists Assists
+CarSpec.ai AiConstants
+CarSpec.own OwnTerms
+Cars.entrant [Entrant]
+Cars.control [ControlInput]
+Cars.steering [SteeringState]
+Cars.wheel_steer [WheelSteer]
+Cars.wheel_damage [WheelDamage]
+Cars.effective [EffectiveControl]
+Cars.assist_measures [AssistMeasures]
+Cars.dt [CarDt]
+Cars.time_scale [i32]
+Cars.powertrain [Powertrain]
+Cars.wheel_spin [WheelSpin]
+Cars.tires [TireState]
+Cars.aero [AeroForces]
+Cars.body [RigidBody]
+Cars.suspension [Suspension]
+Cars.move_vector [MoveVector]
+Cars.contacts [Contacts]
+Cars.surroundings [Surroundings]
+Cars.ground [Ground]
+Cars.ground_plane [GroundPlane]
+Cars.wheel_ground [WheelGround]
+Cars.progress [CourseProgress]
+Cars.laps [LapProgress]
+Cars.race_state [CarRaceState]
+Cars.ai [AiState]
+Cars.render [RenderPose]
+Cars.dirt [i32]
+Cars.audio_inputs [AudioInputs]
+Cars.rumble [Rumble]
+Cars.hud [HudCar]
+Cars.hud_message [HudMessage]
+ChassisState.init bool
+ChassisState.pitch_w f64
+ChassisState.roll_w f64
+ChassisState.stroke [f64; 4]
+ChassisState.stroke_in [f64; 4]
+ChassisState.speed [f64; 4]
+ChassisState.spring [f64; 4]
+ChassisState.damper [f64; 4]
+ChassisState.ring [[f64; 4]; 16]
+ChassisState.head u8
+ChassisState.count u8
+ChassisState.ground [f64; 4]
+ChassisState.bottom u8
+ClassicRng.seed u32
+ClutchPhase.Declutched
+ClutchPhase.Engaged
+ClutchPhase.LaunchSlip
+ClutchPhase.ShiftSlip
+ContactHistory.pairs [PairContact]
+Contacts.wall bool
+Contacts.car bool
+Contacts.wall_corner u8
+Contacts.wall_slide i8
+Contacts.scrape_timer i16
+Contacts.wall_direction [i32; 2]
+Contacts.box_corners [[[i32; 2]; 4]; 2]
+Contacts.corner_buffer u8
+Contacts.hit_timer i16
+Contacts.impact i32
+Contacts.side_push [i32; 2]
+Contacts.wall_result u8
+Contacts.damage_class u8
+ControlInput.steer i16
+ControlInput.throttle i16
+ControlInput.brake i16
+ControlInput.handbrake i16
+ControlInput.clutch_request i16
+ControlInput.engine_throttle_request i16
+ControlInput.brake_demand_request PerWheel<i16>
+ControlInput.gear_request GearRequest
+ControlInput.shift_hold_ticks u8
+Countdown.fields i32
+CourseProgress.distance i32
+DamperFit.offset i32
+DamperFit.base i32
+DamperFit.gain i32
+DiffKind.None
+DiffKind.Locked
+DiffKind.Open
+DiffKind.Lsd
+DiffKind.LsdB
+DiffKind.Viscous
+DiffKind.YawControl
+DiffKind.TorqueTransfer
+DiffKind.Raw u8
+DrawOrder.cars [u16]
+DrawOrder.distance_volume [i32]
+DriveCode.Rear
+DriveCode.Front
+DriveCode.AwdMode0
+DriveCode.AwdMode1
+DriveCode.AwdMode2
+DriveCode.AwdMode3
+DriveCode.AwdMode4
+DriveEnd.Finished
+DriveEnd.Quit
+DriveEnd.ReplayOver
+DriveEnd.DemoStart
+DrivePhase.Holding
+DrivePhase.Racing
+DrivePhase.Finishing
+DrivePhase.Ended DriveEnd
+DrivetrainSpec.drive DriveCode
+DrivetrainSpec.gear_count u8
+DrivetrainSpec.ratio_axle u8
+DrivetrainSpec.center_split i32
+DrivetrainSpec.center_limit i32
+DrivetrainSpec.clutch_gain i16
+DrivetrainSpec.diff PerAxle<DiffKind>
+DrivetrainSpec.lsd_initial PerAxle<i32>
+DrivetrainSpec.lsd_accel PerAxle<i32>
+DrivetrainSpec.lsd_decel PerAxle<i32>
+DrivetrainSpec.clutch_rpm i32
+DrivetrainSpec.shift_rpm i32
+DrivetrainSpec.downshift_rpm [i32; 6]
+DrivetrainSpec.gear_ratios [i32; 8]
+DrivetrainSpec.revs_per_metre [i32; 8]
+DrivetrainSpec.wheel_radius PerAxle<i32>
+DrivetrainSpec.inv_wheel_radius PerAxle<i16>
+DrivetrainSpec.tire_width PerAxle<i32>
+DrivetrainSpec.tire_sidewall PerAxle<i32>
+DrivetrainSpec.clutch_torque i32
+DrivetrainSpec.clutch_peak_torque i32
+DrivetrainSpec.axle_spin_term PerAxle<i32>
+DrivetrainSpec.axle_inertia PerAxle<i32>
+DrivetrainSpec.inv_axle_inertia i32
+DrivetrainSpec.engine_inertia_gain i32
+DrivetrainSpec.wheel_inertia_term PerAxle<i16>
+EffectiveControl.engine_throttle i16
+EffectiveControl.brake_demand PerWheel<i16>
+EngineSpec.torque_curve Curve<i32, i32>
+EngineSpec.rev_limit i32
+EngineSpec.idle i32
+EngineSpec.friction i32
+EngineSpec.turbo TurboSpec
+Entrant.autopilot bool
+FinishSequence.frames i16?
+FinishSequence.badge i16?
+FinishState.Racing
+FinishState.JustFinished
+FinishState.Ranked
+FixCar.pinned_s f64
+FixCar.forward_s f64
+FixCar.mark i32?
+FixCar.stuck_s f64
+FixCar.way_s f64
+ForceSums.longitudinal_a i32
+ForceSums.lateral_accel i32
+ForceSums.longitudinal_sum i32
+ForceSums.longitudinal_b i32
+ForceSums.lateral_b i32
+GapBanner.timer u16
+GapBanner.reference i32
+GapBanner.gap i32
+GearRequest.None
+GearRequest.Up
+GearRequest.Down
+GearRequest.Reverse
+GearRequest.ReverseUp
+GearRequest.ReverseDown
+Geometry.box_half_length i32
+Geometry.box_half_width i32
+Geometry.frontal_width i32
+Geometry.frontal_height i32
+Geometry.front_axle_distance i32
+Geometry.rear_axle_distance i32
+Geometry.wheelbase i32
+Geometry.track i32
+Geometry.rear_weight_fraction i32
+Geometry.front_weight_fraction i32
+Geometry.half_track PerAxle<i32>
+Geometry.cg_offset i32
+Geometry.ride_height PerAxle<i32>
+Geometry.mean_ride_height i32
+Geometry.roll_moment_arm i32
+Geometry.pitch_moment_arm i32
+Ground.section_hint i16
+Ground.in_pit_lane bool
+GroundPlane.pitch i16
+GroundPlane.roll i16
+GroundPlane.height i32
+GroundPlane.basis Basis<i32>
+HudCar.tacho [i16; 6]
+HudCar.lap_banner LapBanner
+HudCar.gap_banner GapBanner
+HudCar.penalty_timer u16
+HudCar.penalty_kind u8
+HudMessage.kind u8
+HudMessage.priority u8
+LapBanner.penalty bool
+LapBanner.timer u16
+LapBanner.time i32
+LapProgress.lap i16
+LapProgress.sector u8
+LapProgress.line_time u32
+LapProgress.wrong_way bool
+LapProgress.backward_over_line bool
+LapProgress.lap_top_speed u16
+LapProgress.penalty Penalty
+LapProgress.off_course_ticks u8
+LapProgress.finish FinishState
+LapProgress.finish_time u32?
+LapRecord.time u32?
+LapRecord.splits [u32?; 3]
+LapRecord.top_speed u16
+LapTable.place u8?
+LapTable.laps_recorded u16
+LapTable.entries [LapRecord]
+LapTable.best_lap i16
+LapTable.best LapRecord
+LapTable.current LapRecord
+LapTable.total u32?
+Ledger.engine f64
+Ledger.engine_friction f64
+Ledger.drag f64
+Ledger.rolling f64
+Ledger.slip f64
+Ledger.scrub f64
+Ledger.clutch f64
+Ledger.center f64
+Ledger.diffs f64
+Ledger.brakes f64
+Ledger.spin f64
+Ledger.spin_net f64
+Ledger.m3_net f64
+Ledger.m3 f64
+Ledger.body f64
+Ledger.body_out f64
+Ledger.climb f64
+Ledger.time f64
+Ledger.yaw YawSums
+MassProps.mass i32
+MassProps.inv_mass i32
+MassProps.inv_sprung_mass i32
+MassProps.inv_yaw_inertia i32
+MassProps.inv_pitch_inertia PerAxle<i32>
+MassProps.inv_roll_inertia PerAxle<i32>
+MassProps.weight i32
+MassProps.sprung_weight PerAxle<i32>
+ModernCar.pos [f64; 3]
+ModernCar.vel [f64; 3]
+ModernCar.heading f64
+ModernCar.yaw_rate f64
+ModernCar.pitch f64
+ModernCar.roll f64
+ModernCar.pitch_rate f64
+ModernCar.roll_rate f64
+ModernCar.damper [f64; 4]
+ModernCar.stroke_ring [[f64; 4]; 16]
+ModernCar.stroke_head u8
+ModernCar.stroke_count u8
+ModernCar.ground_pitch f64
+ModernCar.ground_roll f64
+ModernCar.ground_rate [f64; 2]
+ModernCar.grounded_steps u32
+ModernCar.ride f64
+ModernCar.airborne bool
+ModernCar.ground_height f64
+ModernCar.ground_vz f64
+ModernCar.omega [f64; 4]
+ModernCar.hint [u16; 4]
+ModernCar.wheel_ground [f64; 4]
+ModernCar.surface [u8; 4]
+ModernCar.load [f64; 4]
+ModernCar.accel [f64; 2]
+ModernCar.engine_omega f64
+ModernCar.gear u8
+ModernCar.clutch ClutchPhase
+ModernCar.shift_timer f64
+ModernCar.shift_press f64?
+ModernCar.limiter bool
+ModernCar.center_locked bool
+ModernCar.limiter_time f64
+ModernCar.boost [f64; 2]
+ModernCar.boosted f64
+ModernCar.throttle_eff f64
+ModernCar.engine_out f64
+ModernCar.clutch_request bool
+ModernCar.cvt_ratio f64
+ModernCar.slip [f64; 4]
+ModernCar.lat_coef [f64; 4]
+ModernCar.cap [f64; 4]
+ModernCar.grip [f64; 4]
+ModernCar.fade [f64; 4]
+ModernCar.blend [f64; 4]
+ModernCar.f_long [f64; 4]
+ModernCar.f_lat [f64; 4]
+ModernCar.patch [[f64; 2]; 4]
+ModernCar.brake_demand [f64; 4]
+ModernCar.brake_torque [f64; 4]
+ModernCar.wear [f64; 4]
+ModernCar.wear_rate [f64; 4]
+ModernCar.heat [f64; 4]?
+ModernCar.spin_angle [f64; 4]
+ModernCar.drag f64
+ModernCar.downforce [f64; 2]
+ModernCar.contacts StepContacts
+ModernCar.abs_hold [f64; 4]
+ModernCar.tcs_hold f64
+ModernCar.asc_hold f64
+ModernCar.assist_timer f64
+ModernCar.lat_hold [f64; 4]
+ModernCar.lat_timer f64
+ModernCar.basis_psi f64
+ModernCar.basis_timer f64
+ModernCar.relax_vlat [f64; 4]
+ModernCar.chassis ChassisState
+ModernCar.scrape_level f64
+ModernCar.ledger Ledger
+ModernPhysics.cars [ModernCar]
+ModernPhysics.poses [[Pose; 2]]
+ModernPhysics.steps u64
+ModernPhysics.takeovers u64
+ModernPhysics.written [Written]
+ModernPhysics.prev_inputs [CarInputs]
+ModernPhysics.react [(f64, bool)]
+ModernPhysics.ai_fix [FixCar]
+ModernPhysics.ai_resets u64
+MoveVector.delta Vec3<i32>
+MoveVector.delta_heading i16
+NodeKind.Straight
+NodeKind.Arc1
+NodeKind.Arc2
+NodeKind.Other u8
+OwnAi.cars [(FixCar, f64)]
+OwnAi.resets u64
+OwnTerms.engine_inertia i32
+OwnTerms.cg_drop_um i32
+PadRumble.jog u16
+PadRumble.big u16
+PadRumble.small u16
+PadRumble.keep_alive u16
+PairBox.flags [u8; 2]
+PairBox.along [i32; 2]
+PairBox.across [i32; 2]
+PairContact.a u16
+PairContact.b u16
+PairContact.state [i16; 4]
+PairState.buffer u8
+PairState.boxes [[PairBox; 4]]
+PairState.fraction [i16]
+PairState.corner [i8]
+PairState.side [i8]
+PairState.cars u64
+PauseState.paused bool
+PauseState.cursor u8
+PauseState.blink i8
+PauseState.hud_hidden bool
+Penalty.None
+Penalty.HardHit
+Penalty.CourseCut
+Pose.pos [f64; 3]
+Pose.heading f64
+Powertrain.gear u8
+Powertrain.clutch ClutchPhase
+Powertrain.shift_timer u8
+Powertrain.rev_limiter_cut u8
+Powertrain.throttle_effective i16
+Powertrain.boost [i32; 2]
+Powertrain.engine_speed i32
+Powertrain.axle_spin [i32; 2]
+Powertrain.center_latch u8
+Powertrain.lsd_latch [u8; 2]
+Powertrain.rpm i32
+Powertrain.engine_torque i32
+Powertrain.engine_friction i32
+Powertrain.turbo_gauge i32
+Powertrain.turbo_sound [u8; 3]
+Powertrain.engine_throttle i16
+Powertrain.clutch_request i16
+Powertrain.turbo_pitch i16
+Powertrain.blow_off i16
+Proximity.Empty
+Proximity.Near
+Proximity.Occupied
+Race.clock RaceClock
+Race.hold RaceHold
+Race.countdown Countdown
+Race.finish FinishSequence
+Race.pause PauseState
+Race.order RunningOrder
+Race.boards SectorBoards
+Race.result RaceResult
+Race.contact_history ContactHistory
+Race.rng RngStreams
+Race.draw_order DrawOrder
+Race.hud_frames u8
+Race.last_car_dt i32?
+Race.phase DrivePhase
+Race.exit DriveEnd?
+Race.session_best_lap u32?
+Race.session_record LapRecord?
+Race.new_record u8
+Race.pairs PairState
+Race.pad_rumble [PadRumble; 2]
+Race.own_ai OwnAi?
+RaceClock.units u32
+RaceClock.first_crossing_timed bool
+RaceHold.fields_left i32
+RaceHold.jingle_timer i32
+RaceResult.place u8?
+RaceResult.total u32?
+RaceResult.points [u8]
+RaceResult.lap_tables [LapTable]
+RaceResult.licence_result u8
+RaceResult.licence_time u32?
+RaceResult.series_totals [u8]
+RaceState.Racing
+RaceState.CoolDown
+RaceState.PitEntry
+RaceState.PitLane
+RaceState.PitExit
+RaceState.FinishStop
+RaceState.Stop
+RaceState.Parked
+Recovery.Normal
+Recovery.Reverse
+Recovery.Recover
+Recovery.Other u8
+RenderPose.transform Transform<i32, i32>
+RenderPose.ground_transform Transform<i32, i32>
+RenderPose.previous_translation Vec3<i32>
+RenderPose.velocity Vec3<i32>
+RenderPose.wheel_contacts PerWheel<[i16; 8]>
+RenderPose.section i32
+RenderPose.head_0e u8
+RenderPose.head_0f u8
+RigidBody.position Vec3<i32>
+RigidBody.velocity Vec3<i32>
+RigidBody.heading i16
+RigidBody.pitch i16
+RigidBody.roll i16
+RigidBody.yaw_rate i32
+RigidBody.pitch_rate i32
+RigidBody.roll_rate i32
+RigidBody.basis Basis<i32>
+RigidBody.previous_position_xz [i32; 2]
+RigidBody.speed i32
+RigidBody.lateral_speed i32
+RigidBody.speedometer u16
+RigidBody.lateral_g_ratio i32
+RigidBody.airborne bool
+RigidBody.bottom_out u8
+RigidBody.force_sums ForceSums
+RngStreams.music ClassicRng?
+RngStreams.boards ClassicRng?
+RngStreams.opponents ClassicRng?
+RngStreams.course_pick ClassicRng?
+RngStreams.prize_colors ClassicRng?
+RngStreams.free_field ClassicRng?
+RngStreams.result_page ClassicRng?
+RngStreams.prize ClassicRng?
+Rumble.big u8
+Rumble.small u8
+Rumble.hit_hold u16
+Rumble.jog u16
+Runner.frames u32
+Runner.ticks u32
+Runner.prev_held u32
+RunningOrder.order [u16]
+RunningOrder.place [u8]
+RunningOrder.unranked [bool]
+SectorBoards.boards [Board; 4]
+SegmentMode.Straight
+SegmentMode.Arc1
+SegmentMode.Arc2
+SegmentMode.Braking
+SegmentMode.BrakingInArc
+SegmentMode.Other u8
+SlipPoint.slip i32
+SlipPoint.force i32
+SlipPoint.lateral_cap i32
+SlipSide.None
+SlipSide.Brake
+SlipSide.Drive
+SteerBand.speed i16
+SteerBand.angle i16
+Steering.angle_b i16
+Steering.max_angle i16
+Steering.bands [SteerBand]
+Steering.limit i16
+Steering.analog_rate i16
+Steering.ackermann [i16; 2]
+SteeringState.speed i16
+SteeringState.limit_right i16
+SteeringState.limit_left i16
+SteeringState.target i8
+SteeringState.lock_fraction i32
+SteeringState.full_throttle bool
+StepContacts.wall bool
+StepContacts.car bool
+StepContacts.impact f64
+StepContacts.wall_dir [f64; 2]
+StepContacts.corner u8
+StepContacts.corners u8
+SurfaceGrip.grip [u16; 8]
+SurfaceGrip.inverse [u16; 8]
+Surroundings.closing_alert i16
+Surroundings.proximity [Proximity; 8]
+Surroundings.draft_input i32
+Surroundings.draft_factor i32
+Suspension.load PerWheel<i32>
+Suspension.stroke PerWheel<i32>
+Suspension.stroke_speed PerWheel<i32>
+Suspension.offset PerWheel<Vec3<i32>>
+Suspension.load_speed_factor PerWheel<i32>
+Suspension.patch_velocity_long PerWheel<i32>
+Suspension.patch_velocity_lat PerWheel<i32>
+Suspension.spring_force PerWheel<i32>
+Suspension.damper_force PerWheel<i32>
+TireState.grip PerWheel<i32>
+TireState.wear_grip PerWheel<i32>
+TireState.load_table_value PerWheel<i16>
+TireState.lateral_slip_force_abs PerWheel<i16>
+TireState.wear_rate PerWheel<u8>
+TireState.wear_gauge PerWheel<i8>
+TireState.wear PerWheel<i32>
+TireState.slip_ratio PerWheel<i32>
+TireState.lateral_force_cap PerWheel<i16>
+TireState.slip_direction PerWheel<i16>
+TireState.slide_fade PerWheel<i32>
+TireState.lateral_force PerWheel<i32>
+TireState.long_force_drive PerWheel<i32>
+TireState.long_force_brake PerWheel<i32>
+TireState.low_grip bool
+TireState.slip_side PerWheel<SlipSide>
+TireState.slip_sign PerWheel<i8>
+TireWearSetup.grip_scale PerAxle<i16>
+TireWearSetup.wear_rate PerAxle<i16>
+TireWearSetup.cold_start i32
+TurboSpec.gauge_max i32
+TurboSpec.stages [BoostStage; 2]
+WheelDamage.misalignment PerWheel<u8>
+WheelGround.ground_height PerWheel<i32>
+WheelGround.probe_height PerWheel<i32>
+WheelGround.surface PerWheel<u8>
+WheelGround.surface_attr PerWheel<u8>
+WheelGround.bump_speed_factor PerWheel<i16>
+WheelGround.bump_height PerWheel<i16>
+WheelSpin.spin_step PerWheel<i16>
+WheelSpin.spin_speed PerWheel<i32>
+WheelSpin.spin_angle PerWheel<i16>
+WheelSpin.flags PerWheel<u8>
+WheelSteer.yaw PerWheel<i16>
+Written.position [i32; 3]
+Written.heading i16
+Written.velocity [i32; 3]
+Written.engine i32
+Written.wear [i32; 4]
+YawSums.tires f64
+YawSums.limit f64
+YawSums.stopped f64
+YawSums.cars f64
+YawSums.walls f64

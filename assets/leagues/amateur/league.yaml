@@ -1,0 +1,4 @@
+version: 1
+id: amateur
+name: "Amateur League"
+physics: amateur

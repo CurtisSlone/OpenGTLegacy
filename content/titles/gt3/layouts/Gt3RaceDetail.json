@@ -1,0 +1,141 @@
+{
+ "title": "gt3",
+ "name": "Gt3RaceDetail",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3RaceDetail",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (no label known)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.race_hud.race_detail.id"
+  },
+  {
+   "name": "part",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "HUD part (0 none)",
+   "unit": "",
+   "evidence": "Rev database.md \"racemode.db / racedetail.db\"; RaceModeDataBase (T487)",
+   "path": "title.race_hud.race_detail.part"
+  },
+  {
+   "name": "sub",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "Rev database.md \"racemode.db / racedetail.db\"; RaceModeDataBase (T487)",
+   "path": "title.race_hud.race_detail.sub"
+  },
+  {
+   "name": "valign",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "vertical align (u16: +0x0D is 0 on all 228 rows)",
+   "unit": "",
+   "evidence": "Rev database.md \"racemode.db / racedetail.db\"; RaceModeDataBase (T487); gt3-decomp T487 alignY",
+   "path": "title.race_hud.race_detail.valign"
+  },
+  {
+   "name": "unk_000e",
+   "at": 14,
+   "ty": "bytes",
+   "status": "open",
+   "role": "no reader found yet",
+   "unit": "",
+   "evidence": "",
+   "path": "",
+   "len": 4
+  },
+  {
+   "name": "halign",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "horizontal align (u16: +0x13 is 0 on all rows)",
+   "unit": "",
+   "evidence": "Rev database.md \"racemode.db / racedetail.db\"; RaceModeDataBase (T487); gt3-decomp T487 alignX",
+   "path": "title.race_hud.race_detail.halign"
+  },
+  {
+   "name": "unk_0014",
+   "at": 20,
+   "ty": "bytes",
+   "status": "open",
+   "role": "no reader found yet",
+   "unit": "",
+   "evidence": "",
+   "path": "",
+   "len": 4
+  },
+  {
+   "name": "view",
+   "at": 24,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "0 in-car, 1 outside, 127 both",
+   "unit": "",
+   "evidence": "Rev database.md \"racemode.db / racedetail.db\"; RaceModeDataBase (T487)",
+   "path": "title.race_hud.race_detail.view"
+  },
+  {
+   "name": "x",
+   "at": 26,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "640 x 448 frame",
+   "unit": "px",
+   "evidence": "Rev database.md \"racemode.db / racedetail.db\"; RaceModeDataBase (T487)",
+   "path": "title.race_hud.race_detail.x"
+  },
+  {
+   "name": "y",
+   "at": 28,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "",
+   "unit": "px",
+   "evidence": "Rev database.md \"racemode.db / racedetail.db\"; RaceModeDataBase (T487)",
+   "path": "title.race_hud.race_detail.y"
+  },
+  {
+   "name": "w",
+   "at": 30,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "",
+   "unit": "px",
+   "evidence": "Rev database.md \"racemode.db / racedetail.db\"; RaceModeDataBase (T487)",
+   "path": "title.race_hud.race_detail.w"
+  },
+  {
+   "name": "h",
+   "at": 32,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "",
+   "unit": "px",
+   "evidence": "Rev database.md \"racemode.db / racedetail.db\"; RaceModeDataBase (T487)",
+   "path": "title.race_hud.race_detail.h"
+  },
+  {
+   "name": "unk_0022",
+   "at": 34,
+   "ty": "bytes",
+   "status": "open",
+   "role": "no reader found yet",
+   "unit": "",
+   "evidence": "",
+   "path": "",
+   "len": 6
+  }
+ ]
+}

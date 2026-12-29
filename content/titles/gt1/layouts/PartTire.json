@@ -1,0 +1,111 @@
+{
+ "title": "gt1",
+ "name": "PartTire",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartTire",
+ "tables": [
+  "TIRE"
+ ],
+ "fields": [
+  {
+   "name": "compound",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "descriptor 80094024 shape 9 (8006B994): lh, TIRECMP record (1-based) -> sub-descriptor 80094038",
+   "role": "TIRECMP record",
+   "link": {
+    "to": "PartTireCompound",
+    "table": "TIRECMP",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "size",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "descriptor 80094024 shape 10 (8006B9A4): TIRESIZ record (1-based) -> 8009408C",
+   "role": "TIRESIZ record",
+   "link": {
+    "to": "PartTireSize",
+    "table": "TIRESIZ",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "car",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C038 lh at table 800941B9[block]; GTMENU part list 80011294 compares it with the garage car + 1",
+   "role": "car (SPEC record + 1)",
+   "path": "title.part_tire.head.car"
+  },
+  {
+   "name": "stage",
+   "at": 6,
+   "ty": "i8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C098 lb at table 800941D1[block] (part check 8004AEF4, settings 80041B38); GTMENU part list 80011294 skips -1",
+   "role": "shop stage (-1 stock)",
+   "path": "title.part_tire.head.stage"
+  },
+  {
+   "name": "shop_name",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part name 80014DC0: indexes the shop-name pointer table 800585F8 (lbu +0x07)",
+   "role": "shop name variant (index in the kind's name table)",
+   "path": "title.part_tire.head.shop_name"
+  },
+  {
+   "name": "price",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU value sum 80012F78 and part price 80015424 (lw)",
+   "role": "price",
+   "unit": "Cr",
+   "scale": 0.01,
+   "path": "title.part_tire.head.price_cr"
+  },
+  {
+   "name": "name_index",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; GTMAIN 8006C0D4 returns the word address",
+   "role": "model name (string index)",
+   "path": "title.part_tire.head.name"
+  },
+  {
+   "name": "name_list",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 0 on all",
+   "role": "trailer list of the name (0)",
+   "path": "title.part_tire.head.name_list"
+  },
+  {
+   "name": "grade_index",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string (second word)",
+   "role": "grade name (string index)",
+   "path": "title.part_tire.head.grade"
+  },
+  {
+   "name": "grade_list",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 1 on all",
+   "role": "trailer list of the grade (1)",
+   "path": "title.part_tire.head.grade_list"
+  }
+ ]
+}

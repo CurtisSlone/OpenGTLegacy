@@ -1,0 +1,197 @@
+{
+ "title": "gt2",
+ "name": "SndSeqSong",
+ "size": 72,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndSeqSong",
+ "fields": [
+  {
+   "name": "level",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007A210: player+4 = level, player+6 = master x level >> 14 (the channel level, 80079370 / 80079A74)",
+   "role": "song level",
+   "unit": "1 (Q14)",
+   "scale": 6.103515625e-05,
+   "path": "title.sound.snd_seq_song.level"
+  },
+  {
+   "name": "w2",
+   "at": 2,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "8007A210 reads +0 as u16, +4, +8..+0x47; the song record is passed only to 8007A210 (ovl4 80022780, ovl2 800256EC); 0 in every file",
+   "role": "unused"
+  },
+  {
+   "name": "tempo",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A210: player+8; 80079948 adds 480,000,000 / rate (rate 60, 80079DFC) to player+12 each VBlank and runs one tick (80079654) per tempo subtracted: 480 ticks per quarter note",
+   "role": "tempo",
+   "unit": "microseconds per quarter note",
+   "path": "title.sound.snd_seq_song.tempo"
+  },
+  {
+   "name": "track0",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 0 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track0"
+  },
+  {
+   "name": "track1",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 1 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track1"
+  },
+  {
+   "name": "track2",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 2 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track2"
+  },
+  {
+   "name": "track3",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 3 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track3"
+  },
+  {
+   "name": "track4",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 4 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track4"
+  },
+  {
+   "name": "track5",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 5 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track5"
+  },
+  {
+   "name": "track6",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 6 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track6"
+  },
+  {
+   "name": "track7",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 7 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track7"
+  },
+  {
+   "name": "track8",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 8 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track8"
+  },
+  {
+   "name": "track9",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 9 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track9"
+  },
+  {
+   "name": "track10",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 10 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track10"
+  },
+  {
+   "name": "track11",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 11 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track11"
+  },
+  {
+   "name": "track12",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 12 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track12"
+  },
+  {
+   "name": "track13",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 13 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track13"
+  },
+  {
+   "name": "track14",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 14 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track14"
+  },
+  {
+   "name": "track15",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007A0D4 relocates it when nonzero; 8007A210: channel k reads its first delta there; 80079654 steps the event stream",
+   "role": "channel 15 event stream",
+   "unit": "bytes from the file start",
+   "path": "title.sound.snd_seq_song.track15"
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "title": "gt4",
+ "name": "CarLamp",
+ "size": 112,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarLamp",
+ "fields": [
+  {
+   "name": "frame_0",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_0"
+  },
+  {
+   "name": "frame_1",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_1"
+  },
+  {
+   "name": "frame_2",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_2"
+  },
+  {
+   "name": "frame_3",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_3"
+  },
+  {
+   "name": "frame_4",
+   "at": 16,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_4"
+  },
+  {
+   "name": "frame_5",
+   "at": 20,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_5"
+  },
+  {
+   "name": "frame_6",
+   "at": 24,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_6"
+  },
+  {
+   "name": "frame_7",
+   "at": 28,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_7"
+  },
+  {
+   "name": "frame_8",
+   "at": 32,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_8"
+  },
+  {
+   "name": "frame_9",
+   "at": 36,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_9"
+  },
+  {
+   "name": "frame_10",
+   "at": 40,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_10"
+  },
+  {
+   "name": "frame_11",
+   "at": 44,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_11"
+  },
+  {
+   "name": "frame_12",
+   "at": 48,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_12"
+  },
+  {
+   "name": "frame_13",
+   "at": 52,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_13"
+  },
+  {
+   "name": "frame_14",
+   "at": 56,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_14"
+  },
+  {
+   "name": "frame_15",
+   "at": 60,
+   "ty": "f32",
+   "status": "p",
+   "role": "lamp 4x4 frame, rows, translation last (m)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check) (render check)",
+   "path": "title.gt4.car.car_lamp.frame_15"
+  },
+  {
+   "name": "size_a",
+   "at": 64,
+   "ty": "f32",
+   "status": "open",
+   "role": "size (1.0 on most)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)"
+  },
+  {
+   "name": "size_b",
+   "at": 68,
+   "ty": "f32",
+   "status": "open",
+   "role": "size",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)"
+  },
+  {
+   "name": "glow_0",
+   "at": 72,
+   "ty": "f32",
+   "status": "p",
+   "role": "glow point, m",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_lamp.glow_0"
+  },
+  {
+   "name": "glow_1",
+   "at": 76,
+   "ty": "f32",
+   "status": "p",
+   "role": "glow point, m",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_lamp.glow_1"
+  },
+  {
+   "name": "glow_2",
+   "at": 80,
+   "ty": "f32",
+   "status": "p",
+   "role": "glow point, m",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_lamp.glow_2"
+  },
+  {
+   "name": "color_0",
+   "at": 84,
+   "ty": "f32",
+   "status": "p",
+   "role": "r, g, b 0..1",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_lamp.color_0"
+  },
+  {
+   "name": "color_1",
+   "at": 88,
+   "ty": "f32",
+   "status": "p",
+   "role": "r, g, b 0..1",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_lamp.color_1"
+  },
+  {
+   "name": "color_2",
+   "at": 92,
+   "ty": "f32",
+   "status": "p",
+   "role": "r, g, b 0..1",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_lamp.color_2"
+  },
+  {
+   "name": "exponent",
+   "at": 96,
+   "ty": "u32",
+   "status": "p",
+   "role": "beam exponent (16 head, 4 rear)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "path": "title.gt4.car.car_lamp.exponent"
+  },
+  {
+   "name": "flags",
+   "at": 100,
+   "ty": "u16",
+   "status": "open",
+   "role": "flags (1 on most; GT4 Revisited model.md: bit 0 the brake lamp fades with the brake ramp, bit 1 a lamp on the stock spoiler; no reader of ours)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); pass 8 split from a u32"
+  },
+  {
+   "name": "flash",
+   "at": 102,
+   "ty": "u16",
+   "status": "open",
+   "role": "flash pattern 0 / 1 / 2 (GT4 Revisited; no reader of ours)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); pass 8"
+  },
+  {
+   "name": "extra_a",
+   "at": 104,
+   "ty": "f32",
+   "status": "open",
+   "role": "0 or 0.45 (GT4 Revisited: the flash phase; no reader of ours)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)"
+  },
+  {
+   "name": "extra_b",
+   "at": 108,
+   "ty": "f32",
+   "status": "open",
+   "role": "as extra_a",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)"
+  }
+ ]
+}

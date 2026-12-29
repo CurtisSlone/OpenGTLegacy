@@ -1,0 +1,48 @@
+{
+ "title": "gt4",
+ "name": "Rnw4PitPoint",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4PitPoint",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "pit box x",
+   "evidence": "0046A510 (snaps .ad line 4 nodes within 5 m)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_pit_point.x"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "y",
+   "evidence": "0046A510 (not read there)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_pit_point.y"
+  },
+  {
+   "name": "z",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "z (line y = -z)",
+   "evidence": "0046A510",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_pit_point.z"
+  },
+  {
+   "name": "angle",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "heading; the line takes angle + pi",
+   "evidence": "0046A510",
+   "unit": "rad",
+   "path": "title.gt4.runway.rnw4_pit_point.angle"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "title": "gt1",
+ "name": "TitleDatPicture",
+ "size": 10,
+ "samples": "$GTL_SAMPLES/gt1/samples/TitleDatPicture",
+ "fields": [
+  {
+   "name": "mdec_words",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTOS 800110D4 -> 8002AFC0 (GT1 MDEC still decoder: DC table LZ-packed, AC codes through the VLC table 80052784) 8002AFD8 copies it to the MDEC header; equals the decoded run-level halfwords / 2 rounded up to 32 on all 40",
+   "role": "MDEC data size",
+   "unit": "32-bit words",
+   "path": "title.title_screen.title_dat_picture.mdec_words"
+  },
+  {
+   "name": "magic",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002AFE4 copies it to the MDEC header; 0x3800 on all 40",
+   "role": "MDEC header word 0x3800",
+   "path": "title.title_screen.title_dat_picture.magic"
+  },
+  {
+   "name": "width",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002AFF0 macroblocks = ceil(w/16) x ceil(h/16); 160 (entries 0..11) or 224 (12..39)",
+   "role": "picture width",
+   "unit": "px",
+   "path": "title.title_screen.title_dat_picture.width"
+  },
+  {
+   "name": "height",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as width; 160 or 40",
+   "role": "picture height",
+   "unit": "px",
+   "path": "title.title_screen.title_dat_picture.height"
+  },
+  {
+   "name": "dc_lz_bytes",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002B014: the DC table (LZ, 8002C00C) starts at +10, the AC bitstream at +10 + v (v even, the LZ length rounded up)",
+   "role": "packed DC table length",
+   "unit": "bytes",
+   "path": "title.title_screen.title_dat_picture.dc_lz_bytes"
+  }
+ ]
+}

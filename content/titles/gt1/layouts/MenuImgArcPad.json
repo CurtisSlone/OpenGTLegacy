@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "MenuImgArcPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/MenuImgArcPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "between the tables and entries: members start on 2,048-byte sectors (GTMENU 800174E8 reads offset >> 11), member entries on 4 bytes; 8003114C reads [offset, offset + stored) only; 0 on all",
+   "role": "alignment (unread)"
+  }
+ ]
+}

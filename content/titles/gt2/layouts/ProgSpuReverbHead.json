@@ -1,0 +1,117 @@
+{
+ "title": "gt2",
+ "name": "ProgSpuReverbHead",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgSpuReverbHead",
+ "fields": [
+  {
+   "name": "on",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "D_80092B84: 80079948 runs the sequencer tick only when it and D_80092B80 are nonzero; 80079D74 sets it to 1; 0 in the file",
+   "role": "sound running flag (runtime)",
+   "path": "title.program.prog_spu_reverb_head.on"
+  },
+  {
+   "name": "base_0",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B88[m]; the function returns (0x10000 - base) << 3, the work area size in bytes",
+   "role": "reverb work area start, mode 0",
+   "unit": "8-byte SPU RAM units",
+   "path": "title.program.prog_spu_reverb_head.base_0"
+  },
+  {
+   "name": "base_1",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B88[m]; the function returns (0x10000 - base) << 3, the work area size in bytes",
+   "role": "reverb work area start, mode 1",
+   "unit": "8-byte SPU RAM units",
+   "path": "title.program.prog_spu_reverb_head.base_1"
+  },
+  {
+   "name": "base_2",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B88[m]; the function returns (0x10000 - base) << 3, the work area size in bytes",
+   "role": "reverb work area start, mode 2",
+   "unit": "8-byte SPU RAM units",
+   "path": "title.program.prog_spu_reverb_head.base_2"
+  },
+  {
+   "name": "base_3",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B88[m]; the function returns (0x10000 - base) << 3, the work area size in bytes",
+   "role": "reverb work area start, mode 3",
+   "unit": "8-byte SPU RAM units",
+   "path": "title.program.prog_spu_reverb_head.base_3"
+  },
+  {
+   "name": "base_4",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B88[m]; the function returns (0x10000 - base) << 3, the work area size in bytes",
+   "role": "reverb work area start, mode 4",
+   "unit": "8-byte SPU RAM units",
+   "path": "title.program.prog_spu_reverb_head.base_4"
+  },
+  {
+   "name": "base_5",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B88[m]; the function returns (0x10000 - base) << 3, the work area size in bytes",
+   "role": "reverb work area start, mode 5",
+   "unit": "8-byte SPU RAM units",
+   "path": "title.program.prog_spu_reverb_head.base_5"
+  },
+  {
+   "name": "base_6",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B88[m]; the function returns (0x10000 - base) << 3, the work area size in bytes",
+   "role": "reverb work area start, mode 6",
+   "unit": "8-byte SPU RAM units",
+   "path": "title.program.prog_spu_reverb_head.base_6"
+  },
+  {
+   "name": "base_7",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B88[m]; the function returns (0x10000 - base) << 3, the work area size in bytes",
+   "role": "reverb work area start, mode 7",
+   "unit": "8-byte SPU RAM units",
+   "path": "title.program.prog_spu_reverb_head.base_7"
+  },
+  {
+   "name": "base_8",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B88[m]; the function returns (0x10000 - base) << 3, the work area size in bytes",
+   "role": "reverb work area start, mode 8",
+   "unit": "8-byte SPU RAM units",
+   "path": "title.program.prog_spu_reverb_head.base_8"
+  },
+  {
+   "name": "base_9",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80079E08 (reverb mode m = 0..9; libspu-style preset table): spu[0xD1] (0x1F801DA2, reverb work area start) = base[m]; D_80092B88[m]; the function returns (0x10000 - base) << 3, the work area size in bytes",
+   "role": "reverb work area start, mode 9",
+   "unit": "8-byte SPU RAM units",
+   "path": "title.program.prog_spu_reverb_head.base_9"
+  }
+ ]
+}

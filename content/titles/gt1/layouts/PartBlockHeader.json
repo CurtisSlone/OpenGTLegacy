@@ -1,0 +1,53 @@
+{
+ "title": "gt1",
+ "name": "PartBlockHeader",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartBlockHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no executable holds any block name or \"@(#)\" + name string (GTMAIN, GTMENU, GTOS, GTEND, SCUS); blocks are reached by archive index only (GTMAIN 8001EB94 / 8006C000, GTMENU 80012A04 / 80031DB8)",
+   "role": "\"@(#)\" + block name, NUL padded (build tool)",
+   "len": 12
+  },
+  {
+   "name": "w0c",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "pass 4: every holder of a block pointer loads only +0x0E, +0x10, +0x14 (GTMAIN getters 8001EB94 / 8006C000, framing 80072264, trailer relocate 8006C210, part applier 8006BAB4, name words 8001EBF4; GTMENU getters 80012A04 / 80031DB8, framing 8003692C, relocate 8003200C, part list 80011294, shop name 80014DC0, colors 80032198); the +0x0C loads in GTMENU value sum 80012F78, part price 80015424 and part fit 80031B98 are on record pointers (block + 0x18 + k x size, or a list item +0x0C); 0x10 on all 39",
+   "role": "unread (0x10)"
+  },
+  {
+   "name": "records",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 80072264 / GTMENU 8003692C: trailer = block + 0x18 + count x size; GTMENU 80011294 loops to it",
+   "role": "record count",
+   "path": "title.part_block_header.records"
+  },
+  {
+   "name": "trailer",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "pointer slot: 80072264 / 8003692C store the trailer address; GTMAIN 8001EBF4, GTMENU 80014DC0 / 80032198 load it",
+   "role": "trailer pointer slot (0 in the file)",
+   "path": "title.part_block_header.trailer"
+  },
+  {
+   "name": "record_size",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C000 / 8006BAB4 / 80072264, GTMENU 80031DB8: record = block + 0x18 + (n - 1) x size",
+   "role": "record bytes",
+   "unit": "bytes",
+   "path": "title.part_block_header.record_size"
+  }
+ ]
+}

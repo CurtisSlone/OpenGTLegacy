@@ -1,0 +1,111 @@
+{
+ "title": "gt1",
+ "name": "CourseInstance",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseInstance",
+ "fields": [
+  {
+   "name": "rot_a",
+   "at": 0,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "instance placer 8002F254 (called per group by 8002F6B4): lh +0 is the third argument of the matrix builder 8006B114 (+2, +0, +4 order); angle steps not traced inside 8006B114",
+   "role": "rotation angle (legacy rx)",
+   "unit": "4096 = a turn?"
+  },
+  {
+   "name": "rot_b",
+   "at": 2,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "instance placer 8002F254 (called per group by 8002F6B4): lh +2, the builder's second argument",
+   "role": "rotation angle (legacy ry)"
+  },
+  {
+   "name": "rot_c",
+   "at": 4,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "instance placer 8002F254 (called per group by 8002F6B4): lh +4, the builder's fourth argument",
+   "role": "rotation angle (legacy rz)"
+  },
+  {
+   "name": "object",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "instance placer 8002F254 (called per group by 8002F6B4) 8002F324: object LOD table slot (header +0x14) + 4 + 4v",
+   "role": "object kind (CourseObjectHead row)",
+   "path": "title.course_model.instance.object"
+  },
+  {
+   "name": "scale_x",
+   "at": 8,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "instance placer 8002F254 (called per group by 8002F6B4) -> 80070754: scales the rotation matrix columns through GTE IR0 (4.12)",
+   "role": "scale x",
+   "unit": "1/4096",
+   "path": "title.course_model.instance.scale_x"
+  },
+  {
+   "name": "scale_y",
+   "at": 10,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as scale_x (high half of the first word)",
+   "role": "scale y",
+   "unit": "1/4096",
+   "path": "title.course_model.instance.scale_y"
+  },
+  {
+   "name": "scale_z",
+   "at": 12,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "as scale_x",
+   "role": "scale z",
+   "unit": "1/4096",
+   "path": "title.course_model.instance.scale_z"
+  },
+  {
+   "name": "lod_scale",
+   "at": 14,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "instance placer 8002F254 (called per group by 8002F6B4) 8002F328: (v << 4) x draw context +0x1C >> 12 is the distance scale the LOD pick 80070810 divides 0x1000000 by",
+   "role": "LOD distance scale",
+   "path": "title.course_model.instance.lod_scale"
+  },
+  {
+   "name": "x",
+   "at": 16,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "instance placer 8002F254 (called per group by 8002F6B4) copies +0x10..+0x18 to draw context +0x368..+0x370, minus the camera",
+   "role": "position x",
+   "unit": "course units",
+   "path": "title.course_model.instance.x"
+  },
+  {
+   "name": "y",
+   "at": 20,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "as x",
+   "role": "position y",
+   "unit": "course units",
+   "path": "title.course_model.instance.y"
+  },
+  {
+   "name": "z",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "as x",
+   "role": "position z",
+   "unit": "course units",
+   "path": "title.course_model.instance.z"
+  }
+ ]
+}

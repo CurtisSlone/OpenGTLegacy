@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "ProgPitchEntry",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgPitchEntry",
+ "fields": [
+  {
+   "name": "v",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "D_8008FAFC (384 entries, 0x4000 rising): resident 8007A43C reads tbl[d >> 3] (sound pitch from a fine note step)",
+   "role": "pitch factor",
+   "path": "title.program.prog_pitch_entry.v"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+version: 1
+name: "Rally"
+values:
+  opponents:
+    grid: 2
+  pays: [10000, 5000]
+  title_bonus: 30000

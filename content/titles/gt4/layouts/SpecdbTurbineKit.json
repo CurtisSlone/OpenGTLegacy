@@ -1,0 +1,150 @@
+{
+ "title": "gt4",
+ "name": "SpecdbTurbineKit",
+ "size": 18,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbTurbineKit",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_turbine_kit.price"
+  },
+  {
+   "name": "power_top_pct",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "torque gain at the top of the curve",
+   "evidence": "00442C40 -> spec +0x10A; 0034EF30",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_turbine_kit.power_top_pct"
+  },
+  {
+   "name": "power_bottom_pct",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "torque gain at the bottom of the curve",
+   "evidence": "spec +0x10C",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_turbine_kit.power_bottom_pct"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_turbine_kit.stage"
+  },
+  {
+   "name": "turbo_scale",
+   "at": 9,
+   "ty": "u8",
+   "status": "p",
+   "role": "spec +0x113: turbo model on when nonzero; value x 0.1 -> engine +0xFC; the boost gauge maximum (torque multiplier - 1), 0 = no turbo",
+   "evidence": "00442C40, 0034ED48",
+   "scale": 0.1,
+   "path": "car.spec.engine.turbo.gauge_max"
+  },
+  {
+   "name": "stage1_a",
+   "at": 10,
+   "ty": "u8",
+   "status": "p",
+   "role": "garage default -> car +0x133 -> spec +0x118 (x0.1)",
+   "evidence": "00444D38, 00442C40, 0034ED48",
+   "scale": 0.1,
+   "path": "car.spec.engine.turbo.stages.0.boost",
+   "when": "raw(stage1_a) > 0"
+  },
+  {
+   "name": "stage1_rpm",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "stage 1 rpm -> spec +0x116 (x100 rpm)",
+   "evidence": "00444D38 -> 0034ED48",
+   "scale": 100.0,
+   "unit": "rpm",
+   "path": "car.spec.engine.turbo.stages.0.rpm",
+   "when": "raw(stage1_a) > 0"
+  },
+  {
+   "name": "stage1_b",
+   "at": 12,
+   "ty": "u8",
+   "status": "p",
+   "role": "garage default -> spec +0x11A (x0.1)",
+   "evidence": "00444D38, 0034ED48",
+   "scale": 0.1,
+   "path": "car.spec.engine.turbo.stages.0.lag_rate_ps",
+   "when": "raw(stage1_a) > 0"
+  },
+  {
+   "name": "stage2_a",
+   "at": 13,
+   "ty": "u8",
+   "status": "p",
+   "role": "second stage, 0 = none -> spec +0x119 (x0.1)",
+   "evidence": "00444D38, 0034ED48",
+   "scale": 0.1,
+   "path": "car.spec.engine.turbo.stages.1.boost",
+   "when": "raw(stage2_a) > 0"
+  },
+  {
+   "name": "stage2_rpm",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "stage 2 rpm -> spec +0x117",
+   "evidence": "0034ED48",
+   "scale": 100.0,
+   "unit": "rpm",
+   "path": "car.spec.engine.turbo.stages.1.rpm",
+   "when": "raw(stage2_a) > 0"
+  },
+  {
+   "name": "stage2_b",
+   "at": 15,
+   "ty": "u8",
+   "status": "p",
+   "role": "second stage -> spec +0x11B (x0.1)",
+   "evidence": "0034ED48",
+   "scale": 0.1,
+   "path": "car.spec.engine.turbo.stages.1.lag_rate_ps",
+   "when": "raw(stage2_a) > 0"
+  },
+  {
+   "name": "rev_limit_rise",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rev limit rise",
+   "evidence": "00442C40 -> spec +0xBD",
+   "scale": 100.0,
+   "unit": "rpm",
+   "path": "title.gt4.specdb.specdb_turbine_kit.rev_limit_rise"
+  },
+  {
+   "name": "shift_limit_rise",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shift limit rise",
+   "evidence": "00442C40 -> spec +0xBE",
+   "scale": 100.0,
+   "unit": "rpm",
+   "path": "title.gt4.specdb.specdb_turbine_kit.shift_limit_rise"
+  }
+ ],
+ "tables": [
+  "TURBINEKIT"
+ ]
+}

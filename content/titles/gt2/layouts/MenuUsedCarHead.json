@@ -1,0 +1,24 @@
+{
+ "title": "gt2",
+ "name": "MenuUsedCarHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuUsedCarHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader: ovl4 800224CC (slot 9) reads +8 + 4w only; \"UCAR\"",
+   "role": "tag"
+  },
+  {
+   "name": "w04",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader (as magic); 0",
+   "role": "zero"
+  }
+ ]
+}

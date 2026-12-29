@@ -1,0 +1,17 @@
+version: 1
+id: gtl-event-pro-nsx
+name: "NSX Trophy"
+entry:
+  tags: [nsx]
+  power_hp: { max: 500 }
+opponents:
+  pace_s: [86, 91.5]
+races:
+  - laps: 3
+    courses: [gt4-suzuka, gt1-circuit, gt2-circuit, gt3-grandvalley]
+  - laps: 4
+    courses: [gt3-trialmt, gt1-mountain, gt2-mountain, gt4-trialmt]
+  - laps: 4
+    courses: [gt1-rev-test-in2, gt2-rev_test_in2, gt3-r-deepforest, gt4-r-deepforest]
+prize:
+  cars: [gt4-hond0031, gt2-hnsnn, gt3-ho0099]

@@ -1,0 +1,18 @@
+version: 1
+id: gtl-event-open-vitz
+name: "Vitz Trophy"
+entry:
+  tags: [vitz]
+opponents:
+  pace_s: [108, 128]
+races:
+  - laps: 2
+    courses: [gt4-fisco, gt2-testline, gt1-testline, gt3-midfield]
+  - laps: 2
+    courses: [gt4-autumn, gt2-autumn, gt1-autumn, gt3-deepforest]
+  - laps: 2
+    courses: [gt2-rev_short, gt1-rev-short, gt4-r-grandvalley-east, gt3-r-deepforest]
+  - laps: 2
+    courses: [gt3-r-seattle, gt2-seattle_r, gt4-r-seattle, gt1-rev-highway]
+prize:
+  cars: [gt4-toyt0072, gt3-ty0137, gt2-t2vzn]

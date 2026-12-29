@@ -1,0 +1,33 @@
+{
+ "title": "gt2",
+ "name": "CrsinfoHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/CrsinfoHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader",
+   "role": "CRS\\0"
+  },
+  {
+   "name": "version",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader; 2",
+   "role": "version"
+  },
+  {
+   "name": "count",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80011C70, 800104A0, 80060DC4, 80060E0C",
+   "role": "entry count",
+   "path": "title.crsinfo.crsinfo_head.count"
+  }
+ ]
+}

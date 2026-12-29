@@ -1,0 +1,26 @@
+{
+ "title": "gt2",
+ "name": "CamTableHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/CamTableHead",
+ "fields": [
+  {
+   "name": "n",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80027110, 800117C4",
+   "role": "record count",
+   "path": "title.tv_cameras.cam_table_head.n"
+  },
+  {
+   "name": "lap_modulus",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800117C4: lap > mod -> (lap-1)%mod+1",
+   "role": "lap fold",
+   "path": "title.tv_cameras.cam_table_head.lap_modulus"
+  }
+ ]
+}

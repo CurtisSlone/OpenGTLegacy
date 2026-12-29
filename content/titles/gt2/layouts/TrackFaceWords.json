@@ -1,0 +1,211 @@
+{
+ "title": "gt2",
+ "name": "TrackFaceWords",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/TrackFaceWords",
+ "fields": [
+  {
+   "name": "i0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80020FF8 / 80023484 (MV0), 80027974, 80027BFC",
+   "role": "vertex 0",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.course.track_face_words.i0"
+  },
+  {
+   "name": "i1",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "as i0",
+   "role": "vertex 1",
+   "bits": [
+    9,
+    9
+   ],
+   "path": "title.course.track_face_words.i1"
+  },
+  {
+   "name": "i2",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "as i0",
+   "role": "vertex 2",
+   "bits": [
+    18,
+    9
+   ],
+   "path": "title.course.track_face_words.i2"
+  },
+  {
+   "name": "ot_group",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "renderers: (w0 >> 21) & 0xC0 bytes = +16 OT slots (2 m) per step",
+   "role": "OT bias",
+   "bits": [
+    27,
+    2
+   ],
+   "path": "title.course.track_face_words.ot_group"
+  },
+  {
+   "name": "not_in_grid",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader (renderers mask 27-28, 30-31; collision tests bit 30); high mesh: set exactly when the face is in none of its section grid cells",
+   "role": "tool flag: not a collision face",
+   "bits": [
+    29,
+    1
+   ]
+  },
+  {
+   "name": "quad",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027974, 80027BFC (& 0x40000000)",
+   "role": "quad for the collision tests",
+   "bits": [
+    30,
+    1
+   ],
+   "path": "title.course.track_face_words.quad"
+  },
+  {
+   "name": "cull",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "renderers: sign of (area & w0)",
+   "role": "back faces culled",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.course.track_face_words.cull"
+  },
+  {
+   "name": "i3",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "quads: renderers, 80027974, 80027BFC; triangles: read by 80027974 then replaced (0)",
+   "role": "vertex 3",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.course.track_face_words.i3"
+  },
+  {
+   "name": "texture",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "textured lists: (w1 >> 4) & 0x7FFE0 into the texture table; untextured: 0, unread",
+   "role": "texture-table index",
+   "bits": [
+    9,
+    14
+   ],
+   "path": "title.course.track_face_words.texture"
+  },
+  {
+   "name": "shade",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "800283FC rec+1 -> 80043498 (wheel+0x15) -> 800140A4 majority -> 80067354 light row (scratch 0x39C = row<<24; car CLUT +4 rows per row in 800616A8/80063E04; tread +8+4*row); 800140A4 votes rows 0/1/2, shade 3 casts no vote, ties go to the lower row; rows built by 80028D88: 0 = crsinfo +0x0C/+0x0E, 1 = +0x14/+0x16, 2 = +0x10/+0x12",
+   "role": "car light row 0..2 under this face (3: no vote, on 70 faces)",
+   "bits": [
+    23,
+    2
+   ],
+   "enum": {
+    "0": "light_row0",
+    "1": "light_row1",
+    "2": "light_row2",
+    "3": "no_vote"
+   },
+   "path": "title.course.track_face_words.shade"
+  },
+  {
+   "name": "zone0",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "800283FC rec+2, every consumer masks & 2 (80043498, 80032AB8, 8003898C)",
+   "role": "dead zone bit",
+   "bits": [
+    25,
+    1
+   ]
+  },
+  {
+   "name": "pit",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80043498 (block+0x78D |= 0x10, gated by 80041A64), 80032AB8, 8003898C",
+   "role": "pit lane",
+   "bits": [
+    26,
+    1
+   ],
+   "path": "title.course.track_face_words.pit"
+  },
+  {
+   "name": "w1_27",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader (800283FC takes >>28, >>23&3, >>25&3; renderers stop at bit 22); set on 13,004 faces; the drawers 80020FF8 / 80023484 AND w1 with 0x08000000 and overwrite the result before use (a disabled fog / depth-cue test); no other reader",
+   "role": "unknown tool flag",
+   "bits": [
+    27,
+    1
+   ]
+  },
+  {
+   "name": "surface",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "800283FC rec+0 -> 80043498 (surface tables D_80046EA8/EB8/EC8; 6 -> 5)",
+   "role": "surface",
+   "bits": [
+    28,
+    4
+   ],
+   "path": "title.course.track_face_words.surface",
+   "enum": {
+    "0": "tarmac",
+    "1": "kerb",
+    "2": "grass",
+    "3": "gravel",
+    "4": "offroad",
+    "5": "dirt",
+    "6": "out_of_bounds",
+    "7": "none",
+    "8": "u8",
+    "9": "u9",
+    "10": "u10",
+    "11": "u11",
+    "12": "u12",
+    "13": "u13",
+    "14": "u14",
+    "15": "u15"
+   }
+  }
+ ]
+}

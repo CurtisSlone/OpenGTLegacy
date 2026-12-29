@@ -1,0 +1,55 @@
+{
+ "title": "gt4",
+ "name": "SpecdbCarName",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbCarName",
+ "fields": [
+  {
+   "name": "name_0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "string ids: full, short, shortest",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_car_name.name_0"
+  },
+  {
+   "name": "name_1",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "string ids: full, short, shortest",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_car_name.name_1"
+  },
+  {
+   "name": "name_2",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "string ids: full, short, shortest",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_car_name.name_2"
+  },
+  {
+   "name": "description_id",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "description pack entry %08d, 0 none",
+   "evidence": "legacy SPECDB.md (published figures / data) 10",
+   "path": "title.gt4.specdb.specdb_car_name.description_id"
+  }
+ ],
+ "tables": [
+  "CAR_NAME_american",
+  "CAR_NAME_big5",
+  "CAR_NAME_british",
+  "CAR_NAME_french",
+  "CAR_NAME_german",
+  "CAR_NAME_italian",
+  "CAR_NAME_japanese",
+  "CAR_NAME_korean",
+  "CAR_NAME_spanish"
+ ]
+}

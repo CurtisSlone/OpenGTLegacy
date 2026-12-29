@@ -1,0 +1,18 @@
+{
+ "title": "gt1",
+ "name": "SkyName",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt1/samples/SkyName",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001C498 copies 16 bytes (7BC34), adds a NUL and looks the name up in the sky bundle's rows (80030E4C, strcmp): the faces' TIM index points here",
+   "role": "TIM name",
+   "len": 16,
+   "path": "title.sky.tim_names.name"
+  }
+ ]
+}

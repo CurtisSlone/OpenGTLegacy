@@ -1,0 +1,69 @@
+{
+ "title": "gt2",
+ "name": "DbBrake",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbBrake",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "shop search 80076480 -> 80076658/80076728/80077D90",
+   "role": "owner car ID (key)",
+   "path": "title.cardb.db_brake.owner"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076480 (UI price)",
+   "role": "price",
+   "unit": "credits",
+   "path": "title.cardb.db_brake.price"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "shop search, ovl3 80011858, ovl4 800129B8",
+   "role": "stage",
+   "path": "title.cardb.db_brake.stage"
+  },
+  {
+   "name": "torque_f",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x800922E8[0x60<-0x09]; 80031954: 392v (1/4 N.m)",
+   "role": "front brake torque",
+   "unit": "N.m",
+   "path": "car.spec.brakes.torque_nm.0",
+   "scale": 98.0
+  },
+  {
+   "name": "torque_r",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x800922E8[0x61<-0x0A]",
+   "role": "rear brake torque",
+   "unit": "N.m",
+   "path": "car.spec.brakes.torque_nm.1",
+   "scale": 98.0
+  },
+  {
+   "name": "handbrake",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x800922E8[0x63<-0x0B]",
+   "role": "handbrake torque",
+   "unit": "N.m",
+   "path": "car.spec.brakes.handbrake_nm",
+   "scale": 98.0
+  }
+ ]
+}

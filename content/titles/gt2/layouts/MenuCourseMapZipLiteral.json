@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuCourseMapZipLiteral",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCourseMapZipLiteral",
+ "fields": [
+  {
+   "name": "byte",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80083C1C (kept asm; asm-c C passes the equivalence gate): LZ inflate of 18864 bytes from member + 16; every member ends exactly at its course_mapinfo size (78 of 78); flag bit 0: the byte is copied to the output",
+   "role": "literal output byte",
+   "path": "title.menu.menu_course_map_zip_literal.byte"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "title": "gt3",
+ "name": "Gt3GcfGroup",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GcfGroup",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the name (car category, course list, prize set)",
+   "unit": "bytes",
+   "evidence": "GcfCarCategory / GcfCourseList / GcfPrizeSet",
+   "path": "title.gameconf.gcf_group.name"
+  },
+  {
+   "name": "count",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "entries",
+   "unit": "",
+   "evidence": "",
+   "path": "title.gameconf.gcf_group.count"
+  },
+  {
+   "name": "list",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the entry offsets",
+   "unit": "bytes",
+   "evidence": "",
+   "path": "title.gameconf.gcf_group.list"
+  }
+ ]
+}

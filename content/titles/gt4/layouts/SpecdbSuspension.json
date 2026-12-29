@@ -1,0 +1,879 @@
+{
+ "title": "gt4",
+ "name": "SpecdbSuspension",
+ "size": 111,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbSuspension",
+ "fields": [
+  {
+   "name": "ride_height_front_min",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "ride height range; garage holds the setting",
+   "evidence": "garage range; SPECDB.md 4.5",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_suspension.ride_height_front_min"
+  },
+  {
+   "name": "ride_height_front_max",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "ride height range; garage holds the setting",
+   "evidence": "garage range; SPECDB.md 4.5",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_suspension.ride_height_front_max"
+  },
+  {
+   "name": "ride_height_front_default",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "ride height range; garage holds the setting",
+   "evidence": "garage range; SPECDB.md 4.5",
+   "unit": "m",
+   "path": "car.spec.body.ride_height_m.0",
+   "scale": 0.001
+  },
+  {
+   "name": "ride_height_rear_min",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "ride height range; garage holds the setting",
+   "evidence": "garage range; SPECDB.md 4.5",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_suspension.ride_height_rear_min"
+  },
+  {
+   "name": "ride_height_rear_max",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "ride height range; garage holds the setting",
+   "evidence": "garage range; SPECDB.md 4.5",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_suspension.ride_height_rear_max"
+  },
+  {
+   "name": "ride_height_rear_default",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "ride height range; garage holds the setting",
+   "evidence": "garage range; SPECDB.md 4.5",
+   "unit": "m",
+   "path": "car.spec.body.ride_height_m.1",
+   "scale": 0.001
+  },
+  {
+   "name": "price",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_suspension.price"
+  },
+  {
+   "name": "stage",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage (0 stock)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_suspension.stage"
+  },
+  {
+   "name": "camber_front_min",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "camber range",
+   "evidence": "garage range",
+   "scale": 0.1,
+   "unit": "deg",
+   "path": "title.gt4.specdb.specdb_suspension.camber_front_min"
+  },
+  {
+   "name": "camber_front_max",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "camber range",
+   "evidence": "garage range",
+   "scale": 0.1,
+   "unit": "deg",
+   "path": "title.gt4.specdb.specdb_suspension.camber_front_max"
+  },
+  {
+   "name": "camber_front_default",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "camber range",
+   "evidence": "garage range",
+   "scale": 0.0017453292519943296,
+   "unit": "rad",
+   "path": "car.spec.axles.0.camber_rad"
+  },
+  {
+   "name": "camber_rear_min",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "camber range",
+   "evidence": "garage range",
+   "scale": 0.1,
+   "unit": "deg",
+   "path": "title.gt4.specdb.specdb_suspension.camber_rear_min"
+  },
+  {
+   "name": "camber_rear_max",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "camber range",
+   "evidence": "garage range",
+   "scale": 0.1,
+   "unit": "deg",
+   "path": "title.gt4.specdb.specdb_suspension.camber_rear_max"
+  },
+  {
+   "name": "camber_rear_default",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "camber range",
+   "evidence": "garage range",
+   "scale": 0.0017453292519943296,
+   "unit": "rad",
+   "path": "car.spec.axles.1.camber_rad"
+  },
+  {
+   "name": "angle_front",
+   "at": 21,
+   "ty": "i8",
+   "status": "p",
+   "role": "signed angle -> spec +0x90 -> car +0xFEC (deg -> rad); 0 on 2,572 rows",
+   "evidence": "00441EE0, 00361908",
+   "unit": "deg",
+   "path": "title.gt4.specdb.specdb_suspension.angle_front"
+  },
+  {
+   "name": "angle_rear",
+   "at": 22,
+   "ty": "i8",
+   "status": "p",
+   "role": "as front -> spec +0x91",
+   "evidence": "00441EE0",
+   "unit": "deg",
+   "path": "title.gt4.specdb.specdb_suspension.angle_rear"
+  },
+  {
+   "name": "camber_grip_curve",
+   "at": 23,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "front then rear: 4 angles (deg = (128 - raw)/8), 4 grip (raw/200)",
+   "evidence": "00441EE0 -> 00361908",
+   "len": 16,
+   "path": "title.gt4.specdb.specdb_suspension.camber_grip_curve"
+  },
+  {
+   "name": "toe",
+   "at": 39,
+   "ty": "bytes",
+   "status": "p",
+   "role": "toe range, GT2 toe byte (128 = none)",
+   "evidence": "garage range; SPECDB.md 8",
+   "len": 6,
+   "path": "title.gt4.specdb.specdb_suspension.toe"
+  },
+  {
+   "name": "compression_stop_front",
+   "at": 45,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "room above the lowest point",
+   "evidence": "00441EE0",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_suspension.compression_stop_front"
+  },
+  {
+   "name": "compression_stop_rear",
+   "at": 46,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "00441EE0",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_suspension.compression_stop_rear"
+  },
+  {
+   "name": "bump_rubber_start_front",
+   "at": 47,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "bump rubber start",
+   "evidence": "00441EE0",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_suspension.bump_rubber_start_front"
+  },
+  {
+   "name": "bump_rubber_start_rear",
+   "at": 48,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "00441EE0",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_suspension.bump_rubber_start_rear"
+  },
+  {
+   "name": "droop_front",
+   "at": 49,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "droop travel",
+   "evidence": "00441EE0",
+   "unit": "m",
+   "path": "car.spec.axles.0.droop_travel_m",
+   "scale": 0.001
+  },
+  {
+   "name": "droop_rear",
+   "at": 50,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "00441EE0",
+   "unit": "m",
+   "path": "car.spec.axles.1.droop_travel_m",
+   "scale": 0.001
+  },
+  {
+   "name": "pad_51",
+   "at": 51,
+   "ty": "u8",
+   "status": "unread",
+   "role": "always 0",
+   "evidence": "not read by 00441EE0 (0 on 2,573 rows)"
+  },
+  {
+   "name": "spring_front_min",
+   "at": 52,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "spring rate range (min, max, default); garage holds the setting",
+   "evidence": "garage range; 00360B60 (raw x 979.9999 x the axle % / 100, garage +0x144 / +0x145)",
+   "scale": 980.0,
+   "unit": "N/m",
+   "path": "title.gt4.specdb.specdb_suspension.spring_front_min"
+  },
+  {
+   "name": "spring_front_max",
+   "at": 53,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "spring rate range (min, max, default); garage holds the setting",
+   "evidence": "garage range; 00360B60 (raw x 979.9999 x the axle % / 100, garage +0x144 / +0x145)",
+   "scale": 980.0,
+   "unit": "N/m",
+   "path": "title.gt4.specdb.specdb_suspension.spring_front_max"
+  },
+  {
+   "name": "spring_front_default",
+   "at": 54,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "spring rate range (min, max, default); garage holds the setting",
+   "evidence": "garage range; 00360B60 (raw x 979.9999 x the axle % / 100, garage +0x144 / +0x145)",
+   "scale": 980.0,
+   "unit": "N/m",
+   "path": "car.spec.axles.0.spring_npm"
+  },
+  {
+   "name": "spring_rear_min",
+   "at": 55,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "spring rate range (min, max, default); garage holds the setting",
+   "evidence": "garage range; 00360B60 (raw x 979.9999 x the axle % / 100, garage +0x144 / +0x145)",
+   "scale": 980.0,
+   "unit": "N/m",
+   "path": "title.gt4.specdb.specdb_suspension.spring_rear_min"
+  },
+  {
+   "name": "spring_rear_max",
+   "at": 56,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "spring rate range (min, max, default); garage holds the setting",
+   "evidence": "garage range; 00360B60 (raw x 979.9999 x the axle % / 100, garage +0x144 / +0x145)",
+   "scale": 980.0,
+   "unit": "N/m",
+   "path": "title.gt4.specdb.specdb_suspension.spring_rear_max"
+  },
+  {
+   "name": "spring_rear_default",
+   "at": 57,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "spring rate range (min, max, default); garage holds the setting",
+   "evidence": "garage range; 00360B60 (raw x 979.9999 x the axle % / 100, garage +0x144 / +0x145)",
+   "scale": 980.0,
+   "unit": "N/m",
+   "path": "car.spec.axles.1.spring_npm"
+  },
+  {
+   "name": "unknown_58",
+   "at": 58,
+   "ty": "u8",
+   "status": "open",
+   "role": "75..100; GT4 Revisited database.md:102: the front motion ratio, percent (no GT4 reader of ours yet)",
+   "evidence": "not read by 00441EE0 (race); other readers not checked"
+  },
+  {
+   "name": "unknown_59",
+   "at": 59,
+   "ty": "u8",
+   "status": "open",
+   "role": "69..100; GT4 Revisited: the rear motion ratio, percent (no reader of ours yet)",
+   "evidence": "not read by 00441EE0"
+  },
+  {
+   "name": "bump_rubber_front",
+   "at": 60,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "N/m^2 = raw x 98,000",
+   "evidence": "00441EE0",
+   "path": "car.spec.axles.0.bump_rubber_step"
+  },
+  {
+   "name": "bump_rubber_rear",
+   "at": 61,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "00441EE0",
+   "path": "car.spec.axles.1.bump_rubber_step"
+  },
+  {
+   "name": "bump_damping_front",
+   "at": 62,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "N.s/m = raw x 98",
+   "evidence": "00441EE0",
+   "path": "title.gt4.specdb.specdb_suspension.bump_damping_front"
+  },
+  {
+   "name": "bump_damping_rear",
+   "at": 63,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "00441EE0",
+   "path": "title.gt4.specdb.specdb_suspension.bump_damping_rear"
+  },
+  {
+   "name": "damper_speed_bound_low_front",
+   "at": 64,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "damper stroke speed point (x 100 / the axle % at the race)",
+   "evidence": "00441EE0 -> spec +0x5C.. / +0x74.. -> 00360B60 -> 003608E8 (x 0.01)",
+   "scale": 0.01,
+   "unit": "m/s",
+   "path": "car.spec.axles.0.bound.low_speed_mps"
+  },
+  {
+   "name": "damper_speed_bound_low_rear",
+   "at": 65,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "damper stroke speed point (x 100 / the axle % at the race)",
+   "evidence": "00441EE0 -> spec +0x5C.. / +0x74.. -> 00360B60 -> 003608E8 (x 0.01)",
+   "scale": 0.01,
+   "unit": "m/s",
+   "path": "car.spec.axles.1.bound.low_speed_mps"
+  },
+  {
+   "name": "damper_speed_bound_high_front",
+   "at": 66,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "damper stroke speed point (x 100 / the axle % at the race)",
+   "evidence": "00441EE0 -> spec +0x5C.. / +0x74.. -> 00360B60 -> 003608E8 (x 0.01)",
+   "scale": 0.01,
+   "unit": "m/s",
+   "path": "car.spec.axles.0.bound.high_speed_mps"
+  },
+  {
+   "name": "damper_speed_bound_high_rear",
+   "at": 67,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "damper stroke speed point (x 100 / the axle % at the race)",
+   "evidence": "00441EE0 -> spec +0x5C.. / +0x74.. -> 00360B60 -> 003608E8 (x 0.01)",
+   "scale": 0.01,
+   "unit": "m/s",
+   "path": "car.spec.axles.1.bound.high_speed_mps"
+  },
+  {
+   "name": "damper_speed_rebound_low_front",
+   "at": 68,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "damper stroke speed point (x 100 / the axle % at the race)",
+   "evidence": "00441EE0 -> spec +0x5C.. / +0x74.. -> 00360B60 -> 003608E8 (x 0.01)",
+   "scale": 0.01,
+   "unit": "m/s",
+   "path": "car.spec.axles.0.rebound.low_speed_mps"
+  },
+  {
+   "name": "damper_speed_rebound_low_rear",
+   "at": 69,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "damper stroke speed point (x 100 / the axle % at the race)",
+   "evidence": "00441EE0 -> spec +0x5C.. / +0x74.. -> 00360B60 -> 003608E8 (x 0.01)",
+   "scale": 0.01,
+   "unit": "m/s",
+   "path": "car.spec.axles.1.rebound.low_speed_mps"
+  },
+  {
+   "name": "damper_speed_rebound_high_front",
+   "at": 70,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "damper stroke speed point (x 100 / the axle % at the race)",
+   "evidence": "00441EE0 -> spec +0x5C.. / +0x74.. -> 00360B60 -> 003608E8 (x 0.01)",
+   "scale": 0.01,
+   "unit": "m/s",
+   "path": "car.spec.axles.0.rebound.high_speed_mps"
+  },
+  {
+   "name": "damper_speed_rebound_high_rear",
+   "at": 71,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "damper stroke speed point (x 100 / the axle % at the race)",
+   "evidence": "00441EE0 -> spec +0x5C.. / +0x74.. -> 00360B60 -> 003608E8 (x 0.01)",
+   "scale": 0.01,
+   "unit": "m/s",
+   "path": "car.spec.axles.1.rebound.high_speed_mps"
+  },
+  {
+   "name": "damper_bound_front_steps",
+   "at": 72,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "setting steps",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "path": "title.gt4.specdb.specdb_suspension.damper_bound_front_steps"
+  },
+  {
+   "name": "damper_bound_front_low_min",
+   "at": 73,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_bound_front_low_min"
+  },
+  {
+   "name": "damper_bound_front_low_max",
+   "at": 74,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_bound_front_low_max"
+  },
+  {
+   "name": "damper_bound_front_low_default",
+   "at": 75,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default step",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "path": "car.spec.axles.0.bound.low_force_n",
+   "unit": "N",
+   "fill": "(raw(damper_bound_front_low_min) + floor(abs((raw(damper_bound_front_low_max) - raw(damper_bound_front_low_min)) * (raw(damper_bound_front_low_default) - 1)) / max(raw(damper_bound_front_steps) - 1, 1)) * ((raw(damper_bound_front_low_max) - raw(damper_bound_front_low_min)) * (raw(damper_bound_front_low_default) - 1) / max(abs((raw(damper_bound_front_low_max) - raw(damper_bound_front_low_min)) * (raw(damper_bound_front_low_default) - 1)), 1)) * min(max(raw(damper_bound_front_steps) - 1, 0), 1)) * 49"
+  },
+  {
+   "name": "damper_bound_front_high_min",
+   "at": 76,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_bound_front_high_min"
+  },
+  {
+   "name": "damper_bound_front_high_max",
+   "at": 77,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_bound_front_high_max"
+  },
+  {
+   "name": "damper_bound_front_high_default",
+   "at": 78,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default step",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "path": "car.spec.axles.0.bound.high_force_n",
+   "unit": "N",
+   "fill": "(raw(damper_bound_front_high_min) + floor(abs((raw(damper_bound_front_high_max) - raw(damper_bound_front_high_min)) * (raw(damper_bound_front_high_default) - 1)) / max(raw(damper_bound_front_steps) - 1, 1)) * ((raw(damper_bound_front_high_max) - raw(damper_bound_front_high_min)) * (raw(damper_bound_front_high_default) - 1) / max(abs((raw(damper_bound_front_high_max) - raw(damper_bound_front_high_min)) * (raw(damper_bound_front_high_default) - 1)), 1)) * min(max(raw(damper_bound_front_steps) - 1, 0), 1)) * 49"
+  },
+  {
+   "name": "damper_rebound_front_steps",
+   "at": 79,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "setting steps",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8); the front rebound takes the bound selectors (garage +0x146 / +0x147), its defaults equal the bound ones on every row",
+   "path": "title.gt4.specdb.specdb_suspension.damper_rebound_front_steps"
+  },
+  {
+   "name": "damper_rebound_front_low_min",
+   "at": 80,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8); the front rebound takes the bound selectors (garage +0x146 / +0x147), its defaults equal the bound ones on every row",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_rebound_front_low_min"
+  },
+  {
+   "name": "damper_rebound_front_low_max",
+   "at": 81,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8); the front rebound takes the bound selectors (garage +0x146 / +0x147), its defaults equal the bound ones on every row",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_rebound_front_low_max"
+  },
+  {
+   "name": "damper_rebound_front_low_default",
+   "at": 82,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default step",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8); the front rebound takes the bound selectors (garage +0x146 / +0x147), its defaults equal the bound ones on every row",
+   "path": "car.spec.axles.0.rebound.low_force_n",
+   "unit": "N",
+   "fill": "(raw(damper_rebound_front_low_min) + floor(abs((raw(damper_rebound_front_low_max) - raw(damper_rebound_front_low_min)) * (raw(damper_rebound_front_low_default) - 1)) / max(raw(damper_rebound_front_steps) - 1, 1)) * ((raw(damper_rebound_front_low_max) - raw(damper_rebound_front_low_min)) * (raw(damper_rebound_front_low_default) - 1) / max(abs((raw(damper_rebound_front_low_max) - raw(damper_rebound_front_low_min)) * (raw(damper_rebound_front_low_default) - 1)), 1)) * min(max(raw(damper_rebound_front_steps) - 1, 0), 1)) * 49"
+  },
+  {
+   "name": "damper_rebound_front_high_min",
+   "at": 83,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8); the front rebound takes the bound selectors (garage +0x146 / +0x147), its defaults equal the bound ones on every row",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_rebound_front_high_min"
+  },
+  {
+   "name": "damper_rebound_front_high_max",
+   "at": 84,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8); the front rebound takes the bound selectors (garage +0x146 / +0x147), its defaults equal the bound ones on every row",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_rebound_front_high_max"
+  },
+  {
+   "name": "damper_rebound_front_high_default",
+   "at": 85,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default step",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8); the front rebound takes the bound selectors (garage +0x146 / +0x147), its defaults equal the bound ones on every row",
+   "path": "car.spec.axles.0.rebound.high_force_n",
+   "unit": "N",
+   "fill": "(raw(damper_rebound_front_high_min) + floor(abs((raw(damper_rebound_front_high_max) - raw(damper_rebound_front_high_min)) * (raw(damper_rebound_front_high_default) - 1)) / max(raw(damper_rebound_front_steps) - 1, 1)) * ((raw(damper_rebound_front_high_max) - raw(damper_rebound_front_high_min)) * (raw(damper_rebound_front_high_default) - 1) / max(abs((raw(damper_rebound_front_high_max) - raw(damper_rebound_front_high_min)) * (raw(damper_rebound_front_high_default) - 1)), 1)) * min(max(raw(damper_rebound_front_steps) - 1, 0), 1)) * 49"
+  },
+  {
+   "name": "damper_bound_rear_steps",
+   "at": 86,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "setting steps",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "path": "title.gt4.specdb.specdb_suspension.damper_bound_rear_steps"
+  },
+  {
+   "name": "damper_bound_rear_low_min",
+   "at": 87,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_bound_rear_low_min"
+  },
+  {
+   "name": "damper_bound_rear_low_max",
+   "at": 88,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_bound_rear_low_max"
+  },
+  {
+   "name": "damper_bound_rear_low_default",
+   "at": 89,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default step",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "path": "car.spec.axles.1.bound.low_force_n",
+   "unit": "N",
+   "fill": "(raw(damper_bound_rear_low_min) + floor(abs((raw(damper_bound_rear_low_max) - raw(damper_bound_rear_low_min)) * (raw(damper_bound_rear_low_default) - 1)) / max(raw(damper_bound_rear_steps) - 1, 1)) * ((raw(damper_bound_rear_low_max) - raw(damper_bound_rear_low_min)) * (raw(damper_bound_rear_low_default) - 1) / max(abs((raw(damper_bound_rear_low_max) - raw(damper_bound_rear_low_min)) * (raw(damper_bound_rear_low_default) - 1)), 1)) * min(max(raw(damper_bound_rear_steps) - 1, 0), 1)) * 49"
+  },
+  {
+   "name": "damper_bound_rear_high_min",
+   "at": 90,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_bound_rear_high_min"
+  },
+  {
+   "name": "damper_bound_rear_high_max",
+   "at": 91,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_bound_rear_high_max"
+  },
+  {
+   "name": "damper_bound_rear_high_default",
+   "at": 92,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default step",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "path": "car.spec.axles.1.bound.high_force_n",
+   "unit": "N",
+   "fill": "(raw(damper_bound_rear_high_min) + floor(abs((raw(damper_bound_rear_high_max) - raw(damper_bound_rear_high_min)) * (raw(damper_bound_rear_high_default) - 1)) / max(raw(damper_bound_rear_steps) - 1, 1)) * ((raw(damper_bound_rear_high_max) - raw(damper_bound_rear_high_min)) * (raw(damper_bound_rear_high_default) - 1) / max(abs((raw(damper_bound_rear_high_max) - raw(damper_bound_rear_high_min)) * (raw(damper_bound_rear_high_default) - 1)), 1)) * min(max(raw(damper_bound_rear_steps) - 1, 0), 1)) * 49"
+  },
+  {
+   "name": "damper_rebound_rear_steps",
+   "at": 93,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "setting steps",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "path": "title.gt4.specdb.specdb_suspension.damper_rebound_rear_steps"
+  },
+  {
+   "name": "damper_rebound_rear_low_min",
+   "at": 94,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_rebound_rear_low_min"
+  },
+  {
+   "name": "damper_rebound_rear_low_max",
+   "at": 95,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_rebound_rear_low_max"
+  },
+  {
+   "name": "damper_rebound_rear_low_default",
+   "at": 96,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default step",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "path": "car.spec.axles.1.rebound.low_force_n",
+   "unit": "N",
+   "fill": "(raw(damper_rebound_rear_low_min) + floor(abs((raw(damper_rebound_rear_low_max) - raw(damper_rebound_rear_low_min)) * (raw(damper_rebound_rear_low_default) - 1)) / max(raw(damper_rebound_rear_steps) - 1, 1)) * ((raw(damper_rebound_rear_low_max) - raw(damper_rebound_rear_low_min)) * (raw(damper_rebound_rear_low_default) - 1) / max(abs((raw(damper_rebound_rear_low_max) - raw(damper_rebound_rear_low_min)) * (raw(damper_rebound_rear_low_default) - 1)), 1)) * min(max(raw(damper_rebound_rear_steps) - 1, 0), 1)) * 49"
+  },
+  {
+   "name": "damper_rebound_rear_high_min",
+   "at": 97,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_rebound_rear_high_min"
+  },
+  {
+   "name": "damper_rebound_rear_high_max",
+   "at": 98,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "force range at the stroke speed point; value at the step by R4",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "scale": 49.0,
+   "unit": "N",
+   "path": "title.gt4.specdb.specdb_suspension.damper_rebound_rear_high_max"
+  },
+  {
+   "name": "damper_rebound_rear_high_default",
+   "at": 99,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default step",
+   "evidence": "00441EE0 (R4 004452C0) -> 003608E8 (x 5 x 9.8)",
+   "path": "car.spec.axles.1.rebound.high_force_n",
+   "unit": "N",
+   "fill": "(raw(damper_rebound_rear_high_min) + floor(abs((raw(damper_rebound_rear_high_max) - raw(damper_rebound_rear_high_min)) * (raw(damper_rebound_rear_high_default) - 1)) / max(raw(damper_rebound_rear_steps) - 1, 1)) * ((raw(damper_rebound_rear_high_max) - raw(damper_rebound_rear_high_min)) * (raw(damper_rebound_rear_high_default) - 1) / max(abs((raw(damper_rebound_rear_high_max) - raw(damper_rebound_rear_high_min)) * (raw(damper_rebound_rear_high_default) - 1)), 1)) * min(max(raw(damper_rebound_rear_steps) - 1, 0), 1)) * 49"
+  },
+  {
+   "name": "unsprung_front",
+   "at": 100,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "unsprung mass per wheel",
+   "evidence": "00361908",
+   "scale": 0.25,
+   "unit": "kg",
+   "path": "car.spec.axles.0.unsprung_kg"
+  },
+  {
+   "name": "unsprung_rear",
+   "at": 101,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "as front",
+   "evidence": "00361908",
+   "scale": 0.25,
+   "unit": "kg",
+   "path": "car.spec.axles.1.unsprung_kg"
+  },
+  {
+   "name": "stabilizer_front_steps",
+   "at": 102,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "setting steps",
+   "evidence": "00441EE0 (R4 004452C0) -> spec +0x59 / +0x71 -> 00360B60 (x 10 x 9.8), 0036A048",
+   "path": "title.gt4.specdb.specdb_suspension.stabilizer_front_steps"
+  },
+  {
+   "name": "stabilizer_front_min",
+   "at": 103,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "value at step 1 (raw x 98; law not matched)",
+   "evidence": "00441EE0 (R4 004452C0) -> spec +0x59 / +0x71 -> 00360B60 (x 10 x 9.8), 0036A048",
+   "path": "title.gt4.specdb.specdb_suspension.stabilizer_front_min"
+  },
+  {
+   "name": "stabilizer_front_max",
+   "at": 104,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "value at the last step",
+   "evidence": "00441EE0 (R4 004452C0) -> spec +0x59 / +0x71 -> 00360B60 (x 10 x 9.8), 0036A048",
+   "path": "title.gt4.specdb.specdb_suspension.stabilizer_front_max"
+  },
+  {
+   "name": "stabilizer_front_default_step",
+   "at": 105,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "garage default step",
+   "evidence": "00441EE0 (R4 004452C0) -> spec +0x59 / +0x71 -> 00360B60 (x 10 x 9.8), 0036A048",
+   "path": "car.spec.axles.0.stabilizer_step",
+   "fill": "(raw(stabilizer_front_min) + floor(abs((raw(stabilizer_front_max) - raw(stabilizer_front_min)) * (raw(stabilizer_front_default_step) - 1)) / max(raw(stabilizer_front_steps) - 1, 1)) * ((raw(stabilizer_front_max) - raw(stabilizer_front_min)) * (raw(stabilizer_front_default_step) - 1) / max(abs((raw(stabilizer_front_max) - raw(stabilizer_front_min)) * (raw(stabilizer_front_default_step) - 1)), 1)) * min(max(raw(stabilizer_front_steps) - 1, 0), 1))"
+  },
+  {
+   "name": "stabilizer_rear_steps",
+   "at": 106,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "setting steps",
+   "evidence": "00441EE0 (R4 004452C0) -> spec +0x59 / +0x71 -> 00360B60 (x 10 x 9.8), 0036A048",
+   "path": "title.gt4.specdb.specdb_suspension.stabilizer_rear_steps"
+  },
+  {
+   "name": "stabilizer_rear_min",
+   "at": 107,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "value at step 1 (raw x 98; law not matched)",
+   "evidence": "00441EE0 (R4 004452C0) -> spec +0x59 / +0x71 -> 00360B60 (x 10 x 9.8), 0036A048",
+   "path": "title.gt4.specdb.specdb_suspension.stabilizer_rear_min"
+  },
+  {
+   "name": "stabilizer_rear_max",
+   "at": 108,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "value at the last step",
+   "evidence": "00441EE0 (R4 004452C0) -> spec +0x59 / +0x71 -> 00360B60 (x 10 x 9.8), 0036A048",
+   "path": "title.gt4.specdb.specdb_suspension.stabilizer_rear_max"
+  },
+  {
+   "name": "stabilizer_rear_default_step",
+   "at": 109,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "garage default step",
+   "evidence": "00441EE0 (R4 004452C0) -> spec +0x59 / +0x71 -> 00360B60 (x 10 x 9.8), 0036A048",
+   "path": "car.spec.axles.1.stabilizer_step",
+   "fill": "(raw(stabilizer_rear_min) + floor(abs((raw(stabilizer_rear_max) - raw(stabilizer_rear_min)) * (raw(stabilizer_rear_default_step) - 1)) / max(raw(stabilizer_rear_steps) - 1, 1)) * ((raw(stabilizer_rear_max) - raw(stabilizer_rear_min)) * (raw(stabilizer_rear_default_step) - 1) / max(abs((raw(stabilizer_rear_max) - raw(stabilizer_rear_min)) * (raw(stabilizer_rear_default_step) - 1)), 1)) * min(max(raw(stabilizer_rear_steps) - 1, 0), 1))"
+  },
+  {
+   "name": "ride_table",
+   "at": 110,
+   "ty": "u8",
+   "status": "p",
+   "role": "selects row of the global table D_00622268 (bump law in 003F2650); 0 = row 0",
+   "evidence": "00441EE0 -> spec +0xA8 -> car +0x1076",
+   "path": "title.gt4.specdb.specdb_suspension.ride_table"
+  }
+ ],
+ "tables": [
+  "SUSPENSION"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "MessagesHelpWords",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/MessagesHelpWords",
+ "fields": [
+  {
+   "name": "words",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 80029134: each body paragraph = u8 word count + words (the first paragraph's count is MessagesHelpHead.title_words)",
+   "role": "body paragraph word count",
+   "path": "title.gt1.text.messages_help_words.words"
+  }
+ ]
+}

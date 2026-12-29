@@ -1,0 +1,26 @@
+{
+ "title": "gt4",
+ "name": "GtbrRotor",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/GtbrRotor",
+ "fields": [
+  {
+   "name": "flags",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "bit 0: the rotor glows",
+   "evidence": "GT3 Revisited car_model.md:684-700 (GTBR; GT4's race/brake.bin has the same size and header)",
+   "path": "title.gt4.misc.gtbr_rotor.flags"
+  },
+  {
+   "name": "zero_04",
+   "at": 4,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census",
+   "len": 12
+  }
+ ]
+}

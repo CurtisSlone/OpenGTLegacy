@@ -1,0 +1,16 @@
+{
+ "title": "gt4",
+ "name": "CarPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarPad",
+ "fields": [
+  {
+   "name": "zero",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "zero padding between the car file records",
+   "evidence": "census: the walker claims only zero runs"
+  }
+ ]
+}

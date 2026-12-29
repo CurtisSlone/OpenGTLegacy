@@ -1,0 +1,724 @@
+# The makers. Every installer writes them into the `meta` volume's Makers record (`defs.ovf`, ID `makers`), with
+# an Origin marking each value. Each maker is keyed by its permanent id. The title codes are the keys each title's
+# data uses: GT1 the car code's first letter, GT2 the car database's maker byte, GT3 the maker as GT3 spells it,
+# GT4 GENERIC_CAR's maker id. The GT2 and GT4 installers name a car's maker from its row by these codes. A note
+# goes to the Origin only.
+#
+# Fields (schema: content/assets/src/insert.rs): id, name (US English), kind (maker, tuner, brand), parent (a maker
+# id), country (ISO 3166 alpha-2), gt1, gt2, gt3, gt4, note. Names that occur only in GT2 A-Spec car names (teams
+# and sponsors: ferrari, gm, jim, jloc, jordan, kouros, lamborghini, quaife, sintura, stewart, stp, williams,
+# yellow) are not listed: no installed disc uses them.
+
+version: 1
+
+makers:
+  - id: ac
+    name: AC
+    kind: maker
+    country: gb
+    gt4: 72
+
+  - id: acura
+    name: Acura
+    kind: brand
+    parent: honda
+    country: jp
+    gt2: 0
+    gt3: Acura
+    gt4: 2
+
+  - id: alfa-romeo
+    name: Alfa Romeo
+    kind: maker
+    country: it
+    gt2: 1
+    gt3: Alfa Romeo
+    gt4: 3
+
+  - id: alpine
+    name: Alpine
+    kind: maker
+    country: fr
+    note: GT4 cars alpr0001/2 have maker id 0; filled by name
+
+  - id: aprilia
+    name: Aprilia
+    kind: maker
+    country: it
+    gt4: 84
+    note: motorcycle maker; no car on GT4 NTSC-U
+
+  - id: asl
+    name: ASL
+    kind: tuner
+    country: jp
+    gt4: 43
+
+  - id: aston-martin
+    name: Aston Martin
+    kind: maker
+    country: gb
+    gt1: l
+    gt2: 2
+    gt3: Aston Martin
+    gt4: 4
+
+  - id: audi
+    name: Audi
+    kind: maker
+    country: de
+    gt2: 3
+    gt3: Audi
+    gt4: 5
+
+  - id: auto-union
+    name: Auto Union
+    kind: maker
+    country: de
+    gt4: 80
+    note: no car on GT4 NTSC-U
+
+  - id: autobianchi
+    name: Autobianchi
+    kind: maker
+    country: it
+    gt4: 53
+
+  - id: bentley
+    name: Bentley
+    kind: maker
+    country: gb
+    gt4: 73
+
+  - id: bmw
+    name: BMW
+    kind: maker
+    country: de
+    gt2: 4
+    gt3: BMW
+    gt4: 6
+
+  - id: buell
+    name: Buell
+    kind: maker
+    country: us
+    gt4: 88
+    note: motorcycle maker; no car on GT4 NTSC-U
+
+  - id: buick
+    name: Buick
+    kind: maker
+    country: us
+    gt4: 58
+
+  - id: cadillac
+    name: Cadillac
+    kind: maker
+    country: us
+    gt4: 50
+
+  - id: callaway
+    name: Callaway
+    kind: tuner
+    country: us
+    gt4: 59
+
+  - id: caterham
+    name: Caterham
+    kind: maker
+    country: gb
+    gt4: 71
+
+  - id: chaparral
+    name: Chaparral
+    kind: maker
+    country: us
+    gt4: 79
+
+  - id: chevrolet
+    name: Chevrolet
+    kind: maker
+    country: us
+    gt1: c
+    gt2: 5
+    gt3: Chevrolet
+    gt4: 7
+
+  - id: chrysler
+    name: Chrysler
+    kind: maker
+    country: us
+    gt3: Chrysler
+    gt4: 8
+
+  - id: citroen
+    name: Citroën
+    kind: maker
+    country: fr
+    gt2: 6
+    gt3: Citroën
+    gt4: 9
+
+  - id: cizeta
+    name: Cizeta
+    kind: maker
+    country: it
+    gt4: 69
+
+  - id: daihatsu
+    name: Daihatsu
+    kind: maker
+    country: jp
+    gt2: 7
+    gt3: Daihatsu
+    gt4: 10
+
+  - id: dmc
+    name: DMC
+    kind: maker
+    country: us
+    gt4: 60
+
+  - id: dodge
+    name: Dodge
+    kind: maker
+    country: us
+    gt1: d
+    gt2: 8
+    gt3: Dodge
+    gt4: 11
+
+  - id: dome
+    name: Dome
+    kind: maker
+    country: jp
+    gt4: 44
+
+  - id: ducati
+    name: Ducati
+    kind: maker
+    country: it
+    gt4: 89
+    note: motorcycle maker; no car on GT4 NTSC-U
+
+  - id: eagle
+    name: Eagle
+    kind: maker
+    country: us
+    gt4: 61
+
+  - id: fiat
+    name: Fiat
+    kind: maker
+    country: it
+    gt2: 9
+    gt3: Fiat
+    gt4: 12
+
+  - id: ford
+    name: Ford
+    kind: maker
+    country: us
+    gt2: 10
+    gt3: Ford
+    gt4: 13
+
+  - id: ford-australia
+    name: Ford Australia
+    kind: maker
+    country: au
+    gt4: 78
+
+  - id: fpv
+    name: FPV
+    kind: tuner
+    parent: ford-australia
+    country: au
+    gt4: 70
+
+  - id: gillet
+    name: Gillet
+    kind: maker
+    country: be
+    gt3: Gillet
+    gt4: 14
+
+  - id: ginetta
+    name: Ginetta
+    kind: maker
+    country: gb
+    gt4: 54
+
+  - id: holden
+    name: Holden
+    kind: maker
+    country: au
+    gt4: 76
+
+  - id: hommell
+    name: Hommell
+    kind: maker
+    country: fr
+    gt4: 65
+
+  - id: honda
+    name: Honda
+    kind: maker
+    country: jp
+    gt1: h
+    gt2: 11
+    gt3: HONDA
+    gt4: 15
+
+  - id: honda-7
+    name: Honda (motorcycles)
+    kind: brand
+    parent: honda
+    country: jp
+    gt4: 90
+    note: GT4 id 90, motorcycle list; no car on GT4 NTSC-U; display name the game's own
+
+  - id: hyundai
+    name: Hyundai
+    kind: maker
+    country: kr
+    gt4: 16
+
+  - id: infiniti
+    name: Infiniti
+    kind: brand
+    parent: nissan
+    country: jp
+    gt4: 45
+    note: GT4 car country says us
+
+  - id: isuzu
+    name: Isuzu
+    kind: maker
+    country: jp
+    gt4: 52
+
+  - id: jaguar
+    name: Jaguar
+    kind: maker
+    country: gb
+    gt2: 13
+    gt3: Jaguar
+    gt4: 17
+
+  - id: jay-leno
+    name: Jay Leno
+    kind: maker
+    country: us
+    gt4: 57
+    note: prize car
+
+  - id: jensen
+    name: Jensen
+    kind: maker
+    country: gb
+    gt4: 66
+
+  - id: kawasaki
+    name: Kawasaki
+    kind: maker
+    country: jp
+    gt4: 83
+    note: motorcycle maker; no car on GT4 NTSC-U
+
+  - id: lancia
+    name: Lancia
+    kind: maker
+    country: it
+    gt2: 14
+    gt3: Lancia
+    gt4: 18
+
+  - id: land-rover
+    name: Land Rover
+    kind: maker
+    country: gb
+    gt4: 75
+
+  - id: lexus
+    name: Lexus
+    kind: brand
+    parent: toyota
+    country: jp
+    gt4: 46
+    note: GT4 car country says us
+
+  - id: lister
+    name: Lister
+    kind: maker
+    country: gb
+    gt2: 16
+    gt3: Lister
+    gt4: 19
+
+  - id: lotus
+    name: Lotus
+    kind: maker
+    country: gb
+    gt2: 17
+    gt3: Lotus
+    gt4: 20
+
+  - id: marcos
+    name: Marcos
+    kind: maker
+    country: gb
+    gt4: 67
+
+  - id: mazda
+    name: Mazda
+    kind: maker
+    country: jp
+    gt1: a
+    gt2: 18
+    gt3: MAZDA
+    gt4: 22
+
+  - id: mercedes-benz
+    name: Mercedes-Benz
+    kind: maker
+    country: de
+    gt2: 19
+    gt3: Mercedes-Benz
+    gt4: 23
+
+  - id: mercury
+    name: Mercury
+    kind: maker
+    country: us
+    gt4: 62
+
+  - id: mg-rover
+    name: MG Rover
+    kind: maker
+    country: gb
+    gt2: 21
+    gt4: 24
+    note: "one MG dealer: GT2 byte 21 (MGF, Rover Minis) and GT4 id 24 (MG TF160, MGF: MG Rover cars only); gt4-rov10001"
+
+  - id: mines
+    name: Mine's
+    kind: tuner
+    country: jp
+    gt3: Mine's
+
+  - id: mini
+    name: Mini
+    kind: maker
+    country: gb
+    gt3: Mini
+    gt4: 47
+    note: GT4 id 47 holds the BMW-era MINI (2002); GT3 mr0001 is the classic Mini Cooper 1.3i; kept apart from mg-rover, no parent
+
+  - id: mitsubishi
+    name: Mitsubishi
+    kind: maker
+    country: jp
+    gt1: m
+    gt2: 22
+    gt3: MITSUBISHI
+    gt4: 25
+
+  - id: moriwaki
+    name: Moriwaki
+    kind: tuner
+    country: jp
+    gt4: 87
+    note: motorcycle tuner; no car on GT4 NTSC-U
+
+  - id: mugen
+    name: Mugen
+    kind: tuner
+    parent: honda
+    country: jp
+    gt3: MUGEN
+
+  - id: mv-agusta
+    name: MV Agusta
+    kind: maker
+    country: it
+    gt4: 85
+    note: motorcycle maker; no car on GT4 NTSC-U
+
+  - id: nike
+    name: Nike
+    kind: brand
+    country: us
+    gt4: 77
+    note: prize car
+
+  - id: nismo
+    name: NISMO
+    kind: tuner
+    parent: nissan
+    country: jp
+    gt3: NISMO
+
+  - id: nissan
+    name: Nissan
+    kind: maker
+    country: jp
+    gt1: "n"
+    gt2: 23
+    gt3: NISSAN
+    gt4: 26
+
+  - id: opel
+    name: Opel
+    kind: maker
+    country: de
+    gt2: 24
+    gt3: Opel
+    gt4: 27
+
+  - id: pagani
+    name: Pagani
+    kind: maker
+    country: it
+    gt3: Pagani
+    gt4: 28
+
+  - id: panoz
+    name: Panoz
+    kind: maker
+    country: us
+    gt3: Panoz
+    gt4: 29
+
+  - id: peugeot
+    name: Peugeot
+    kind: maker
+    country: fr
+    gt2: 25
+    gt3: Peugeot
+    gt4: 30
+
+  - id: plymouth
+    name: Plymouth
+    kind: maker
+    country: us
+    gt2: 26
+    gt4: 51
+
+  - id: polyphony
+    name: Polyphony Digital
+    kind: maker
+    country: jp
+    gt4: 31
+    note: "makes its own cars: GT4 org-0001; GT3 pd0011, pd0012 (their disc names)"
+
+  - id: pontiac
+    name: Pontiac
+    kind: maker
+    country: us
+    gt4: 48
+
+  - id: proto
+    name: Proto Motors
+    kind: maker
+    country: kr
+    gt4: 81
+
+  - id: renault
+    name: Renault
+    kind: maker
+    country: fr
+    gt2: 27
+    gt3: Renault
+    gt4: 32
+
+  - id: ruf
+    name: RUF
+    kind: maker
+    country: de
+    gt2: 28
+    gt3: RUF
+    gt4: 33
+
+  - id: saleen
+    name: Saleen
+    kind: tuner
+    country: us
+    gt4: 55
+
+  - id: scion
+    name: Scion
+    kind: brand
+    parent: toyota
+    country: us
+    gt4: 68
+
+  - id: seat
+    name: SEAT
+    kind: maker
+    country: es
+    gt4: 74
+
+  - id: shelby
+    name: Shelby
+    kind: maker
+    country: us
+    gt2: 29
+    gt3: Shelby
+    gt4: 34
+
+  - id: spoon
+    name: Spoon
+    kind: tuner
+    parent: honda
+    country: jp
+    gt3: Spoon
+
+  - id: spyker
+    name: Spyker
+    kind: maker
+    country: nl
+    gt4: 49
+
+  - id: subaru
+    name: Subaru
+    kind: maker
+    country: jp
+    gt1: s
+    gt2: 30
+    gt3: SUBARU
+    gt4: 35
+
+  - id: suzuki
+    name: Suzuki
+    kind: maker
+    country: jp
+    gt2: 31
+    gt3: SUZUKI
+    gt4: 36
+
+  - id: tickford
+    name: Tickford
+    kind: tuner
+    parent: ford-australia
+    country: au
+    gt3: Tickford
+    gt4: 37
+    note: GT3 Falcon XR8; GT4 files its Falcon under ford-australia
+
+  - id: tommykaira
+    name: Tommykaira
+    kind: tuner
+    country: jp
+    gt2: 32
+    gt3: Tommy kaira
+    gt4: 38
+
+  - id: toms
+    name: TOM'S
+    kind: tuner
+    parent: toyota
+    country: jp
+    gt3: Tom's
+
+  - id: toyota
+    name: Toyota
+    kind: maker
+    country: jp
+    gt1: t
+    gt2: 33
+    gt3: TOYOTA
+    gt4: 39
+
+  - id: trd
+    name: TRD
+    kind: tuner
+    parent: toyota
+    country: jp
+    gt3: TRD
+
+  - id: trickstar
+    name: Trick Star
+    kind: tuner
+    country: jp
+    gt4: 92
+    note: motorcycle tuner; no car on GT4 NTSC-U
+
+  - id: triumph
+    name: Triumph
+    kind: maker
+    country: gb
+    gt4: 63
+
+  - id: tvr
+    name: TVR
+    kind: maker
+    country: gb
+    gt1: v
+    gt2: 34
+    gt3: TVR
+    gt4: 40
+
+  - id: vauxhall
+    name: Vauxhall
+    kind: maker
+    country: gb
+    gt2: 35
+    gt3: Vauxhall
+    gt4: 41
+
+  - id: vector
+    name: Vector
+    kind: maker
+    country: us
+    gt2: 36
+
+  - id: vemac
+    name: Vemac
+    kind: maker
+    country: jp
+    gt4: 56
+    note: no car on GT4 NTSC-U
+
+  - id: venturi
+    name: Venturi
+    kind: maker
+    country: fr
+    gt2: 37
+
+  - id: volkswagen
+    name: Volkswagen
+    kind: maker
+    country: de
+    gt2: 38
+    gt3: Volkswagen
+    gt4: 42
+    note: GT4 cars say de and us
+
+  - id: volvo
+    name: Volvo
+    kind: maker
+    country: se
+    gt4: 64
+
+  - id: yamaha
+    name: Yamaha
+    kind: maker
+    country: jp
+    gt4: 82
+    note: motorcycle maker; no car on GT4 NTSC-U
+
+  - id: yoshimura
+    name: Yoshimura
+    kind: tuner
+    country: jp
+    gt4: 86
+    note: motorcycle tuner; no car on GT4 NTSC-U
+
+  - id: ysppresto
+    name: YSP & Presto
+    kind: tuner
+    parent: yamaha
+    country: jp
+    gt4: 91
+    note: motorcycle team; no car on GT4 NTSC-U

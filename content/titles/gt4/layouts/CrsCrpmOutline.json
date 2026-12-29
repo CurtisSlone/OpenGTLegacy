@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "CrsCrpmOutline",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsCrpmOutline",
+ "fields": [
+  {
+   "name": "points",
+   "at": 0,
+   "ty": "i32",
+   "status": "p",
+   "role": "point count of the closed outline",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_crpm_outline.points"
+  }
+ ]
+}

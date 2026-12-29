@@ -1,0 +1,189 @@
+{
+ "title": "gt2",
+ "name": "TexArcHead",
+ "size": 88,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexArcHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) never read +0..+0xF",
+   "role": "\"@(#)GT-ARC\" + 2 zero bytes",
+   "len": 12
+  },
+  {
+   "name": "version",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) never read +0xC",
+   "role": "version (1)"
+  },
+  {
+   "name": "count",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) never read +0xE (6 fixed in code)",
+   "role": "element count (6)"
+  },
+  {
+   "name": "offset0",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027460 (element 0 always; 3, 4 or 5 by flags): tim = file + offset",
+   "role": "element 0 byte offset",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_head.offset0"
+  },
+  {
+   "name": "size0",
+   "at": 20,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets (the file is loaded whole by slot 90)",
+   "role": "element 0 size"
+  },
+  {
+   "name": "size0_b",
+   "at": 24,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets",
+   "role": "element 0 size (copy)"
+  },
+  {
+   "name": "offset1",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002EAB4 (+0x1C / +0x28): tim = file + offset",
+   "role": "element 1 byte offset",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_head.offset1"
+  },
+  {
+   "name": "size1",
+   "at": 32,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets (the file is loaded whole by slot 90)",
+   "role": "element 1 size"
+  },
+  {
+   "name": "size1_b",
+   "at": 36,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets",
+   "role": "element 1 size (copy)"
+  },
+  {
+   "name": "offset2",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002EAB4 (+0x1C / +0x28): tim = file + offset",
+   "role": "element 2 byte offset",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_head.offset2"
+  },
+  {
+   "name": "size2",
+   "at": 44,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets (the file is loaded whole by slot 90)",
+   "role": "element 2 size"
+  },
+  {
+   "name": "size2_b",
+   "at": 48,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets",
+   "role": "element 2 size (copy)"
+  },
+  {
+   "name": "offset3",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027460 (element 0 always; 3, 4 or 5 by flags): tim = file + offset",
+   "role": "element 3 byte offset",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_head.offset3"
+  },
+  {
+   "name": "size3",
+   "at": 56,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets (the file is loaded whole by slot 90)",
+   "role": "element 3 size"
+  },
+  {
+   "name": "size3_b",
+   "at": 60,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets",
+   "role": "element 3 size (copy)"
+  },
+  {
+   "name": "offset4",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027460 (element 0 always; 3, 4 or 5 by flags): tim = file + offset",
+   "role": "element 4 byte offset",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_head.offset4"
+  },
+  {
+   "name": "size4",
+   "at": 68,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets (the file is loaded whole by slot 90)",
+   "role": "element 4 size"
+  },
+  {
+   "name": "size4_b",
+   "at": 72,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets",
+   "role": "element 4 size (copy)"
+  },
+  {
+   "name": "offset5",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027460 (element 0 always; 3, 4 or 5 by flags): tim = file + offset",
+   "role": "element 5 byte offset",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_head.offset5"
+  },
+  {
+   "name": "size5",
+   "at": 80,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets (the file is loaded whole by slot 90)",
+   "role": "element 5 size"
+  },
+  {
+   "name": "size5_b",
+   "at": 84,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80027460 (elements 0 and 3/4/5 by the .crsinfo night / dusk flags) and 8002EAB4 (elements 1 and 2) read only the offsets",
+   "role": "element 5 size (copy)"
+  }
+ ]
+}

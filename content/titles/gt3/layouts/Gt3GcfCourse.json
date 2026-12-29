@@ -1,0 +1,58 @@
+{
+ "title": "gt3",
+ "name": "Gt3GcfCourse",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GcfCourse",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the course code",
+   "unit": "bytes",
+   "evidence": "GcfCourse",
+   "path": "title.gameconf.gcf_course.name"
+  },
+  {
+   "name": "available",
+   "at": 4,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "1: available",
+   "unit": "",
+   "evidence": "",
+   "path": "title.gameconf.gcf_course.available"
+  },
+  {
+   "name": "unk5",
+   "at": 5,
+   "ty": "i8",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "read only by F_0021D528, which has no callers",
+   "path": ""
+  },
+  {
+   "name": "level",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "arcade level needed",
+   "unit": "",
+   "evidence": "",
+   "path": "title.gameconf.gcf_course.level"
+  },
+  {
+   "name": "length",
+   "at": 8,
+   "ty": "i32",
+   "status": "p",
+   "role": "course length shown (convertDistance)",
+   "unit": "",
+   "evidence": "ArcadeControl::createCourseInfo",
+   "path": "title.gameconf.gcf_course.length"
+  }
+ ]
+}

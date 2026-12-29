@@ -1,0 +1,8 @@
+# What every event of this league takes, unless its page or its own file says otherwise.
+version: 1
+format: series
+entry:
+  car_kind: road
+opponents:
+  level: b
+part_tier: 0

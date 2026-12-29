@@ -1,0 +1,1516 @@
+{
+ "title": "gt3",
+ "name": "Gt3Event",
+ "size": 504,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Event",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "event label",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.event.id"
+  },
+  {
+   "name": "course",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "course row (table 34)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.event.course"
+  },
+  {
+   "name": "entry_0",
+   "at": 16,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_0",
+   "len": 8
+  },
+  {
+   "name": "entry_1",
+   "at": 24,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_1",
+   "len": 8
+  },
+  {
+   "name": "entry_2",
+   "at": 32,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_2",
+   "len": 8
+  },
+  {
+   "name": "entry_3",
+   "at": 40,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_3",
+   "len": 8
+  },
+  {
+   "name": "entry_4",
+   "at": 48,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_4",
+   "len": 8
+  },
+  {
+   "name": "entry_5",
+   "at": 56,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_5",
+   "len": 8
+  },
+  {
+   "name": "entry_6",
+   "at": 64,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_6",
+   "len": 8
+  },
+  {
+   "name": "entry_7",
+   "at": 72,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_7",
+   "len": 8
+  },
+  {
+   "name": "entry_8",
+   "at": 80,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_8",
+   "len": 8
+  },
+  {
+   "name": "entry_9",
+   "at": 88,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_9",
+   "len": 8
+  },
+  {
+   "name": "entry_10",
+   "at": 96,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_10",
+   "len": 8
+  },
+  {
+   "name": "entry_11",
+   "at": 104,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_11",
+   "len": 8
+  },
+  {
+   "name": "entry_12",
+   "at": 112,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_12",
+   "len": 8
+  },
+  {
+   "name": "entry_13",
+   "at": 120,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_13",
+   "len": 8
+  },
+  {
+   "name": "entry_14",
+   "at": 128,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_14",
+   "len": 8
+  },
+  {
+   "name": "entry_15",
+   "at": 136,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_15",
+   "len": 8
+  },
+  {
+   "name": "entry_16",
+   "at": 144,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_16",
+   "len": 8
+  },
+  {
+   "name": "entry_17",
+   "at": 152,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_17",
+   "len": 8
+  },
+  {
+   "name": "entry_18",
+   "at": 160,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_18",
+   "len": 8
+  },
+  {
+   "name": "entry_19",
+   "at": 168,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_19",
+   "len": 8
+  },
+  {
+   "name": "entry_20",
+   "at": 176,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_20",
+   "len": 8
+  },
+  {
+   "name": "entry_21",
+   "at": 184,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_21",
+   "len": 8
+  },
+  {
+   "name": "entry_22",
+   "at": 192,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_22",
+   "len": 8
+  },
+  {
+   "name": "entry_23",
+   "at": 200,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_23",
+   "len": 8
+  },
+  {
+   "name": "entry_24",
+   "at": 208,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_24",
+   "len": 8
+  },
+  {
+   "name": "entry_25",
+   "at": 216,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_25",
+   "len": 8
+  },
+  {
+   "name": "entry_26",
+   "at": 224,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_26",
+   "len": 8
+  },
+  {
+   "name": "entry_27",
+   "at": 232,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_27",
+   "len": 8
+  },
+  {
+   "name": "entry_28",
+   "at": 240,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_28",
+   "len": 8
+  },
+  {
+   "name": "entry_29",
+   "at": 248,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_29",
+   "len": 8
+  },
+  {
+   "name": "entry_30",
+   "at": 256,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_30",
+   "len": 8
+  },
+  {
+   "name": "entry_31",
+   "at": 264,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "entry car (table 31); \"-\" ends",
+   "unit": "",
+   "evidence": "RaceDataBase::getEntryCar",
+   "path": "title.paramdb.event.entry_31",
+   "len": 8
+  },
+  {
+   "name": "entry_color_0",
+   "at": 272,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_0"
+  },
+  {
+   "name": "entry_color_1",
+   "at": 276,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_1"
+  },
+  {
+   "name": "entry_color_2",
+   "at": 280,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_2"
+  },
+  {
+   "name": "entry_color_3",
+   "at": 284,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_3"
+  },
+  {
+   "name": "entry_color_4",
+   "at": 288,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_4"
+  },
+  {
+   "name": "entry_color_5",
+   "at": 292,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_5"
+  },
+  {
+   "name": "entry_color_6",
+   "at": 296,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_6"
+  },
+  {
+   "name": "entry_color_7",
+   "at": 300,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_7"
+  },
+  {
+   "name": "entry_color_8",
+   "at": 304,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_8"
+  },
+  {
+   "name": "entry_color_9",
+   "at": 308,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_9"
+  },
+  {
+   "name": "entry_color_10",
+   "at": 312,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_10"
+  },
+  {
+   "name": "entry_color_11",
+   "at": 316,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_11"
+  },
+  {
+   "name": "entry_color_12",
+   "at": 320,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_12"
+  },
+  {
+   "name": "entry_color_13",
+   "at": 324,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_13"
+  },
+  {
+   "name": "entry_color_14",
+   "at": 328,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_14"
+  },
+  {
+   "name": "entry_color_15",
+   "at": 332,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_15"
+  },
+  {
+   "name": "entry_color_16",
+   "at": 336,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_16"
+  },
+  {
+   "name": "entry_color_17",
+   "at": 340,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_17"
+  },
+  {
+   "name": "entry_color_18",
+   "at": 344,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_18"
+  },
+  {
+   "name": "entry_color_19",
+   "at": 348,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_19"
+  },
+  {
+   "name": "entry_color_20",
+   "at": 352,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_20"
+  },
+  {
+   "name": "entry_color_21",
+   "at": 356,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_21"
+  },
+  {
+   "name": "entry_color_22",
+   "at": 360,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_22"
+  },
+  {
+   "name": "entry_color_23",
+   "at": 364,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_23"
+  },
+  {
+   "name": "entry_color_24",
+   "at": 368,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_24"
+  },
+  {
+   "name": "entry_color_25",
+   "at": 372,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_25"
+  },
+  {
+   "name": "entry_color_26",
+   "at": 376,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_26"
+  },
+  {
+   "name": "entry_color_27",
+   "at": 380,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_27"
+  },
+  {
+   "name": "entry_color_28",
+   "at": 384,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_28"
+  },
+  {
+   "name": "entry_color_29",
+   "at": 388,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_29"
+  },
+  {
+   "name": "entry_color_30",
+   "at": 392,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_30"
+  },
+  {
+   "name": "entry_color_31",
+   "at": 396,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "carcolor id, -1 = chosen at start",
+   "unit": "",
+   "evidence": "getEntryColor",
+   "path": "title.paramdb.event.entry_color_31"
+  },
+  {
+   "name": "regulation",
+   "at": 400,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "regulation row (table 33) or \"-\"",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.event.regulation"
+  },
+  {
+   "name": "launch_speed",
+   "at": 408,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rolling / flying start speed",
+   "unit": "km/h",
+   "evidence": "RaceRuleOptions (T326)",
+   "path": "title.paramdb.event.launch_speed"
+  },
+  {
+   "name": "laps",
+   "at": 409,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "laps (machine tests: the test)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.laps"
+  },
+  {
+   "name": "license_type",
+   "at": 410,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "licence test kind",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.license_type"
+  },
+  {
+   "name": "need_license",
+   "at": 411,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "required licence",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.need_license",
+   "enum": {
+    "0": "none",
+    "1": "B",
+    "2": "A",
+    "3": "IB",
+    "4": "IA",
+    "5": "S",
+    "6": "R"
+   }
+  },
+  {
+   "name": "enemy_mu_front_0",
+   "at": 412,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "AI front axle grip % by drive class (0 = 100)",
+   "unit": "%",
+   "evidence": "CarDynamics_init driver 2",
+   "path": "title.paramdb.event.enemy_mu_front_0"
+  },
+  {
+   "name": "enemy_mu_front_1",
+   "at": 413,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "AI front axle grip % by drive class (0 = 100)",
+   "unit": "%",
+   "evidence": "CarDynamics_init driver 2",
+   "path": "title.paramdb.event.enemy_mu_front_1"
+  },
+  {
+   "name": "enemy_mu_front_2",
+   "at": 414,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "AI front axle grip % by drive class (0 = 100)",
+   "unit": "%",
+   "evidence": "CarDynamics_init driver 2",
+   "path": "title.paramdb.event.enemy_mu_front_2"
+  },
+  {
+   "name": "enemy_mu_front_3",
+   "at": 415,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "AI front axle grip % by drive class (0 = 100)",
+   "unit": "%",
+   "evidence": "CarDynamics_init driver 2",
+   "path": "title.paramdb.event.enemy_mu_front_3"
+  },
+  {
+   "name": "enemy_mu_rear_0",
+   "at": 416,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "AI rear axle grip % by drive class",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.event.enemy_mu_rear_0"
+  },
+  {
+   "name": "enemy_mu_rear_1",
+   "at": 417,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "AI rear axle grip % by drive class",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.event.enemy_mu_rear_1"
+  },
+  {
+   "name": "enemy_mu_rear_2",
+   "at": 418,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "AI rear axle grip % by drive class",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.event.enemy_mu_rear_2"
+  },
+  {
+   "name": "enemy_mu_rear_3",
+   "at": 419,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "AI rear axle grip % by drive class",
+   "unit": "%",
+   "evidence": "",
+   "path": "title.paramdb.event.enemy_mu_rear_3"
+  },
+  {
+   "name": "enemy_skill_a_0",
+   "at": 420,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_a_0"
+  },
+  {
+   "name": "enemy_skill_a_1",
+   "at": 421,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_a_1"
+  },
+  {
+   "name": "enemy_skill_a_2",
+   "at": 422,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_a_2"
+  },
+  {
+   "name": "enemy_skill_a_3",
+   "at": 423,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_a_3"
+  },
+  {
+   "name": "enemy_skill_b_0",
+   "at": 424,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_b_0"
+  },
+  {
+   "name": "enemy_skill_b_1",
+   "at": 425,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_b_1"
+  },
+  {
+   "name": "enemy_skill_b_2",
+   "at": 426,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_b_2"
+  },
+  {
+   "name": "enemy_skill_b_3",
+   "at": 427,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_b_3"
+  },
+  {
+   "name": "enemy_skill_c_0",
+   "at": 428,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_c_0"
+  },
+  {
+   "name": "enemy_skill_c_1",
+   "at": 429,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_c_1"
+  },
+  {
+   "name": "enemy_skill_c_2",
+   "at": 430,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_c_2"
+  },
+  {
+   "name": "enemy_skill_c_3",
+   "at": 431,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_c_3"
+  },
+  {
+   "name": "enemy_skill_c2_0",
+   "at": 432,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_c2_0"
+  },
+  {
+   "name": "enemy_skill_c2_1",
+   "at": 433,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_c2_1"
+  },
+  {
+   "name": "enemy_skill_c2_2",
+   "at": 434,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_c2_2"
+  },
+  {
+   "name": "enemy_skill_c2_3",
+   "at": 435,
+   "ty": "u8",
+   "status": "p",
+   "role": "AI skill by drive class",
+   "unit": "%",
+   "evidence": "RaceEvent names (game getters)",
+   "path": "title.paramdb.event.enemy_skill_c2_3"
+  },
+  {
+   "name": "enemy_dt_master",
+   "at": 436,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.enemy_dt_master"
+  },
+  {
+   "name": "entry_count",
+   "at": 437,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.entry_count"
+  },
+  {
+   "name": "enemy_boost_type",
+   "at": 438,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.enemy_boost_type"
+  },
+  {
+   "name": "fast_restrain_max",
+   "at": 439,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.fast_restrain_max"
+  },
+  {
+   "name": "fast_restrain_t1",
+   "at": 440,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.fast_restrain_t1"
+  },
+  {
+   "name": "fast_restrain_t2",
+   "at": 441,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.fast_restrain_t2"
+  },
+  {
+   "name": "slow_boost_t1",
+   "at": 442,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.slow_boost_t1"
+  },
+  {
+   "name": "slow_boost_t2",
+   "at": 443,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.slow_boost_t2"
+  },
+  {
+   "name": "slow_boost_max",
+   "at": 444,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.slow_boost_max"
+  },
+  {
+   "name": "tw_max_wear",
+   "at": 445,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.tw_max_wear"
+  },
+  {
+   "name": "tw_max_grip_down",
+   "at": 446,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.tw_max_grip_down"
+  },
+  {
+   "name": "tw_pit_grip_down",
+   "at": 447,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.tw_pit_grip_down"
+  },
+  {
+   "name": "tw_initial_wear",
+   "at": 448,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.tw_initial_wear"
+  },
+  {
+   "name": "tw_initial_grip_down",
+   "at": 449,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.tw_initial_grip_down"
+  },
+  {
+   "name": "tw_terminal_wear",
+   "at": 450,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.tw_terminal_wear"
+  },
+  {
+   "name": "tw_terminal_grip_down",
+   "at": 451,
+   "ty": "u8",
+   "status": "p",
+   "role": "race rule (name from the game getters)",
+   "unit": "",
+   "evidence": "RaceEvent (T484)",
+   "path": "title.paramdb.event.tw_terminal_grip_down"
+  },
+  {
+   "name": "gold_min",
+   "at": 452,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "target time",
+   "unit": "min",
+   "evidence": "getGoldTime",
+   "path": "title.paramdb.event.gold_min"
+  },
+  {
+   "name": "gold_sec",
+   "at": 453,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "s",
+   "evidence": "",
+   "path": "title.paramdb.event.gold_sec"
+  },
+  {
+   "name": "gold_ms",
+   "at": 454,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "ms",
+   "evidence": "",
+   "path": "title.paramdb.event.gold_ms"
+  },
+  {
+   "name": "silver_min",
+   "at": 456,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "target time",
+   "unit": "min",
+   "evidence": "getGoldTime",
+   "path": "title.paramdb.event.silver_min"
+  },
+  {
+   "name": "silver_sec",
+   "at": 457,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "s",
+   "evidence": "",
+   "path": "title.paramdb.event.silver_sec"
+  },
+  {
+   "name": "silver_ms",
+   "at": 458,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "ms",
+   "evidence": "",
+   "path": "title.paramdb.event.silver_ms"
+  },
+  {
+   "name": "bronze_min",
+   "at": 460,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "target time",
+   "unit": "min",
+   "evidence": "getGoldTime",
+   "path": "title.paramdb.event.bronze_min"
+  },
+  {
+   "name": "bronze_sec",
+   "at": 461,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "s",
+   "evidence": "",
+   "path": "title.paramdb.event.bronze_sec"
+  },
+  {
+   "name": "bronze_ms",
+   "at": 462,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "ms",
+   "evidence": "",
+   "path": "title.paramdb.event.bronze_ms"
+  },
+  {
+   "name": "unused_1d0",
+   "at": 464,
+   "ty": "u16",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "RaceEvent.unk_1D0",
+   "path": ""
+  },
+  {
+   "name": "need_tire",
+   "at": 466,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "tire rule (9 = dirt only)",
+   "unit": "",
+   "evidence": "getNeedTire",
+   "path": "title.paramdb.event.need_tire"
+  },
+  {
+   "name": "trophy",
+   "at": 467,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "trophy / result class",
+   "unit": "",
+   "evidence": "getTrophyType",
+   "path": "title.paramdb.event.trophy"
+  },
+  {
+   "name": "prize_0",
+   "at": 468,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize by place",
+   "unit": "credits",
+   "evidence": "getPrize x 100",
+   "path": "title.paramdb.event.prize_0",
+   "scale": 100.0
+  },
+  {
+   "name": "prize_1",
+   "at": 470,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize by place",
+   "unit": "credits",
+   "evidence": "getPrize x 100",
+   "path": "title.paramdb.event.prize_1",
+   "scale": 100.0
+  },
+  {
+   "name": "prize_2",
+   "at": 472,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize by place",
+   "unit": "credits",
+   "evidence": "getPrize x 100",
+   "path": "title.paramdb.event.prize_2",
+   "scale": 100.0
+  },
+  {
+   "name": "prize_3",
+   "at": 474,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize by place",
+   "unit": "credits",
+   "evidence": "getPrize x 100",
+   "path": "title.paramdb.event.prize_3",
+   "scale": 100.0
+  },
+  {
+   "name": "prize_4",
+   "at": 476,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize by place",
+   "unit": "credits",
+   "evidence": "getPrize x 100",
+   "path": "title.paramdb.event.prize_4",
+   "scale": 100.0
+  },
+  {
+   "name": "prize_5",
+   "at": 478,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize by place",
+   "unit": "credits",
+   "evidence": "getPrize x 100",
+   "path": "title.paramdb.event.prize_5",
+   "scale": 100.0
+  },
+  {
+   "name": "tw_good_wear",
+   "at": 480,
+   "ty": "u8",
+   "status": "p",
+   "role": "tire wear rule",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.tw_good_wear"
+  },
+  {
+   "name": "tw_good_grip_down",
+   "at": 481,
+   "ty": "u8",
+   "status": "p",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.tw_good_grip_down"
+  },
+  {
+   "name": "bonus",
+   "at": 482,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "championship bonus",
+   "unit": "credits",
+   "evidence": "x 100",
+   "path": "title.paramdb.event.bonus",
+   "scale": 100.0
+  },
+  {
+   "name": "limit_time",
+   "at": 484,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "time limit",
+   "unit": "min",
+   "evidence": "",
+   "path": "title.paramdb.event.limit_time"
+  },
+  {
+   "name": "difficulty",
+   "at": 485,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "league",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.difficulty"
+  },
+  {
+   "name": "launch_point",
+   "at": 486,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "flying start distance (negative = before the line)",
+   "unit": "m",
+   "evidence": "RaceRuleOptions",
+   "path": "title.paramdb.event.launch_point"
+  },
+  {
+   "name": "race_mode",
+   "at": 488,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "racemode.db row",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.race_mode",
+   "len": 8
+  },
+  {
+   "name": "name",
+   "at": 496,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "event name (paramstr)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.name"
+  },
+  {
+   "name": "countdown",
+   "at": 498,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "countdown seconds",
+   "unit": "s",
+   "evidence": "",
+   "path": "title.paramdb.event.countdown"
+  },
+  {
+   "name": "start_action",
+   "at": 499,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "start",
+   "unit": "",
+   "evidence": "updateStartAndTimer",
+   "path": "title.paramdb.event.start_action",
+   "enum": {
+    "0": "record countdown",
+    "1": "count 4",
+    "2": "count 10",
+    "3": "no countdown (rolling)"
+   }
+  },
+  {
+   "name": "need_tuning",
+   "at": 500,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "car class rule",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.need_tuning",
+   "enum": {
+    "0": "any",
+    "1": "race or rally",
+    "2": "tuned",
+    "3": "normal"
+   }
+  },
+  {
+   "name": "need_aspiration",
+   "at": 501,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.need_aspiration",
+   "enum": {
+    "0": "any",
+    "1": "NA",
+    "2": "turbo"
+   }
+  },
+  {
+   "name": "need_drivetrain",
+   "at": 502,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.event.need_drivetrain",
+   "enum": {
+    "0": "any",
+    "1": "FF",
+    "2": "FR",
+    "3": "4WD",
+    "4": "MR",
+    "5": "RR"
+   }
+  },
+  {
+   "name": "pad",
+   "at": 503,
+   "ty": "u8",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the last field",
+   "path": ""
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t32"
+ ]
+}

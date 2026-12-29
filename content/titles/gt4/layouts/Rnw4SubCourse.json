@@ -1,0 +1,104 @@
+{
+ "title": "gt4",
+ "name": "Rnw4SubCourse",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4SubCourse",
+ "fields": [
+  {
+   "name": "start_v",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "start V",
+   "evidence": "RaceCourse__getStartVCoord",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_sub_course.start_v"
+  },
+  {
+   "name": "goal_v",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "goal V",
+   "evidence": "RaceCourse__getGoalVCoord",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_sub_course.goal_v"
+  },
+  {
+   "name": "checkpoint_sets",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "checkpoint set count",
+   "evidence": "GT4Course__RunwayData__checkPointCount (+8); 003E6D00",
+   "path": "title.gt4.runway.rnw4_sub_course.checkpoint_sets"
+  },
+  {
+   "name": "word_0a",
+   "at": 10,
+   "ty": "u16",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "census"
+  },
+  {
+   "name": "gadgets",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "gadget placement count",
+   "evidence": "00395B60 (+0xC)",
+   "path": "title.gt4.runway.rnw4_sub_course.gadgets"
+  },
+  {
+   "name": "section_stops",
+   "at": 14,
+   "ty": "u16",
+   "status": "p",
+   "role": "section stop count",
+   "evidence": "RaceCourse__getSectionStopCount (+0xE)",
+   "path": "title.gt4.runway.rnw4_sub_course.section_stops"
+  },
+  {
+   "name": "points",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of 16-byte points (x, y, z, w)",
+   "evidence": "00395380; 003E6D00 relocates",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_sub_course.points"
+  },
+  {
+   "name": "checkpoints",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the checkpoint sets",
+   "evidence": "GT4Course__RunwayData__checkPointCount (+0x14)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_sub_course.checkpoints"
+  },
+  {
+   "name": "grid",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the grid slots",
+   "evidence": "00395228 / 003952C0 (+0x18)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_sub_course.grid"
+  },
+  {
+   "name": "gadget_list",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the gadget placements",
+   "evidence": "00395B60 (+0x1C)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_sub_course.gadget_list"
+  }
+ ],
+ "note": "license / mission parts of a course (RaceCourse::setSectionNumber picks one)"
+}

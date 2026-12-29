@@ -1,0 +1,28 @@
+{
+ "title": "gt4",
+ "name": "SpecdbGtdbByteCode",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbGtdbByteCode",
+ "fields": [
+  {
+   "name": "byte",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "the byte a code of up to 8 bits stands for",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "path": "title.gt4.specdb.specdb_gtdb_byte_code.byte"
+  },
+  {
+   "name": "bits",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "the code length (0: a longer code)",
+   "evidence": "GT4 Revisited database.md:7-31 (GTDB); every one of the 78 non-empty .dbt files frames exactly (header, index, dictionary, plain rows, packed rows to the end)",
+   "unit": "bits",
+   "path": "title.gt4.specdb.specdb_gtdb_byte_code.bits"
+  }
+ ],
+ "note": "256 entries indexed by the next 8 stream bits"
+}

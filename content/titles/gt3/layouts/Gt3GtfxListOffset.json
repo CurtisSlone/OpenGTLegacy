@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtfxListOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtfxListOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "lamp list of node i: offset from the GTFX header (0 = no lamps)",
+   "unit": "bytes",
+   "evidence": "Rev course.md \"GTFX\" (facts only); gt3-decomp T195 course_submit_flares",
+   "path": "title.course.gtfx_list_offset.offset"
+  }
+ ]
+}

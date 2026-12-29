@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "ProgNoteVolumeEntry",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgNoteVolumeEntry",
+ "fields": [
+  {
+   "name": "v",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "D_8008FDFC (128 entries): the SEQG note velocity curve (pass 3, P3.2: key velocity into the volume curve)",
+   "role": "volume for a velocity",
+   "path": "title.program.prog_note_volume_entry.v"
+  }
+ ]
+}

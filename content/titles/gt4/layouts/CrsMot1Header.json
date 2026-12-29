@@ -1,0 +1,89 @@
+{
+ "title": "gt4",
+ "name": "CrsMot1Header",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsMot1Header",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'Mot1'",
+   "evidence": "00427698 (Mot1 relocate)",
+   "path": "title.gt4.course.crs_mot1_header.tag"
+  },
+  {
+   "name": "load_base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load base (0 on disc)",
+   "evidence": "00427698 (Mot1 relocate)",
+   "unit": "address",
+   "path": "title.gt4.course.crs_mot1_header.load_base"
+  },
+  {
+   "name": "zero_08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "zero_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "clips",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the clips",
+   "evidence": "00427698 (Mot1 relocate) (+0x10)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_mot1_header.clips"
+  },
+  {
+   "name": "clips_n",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "clip count",
+   "evidence": "00427698 (Mot1 relocate) (lhu +0x14)",
+   "path": "title.gt4.course.crs_mot1_header.clips_n"
+  },
+  {
+   "name": "motions_n",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "motion count",
+   "evidence": "00427698 (Mot1 relocate) (lhu +0x16)",
+   "path": "title.gt4.course.crs_mot1_header.motions_n"
+  },
+  {
+   "name": "word_18",
+   "at": 24,
+   "ty": "u32",
+   "status": "open",
+   "role": "an offset-like word (not relocated)",
+   "evidence": "census"
+  },
+  {
+   "name": "motions",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the 12-byte motions",
+   "evidence": "00427698 (Mot1 relocate) (+0x1C)",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_mot1_header.motions"
+  }
+ ]
+}

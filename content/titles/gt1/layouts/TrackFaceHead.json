@@ -1,0 +1,176 @@
+{
+ "title": "gt1",
+ "name": "TrackFaceHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackFaceHead",
+ "fields": [
+  {
+   "name": "v0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "16 track draw routines 80010180..",
+   "role": "vertex index 0",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.gt1.track_face_head.v0"
+  },
+  {
+   "name": "v1",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "as v0",
+   "role": "vertex index 1",
+   "bits": [
+    9,
+    9
+   ],
+   "path": "title.gt1.track_face_head.v1"
+  },
+  {
+   "name": "v2",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "as v0",
+   "role": "vertex index 2",
+   "bits": [
+    18,
+    9
+   ],
+   "path": "title.gt1.track_face_head.v2"
+  },
+  {
+   "name": "ot_bias",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "(w0 >> 23) & 0x30 added to the OT index",
+   "role": "sort bias",
+   "bits": [
+    27,
+    2
+   ],
+   "path": "title.gt1.track_face_head.sort"
+  },
+  {
+   "name": "b29",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no test of bit 29 in GTMAIN (track routines, collision, scans: lui 0x2000 masks all GPU packet codes, srl 29, sll 2 + sign, byte-3 & 0x20); set on 69 %",
+   "role": "build-tool mark",
+   "bits": [
+    29,
+    1
+   ]
+  },
+  {
+   "name": "quad_bit",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "GT2 tro decode_face bit 30 (quad); GT1 reader not cited",
+   "role": "quad flag",
+   "bits": [
+    30,
+    1
+   ],
+   "path": "title.gt1.track_face_head.quad_bit"
+  },
+  {
+   "name": "cull",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "track routines",
+   "role": "back faces culled",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.gt1.track_face_head.cull"
+  },
+  {
+   "name": "v3_or_x",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "quad 4th index (GT2 same)",
+   "role": "vertex index 3",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.gt1.track_face_head.v3_or_x"
+  },
+  {
+   "name": "texture",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "texture table index (GT2 same; importer)",
+   "role": "texture entry",
+   "bits": [
+    9,
+    14
+   ],
+   "path": "title.gt1.track_face_head.texture"
+  },
+  {
+   "name": "shade",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "GT2 shade class",
+   "role": "shade class",
+   "bits": [
+    23,
+    2
+   ],
+   "path": "title.gt1.track_face_head.shade"
+  },
+  {
+   "name": "zone",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "GT2 zone",
+   "role": "zone",
+   "bits": [
+    25,
+    2
+   ],
+   "path": "title.gt1.track_face_head.zone"
+  },
+  {
+   "name": "no_depth_cue",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "track routines: w1 & 0x08000000 -> IR0 = 0",
+   "role": "skips the night depth cue",
+   "bits": [
+    27,
+    1
+   ],
+   "path": "title.gt1.track_face_head.no_depth_cue"
+  },
+  {
+   "name": "surface",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "GT2 surface code",
+   "role": "surface",
+   "bits": [
+    28,
+    4
+   ],
+   "path": "title.gt1.track_face_head.surface"
+  }
+ ]
+}

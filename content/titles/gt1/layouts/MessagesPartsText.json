@@ -1,0 +1,528 @@
+{
+ "title": "gt1",
+ "name": "MessagesPartsText",
+ "size": 2393,
+ "samples": "$GTL_SAMPLES/gt1/samples/MessagesPartsText",
+ "fields": [
+  {
+   "name": "text_0000",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 800105BC, GTMENU 80015244 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"Engine Balance Adjustment\" (lang 0)",
+   "len": 29,
+   "path": "title.text.messages_parts_text.text_0000"
+  },
+  {
+   "name": "text_001d",
+   "at": 29,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80014F48 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"Brake Controller\" (lang 0)",
+   "len": 24,
+   "path": "title.text.messages_parts_text.text_001d"
+  },
+  {
+   "name": "text_0035",
+   "at": 53,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80015338 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"Displacement Increase\" (lang 0)",
+   "len": 34,
+   "path": "title.text.messages_parts_text.text_0035"
+  },
+  {
+   "name": "text_0057",
+   "at": 87,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 800151E4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"Intake/Exhaust Port Polish\" (lang 0)",
+   "len": 29,
+   "path": "title.text.messages_parts_text.text_0057"
+  },
+  {
+   "name": "text_0074",
+   "at": 116,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80014164, GTMENU 800274CC (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"Checking Memory Card\u0085\" (lang 0)",
+   "len": 28,
+   "path": "title.text.messages_parts_text.text_0074"
+  },
+  {
+   "name": "text_0090",
+   "at": 144,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 80022C10 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 8 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Day %4d\" (lang 0)",
+   "len": 46,
+   "path": "title.text.messages_parts_text.text_0090"
+  },
+  {
+   "name": "text_00be",
+   "at": 190,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 800286CC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"CHAMPIONSHIP INFO\" (lang 0)",
+   "len": 28,
+   "path": "title.text.messages_parts_text.text_00be"
+  },
+  {
+   "name": "text_00da",
+   "at": 218,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80028720 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"- Courses -\" (lang 0)",
+   "len": 17,
+   "path": "title.text.messages_parts_text.text_00da"
+  },
+  {
+   "name": "text_00eb",
+   "at": 235,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80028800 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"- P.P. Bonus -\" (lang 0)",
+   "len": 22,
+   "path": "title.text.messages_parts_text.text_00eb"
+  },
+  {
+   "name": "text_0101",
+   "at": 257,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80028870 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"- Champion Bonus -\" (lang 0)",
+   "len": 22,
+   "path": "title.text.messages_parts_text.text_0101"
+  },
+  {
+   "name": "text_0117",
+   "at": 279,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 800288D0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"- Race Bonus -\" (lang 0)",
+   "len": 20,
+   "path": "title.text.messages_parts_text.text_0117"
+  },
+  {
+   "name": "text_012b",
+   "at": 299,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80014F28 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"Brakes\" (lang 0)",
+   "len": 8,
+   "path": "title.text.messages_parts_text.text_012b"
+  },
+  {
+   "name": "text_0133",
+   "at": 307,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001528C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"NA Tuning\" (lang 0)",
+   "len": 15,
+   "path": "title.text.messages_parts_text.text_0133"
+  },
+  {
+   "name": "text_0142",
+   "at": 322,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 8001510C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Clutch\" (lang 0)",
+   "len": 38,
+   "path": "title.text.messages_parts_text.text_0142"
+  },
+  {
+   "name": "text_0168",
+   "at": 360,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 800152DC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"Turbines\" (lang 0)",
+   "len": 15,
+   "path": "title.text.messages_parts_text.text_0168"
+  },
+  {
+   "name": "text_0177",
+   "at": 375,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 80014F90 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 4 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Suspension\" (lang 0)",
+   "len": 56,
+   "path": "title.text.messages_parts_text.text_0177"
+  },
+  {
+   "name": "text_01af",
+   "at": 431,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80015380 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"Tires\" (lang 0)",
+   "len": 11,
+   "path": "title.text.messages_parts_text.text_01af"
+  },
+  {
+   "name": "text_01ba",
+   "at": 442,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001ED30 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"LENGTH\" (lang 0)",
+   "len": 10,
+   "path": "title.text.messages_parts_text.text_01ba"
+  },
+  {
+   "name": "text_01c4",
+   "at": 452,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001ED48 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"WIDTH\" (lang 0)",
+   "len": 10,
+   "path": "title.text.messages_parts_text.text_01c4"
+  },
+  {
+   "name": "text_01ce",
+   "at": 462,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001ED60 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"HEIGHT\" (lang 0)",
+   "len": 8,
+   "path": "title.text.messages_parts_text.text_01ce"
+  },
+  {
+   "name": "text_01d6",
+   "at": 470,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001ED78 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"TREAD.F\" (lang 0)",
+   "len": 15,
+   "path": "title.text.messages_parts_text.text_01d6"
+  },
+  {
+   "name": "text_01e5",
+   "at": 485,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001ED90 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"TREAD.R\" (lang 0)",
+   "len": 17,
+   "path": "title.text.messages_parts_text.text_01e5"
+  },
+  {
+   "name": "text_01f6",
+   "at": 502,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001EDA8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"WHEELBASE\" (lang 0)",
+   "len": 12,
+   "path": "title.text.messages_parts_text.text_01f6"
+  },
+  {
+   "name": "text_0202",
+   "at": 514,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001EDC0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"CURB WEIGHT\" (lang 0)",
+   "len": 12,
+   "path": "title.text.messages_parts_text.text_0202"
+  },
+  {
+   "name": "text_020e",
+   "at": 526,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001EDD8 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"POWER\" (lang 0)",
+   "len": 10,
+   "path": "title.text.messages_parts_text.text_020e"
+  },
+  {
+   "name": "text_0218",
+   "at": 536,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001EDF0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"TORQUE\" (lang 0)",
+   "len": 14,
+   "path": "title.text.messages_parts_text.text_0218"
+  },
+  {
+   "name": "text_0226",
+   "at": 550,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001EE08 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"FRONT SUSPENSION\" (lang 0)",
+   "len": 17,
+   "path": "title.text.messages_parts_text.text_0226"
+  },
+  {
+   "name": "text_0237",
+   "at": 567,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001EE20 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"REAR SUSPENSION\" (lang 0)",
+   "len": 17,
+   "path": "title.text.messages_parts_text.text_0237"
+  },
+  {
+   "name": "text_0248",
+   "at": 584,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001EE38 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"FRONT TIRE\" (lang 0)",
+   "len": 14,
+   "path": "title.text.messages_parts_text.text_0248"
+  },
+  {
+   "name": "text_0256",
+   "at": 598,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001EE50 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"REAR TIRE\" (lang 0)",
+   "len": 14,
+   "path": "title.text.messages_parts_text.text_0256"
+  },
+  {
+   "name": "text_0264",
+   "at": 612,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001EE68 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"DISPLACEMENT\" (lang 0)",
+   "len": 13,
+   "path": "title.text.messages_parts_text.text_0264"
+  },
+  {
+   "name": "text_0271",
+   "at": 625,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 8001EE80 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"ENGINE TYPE\" (lang 0)",
+   "len": 14,
+   "path": "title.text.messages_parts_text.text_0271"
+  },
+  {
+   "name": "text_027f",
+   "at": 639,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 8001EE98 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 6 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"ASPIRATION\" (lang 0)",
+   "len": 56,
+   "path": "title.text.messages_parts_text.text_027f"
+  },
+  {
+   "name": "text_02b7",
+   "at": 695,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 800161A4, GTMENU 800161B4 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"PRICE:\" (lang 0)",
+   "len": 8,
+   "path": "title.text.messages_parts_text.text_02b7"
+  },
+  {
+   "name": "text_02bf",
+   "at": 703,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 80016264 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 17 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"DRIVETRAIN\" (lang 0)",
+   "len": 452,
+   "path": "title.text.messages_parts_text.text_02bf"
+  },
+  {
+   "name": "text_0483",
+   "at": 1155,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 800189E4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Try Loading from Another Memory Card?\" (lang 0)",
+   "len": 79,
+   "path": "title.text.messages_parts_text.text_0483"
+  },
+  {
+   "name": "text_04d2",
+   "at": 1234,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80018A58 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"YES\" (lang 0)",
+   "len": 4,
+   "path": "title.text.messages_parts_text.text_04d2"
+  },
+  {
+   "name": "text_04d6",
+   "at": 1238,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80018A5C, GTMENU 80018BEC (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"EXIT\" (lang 0)",
+   "len": 8,
+   "path": "title.text.messages_parts_text.text_04d6"
+  },
+  {
+   "name": "text_04de",
+   "at": 1246,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80018BE4 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"START\" (lang 0)",
+   "len": 9,
+   "path": "title.text.messages_parts_text.text_04de"
+  },
+  {
+   "name": "text_04e7",
+   "at": 1255,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80018C44 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"AT\" (lang 0)",
+   "len": 13,
+   "path": "title.text.messages_parts_text.text_04e7"
+  },
+  {
+   "name": "text_04f4",
+   "at": 1268,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80018C4C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"MT\" (lang 0)",
+   "len": 9,
+   "path": "title.text.messages_parts_text.text_04f4"
+  },
+  {
+   "name": "text_04fd",
+   "at": 1277,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 8001A3DC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 32 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"None\" (lang 0)",
+   "len": 449,
+   "path": "title.text.messages_parts_text.text_04fd"
+  },
+  {
+   "name": "text_06be",
+   "at": 1726,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 8001515C (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Drive Shaft\" (lang 0)",
+   "len": 28,
+   "path": "title.text.messages_parts_text.text_06be"
+  },
+  {
+   "name": "text_06da",
+   "at": 1754,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 800151AC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"Muffler,Air cleaner\" (lang 0)",
+   "len": 20,
+   "path": "title.text.messages_parts_text.text_06da"
+  },
+  {
+   "name": "text_06ee",
+   "at": 1774,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 80014F30 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Sports\" (lang 0)",
+   "len": 36,
+   "path": "title.text.messages_parts_text.text_06ee"
+  },
+  {
+   "name": "text_0712",
+   "at": 1810,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 80015224 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 3 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Intercooler\" (lang 0)",
+   "len": 75,
+   "path": "title.text.messages_parts_text.text_0712"
+  },
+  {
+   "name": "text_075d",
+   "at": 1885,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 800151CC (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"ROM Tuning\" (lang 0)",
+   "len": 18,
+   "path": "title.text.messages_parts_text.text_075d"
+  },
+  {
+   "name": "text_076f",
+   "at": 1903,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80014FE0 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"Front Stabilizer\" (lang 0)",
+   "len": 20,
+   "path": "title.text.messages_parts_text.text_076f"
+  },
+  {
+   "name": "text_0783",
+   "at": 1923,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 80015030 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 15 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Rear Stabilizer\" (lang 0)",
+   "len": 203,
+   "path": "title.text.messages_parts_text.text_0783"
+  },
+  {
+   "name": "text_084e",
+   "at": 2126,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 80015080 (1 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 14 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Gear Type\" (lang 0)",
+   "len": 240,
+   "path": "title.text.messages_parts_text.text_084e"
+  },
+  {
+   "name": "text_093e",
+   "at": 2366,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "read by address constant at GTMENU 8001C82C, GTMENU 8001C854 (2 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90; holds up to 2 strings in one language: a list indexed from this base, element reads not traced",
+   "role": "text list from \"Purchased\" (lang 0)",
+   "len": 24,
+   "path": "title.text.messages_parts_text.text_093e"
+  },
+  {
+   "name": "text_0956",
+   "at": 2390,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "read by address constant at GTMENU 80016060, GTMENU 80016078, GTMENU 8001C6BC, GTMENU 8001EB78 ... (6 refs); text: 8-bit, Latin-1 accents (e.g. 0xE9, 0xF6), NUL-terminated, NUL-padded slots; GTMENU 800105CC loads MESSAGES lang + 12 to 800A6C90",
+   "role": "text slot: \"HP\" (lang 0)",
+   "len": 3,
+   "path": "title.text.messages_parts_text.text_0956"
+  }
+ ]
+}

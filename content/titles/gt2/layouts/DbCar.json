@@ -1,0 +1,449 @@
+{
+ "title": "gt2",
+ "name": "DbCar",
+ "size": 72,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbCar",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80077E64 binary search",
+   "role": "car ID",
+   "path": "title.cardb.db_car.id"
+  },
+  {
+   "name": "part_brake",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "brake index",
+   "path": "title.cardb.db_car.part_brake",
+   "link": {
+    "to": "DbBrake",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_brake_controller",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "brake_controller index",
+   "path": "title.cardb.db_car.part_brake_controller",
+   "link": {
+    "to": "DbBrakeController",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_steer",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "steer index",
+   "path": "title.cardb.db_car.part_steer",
+   "link": {
+    "to": "DbSteer",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_chassis",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "chassis index",
+   "path": "title.cardb.db_car.part_chassis",
+   "link": {
+    "to": "DbChassis",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_lightweight",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "lightweight index",
+   "path": "title.cardb.db_car.part_lightweight",
+   "link": {
+    "to": "DbLightweight",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_racing_modify",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "racing_modify index",
+   "path": "title.cardb.db_car.part_racing_modify",
+   "link": {
+    "to": "DbRacingModify",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_engine",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "engine index",
+   "path": "title.cardb.db_car.part_engine",
+   "link": {
+    "to": "DbEngine",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_port_polish",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "port_polish index",
+   "path": "title.cardb.db_car.part_port_polish",
+   "link": {
+    "to": "DbPortPolish",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_engine_balance",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "engine_balance index",
+   "path": "title.cardb.db_car.part_engine_balance",
+   "link": {
+    "to": "DbEngineBalance",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_displacement",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "displacement index",
+   "path": "title.cardb.db_car.part_displacement",
+   "link": {
+    "to": "DbDisplacement",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_computer",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "computer index",
+   "path": "title.cardb.db_car.part_computer",
+   "link": {
+    "to": "DbComputer",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_na_tune",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "na_tune index",
+   "path": "title.cardb.db_car.part_na_tune",
+   "link": {
+    "to": "DbNaTune",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_turbo_kit",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "turbo_kit index",
+   "path": "title.cardb.db_car.part_turbo_kit",
+   "link": {
+    "to": "DbTurboKit",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_drivetrain",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "drivetrain index",
+   "path": "title.cardb.db_car.part_drivetrain",
+   "link": {
+    "to": "DbDrivetrain",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_flywheel",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "flywheel index",
+   "path": "title.cardb.db_car.part_flywheel",
+   "link": {
+    "to": "DbFlywheel",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_clutch",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "clutch index",
+   "path": "title.cardb.db_car.part_clutch",
+   "link": {
+    "to": "DbClutch",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_propeller_shaft",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "propeller_shaft index",
+   "path": "title.cardb.db_car.part_propeller_shaft",
+   "link": {
+    "to": "DbPropellerShaft",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_lsd",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "lsd index",
+   "path": "title.cardb.db_car.part_lsd",
+   "link": {
+    "to": "DbLsd",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_gear",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "gear index",
+   "path": "title.cardb.db_car.part_gear",
+   "link": {
+    "to": "DbGear",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_suspension",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "suspension index",
+   "path": "title.cardb.db_car.part_suspension",
+   "link": {
+    "to": "DbSuspension",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_intercooler",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "intercooler index",
+   "path": "title.cardb.db_car.part_intercooler",
+   "link": {
+    "to": "DbIntercooler",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_muffler",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "muffler index",
+   "path": "title.cardb.db_car.part_muffler",
+   "link": {
+    "to": "DbMuffler",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_tires_front",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "tires_front index",
+   "path": "title.cardb.db_car.part_tires_front",
+   "link": {
+    "to": "DbTiresFront",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_tires_rear",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "tires_rear index",
+   "path": "title.cardb.db_car.part_tires_rear",
+   "link": {
+    "to": "DbTiresRear",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_asc",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "asc index",
+   "path": "title.cardb.db_car.part_asc",
+   "link": {
+    "to": "DbAsc",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_tcs",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "tcs index",
+   "path": "title.cardb.db_car.part_tcs",
+   "link": {
+    "to": "DbTcs",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "part_wheel",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x800928AC (all 27 entries)",
+   "role": "wheel index",
+   "path": "title.cardb.db_car.part_wheel",
+   "link": {
+    "to": "DbWheel",
+    "base": "car.spec"
+   }
+  },
+  {
+   "name": "maker",
+   "at": 58,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80076ED0 (GT mode) -> set-up +0x79",
+   "role": "maker",
+   "path": "title.cardb.db_car.maker"
+  },
+  {
+   "name": "unread_3b",
+   "at": 59,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "name_str",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800182A8",
+   "role": "name string ID",
+   "path": "title.cardb.db_car.name_str"
+  },
+  {
+   "name": "short_str",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800182FC",
+   "role": "short name string ID",
+   "path": "title.cardb.db_car.short_str"
+  },
+  {
+   "name": "upgrades_flag",
+   "at": 64,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "8001781C (nonzero: build the upgrades-available mask, garage slot+154)",
+   "role": "UI flag",
+   "path": "title.cardb.db_car.upgrades_flag"
+  },
+  {
+   "name": "year",
+   "at": 65,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "8001AFA8 / 8001B10C (\"%d\")",
+   "role": "year, two digits",
+   "path": "title.cardb.db_car.year"
+  },
+  {
+   "name": "unread_42",
+   "at": 66,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "unread_43",
+   "at": 67,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "price",
+   "at": 68,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "800177D4, 8001AFA8, 80018C8C",
+   "role": "price",
+   "unit": "credits",
+   "path": "car.description.price"
+  }
+ ],
+ "key": "id",
+ "root": "car"
+}

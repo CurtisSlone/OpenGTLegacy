@@ -1,0 +1,13 @@
+[package]
+name = "classic-core"
+description = "The classic mode's base: GT2's integer math with its exact rounding, GT2's random numbers with one function per draw site, and GT2's integer quantities with their SI forms. Depends only on engine-storage, for the saved form of its types"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-storage.workspace = true
+
+[lints]
+workspace = true

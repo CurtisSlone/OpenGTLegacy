@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "CourseCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "every u32 list count of the file, read by the walk it sizes: groups 8002452C, walls 800245F8, the 16-byte list 80024790 (0 on all), objects 80024830, models 80024950, model trailers 8002F87C (0 on all), AI line node counts (AI init 80053860)",
+   "role": "list count"
+  }
+ ]
+}

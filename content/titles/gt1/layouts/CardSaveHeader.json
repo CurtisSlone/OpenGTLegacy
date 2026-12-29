@@ -1,0 +1,76 @@
+{
+ "title": "gt1",
+ "name": "CardSaveHeader",
+ "size": 256,
+ "samples": "$GTL_SAMPLES/gt1/samples/CardSaveHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "PS1 memory card save header",
+   "role": "\"SC\"",
+   "len": 2,
+   "path": "title.gt1.card_save_header.magic"
+  },
+  {
+   "name": "icon_flag",
+   "at": 2,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "0x11 (one-frame icon, PS1 card format)",
+   "role": "icon display flag",
+   "path": "title.gt1.card_save_header.icon_flag"
+  },
+  {
+   "name": "blocks",
+   "at": 3,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "15 = the file size / 8192",
+   "role": "card blocks",
+   "path": "title.gt1.card_save_header.blocks"
+  },
+  {
+   "name": "title",
+   "at": 4,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "Shift-JIS title (card format)",
+   "role": "save title",
+   "len": 64,
+   "path": "title.gt1.card_save_header.title"
+  },
+  {
+   "name": "reserved",
+   "at": 68,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "0",
+   "role": "reserved",
+   "len": 28,
+   "path": "title.gt1.card_save_header.reserved"
+  },
+  {
+   "name": "clut",
+   "at": 96,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "icon CLUT (card format)",
+   "role": "icon palette",
+   "len": 32,
+   "path": "title.gt1.card_save_header.clut"
+  },
+  {
+   "name": "icon",
+   "at": 128,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "icon 16 x 16 4-bit",
+   "role": "icon",
+   "len": 128,
+   "path": "title.gt1.card_save_header.icon"
+  }
+ ]
+}

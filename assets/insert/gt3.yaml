@@ -1,0 +1,104 @@
+# GT3's insert facts, keyed by content ID. The GT3 installer applies them as the last step of each
+# course and car, on every install. They are never disc bytes. Each applied value is marked in the item's Origin
+# record (step "ovol-install insert": the field and value, then "insert" and "<this file>:<line>").
+#
+# Sections (schema: content/assets/src/insert.rs), each a map by content ID: layouts (a course's
+# CourseLine.layout: circuit, point-to-point, oval, test), makers (a car's maker, a maker id of makers.yaml),
+# notes (free text, kept in the Origin only).
+
+version: 1
+
+# Course layouts, from the disc's own marks. Every runway is looped (GTRW +0x20 = 1 on all 80), so the road
+# always closes. The finish distance (GTRW +0x1C, also the installed Physics `Finish` sector set) is 0 or the lap
+# length on the race courses. A license section file with a finish before the lap's end runs from the start to
+# that line with no laps: point-to-point here.
+layouts:
+  gt3-akasaka: circuit  # finish 0.0 m, lap 5120.9 m
+  gt3-apricot: circuit  # finish 0.0 m, lap 3865.4 m
+  gt3-deepforest: circuit  # finish 0.0 m, lap 3576.6 m
+  gt3-grandvalley: circuit  # finish 5022.2 m, lap 5022.2 m
+  gt3-l-akasaka1: point-to-point  # finish 1690.2 m, lap 5120.9 m
+  gt3-l-akasaka2: point-to-point  # finish 1998.6 m, lap 5120.9 m
+  gt3-l-apricot1: point-to-point  # finish 1441.5 m, lap 3865.4 m
+  gt3-l-apricot2: circuit  # finish 0.0 m, lap 3865.4 m
+  gt3-l-circle100-dry1: circuit  # finish 0.0 m, lap 758.5 m
+  gt3-l-circle100-wet1: circuit  # finish 0.0 m, lap 758.5 m
+  gt3-l-circle60-dry1: circuit  # finish 0.0 m, lap 456.6 m
+  gt3-l-circle60-wet1: circuit  # finish 0.0 m, lap 456.6 m
+  gt3-l-deepforest1: point-to-point  # finish 881.1 m, lap 3576.6 m
+  gt3-l-deepforest1a: point-to-point  # finish 881.1 m, lap 3576.6 m
+  gt3-l-deepforest1b: point-to-point  # finish 881.1 m, lap 3576.6 m
+  gt3-l-deepforest2: point-to-point  # finish 912.7 m, lap 3576.6 m
+  gt3-l-deepforest2a: point-to-point  # finish 912.7 m, lap 3576.6 m
+  gt3-l-deepforest2b: point-to-point  # finish 912.7 m, lap 3576.6 m
+  gt3-l-grandvalley1: point-to-point  # finish 1226.8 m, lap 5022.2 m
+  gt3-l-grandvalley2: point-to-point  # finish 899.3 m, lap 5022.2 m
+  gt3-l-grandvalley2a: point-to-point  # finish 899.3 m, lap 5022.2 m
+  gt3-l-grandvalley2b: point-to-point  # finish 899.3 m, lap 5022.2 m
+  gt3-l-grandvalley3: point-to-point  # finish 839.2 m, lap 5022.2 m
+  gt3-l-laguna1: point-to-point  # finish 841.5 m, lap 3603.6 m
+  gt3-l-laguna2: point-to-point  # finish 958.1 m, lap 3603.6 m
+  gt3-l-midfield1: point-to-point  # finish 1023.4 m, lap 3597.2 m
+  gt3-l-midfield2: point-to-point  # finish 581.0 m, lap 3597.2 m
+  gt3-l-midfield3: point-to-point  # finish 1097.7 m, lap 3597.2 m
+  gt3-l-rome1: point-to-point  # finish 917.0 m, lap 3958.9 m
+  gt3-l-seattle1: point-to-point  # finish 740.9 m, lap 3863.2 m
+  gt3-l-seattle2: point-to-point  # finish 497.8 m, lap 3863.2 m
+  gt3-l-seattle3: point-to-point  # finish 853.5 m, lap 3863.2 m
+  gt3-l-slalom80r1: point-to-point  # finish 1072.6 m, lap 11234.9 m
+  gt3-l-slalom80r2: point-to-point  # finish 2389.4 m, lap 11166.9 m
+  gt3-l-slalom80r3: point-to-point  # finish 2054.1 m, lap 11234.9 m
+  gt3-l-slalom80r4: point-to-point  # finish 549.2 m, lap 11234.9 m
+  gt3-l-smtnorth1: point-to-point  # finish 1258.9 m, lap 3578.5 m
+  gt3-l-smtsouth1: point-to-point  # finish 833.8 m, lap 3290.6 m
+  gt3-l-smtsouth2: point-to-point  # finish 985.1 m, lap 3290.6 m
+  gt3-l-tahitidirt1: point-to-point  # finish 653.3 m, lap 3722.9 m
+  gt3-l-tahitidirt2: point-to-point  # finish 713.7 m, lap 3722.9 m
+  gt3-l-tahitimaze1: point-to-point  # finish 801.3 m, lap 3555.3 m
+  gt3-l-tahitimaze2: point-to-point  # finish 570.1 m, lap 3555.3 m
+  gt3-l-testcourse1: point-to-point  # finish 1000.0 m, lap 10342.3 m
+  gt3-l-testcourse2: circuit  # finish 0.0 m, lap 10342.3 m
+  gt3-l-testcourse3: circuit  # finish 0.0 m, lap 10342.3 m
+  gt3-l-trialmt1: point-to-point  # finish 1448.4 m, lap 3922.0 m
+  gt3-l-trialmt2: point-to-point  # finish 718.0 m, lap 3922.0 m
+  gt3-laguna: circuit  # finish 0.0 m, lap 3603.6 m
+  gt3-midfield: circuit  # finish 0.0 m, lap 3597.2 m
+  gt3-montecarlo: circuit  # finish 0.0 m, lap 3363.0 m
+  gt3-r-akasaka: circuit  # finish 0.0 m, lap 5120.9 m
+  gt3-r-apricot: circuit  # finish 0.0 m, lap 3865.4 m
+  gt3-r-deepforest: circuit  # finish 0.0 m, lap 3576.6 m
+  gt3-r-grandvalley: circuit  # finish 0.0 m, lap 5022.2 m
+  gt3-r-midfield: circuit  # finish 0.0 m, lap 3587.8 m
+  gt3-r-rome: circuit  # finish 0.0 m, lap 3958.9 m
+  gt3-r-route11: circuit  # finish 4535.1 m, lap 4535.1 m
+  gt3-r-route5: circuit  # finish 0.1 m, lap 3782.6 m
+  gt3-r-route5-dry: circuit  # finish 0.1 m, lap 3782.6 m
+  gt3-r-seattle: circuit  # finish 0.0 m, lap 3863.2 m
+  gt3-r-slalom80r: circuit  # finish 0.0 m, lap 11234.9 m
+  gt3-r-smtnorth: circuit  # finish 0.0 m, lap 3578.5 m
+  gt3-r-smtsouth: circuit  # finish 0.0 m, lap 3290.6 m
+  gt3-r-tahitidirt: circuit  # finish 0.0 m, lap 3722.9 m
+  gt3-r-tahitimaze: circuit  # finish 0.0 m, lap 3555.3 m
+  gt3-r-trialmt: circuit  # finish 3920.9 m, lap 3920.9 m
+  gt3-rome: circuit  # finish 0.0 m, lap 3958.9 m
+  gt3-route11: circuit  # finish 4560.6 m, lap 4560.6 m
+  gt3-route5: circuit  # finish 3782.5 m, lap 3782.6 m
+  gt3-route5-dry: circuit  # finish 3782.5 m, lap 3782.6 m
+  gt3-seattle: circuit  # finish 0.0 m, lap 3863.2 m
+  gt3-slalom80r: circuit  # finish 0.0 m, lap 11234.9 m
+  gt3-smtnorth: circuit  # finish 3578.5 m, lap 3578.5 m
+  gt3-smtsouth: circuit  # finish 0.0 m, lap 3290.6 m
+  gt3-super: circuit  # finish 2404.0 m, lap 2404.3 m
+  gt3-tahitidirt: circuit  # finish 0.0 m, lap 3722.9 m
+  gt3-tahitimaze: circuit  # finish 0.0 m, lap 3555.3 m
+  gt3-testcourse: circuit  # finish 0.0 m, lap 10342.3 m
+  gt3-trialmt: circuit  # finish 0.0 m, lap 3922.0 m
+
+# Car makers the car database leaves blank, set only where the car's own name, row or body shows the maker.
+makers:
+  gt3-pd0011: polyphony  # its own name is Polyphony 001 (a Polyphony car, maker string blank)
+  gt3-pd0012: polyphony  # its own name is Polyphony 002 (a Polyphony car, maker string blank)
+  gt3-fo0024: ford  # no name or row; its own body carries the Mustang badge on the grille (the SVT Cobra R body of fo0026)
+  gt3-ni0120: nissan  # no name or row; its own livery reads NISSAN on the hood (a JGTC Skyline GT-R)
+# gt3-ro0003: no name, no row, and its body shows no maker's badge or lettering: left blank (not shown to be a
+# Rover-group car).

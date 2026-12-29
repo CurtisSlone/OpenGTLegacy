@@ -1,0 +1,99 @@
+{
+ "title": "gt1",
+ "name": "InstHeader",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt1/samples/InstHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "func 8007F0B0 (= GT2 resident 80078884) checks \"INST\"",
+   "role": "magic",
+   "len": 4,
+   "path": "title.gt1.inst_header.magic"
+  },
+  {
+   "name": "self",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated to the header address",
+   "role": "self pointer slot",
+   "path": "title.gt1.inst_header.self"
+  },
+  {
+   "name": "header_len",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 80070E48 passes +0x10/+0x14 to the driver; header copied",
+   "role": "header bytes",
+   "path": "title.gt1.inst_header.header_len"
+  },
+  {
+   "name": "spu_base",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocate: sample offsets += (new - old) >> 3",
+   "role": "sound RAM base slot",
+   "path": "title.gt1.inst_header.spu_base"
+  },
+  {
+   "name": "spu_bytes",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "passed to 8007F060",
+   "role": "sound RAM bytes",
+   "path": "title.gt1.inst_header.spu_bytes"
+  },
+  {
+   "name": "data_ptr",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated",
+   "role": "data pointer (= header_len)",
+   "path": "title.gt1.inst_header.data_ptr"
+  },
+  {
+   "name": "samples",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocate loop count, 20-byte rows",
+   "role": "sample row count",
+   "path": "title.gt1.inst_header.samples"
+  },
+  {
+   "name": "sample_table",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated",
+   "role": "sample table offset",
+   "path": "title.gt1.inst_header.sample_table"
+  },
+  {
+   "name": "programs",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocate loop count",
+   "role": "program count",
+   "path": "title.gt1.inst_header.programs"
+  },
+  {
+   "name": "program_table",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocated; u32 pointers",
+   "role": "program pointer table offset",
+   "path": "title.gt1.inst_header.program_table"
+  }
+ ]
+}

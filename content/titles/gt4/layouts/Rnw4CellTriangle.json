@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "Rnw4CellTriangle",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4CellTriangle",
+ "fields": [
+  {
+   "name": "triangle",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "triangle number",
+   "evidence": "checkHit (sec->indices)",
+   "path": "title.gt4.runway.rnw4_cell_triangle.triangle"
+  }
+ ]
+}

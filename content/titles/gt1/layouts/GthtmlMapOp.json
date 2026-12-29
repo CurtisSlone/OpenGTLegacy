@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "GthtmlMapOp",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/GthtmlMapOp",
+ "fields": [
+  {
+   "name": "op",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU 8001BE20 page interpreter (GT1.md 15.E): tag MAP (0x2F) on every page, then the map name string",
+   "role": "tag MAP (0x2F)",
+   "path": "title.gt1.menu.gthtml_map_op.op"
+  }
+ ]
+}

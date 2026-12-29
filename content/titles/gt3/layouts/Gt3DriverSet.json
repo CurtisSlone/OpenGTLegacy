@@ -1,0 +1,300 @@
+{
+ "title": "gt3",
+ "name": "Gt3DriverSet",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3DriverSet",
+ "fields": [
+  {
+   "name": "brake_pct",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "role": "braking-distance %: k = 100 / byte",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.brake_pct"
+  },
+  {
+   "name": "corner_scale",
+   "at": 1,
+   "ty": "u8",
+   "status": "p",
+   "role": "corner speed %",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.corner_scale"
+  },
+  {
+   "name": "corner_offset",
+   "at": 2,
+   "ty": "u8",
+   "status": "p",
+   "role": "corner speed (byte - 100) km/h",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.corner_offset"
+  },
+  {
+   "name": "yaw_gain",
+   "at": 3,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 5 %",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.yaw_gain"
+  },
+  {
+   "name": "sat_throttle_cut",
+   "at": 4,
+   "ty": "u8",
+   "status": "p",
+   "role": "%",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.sat_throttle_cut"
+  },
+  {
+   "name": "sat_brake",
+   "at": 5,
+   "ty": "u8",
+   "status": "p",
+   "role": "%",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.sat_brake"
+  },
+  {
+   "name": "lookahead_speed",
+   "at": 6,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 2 km/h",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.lookahead_speed"
+  },
+  {
+   "name": "lookahead_min",
+   "at": 7,
+   "ty": "u8",
+   "status": "p",
+   "role": "m",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.lookahead_min"
+  },
+  {
+   "name": "lookahead_max",
+   "at": 8,
+   "ty": "u8",
+   "status": "p",
+   "role": "m",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.lookahead_max"
+  },
+  {
+   "name": "ascc_a_gain",
+   "at": 9,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 0.01",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.ascc_a_gain"
+  },
+  {
+   "name": "ascc_a_threshold",
+   "at": 10,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 0.01",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.ascc_a_threshold"
+  },
+  {
+   "name": "tcs_lat_a",
+   "at": 11,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 0.1",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.tcs_lat_a"
+  },
+  {
+   "name": "tcs_lat_b",
+   "at": 12,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 0.01",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.tcs_lat_b"
+  },
+  {
+   "name": "tcs_gain",
+   "at": 13,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 0.1",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.tcs_gain"
+  },
+  {
+   "name": "front_grip_weight",
+   "at": 14,
+   "ty": "u8",
+   "status": "p",
+   "role": "%",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.front_grip_weight"
+  },
+  {
+   "name": "corner_bonus",
+   "at": 15,
+   "ty": "u8",
+   "status": "p",
+   "role": "km/h",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.corner_bonus"
+  },
+  {
+   "name": "steer_rate",
+   "at": 16,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 10 deg/s",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.steer_rate"
+  },
+  {
+   "name": "arc_ticks",
+   "at": 17,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 10",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.arc_ticks"
+  },
+  {
+   "name": "pit_speed",
+   "at": 18,
+   "ty": "u8",
+   "status": "p",
+   "role": "km/h",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.pit_speed"
+  },
+  {
+   "name": "ascc_flags",
+   "at": 19,
+   "ty": "u8",
+   "status": "p",
+   "role": "channel bits",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.ascc_flags"
+  },
+  {
+   "name": "ascc_d_gain",
+   "at": 20,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 0.01",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.ascc_d_gain"
+  },
+  {
+   "name": "ascc_c_gain",
+   "at": 21,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 0.01",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.ascc_c_gain"
+  },
+  {
+   "name": "ascc_c_threshold",
+   "at": 22,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 0.01",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.ascc_c_threshold"
+  },
+  {
+   "name": "ascc_e_gain",
+   "at": 23,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 0.01",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.ascc_e_gain"
+  },
+  {
+   "name": "tcs_slip",
+   "at": 24,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 0.01",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.tcs_slip"
+  },
+  {
+   "name": "flying_distance",
+   "at": 25,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 10 m",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.flying_distance"
+  },
+  {
+   "name": "flying_speed",
+   "at": 26,
+   "ty": "u8",
+   "status": "p",
+   "role": "x 5 km/h",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94)",
+   "path": "title.course.driver_set.flying_speed"
+  },
+  {
+   "name": "unused_1b",
+   "at": 27,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "Rev course.md \"Driver parameter sets\" (start.cpp reads them); CourseDriveParam (T179 +0x94): bytes 27..31 not read",
+   "path": "",
+   "len": 5
+  },
+  {
+   "name": "unused_20",
+   "at": 32,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "zero on the disc",
+   "path": "",
+   "len": 32
+  }
+ ]
+}

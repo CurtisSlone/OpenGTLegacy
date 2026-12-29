@@ -1,0 +1,38 @@
+{
+ "title": "gt1",
+ "name": "MenuImgArcEntry",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt1/samples/MenuImgArcEntry",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU 800174E8: offset >> 11 + the file start sector; course loader 80024D18 [same format as GtArcEntry; member rows: GTMENU 800174E8 / 80017590 -> 8003114C; slide rows: the slide reader inflates each of the 7 (8003114C form)]",
+   "role": "byte offset of the entry",
+   "unit": "bytes",
+   "path": "title.gt1.gt_arc_entry.offset"
+  },
+  {
+   "name": "stored",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "bytes read [same format as GtArcEntry; member rows: GTMENU 800174E8 / 80017590 -> 8003114C; slide rows: the slide reader inflates each of the 7 (8003114C form)]",
+   "role": "stored size",
+   "unit": "bytes",
+   "path": "title.gt1.gt_arc_entry.stored"
+  },
+  {
+   "name": "size",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "inflated size (= stored when not LZ) [same format as GtArcEntry; member rows: GTMENU 800174E8 / 80017590 -> 8003114C; slide rows: the slide reader inflates each of the 7 (8003114C form)]",
+   "role": "size",
+   "unit": "bytes",
+   "path": "title.gt1.gt_arc_entry.size"
+  }
+ ]
+}

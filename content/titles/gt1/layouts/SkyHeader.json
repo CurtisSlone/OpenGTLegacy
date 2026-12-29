@@ -1,0 +1,142 @@
+{
+ "title": "gt1",
+ "name": "SkyHeader",
+ "size": 56,
+ "samples": "$GTL_SAMPLES/gt1/samples/SkyHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "pass 4: no program reads +0x00..+0x0F of a sky model: no executable holds \"GT-SKY\" (GTMAIN, GTMENU, GTOS, GTEND, SCUS) and none builds the tag words with lui; the sky base is kept only at GTMAIN 8008F260 (stored by the resolver 8001C498, which loads +0x24..+0x36 and writes +0x18..+0x20) and read by the horizon fill 8001A0E0 (+0x10, +0x14) and the draw 8001A79C (+0x18, +0x28..+0x36); the resolver's lw +0x24 / lhu +0x28 pair occurs in GTMAIN only; \"@(#)GT-SKY\" + NUL on all 10",
+   "role": "file tag (unread)",
+   "len": 12
+  },
+  {
+   "name": "zero",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "as tag; 0 on all 10",
+   "role": "unread"
+  },
+  {
+   "name": "version",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "as tag; 2 on all 10",
+   "role": "unread"
+  },
+  {
+   "name": "fill_above",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "horizon fill above (GT2 .bso +4; RENDER-PIPELINE.md 5.3)",
+   "role": "color above the horizon (0x00BBGGRR)",
+   "path": "title.gt1.sky_header.fill_above"
+  },
+  {
+   "name": "fill_below",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "horizon fill below",
+   "role": "color below the horizon",
+   "path": "title.gt1.sky_header.fill_below"
+  },
+  {
+   "name": "slots",
+   "at": 24,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001C498 fills vertices, face set A, face set B",
+   "role": "pointer slots (0)",
+   "len": 12,
+   "path": "title.gt1.sky_header.slots"
+  },
+  {
+   "name": "vertices",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resolver 8001C498",
+   "role": "vertex count",
+   "path": "title.gt1.sky_header.vertices"
+  },
+  {
+   "name": "faces_0",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "draw 8001A79C list counts",
+   "role": "face count list 0",
+   "path": "title.gt1.sky_header.faces_0"
+  },
+  {
+   "name": "faces_1",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "draw 8001A79C list counts",
+   "role": "face count list 1",
+   "path": "title.gt1.sky_header.faces_1"
+  },
+  {
+   "name": "faces_2",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "draw 8001A79C list counts",
+   "role": "face count list 2",
+   "path": "title.gt1.sky_header.faces_2"
+  },
+  {
+   "name": "faces_3",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "draw 8001A79C list counts",
+   "role": "face count list 3",
+   "path": "title.gt1.sky_header.faces_3"
+  },
+  {
+   "name": "faces_4",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "draw 8001A79C list counts",
+   "role": "face count list 4",
+   "path": "title.gt1.sky_header.faces_4"
+  },
+  {
+   "name": "faces_5",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "draw 8001A79C list counts",
+   "role": "face count list 5",
+   "path": "title.gt1.sky_header.faces_5"
+  },
+  {
+   "name": "faces_6",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "draw 8001A79C list counts",
+   "role": "face count list 6",
+   "path": "title.gt1.sky_header.faces_6"
+  },
+  {
+   "name": "faces_7",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "draw 8001A79C list counts",
+   "role": "face count list 7",
+   "path": "title.gt1.sky_header.faces_7"
+  }
+ ]
+}

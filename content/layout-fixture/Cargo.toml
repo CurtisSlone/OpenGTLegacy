@@ -1,0 +1,21 @@
+[package]
+name = "layout-fixture"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+# A made-up title (no game data) that exercises layout-check's generated readers and fills end to end.
+
+[dependencies]
+ovol.workspace = true
+title-disc.workspace = true
+
+[build-dependencies]
+layout-check = { path = "../layout-check" }
+
+[dev-dependencies]
+layout-check = { path = "../layout-check" }
+
+[lints]
+workspace = true

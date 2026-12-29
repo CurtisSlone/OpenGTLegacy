@@ -1,0 +1,18 @@
+{
+ "title": "gt4",
+ "name": "Rnw4CheckpointV",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4CheckpointV",
+ "fields": [
+  {
+   "name": "v",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "checkpoint distance along the course",
+   "evidence": "GT4Course__RunwayData__Section__getCheckPoint; DynamicsConductor__GetCheckPointVabs",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_checkpoint_v.v"
+  }
+ ]
+}

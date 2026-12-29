@@ -1,0 +1,15 @@
+[package]
+name = "race"
+description = "The race flow: GT2's rules for laps and sector lines, the wrong-way flag, places, the finish and lap limit, the race clock and timers, the frame's pause and HUD state, licence tests, results and lap tables, grids, rolling starts and the opponent field, as stages a physics profile's schedule calls at its own points. Its data is the race flow's types; the profile lends them through one trait"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+classic-core.workspace = true
+engine-storage.workspace = true
+ovol.workspace = true
+
+[lints]
+workspace = true

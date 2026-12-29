@@ -1,0 +1,69 @@
+{
+ "title": "gt3",
+ "name": "Gt3SaveHeader",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3SaveHeader",
+ "fields": [
+  {
+   "name": "header_size",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "the data starts here (0x40)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T509 Serialize::Header / Base::writeHeader 0x00242CC0 / readHeader 0x00242D70 / unseal 0x00242EE0",
+   "path": "title.replay.save_header.header_size"
+  },
+  {
+   "name": "data_size",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "data bytes",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T509 Serialize::Header / Base::writeHeader 0x00242CC0 / readHeader 0x00242D70 / unseal 0x00242EE0",
+   "path": "title.replay.save_header.data_size"
+  },
+  {
+   "name": "sub_version",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "sub-version (0)",
+   "unit": "",
+   "evidence": "gt3-decomp T509 Serialize::Header / Base::writeHeader 0x00242CC0 / readHeader 0x00242D70 / unseal 0x00242EE0 checkHeader",
+   "path": "title.replay.save_header.sub_version"
+  },
+  {
+   "name": "version",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "version (4; 3 and 1 on old saves)",
+   "unit": "",
+   "evidence": "gt3-decomp T509 Serialize::Header / Base::writeHeader 0x00242CC0 / readHeader 0x00242D70 / unseal 0x00242EE0 checkHeader",
+   "path": "title.replay.save_header.version"
+  },
+  {
+   "name": "crc",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "CRC-32 of the stored (inverted) data",
+   "unit": "",
+   "evidence": "gt3-decomp T509 Serialize::Header / Base::writeHeader 0x00242CC0 / readHeader 0x00242D70 / unseal 0x00242EE0 unseal",
+   "path": "title.replay.save_header.crc"
+  },
+  {
+   "name": "class_name",
+   "at": 16,
+   "ty": "bytes",
+   "status": "p",
+   "role": "class name \"Base\" (headerSize = (strlen + 0x50) & ~0x3F)",
+   "unit": "",
+   "evidence": "gt3-decomp T509 Serialize::Header / Base::writeHeader 0x00242CC0 / readHeader 0x00242D70 / unseal 0x00242EE0",
+   "path": "title.replay.save_header.class_name",
+   "len": 48
+  }
+ ]
+}

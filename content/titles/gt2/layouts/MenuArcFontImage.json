@@ -1,0 +1,90 @@
+{
+ "title": "gt2",
+ "name": "MenuArcFontImage",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcFontImage",
+ "fields": [
+  {
+   "name": "u",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "image descriptor k at glyph table + 0x7FC + 4k (k = overlay 1..7, or image + 7), read by 8007DC4C into a SPRT 0x64 + DR_TPAGE (rule 2: the GPU takes the words); SPRT u0",
+   "role": "texture u",
+   "bits": [
+    0,
+    8
+   ],
+   "unit": "pixels",
+   "path": "title.menu.menu_arc_font_image.u"
+  },
+  {
+   "name": "v",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "image descriptor k at glyph table + 0x7FC + 4k (k = overlay 1..7, or image + 7), read by 8007DC4C into a SPRT 0x64 + DR_TPAGE (rule 2: the GPU takes the words); SPRT v0",
+   "role": "texture v",
+   "bits": [
+    8,
+    8
+   ],
+   "unit": "pixels",
+   "path": "title.menu.menu_arc_font_image.v"
+  },
+  {
+   "name": "half_w",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "image descriptor k at glyph table + 0x7FC + 4k (k = overlay 1..7, or image + 7), read by 8007DC4C into a SPRT 0x64 + DR_TPAGE (rule 2: the GPU takes the words); SPRT w = bits 16-20 x 2 (the right-align and the overlay use the same)",
+   "role": "width / 2",
+   "bits": [
+    16,
+    5
+   ],
+   "unit": "2 pixels",
+   "path": "title.menu.menu_arc_font_image.half_w"
+  },
+  {
+   "name": "h",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "image descriptor k at glyph table + 0x7FC + 4k (k = overlay 1..7, or image + 7), read by 8007DC4C into a SPRT 0x64 + DR_TPAGE (rule 2: the GPU takes the words); SPRT h = bits 21-26",
+   "role": "height",
+   "bits": [
+    21,
+    6
+   ],
+   "unit": "pixels",
+   "path": "title.menu.menu_arc_font_image.h"
+  },
+  {
+   "name": "clut",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "image descriptor k at glyph table + 0x7FC + 4k (k = overlay 1..7, or image + 7), read by 8007DC4C into a SPRT 0x64 + DR_TPAGE (rule 2: the GPU takes the words); CLUT word = font CLUT + bits 27-28",
+   "role": "CLUT step",
+   "bits": [
+    27,
+    2
+   ],
+   "path": "title.menu.menu_arc_font_image.clut"
+  },
+  {
+   "name": "tpage",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "image descriptor k at glyph table + 0x7FC + 4k (k = overlay 1..7, or image + 7), read by 8007DC4C into a SPRT 0x64 + DR_TPAGE (rule 2: the GPU takes the words); DR_TPAGE = font tpage + bits 29-31",
+   "role": "texture page step",
+   "bits": [
+    29,
+    3
+   ],
+   "path": "title.menu.menu_arc_font_image.tpage"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "title": "gt4",
+ "name": "SpecdbLabelEntry",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbLabelEntry",
+ "fields": [
+  {
+   "name": "label",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the label text from the text area (0x10 + 8 x count)",
+   "evidence": "the earlier port's SPECDB.md 1 (labels / strings); every entry of the 79 .idi / 10 .sdb resolves to a length-prefixed, NUL-ended text",
+   "unit": "byte offset",
+   "path": "title.gt4.specdb.specdb_label_entry.label"
+  },
+  {
+   "name": "row",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "row id the label names",
+   "evidence": "the earlier port's SPECDB.md 1 (labels / strings); every entry of the 79 .idi / 10 .sdb resolves to a length-prefixed, NUL-ended text",
+   "path": "title.gt4.specdb.specdb_label_entry.row"
+  }
+ ]
+}

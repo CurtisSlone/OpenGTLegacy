@@ -1,0 +1,107 @@
+{
+ "title": "gt1",
+ "name": "SoundAdpcmFrame",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt1/samples/SoundAdpcmFrame",
+ "fields": [
+  {
+   "name": "shift",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "PS1 SPU ADPCM block (the hardware decodes it; the programs only DMA the bank data to sound RAM: GTMAIN 80070DB8, GT2 80067FB0)",
+   "role": "sample shift (0..12)",
+   "bits": [
+    0,
+    4
+   ],
+   "path": "title.sound_adpcm_frame.shift"
+  },
+  {
+   "name": "filter",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "PS1 SPU ADPCM block (the hardware decodes it; the programs only DMA the bank data to sound RAM: GTMAIN 80070DB8, GT2 80067FB0); filters 0..4 (one frame of 6 in entry 61; one frame of header byte 0xFF)",
+   "role": "prediction filter",
+   "bits": [
+    4,
+    3
+   ],
+   "path": "title.sound_adpcm_frame.filter"
+  },
+  {
+   "name": "b7",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "PS1 SPU ADPCM block (the hardware decodes it; the programs only DMA the bank data to sound RAM: GTMAIN 80070DB8, GT2 80067FB0): bit 7 of the header byte is not used by the SPU",
+   "role": "unused bit",
+   "bits": [
+    7,
+    1
+   ]
+  },
+  {
+   "name": "loop_end",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "PS1 SPU ADPCM block (the hardware decodes it; the programs only DMA the bank data to sound RAM: GTMAIN 80070DB8, GT2 80067FB0): flag bit 0 = jump to the loop address after this block",
+   "role": "loop end / stop",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.sound_adpcm_frame.loop_end"
+  },
+  {
+   "name": "repeat",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "PS1 SPU ADPCM block (the hardware decodes it; the programs only DMA the bank data to sound RAM: GTMAIN 80070DB8, GT2 80067FB0): flag bit 1 = loop (else release at the end)",
+   "role": "repeat",
+   "bits": [
+    1,
+    1
+   ],
+   "path": "title.sound_adpcm_frame.repeat"
+  },
+  {
+   "name": "loop_start",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "PS1 SPU ADPCM block (the hardware decodes it; the programs only DMA the bank data to sound RAM: GTMAIN 80070DB8, GT2 80067FB0): flag bit 2 = this block is the loop address",
+   "role": "loop start",
+   "bits": [
+    2,
+    1
+   ],
+   "path": "title.sound_adpcm_frame.loop_start"
+  },
+  {
+   "name": "flags_rest",
+   "at": 1,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "PS1 SPU ADPCM block (the hardware decodes it; the programs only DMA the bank data to sound RAM: GTMAIN 80070DB8, GT2 80067FB0): flag bits 3..7 are not used by the SPU (nonzero on 11 frames)",
+   "role": "unused bits",
+   "bits": [
+    3,
+    5
+   ]
+  },
+  {
+   "name": "samples",
+   "at": 2,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "PS1 SPU ADPCM block (the hardware decodes it; the programs only DMA the bank data to sound RAM: GTMAIN 80070DB8, GT2 80067FB0)",
+   "role": "28 4-bit samples",
+   "len": 14,
+   "path": "title.sound_adpcm_frame.samples"
+  }
+ ]
+}

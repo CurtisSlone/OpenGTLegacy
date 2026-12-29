@@ -1,0 +1,26 @@
+{
+ "title": "gt4",
+ "name": "CarNameEntry",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarNameEntry",
+ "fields": [
+  {
+   "name": "name_a",
+   "at": 0,
+   "ty": "bytes",
+   "status": "open",
+   "role": "8-character name (pdi_0001)",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check); role not found",
+   "len": 8
+  },
+  {
+   "name": "name_b",
+   "at": 8,
+   "ty": "bytes",
+   "status": "open",
+   "role": "second 8-character name",
+   "evidence": "legacy CAR-FORMAT.md 2.1 (census on 807 cars, render check)",
+   "len": 8
+  }
+ ]
+}

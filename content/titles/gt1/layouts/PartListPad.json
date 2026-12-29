@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "PartListPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartListPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C210 / GTMENU 8003200C (trailer relocate): an odd list end is stepped over (andi 1, +1); 0 on all 35",
+   "role": "2-byte alignment pad",
+   "path": "title.part_list_pad.pad"
+  }
+ ]
+}

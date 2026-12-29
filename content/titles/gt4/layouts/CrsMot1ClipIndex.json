@@ -1,0 +1,18 @@
+{
+ "title": "gt4",
+ "name": "CrsMot1ClipIndex",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsMot1ClipIndex",
+ "fields": [
+  {
+   "name": "clip",
+   "at": 0,
+   "ty": "i16",
+   "status": "p",
+   "role": "clip number of the object",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_mot1_clip_index.clip"
+  }
+ ],
+ "note": "an entry's clip list (padded to 4 bytes with CrsPad)"
+}

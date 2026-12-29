@@ -1,0 +1,32 @@
+{
+ "title": "gt2",
+ "name": "MenuLicenceInfoHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuLicenceInfoHead",
+ "fields": [
+  {
+   "name": "licences",
+   "at": 0,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; not read (the entry is indexed directly); 6",
+   "role": "licence count"
+  },
+  {
+   "name": "tests",
+   "at": 2,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; not read; 10",
+   "role": "tests per licence"
+  },
+  {
+   "name": "w4",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 8001748C (licence race set-up) loads D_8002F4C4[language] = 35 (jp), 36 (us), 35 for the others, and 80016BCC loads slot 35, to D_800A91F0 + 0xCA394; read only by ovl0 8004CC18 (licence p0, test p1): entry = file + 8 + 200 p0 + 20 p1; not read; 1204",
+   "role": "unknown (writer value)"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "ProgCrc32Entry",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgCrc32Entry",
+ "fields": [
+  {
+   "name": "v",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "D_800A67C4: the standard CRC-32 table (reflected polynomial 0xEDB88320; entry 1 = 0x77073096), read by resident 80083088",
+   "role": "CRC-32 table entry",
+   "path": "title.program.prog_crc32_entry.v"
+  }
+ ]
+}

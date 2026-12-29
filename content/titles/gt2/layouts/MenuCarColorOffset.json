@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "MenuCarColorOffset",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCarColorOffset",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl4 800222D0 loads slot 0 (/.carcolor) and slot 4 (/.ccjapanese, language 0) or 5 (/.cclatain); 80022354: car block = file + offsets[car index] (index from 80060934, .carinfoa order)",
+   "role": "car block offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_car_color_offset.offset"
+  }
+ ]
+}

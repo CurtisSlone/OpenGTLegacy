@@ -1,0 +1,196 @@
+{
+ "title": "gt1",
+ "name": "TrackFaceF4",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackFaceF4",
+ "fields": [
+  {
+   "name": "v0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "track draw 80010324: (w0 & 0x1FF) x 8 into the vertices",
+   "role": "vertex 0",
+   "bits": [
+    0,
+    9
+   ]
+  },
+  {
+   "name": "v1",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "track draw 80010324: (w0 >> 6) & 0xFF8",
+   "role": "vertex 1",
+   "bits": [
+    9,
+    9
+   ]
+  },
+  {
+   "name": "v2",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "track draw 80010324: (w0 >> 15) & 0xFF8",
+   "role": "vertex 2",
+   "bits": [
+    18,
+    9
+   ]
+  },
+  {
+   "name": "ot_bias",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "track draw 80010324: (w0 >> 23) & 0x30 added to the OT index",
+   "role": "sort bias",
+   "bits": [
+    27,
+    2
+   ]
+  },
+  {
+   "name": "b29",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "TrackFaceHead.b29 (pass 1: no test of bit 29 in GTMAIN)",
+   "role": "build-tool mark",
+   "bits": [
+    29,
+    1
+   ]
+  },
+  {
+   "name": "quad",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "collision 80024F64 / 800256A4 test w0 & 0x40000000 (quad: 4th index in w1); set on every quad face, clear on every triangle",
+   "role": "quad flag",
+   "bits": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "cull",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "track draw 80010324: MAC0 & w0 < 0 skips the face (back faces culled when set)",
+   "role": "cull back faces",
+   "bits": [
+    31,
+    1
+   ]
+  },
+  {
+   "name": "v3",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "track draw 80010324: w1 & 0x1FF the 4th vertex",
+   "role": "vertex 3",
+   "bits": [
+    0,
+    9
+   ]
+  },
+  {
+   "name": "texture",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "track draw 80010324 (untextured) reads w1 only for bit 27 (and 0-8 on quads); collision 80025AE8 reads bits 23-31; 0 on all",
+   "role": "texture entry (unused)",
+   "bits": [
+    9,
+    14
+   ]
+  },
+  {
+   "name": "shade",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "road probe 80025AE8: (w1 >> 23) & 3 -> contact +1; GT2 shade class",
+   "role": "shade class",
+   "bits": [
+    23,
+    2
+   ]
+  },
+  {
+   "name": "zone",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "road probe 80025B04: (w1 >> 25) & 3 -> contact +2; GT2 zone (bit 1 pit)",
+   "role": "zone",
+   "bits": [
+    25,
+    2
+   ]
+  },
+  {
+   "name": "no_depth_cue",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "track draw 80010324: w1 & 0x08000000 sets IR0 = 0 (no depth cue)",
+   "role": "skips the night depth cue",
+   "bits": [
+    27,
+    1
+   ]
+  },
+  {
+   "name": "surface",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "road probe 80025AF4: w1 >> 28 -> contact +0; GT2 surface classes",
+   "role": "surface code",
+   "bits": [
+    28,
+    4
+   ]
+  },
+  {
+   "name": "c0_r",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "track draw 80010324: lwc2 RGBC; the GTE passes the top byte as the GPU code",
+   "role": "color 0 red"
+  },
+  {
+   "name": "c0_g",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "track draw 80010324: lwc2 RGBC; the GTE passes the top byte as the GPU code",
+   "role": "color 0 green"
+  },
+  {
+   "name": "c0_b",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "track draw 80010324: lwc2 RGBC; the GTE passes the top byte as the GPU code",
+   "role": "color 0 blue"
+  },
+  {
+   "name": "c0_code",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "track draw 80010324: lwc2 RGBC; the GTE passes the top byte as the GPU code",
+   "role": "GPU command code"
+  }
+ ]
+}

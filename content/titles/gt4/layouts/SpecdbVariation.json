@@ -1,0 +1,104 @@
+{
+ "title": "gt4",
+ "name": "SpecdbVariation",
+ "size": 52,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbVariation",
+ "fields": [
+  {
+   "name": "model_code",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "string id: car/lod model code",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_variation.model_code"
+  },
+  {
+   "name": "color_order",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "Pat0 paint = order - 1 (ford0015 proved)",
+   "evidence": "legacy SPECDB.md (published figures / data) 8",
+   "path": "title.gt4.specdb.specdb_variation.color_order"
+  },
+  {
+   "name": "patch_name",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "string id: <code>.pat",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_variation.patch_name"
+  },
+  {
+   "name": "color_name",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "string id",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_variation.color_name"
+  },
+  {
+   "name": "body_height",
+   "at": 16,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "race reads per color",
+   "evidence": "004458D0/004430F0",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_variation.body_height"
+  },
+  {
+   "name": "body_width",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "race reads per color",
+   "evidence": "004430F0",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_variation.body_width"
+  },
+  {
+   "name": "front_extent",
+   "at": 24,
+   "ty": "f32",
+   "status": "p",
+   "role": "front extent from the reference point",
+   "evidence": "004430F0 copies; use not traced",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_variation.front_extent"
+  },
+  {
+   "name": "rear_extent",
+   "at": 28,
+   "ty": "f32",
+   "status": "p",
+   "role": "rear extent",
+   "evidence": "004430F0",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_variation.rear_extent"
+  },
+  {
+   "name": "frontal_area",
+   "at": 32,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "drag area A, 0 = width x height",
+   "evidence": "00361908",
+   "unit": "m^2",
+   "path": "car.spec.aero.frontal_area_m2"
+  },
+  {
+   "name": "chips",
+   "at": 36,
+   "ty": "bytes",
+   "status": "p",
+   "role": "four u32 color chips (r, g, b, 0..3)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "len": 16,
+   "path": "title.gt4.specdb.specdb_variation.chips"
+  }
+ ]
+}

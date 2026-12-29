@@ -1,0 +1,32 @@
+{
+ "title": "gt1",
+ "name": "CourseCameraBody0",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseCameraBody0",
+ "fields": [
+  {
+   "name": "zoom_start",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8001D3F0: zoom = start + (end - start) x progress >> 12 -> 8001DF30",
+   "role": "zoom at the window start"
+  },
+  {
+   "name": "zoom_end",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as zoom_start",
+   "role": "zoom at the window end"
+  },
+  {
+   "name": "w14",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "the kind 0 step 8001D360 reads +6, +0x10, +0x12 and the path at +0x18 only; 0 on all but 5 records (25)",
+   "role": "unused"
+  }
+ ]
+}

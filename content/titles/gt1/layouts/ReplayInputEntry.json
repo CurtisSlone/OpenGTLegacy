@@ -1,0 +1,87 @@
+{
+ "title": "gt1",
+ "name": "ReplayInputEntry",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayInputEntry",
+ "fields": [
+  {
+   "name": "run_low",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17): run = (varint << 3) | (c & 7); the entry holds for run + 1 ticks; the ticks of every stream sum to its frame count (record +0x33C) on all 29",
+   "role": "run length, low 3 bits",
+   "bits": [
+    0,
+    3
+   ],
+   "unit": "ticks",
+   "path": "title.replay.replay_input_entry.run_low"
+  },
+  {
+   "name": "has_flags",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17): bit 3 -> a ReplayInputFlags byte follows (S+0x13)",
+   "role": "analog flags value follows",
+   "bits": [
+    3,
+    1
+   ],
+   "path": "title.replay.replay_input_entry.has_flags"
+  },
+  {
+   "name": "has_buttons",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17): bit 4 -> a ReplayInputButtons byte follows (S+0x14)",
+   "role": "buttons value follows",
+   "bits": [
+    4,
+    1
+   ],
+   "path": "title.replay.replay_input_entry.has_buttons"
+  },
+  {
+   "name": "has_steer",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17): bit 5 -> a ReplayInputSteer byte follows (S+0x15)",
+   "role": "steering value follows",
+   "bits": [
+    5,
+    1
+   ],
+   "path": "title.replay.replay_input_entry.has_steer"
+  },
+  {
+   "name": "has_pedals",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17): bit 6 -> a ReplayInputPedals byte follows (S+0x16)",
+   "role": "pedal steps value follows",
+   "bits": [
+    6,
+    1
+   ],
+   "path": "title.replay.replay_input_entry.has_pedals"
+  },
+  {
+   "name": "long_run",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002D3EC (stream reader: one entry per change, S = record +0x33C, data from S+0x17): bit 7 -> ReplayInputRunByte bytes follow (run >> 3, big-endian varint); the writer 8002D570 sets it when run >= 8",
+   "role": "run high bits follow",
+   "bits": [
+    7,
+    1
+   ],
+   "path": "title.replay.replay_input_entry.long_run"
+  }
+ ]
+}

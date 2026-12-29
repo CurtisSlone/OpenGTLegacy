@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-pro-tuned-turbo
+name: "Tuned Turbo Cup"
+entry:
+  car_kind: road
+  tags: [tuner]
+  aspiration: turbo
+  power_hp: { max: 450 }
+opponents:
+  pace_s: [91.5, 96.5]
+races:
+  - laps: 4
+    courses: [gt4-highspeedring, gt1-testline, gt2-testline, gt3-apricot]
+  - laps: 5
+    courses: [gt1-shortway, gt2-shortway, gt4-route5-club, gt3-deepforest]
+  - laps: 4
+    courses: [gt2-rev_sprint2, gt1-rev-mountain, gt3-r-trialmt, gt4-r-apricot]
+  - laps: 3
+    courses: [gt3-r-grandvalley, gt1-rev-circuit, gt2-rev_circuit, gt4-r-grandvalley]
+pays: [9000, 5400, 3600, 2500, 1800, 1100]
+title_bonus: 30000
+prize:
+  cars: [gt4-mine0002, gt2-m2m5n, gt3-mn0005]

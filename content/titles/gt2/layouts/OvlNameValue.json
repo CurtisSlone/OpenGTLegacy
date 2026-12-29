@@ -1,0 +1,26 @@
+{
+ "title": "gt2",
+ "name": "OvlNameValue",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/OvlNameValue",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl1 D_800232F0 and ovl4 D_80051100 (Entry { char *name; s32 value; }, 28 rows): ovl1 80010E6C compares name with strcmp (8008CE10) until name == 0 and returns value; ",
+   "role": "name string address",
+   "path": "title.program.ovl_name_value.name"
+  },
+  {
+   "name": "value",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "ovl1 D_800232F0 and ovl4 D_80051100 (Entry { char *name; s32 value; }, 28 rows): ovl1 80010E6C compares name with strcmp (8008CE10) until name == 0 and returns value; ",
+   "role": "value for the name",
+   "path": "title.program.ovl_name_value.value"
+  }
+ ]
+}

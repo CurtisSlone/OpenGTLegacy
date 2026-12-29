@@ -1,0 +1,68 @@
+{
+ "title": "gt2",
+ "name": "DbNaTune",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbNaTune",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "shop search 80076480 -> 80076658/80076728/80077D90",
+   "role": "owner car ID (key)",
+   "path": "title.cardb.db_na_tune.owner"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076480 (UI price)",
+   "role": "price",
+   "unit": "credits",
+   "path": "title.cardb.db_na_tune.price"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "shop search, ovl3 80011858, ovl4 800129B8",
+   "role": "stage",
+   "path": "title.cardb.db_na_tune.stage"
+  },
+  {
+   "name": "rpm_add",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "0x80092398 / 0x800923AC [0x34, add each]",
+   "role": "added to every curve rpm point",
+   "unit": "rpm",
+   "scale": 100.0,
+   "path": "title.cardb.db_na_tune.rpm_add"
+  },
+  {
+   "name": "rev_add",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x32, add] (NA also 0x80092AE4 [0x31])",
+   "role": "added to rev limit (NA: redline)",
+   "unit": "rpm",
+   "scale": 100.0,
+   "path": "title.cardb.db_na_tune.rev_add"
+  },
+  {
+   "name": "power_pct",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077124 (pm = rec+0x0B)",
+   "role": "power gain",
+   "unit": "%",
+   "path": "title.cardb.db_na_tune.power_pct"
+  }
+ ]
+}

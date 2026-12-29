@@ -1,0 +1,53 @@
+{
+ "title": "gt1",
+ "name": "ReplayVolumeHead",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayVolumeHead",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTOS 80011918 (demo by name) / 80028094 (card replay load), GTMAIN 8002AE08 (writer) / 80028560 (restore): file loop count (80011954, 80021B0C); 28",
+   "role": "replay files",
+   "path": "title.replay.replay_volume_head.count"
+  },
+  {
+   "name": "w1",
+   "at": 1,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "15 = the card header block count; no load of +0x201 in GTOS",
+   "role": "card blocks?",
+   "path": "title.replay.replay_volume_head.w1"
+  },
+  {
+   "name": "used_blocks",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTOS 80021B04: free = total - used; 80022000 (format) clears it; 366 = the sum of the entries' block counts",
+   "role": "blocks in use",
+   "path": "title.replay.replay_volume_head.used_blocks"
+  },
+  {
+   "name": "total_blocks",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80021B04; 913 = (file size - 0x1780) / 128",
+   "role": "data blocks",
+   "path": "title.replay.replay_volume_head.total_blocks"
+  },
+  {
+   "name": "pad",
+   "at": 6,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "0",
+   "role": "zero",
+   "path": "title.replay.replay_volume_head.pad"
+  }
+ ]
+}

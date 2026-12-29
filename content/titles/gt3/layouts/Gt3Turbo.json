@@ -1,0 +1,198 @@
+{
+ "title": "gt3",
+ "name": "Gt3Turbo",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Turbo",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.turbo.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.turbo.car"
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.turbo.stage"
+  },
+  {
+   "name": "boost_cap",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "boost cap: factor <= 1 + raw x 0.1; 0 = no turbo",
+   "unit": "bar",
+   "evidence": "turbo_boost_factor; isTurbo",
+   "path": ".engine.turbo.gauge_max",
+   "scale": 0.1
+  },
+  {
+   "name": "stage1_peak",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default turbo setting stage 1 peak",
+   "unit": "bar",
+   "evidence": "settings -> turbo_setup",
+   "path": ".engine.turbo.stages.0.boost",
+   "scale": 0.1,
+   "when": "raw(stage1_peak) > 0"
+  },
+  {
+   "name": "stage1_knee",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default turbo setting stage 1 knee",
+   "unit": "rpm",
+   "evidence": "settings -> turbo_setup",
+   "path": ".engine.turbo.stages.0.rpm",
+   "scale": 100.0,
+   "when": "raw(stage1_peak) > 0"
+  },
+  {
+   "name": "stage1_rate",
+   "at": 20,
+   "ty": "u8",
+   "status": "p",
+   "role": "default turbo setting stage 1 rate",
+   "unit": "1/s",
+   "evidence": "settings -> turbo_setup",
+   "path": ".engine.turbo.stages.0.lag_rate_ps",
+   "scale": 0.1,
+   "when": "raw(stage1_peak) > 0"
+  },
+  {
+   "name": "stage2_peak",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default turbo setting stage 2 peak",
+   "unit": "bar",
+   "evidence": "settings -> turbo_setup",
+   "path": ".engine.turbo.stages.1.boost",
+   "scale": 0.1,
+   "when": "raw(stage2_peak) > 0"
+  },
+  {
+   "name": "stage2_knee",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "default turbo setting stage 2 knee",
+   "unit": "rpm",
+   "evidence": "settings -> turbo_setup",
+   "path": ".engine.turbo.stages.1.rpm",
+   "scale": 100.0,
+   "when": "raw(stage2_peak) > 0"
+  },
+  {
+   "name": "stage2_rate",
+   "at": 23,
+   "ty": "u8",
+   "status": "p",
+   "role": "default turbo setting stage 2 rate",
+   "unit": "1/s",
+   "evidence": "settings -> turbo_setup",
+   "path": ".engine.turbo.stages.1.lag_rate_ps",
+   "scale": 0.1,
+   "when": "raw(stage2_peak) > 0"
+  },
+  {
+   "name": "fuel_cut_add",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "added to the fuel cut",
+   "unit": "rpm",
+   "evidence": "turbo()",
+   "path": "title.paramdb.turbo.fuel_cut_add",
+   "scale": 100.0
+  },
+  {
+   "name": "shift_add",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "added to the shift rpm",
+   "unit": "rpm",
+   "evidence": "",
+   "path": "title.paramdb.turbo.shift_add",
+   "scale": 100.0
+  },
+  {
+   "name": "unused_1a",
+   "at": 26,
+   "ty": "u8",
+   "status": "unread",
+   "role": "zero on all",
+   "unit": "",
+   "evidence": "unk_1A, neither reads",
+   "path": ""
+  },
+  {
+   "name": "bottom_pct",
+   "at": 27,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "torque factor bottom",
+   "unit": "%",
+   "evidence": "turbo()",
+   "path": "title.paramdb.turbo.bottom_pct"
+  },
+  {
+   "name": "top_pct",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "torque factor top",
+   "unit": "%",
+   "evidence": "turbo()",
+   "path": "title.paramdb.turbo.top_pct"
+  },
+  {
+   "name": "unused_1e",
+   "at": 30,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "unk_1E",
+   "path": "",
+   "len": 6
+  },
+  {
+   "name": "price",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.turbo.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t12"
+ ]
+}

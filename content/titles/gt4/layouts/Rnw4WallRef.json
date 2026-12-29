@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "Rnw4WallRef",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4WallRef",
+ "fields": [
+  {
+   "name": "point",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "wall point number (segment start)",
+   "evidence": "003E6A58 (index[i] x 16)",
+   "path": "title.gt4.runway.rnw4_wall_ref.point"
+  }
+ ]
+}

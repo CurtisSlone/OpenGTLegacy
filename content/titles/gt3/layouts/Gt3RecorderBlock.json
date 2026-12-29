@@ -1,0 +1,41 @@
+{
+ "title": "gt3",
+ "name": "Gt3RecorderBlock",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3RecorderBlock",
+ "fields": [
+  {
+   "name": "mode",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "0: one input stream",
+   "unit": "",
+   "evidence": "Rev demo_replay.h (facts only); gt3-decomp T129 RaceInfoBlock (RaceBase::virtual_7 builds it); every data byte is stored inverted (Serialize::Base::seal): \"invert\" gives the value",
+   "path": "title.replay.recorder_block.mode",
+   "invert": true
+  },
+  {
+   "name": "frames",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "frames recorded",
+   "unit": "",
+   "evidence": "Rev demo_replay.h",
+   "path": "title.replay.recorder_block.frames",
+   "invert": true
+  },
+  {
+   "name": "length",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "bytes from +4 to the stream end (the block is 4-byte aligned)",
+   "unit": "bytes",
+   "evidence": "Rev demo_replay.h",
+   "path": "title.replay.recorder_block.length",
+   "invert": true
+  }
+ ]
+}

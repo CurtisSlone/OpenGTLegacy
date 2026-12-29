@@ -1,0 +1,18 @@
+{
+ "title": "gt4",
+ "name": "TextByte",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt4/samples/TextByte",
+ "fields": [
+  {
+   "name": "value",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "role": "a text byte (ASCII names; UTF-8 in the SpecDB strings); a run ends with its NUL",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap",
+   "path": "title.gt4.misc.text_byte.value"
+  }
+ ],
+ "note": "text runs: Mot1 motion and track names, SpecDB labels (.idi) and strings (.sdb)"
+}

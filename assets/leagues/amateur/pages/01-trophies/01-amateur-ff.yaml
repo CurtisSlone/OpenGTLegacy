@@ -1,0 +1,21 @@
+version: 1
+id: gtl-event-amateur-ff
+name: "FF Trophy"
+entry:
+  drivetrain: FF
+  power_hp: { max: 280 }
+opponents:
+  pace_s: [103, 108]
+races:
+  - laps: 3
+    courses: [gt4-r-autumn, gt2-rev_autumn, gt1-rev-autumn, gt3-midfield]
+  - laps: 3
+    courses: [gt2-seattle, gt3-seattle, gt4-seattle, gt1-highway]
+  - laps: 3
+    courses: [gt3-r-deepforest, gt4-r-deepforest, gt2-rev_test_in2, gt1-rev-test-in2]
+  - laps: 2
+    courses: [gt4-suzuka, gt2-circuit, gt1-circuit, gt3-grandvalley]
+  - laps: 4
+    courses: [gt1-shortway, gt2-shortway, gt4-route5-club, gt3-deepforest]
+prize:
+  cars: [gt4-hond0036, gt2-h2arn, gt3-tr0006]

@@ -1,0 +1,517 @@
+{
+ "title": "gt4",
+ "name": "Tex1Texture",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt4/samples/Tex1Texture",
+ "fields": [
+  {
+   "name": "tbp0",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "texture base, 64-word blocks (VRAM address / 256 bytes)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    0,
+    14
+   ],
+   "path": "title.gt4.texture.tex1_texture.tbp0"
+  },
+  {
+   "name": "tbw",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "buffer width, 64 pixels",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    14,
+    6
+   ],
+   "path": "title.gt4.texture.tex1_texture.tbw"
+  },
+  {
+   "name": "psm",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "pixel format",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    20,
+    6
+   ],
+   "enum": {
+    "0": "ct32",
+    "1": "ct24",
+    "2": "ct16",
+    "10": "ct16s",
+    "19": "t8",
+    "20": "t4",
+    "27": "t8h",
+    "36": "t4hl",
+    "44": "t4hh"
+   },
+   "path": "title.gt4.texture.tex1_texture.psm"
+  },
+  {
+   "name": "tw",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "width = 2^tw pixels",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    26,
+    4
+   ],
+   "unit": "log2 px",
+   "path": "title.gt4.texture.tex1_texture.tw"
+  },
+  {
+   "name": "th",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "height = 2^th pixels",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    30,
+    4
+   ],
+   "unit": "log2 px",
+   "path": "title.gt4.texture.tex1_texture.th"
+  },
+  {
+   "name": "tcc",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "color component: 1 = RGBA (alpha used)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    34,
+    1
+   ],
+   "path": "title.gt4.texture.tex1_texture.tcc"
+  },
+  {
+   "name": "tfx",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "texture function (0 modulate, 3 highlight2)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    35,
+    2
+   ],
+   "path": "title.gt4.texture.tex1_texture.tfx"
+  },
+  {
+   "name": "cbp",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "CLUT base, 64-word blocks (rewritten by palette lists)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    37,
+    14
+   ],
+   "path": "title.gt4.texture.tex1_texture.cbp"
+  },
+  {
+   "name": "cpsm",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "CLUT pixel format (0 = 32-bit)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    51,
+    4
+   ],
+   "path": "title.gt4.texture.tex1_texture.cpsm"
+  },
+  {
+   "name": "csm",
+   "at": 0,
+   "ty": "u64",
+   "status": "unread",
+   "role": "CLUT storage mode",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    55,
+    1
+   ]
+  },
+  {
+   "name": "csa",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "CLUT entry offset (x 16 entries)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    56,
+    5
+   ],
+   "path": "title.gt4.texture.tex1_texture.csa"
+  },
+  {
+   "name": "cld",
+   "at": 0,
+   "ty": "u64",
+   "status": "unread",
+   "role": "CLUT load control; cleared by the state set (the game loads CLUTs itself)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX0)",
+   "bits": [
+    61,
+    3
+   ]
+  },
+  {
+   "name": "lcm",
+   "at": 8,
+   "ty": "u64",
+   "status": "unread",
+   "role": "LOD method (0 = from Q)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "tex1_r1",
+   "at": 8,
+   "ty": "u64",
+   "status": "unread",
+   "role": "reserved, 0",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    1,
+    1
+   ]
+  },
+  {
+   "name": "mxl",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "mipmap levels beyond the base (0 none, 3 on 11 textures)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    2,
+    3
+   ],
+   "path": "title.gt4.texture.tex1_texture.mxl"
+  },
+  {
+   "name": "mmag",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "magnify filter (1 linear)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    5,
+    1
+   ],
+   "path": "title.gt4.texture.tex1_texture.mmag"
+  },
+  {
+   "name": "mmin",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "minify filter (1 linear, 5 linear mipmap linear)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    6,
+    3
+   ],
+   "path": "title.gt4.texture.tex1_texture.mmin"
+  },
+  {
+   "name": "mtba",
+   "at": 8,
+   "ty": "u64",
+   "status": "unread",
+   "role": "mip base auto",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    9,
+    1
+   ]
+  },
+  {
+   "name": "tex1_r10",
+   "at": 8,
+   "ty": "u64",
+   "status": "unread",
+   "role": "reserved, 0",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    10,
+    9
+   ]
+  },
+  {
+   "name": "l",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "LOD shift (read with K; 0 everywhere)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    19,
+    2
+   ],
+   "path": "title.gt4.texture.tex1_texture.l"
+  },
+  {
+   "name": "tex1_r21",
+   "at": 8,
+   "ty": "u64",
+   "status": "unread",
+   "role": "reserved, 0",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    21,
+    11
+   ]
+  },
+  {
+   "name": "k",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "LOD bias K (1/16 steps; replaced from L and a per-frame value when MXL > 0)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    32,
+    12
+   ],
+   "path": "title.gt4.texture.tex1_texture.k"
+  },
+  {
+   "name": "tex1_r44",
+   "at": 8,
+   "ty": "u64",
+   "status": "unread",
+   "role": "reserved, 0",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (TEX1)",
+   "bits": [
+    44,
+    20
+   ]
+  },
+  {
+   "name": "tbp1",
+   "at": 16,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "mip level 1 base, 64-word blocks",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (MIPTBP1)",
+   "bits": [
+    0,
+    14
+   ],
+   "path": "title.gt4.texture.tex1_texture.tbp1"
+  },
+  {
+   "name": "tbw1",
+   "at": 16,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "mip level 1 buffer width, 64 pixels",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (MIPTBP1)",
+   "bits": [
+    14,
+    6
+   ],
+   "path": "title.gt4.texture.tex1_texture.tbw1"
+  },
+  {
+   "name": "tbp2",
+   "at": 16,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "mip level 2 base, 64-word blocks",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (MIPTBP1)",
+   "bits": [
+    20,
+    14
+   ],
+   "path": "title.gt4.texture.tex1_texture.tbp2"
+  },
+  {
+   "name": "tbw2",
+   "at": 16,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "mip level 2 buffer width, 64 pixels",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (MIPTBP1)",
+   "bits": [
+    34,
+    6
+   ],
+   "path": "title.gt4.texture.tex1_texture.tbw2"
+  },
+  {
+   "name": "tbp3",
+   "at": 16,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "mip level 3 base, 64-word blocks",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (MIPTBP1)",
+   "bits": [
+    40,
+    14
+   ],
+   "path": "title.gt4.texture.tex1_texture.tbp3"
+  },
+  {
+   "name": "tbw3",
+   "at": 16,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "mip level 3 buffer width, 64 pixels",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (MIPTBP1)",
+   "bits": [
+    54,
+    6
+   ],
+   "path": "title.gt4.texture.tex1_texture.tbw3"
+  },
+  {
+   "name": "mip1_r60",
+   "at": 16,
+   "ty": "u64",
+   "status": "unread",
+   "role": "reserved, 0",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (MIPTBP1)",
+   "bits": [
+    60,
+    4
+   ]
+  },
+  {
+   "name": "miptbp2",
+   "at": 24,
+   "ty": "u64",
+   "status": "unread",
+   "role": "MIPTBP2 (levels 4..6): sent only when MXL > 3; 0 on every record (MXL <= 3)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); census"
+  },
+  {
+   "name": "wms",
+   "at": 32,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "horizontal wrap (0 repeat, 2 region clamp)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (CLAMP)",
+   "bits": [
+    0,
+    2
+   ],
+   "enum": {
+    "0": "repeat",
+    "1": "clamp",
+    "2": "region_clamp",
+    "3": "region_repeat"
+   },
+   "path": "title.gt4.texture.tex1_texture.wms"
+  },
+  {
+   "name": "wmt",
+   "at": 32,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "vertical wrap",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (CLAMP)",
+   "bits": [
+    2,
+    2
+   ],
+   "enum": {
+    "0": "repeat",
+    "1": "clamp",
+    "2": "region_clamp",
+    "3": "region_repeat"
+   },
+   "path": "title.gt4.texture.tex1_texture.wmt"
+  },
+  {
+   "name": "minu",
+   "at": 32,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "clamp u min (0)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (CLAMP)",
+   "bits": [
+    4,
+    10
+   ],
+   "unit": "px",
+   "path": "title.gt4.texture.tex1_texture.minu"
+  },
+  {
+   "name": "maxu",
+   "at": 32,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "clamp u max",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (CLAMP)",
+   "bits": [
+    14,
+    10
+   ],
+   "unit": "px",
+   "path": "title.gt4.texture.tex1_texture.maxu"
+  },
+  {
+   "name": "minv",
+   "at": 32,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "clamp v min (0)",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (CLAMP)",
+   "bits": [
+    24,
+    10
+   ],
+   "unit": "px",
+   "path": "title.gt4.texture.tex1_texture.minv"
+  },
+  {
+   "name": "maxv",
+   "at": 32,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "clamp v max",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (CLAMP)",
+   "bits": [
+    34,
+    10
+   ],
+   "unit": "px",
+   "path": "title.gt4.texture.tex1_texture.maxv"
+  },
+  {
+   "name": "clamp_r44",
+   "at": 32,
+   "ty": "u64",
+   "status": "unread",
+   "role": "reserved, 0",
+   "evidence": "0049CC48 (texture state set, called by ModelSet2__begin, 0044E660, 0044EB10, 00450528); GS register layout (PS2 GS manual) (CLAMP)",
+   "bits": [
+    44,
+    20
+   ]
+  }
+ ],
+ "note": "five GS register values: TEX0, TEX1, MIPTBP1, MIPTBP2, CLAMP (pass 4)"
+}

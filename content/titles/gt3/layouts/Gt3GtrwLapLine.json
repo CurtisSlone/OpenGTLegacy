@@ -1,0 +1,88 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrwLapLine",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrwLapLine",
+ "fields": [
+  {
+   "name": "x0",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "line end",
+   "unit": "m",
+   "evidence": "RunwayLine",
+   "path": "title.course.gtrw_lap_line.x0"
+  },
+  {
+   "name": "z0",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtrw_lap_line.z0"
+  },
+  {
+   "name": "x1",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtrw_lap_line.x1"
+  },
+  {
+   "name": "z1",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtrw_lap_line.z1"
+  },
+  {
+   "name": "distance",
+   "at": 16,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "lap distance",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.gtrw_lap_line.distance"
+  },
+  {
+   "name": "a",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "line a x + b z + c (back vector x)",
+   "unit": "",
+   "evidence": "runway_sector_lap_distance",
+   "path": "title.course.gtrw_lap_line.a"
+  },
+  {
+   "name": "b",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "back vector z",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_lap_line.b"
+  },
+  {
+   "name": "c",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "line constant (<= 0: past it)",
+   "unit": "m",
+   "evidence": "GT3.md 2.6",
+   "path": "title.course.gtrw_lap_line.c"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "title": "gt3",
+ "name": "Gt3BrakeDisc",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BrakeDisc",
+ "fields": [
+  {
+   "name": "heat",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "bit 0: a heat brake (glows)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_disc.heat",
+   "bits": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "flags_rest",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "role": "bits 1..31 (0)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "",
+   "bits": [
+    1,
+    31
+   ]
+  },
+  {
+   "name": "unk_04",
+   "at": 4,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08 unk_04",
+   "path": "",
+   "len": 12
+  }
+ ]
+}

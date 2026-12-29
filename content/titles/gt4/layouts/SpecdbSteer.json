@@ -1,0 +1,60 @@
+{
+ "title": "gt4",
+ "name": "SpecdbSteer",
+ "size": 38,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbSteer",
+ "fields": [
+  {
+   "name": "unused_0",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "not read",
+   "evidence": "004419E0 starts at +1"
+  },
+  {
+   "name": "curve_tarmac",
+   "at": 1,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "6 speeds km/h, 6 angles x0.2 deg",
+   "evidence": "004419E0, 00348850",
+   "len": 12,
+   "path": "title.gt4.specdb.specdb_steer.curve_tarmac"
+  },
+  {
+   "name": "curve_tarmac_mode4",
+   "at": 13,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "controller mode 4 by course type",
+   "evidence": "00348850",
+   "len": 12,
+   "path": "title.gt4.specdb.specdb_steer.curve_tarmac_mode4"
+  },
+  {
+   "name": "curve_offroad",
+   "at": 25,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "off-road class wheels",
+   "evidence": "00348850",
+   "len": 12,
+   "path": "title.gt4.specdb.specdb_steer.curve_offroad"
+  },
+  {
+   "name": "lock",
+   "at": 37,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "steering lock",
+   "evidence": "004419E0",
+   "unit": "rad",
+   "path": "car.spec.steering.max_angle_rad",
+   "scale": 0.017453292519943295
+  }
+ ],
+ "tables": [
+  "STEER"
+ ]
+}

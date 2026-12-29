@@ -1,0 +1,790 @@
+{
+ "title": "gt2",
+ "name": "RaceCarSetup",
+ "size": 132,
+ "samples": "$GTL_SAMPLES/gt2/samples/RaceCarSetup",
+ "fields": [
+  {
+   "name": "car_code",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 800762F8 list D_80092740 copies it to context +0; 800762F8 list D_80092740 copies it to context +0; the car code",
+   "role": "car set-up value: car_code",
+   "path": "title.race.race_car_setup.car_code"
+  },
+  {
+   "name": "part_brake",
+   "at": 4,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +4 (part_brake) here; 800762F8 (table D_80092814) looks up GTDT block 0 (DbBrake) by this id (80076E3C) into context +4",
+   "role": "car set-up value: part_brake",
+   "path": "title.race.race_car_setup.part_brake"
+  },
+  {
+   "name": "part_brake_controller",
+   "at": 6,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +6 (part_brake_controller) here; 800762F8 (table D_80092814) looks up GTDT block 1 (DbBrakeController) by this id (80076E3C) into context +8",
+   "role": "car set-up value: part_brake_controller",
+   "path": "title.race.race_car_setup.part_brake_controller"
+  },
+  {
+   "name": "part_steer",
+   "at": 8,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +8 (part_steer) here; 800762F8 (table D_80092814) looks up GTDT block 2 (DbSteer) by this id (80076E3C) into context +12",
+   "role": "car set-up value: part_steer",
+   "path": "title.race.race_car_setup.part_steer"
+  },
+  {
+   "name": "part_chassis",
+   "at": 10,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +10 (part_chassis) here; 800762F8 (table D_80092814) looks up GTDT block 3 (DbChassis) by this id (80076E3C) into context +16",
+   "role": "car set-up value: part_chassis",
+   "path": "title.race.race_car_setup.part_chassis"
+  },
+  {
+   "name": "part_engine",
+   "at": 12,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +16 (part_engine) here; 800762F8 (table D_80092814) looks up GTDT block 6 (DbEngine) by this id (80076E3C) into context +20",
+   "role": "car set-up value: part_engine",
+   "path": "title.race.race_car_setup.part_engine"
+  },
+  {
+   "name": "part_drivetrain",
+   "at": 14,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +30 (part_drivetrain) here; 800762F8 (table D_80092814) looks up GTDT block 13 (DbDrivetrain) by this id (80076E3C) into context +24",
+   "role": "car set-up value: part_drivetrain",
+   "path": "title.race.race_car_setup.part_drivetrain"
+  },
+  {
+   "name": "part_gear",
+   "at": 16,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +40 (part_gear) here; 800762F8 (table D_80092814) looks up GTDT block 17 (DbGear) by this id (80076E3C) into context +28",
+   "role": "car set-up value: part_gear",
+   "path": "title.race.race_car_setup.part_gear"
+  },
+  {
+   "name": "part_suspension",
+   "at": 18,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +42 (part_suspension) here; 800762F8 (table D_80092814) looks up GTDT block 18 (DbSuspension) by this id (80076E3C) into context +32",
+   "role": "car set-up value: part_suspension",
+   "path": "title.race.race_car_setup.part_suspension"
+  },
+  {
+   "name": "part_lsd",
+   "at": 20,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +38 (part_lsd) here; 800762F8 (table D_80092814) looks up GTDT block 21 (DbLsd) by this id (80076E3C) into context +36",
+   "role": "car set-up value: part_lsd",
+   "path": "title.race.race_car_setup.part_lsd"
+  },
+  {
+   "name": "part_tires_front",
+   "at": 22,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +48 (part_tires_front) here; 800762F8 looks up blocks 22 / 24..26 by this id (front tire, size, compound, force)",
+   "role": "car set-up value: part_tires_front",
+   "path": "title.race.race_car_setup.part_tires_front"
+  },
+  {
+   "name": "part_tires_rear",
+   "at": 24,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +50 (part_tires_rear) here; 800762F8 looks up blocks 23 / 24, 25 by this id",
+   "role": "car set-up value: part_tires_rear",
+   "path": "title.race.race_car_setup.part_tires_rear"
+  },
+  {
+   "name": "part_lightweight",
+   "at": 26,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +12 (part_lightweight) here; 800762F8 (table D_80092814) looks up GTDT block 4 (DbLightweight) by this id (80076E3C) into context +60",
+   "role": "car set-up value: part_lightweight",
+   "path": "title.race.race_car_setup.part_lightweight"
+  },
+  {
+   "name": "part_racing_modify",
+   "at": 28,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +14 (part_racing_modify) here; 800762F8 (table D_80092814) looks up GTDT block 5 (DbRacingModify) by this id (80076E3C) into context +64",
+   "role": "car set-up value: part_racing_modify",
+   "path": "title.race.race_car_setup.part_racing_modify"
+  },
+  {
+   "name": "part_port_polish",
+   "at": 30,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +18 (part_port_polish) here; 800762F8 (table D_80092814) looks up GTDT block 7 (DbPortPolish) by this id (80076E3C) into context +68",
+   "role": "car set-up value: part_port_polish",
+   "path": "title.race.race_car_setup.part_port_polish"
+  },
+  {
+   "name": "part_engine_balance",
+   "at": 32,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +20 (part_engine_balance) here; 800762F8 (table D_80092814) looks up GTDT block 8 (DbEngineBalance) by this id (80076E3C) into context +72",
+   "role": "car set-up value: part_engine_balance",
+   "path": "title.race.race_car_setup.part_engine_balance"
+  },
+  {
+   "name": "part_displacement",
+   "at": 34,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +22 (part_displacement) here; 800762F8 (table D_80092814) looks up GTDT block 9 (DbDisplacement) by this id (80076E3C) into context +76",
+   "role": "car set-up value: part_displacement",
+   "path": "title.race.race_car_setup.part_displacement"
+  },
+  {
+   "name": "part_computer",
+   "at": 36,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +24 (part_computer) here; 800762F8 (table D_80092814) looks up GTDT block 10 (DbComputer) by this id (80076E3C) into context +80",
+   "role": "car set-up value: part_computer",
+   "path": "title.race.race_car_setup.part_computer"
+  },
+  {
+   "name": "part_na_tune",
+   "at": 38,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +26 (part_na_tune) here; 800762F8 (table D_80092814) looks up GTDT block 11 (DbNaTune) by this id (80076E3C) into context +84",
+   "role": "car set-up value: part_na_tune",
+   "path": "title.race.race_car_setup.part_na_tune"
+  },
+  {
+   "name": "part_turbo_kit",
+   "at": 40,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +28 (part_turbo_kit) here; 800762F8 (table D_80092814) looks up GTDT block 12 (DbTurboKit) by this id (80076E3C) into context +88",
+   "role": "car set-up value: part_turbo_kit",
+   "path": "title.race.race_car_setup.part_turbo_kit"
+  },
+  {
+   "name": "part_flywheel",
+   "at": 42,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +32 (part_flywheel) here; 800762F8 (table D_80092814) looks up GTDT block 14 (DbFlywheel) by this id (80076E3C) into context +92",
+   "role": "car set-up value: part_flywheel",
+   "path": "title.race.race_car_setup.part_flywheel"
+  },
+  {
+   "name": "part_clutch",
+   "at": 44,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +34 (part_clutch) here; 800762F8 (table D_80092814) looks up GTDT block 15 (DbClutch) by this id (80076E3C) into context +96",
+   "role": "car set-up value: part_clutch",
+   "path": "title.race.race_car_setup.part_clutch"
+  },
+  {
+   "name": "part_propeller_shaft",
+   "at": 46,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +36 (part_propeller_shaft) here; 800762F8 (table D_80092814) looks up GTDT block 16 (DbPropellerShaft) by this id (80076E3C) into context +100",
+   "role": "car set-up value: part_propeller_shaft",
+   "path": "title.race.race_car_setup.part_propeller_shaft"
+  },
+  {
+   "name": "part_muffler",
+   "at": 48,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +46 (part_muffler) here; 800762F8 (table D_80092814) looks up GTDT block 20 (DbMuffler) by this id (80076E3C) into context +104",
+   "role": "car set-up value: part_muffler",
+   "path": "title.race.race_car_setup.part_muffler"
+  },
+  {
+   "name": "part_intercooler",
+   "at": 50,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +44 (part_intercooler) here; 800762F8 (table D_80092814) looks up GTDT block 19 (DbIntercooler) by this id (80076E3C) into context +108",
+   "role": "car set-up value: part_intercooler",
+   "path": "title.race.race_car_setup.part_intercooler"
+  },
+  {
+   "name": "part_asc",
+   "at": 52,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +52 (part_asc) here; 800762F8 (table D_80092814) looks up GTDT block 27 (DbAsc) by this id (80076E3C) into context +112",
+   "role": "car set-up value: part_asc",
+   "path": "title.race.race_car_setup.part_asc"
+  },
+  {
+   "name": "part_tcs",
+   "at": 54,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +54 (part_tcs) here; 800762F8 (table D_80092814) looks up GTDT block 28 (DbTcs) by this id (80076E3C) into context +116",
+   "role": "car set-up value: part_tcs",
+   "path": "title.race.race_car_setup.part_tcs"
+  },
+  {
+   "name": "part_wheel",
+   "at": 56,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +56 (part_wheel) here; 800762F8 list D_80092740 copies it to context +120",
+   "role": "car set-up value: part_wheel",
+   "path": "title.race.race_car_setup.part_wheel"
+  },
+  {
+   "name": "power_mult",
+   "at": 58,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +92 (power_mult) here; 800762F8 list D_80092740 copies it to context +122",
+   "role": "car set-up value: power_mult",
+   "path": "title.race.race_car_setup.power_mult"
+  },
+  {
+   "name": "gear_ratio0",
+   "at": 60,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x80092598 copies DbGear+10 (ratio0) from the row of the part id at set-up +16; 800762F8 list D_80092740 copies it to context +124",
+   "role": "car set-up value: gear_ratio0",
+   "path": "title.race.race_car_setup.gear_ratio0"
+  },
+  {
+   "name": "gear_ratio1",
+   "at": 62,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x80092598 copies DbGear+12 (ratio1) from the row of the part id at set-up +16; 800762F8 list D_80092740 copies it to context +126",
+   "role": "car set-up value: gear_ratio1",
+   "path": "title.race.race_car_setup.gear_ratio1"
+  },
+  {
+   "name": "gear_ratio2",
+   "at": 64,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x80092598 copies DbGear+14 (ratio2) from the row of the part id at set-up +16; 800762F8 list D_80092740 copies it to context +128",
+   "role": "car set-up value: gear_ratio2",
+   "path": "title.race.race_car_setup.gear_ratio2"
+  },
+  {
+   "name": "gear_ratio3",
+   "at": 66,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x80092598 copies DbGear+16 (ratio3) from the row of the part id at set-up +16; 800762F8 list D_80092740 copies it to context +130",
+   "role": "car set-up value: gear_ratio3",
+   "path": "title.race.race_car_setup.gear_ratio3"
+  },
+  {
+   "name": "gear_ratio4",
+   "at": 68,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x80092598 copies DbGear+18 (ratio4) from the row of the part id at set-up +16; 800762F8 list D_80092740 copies it to context +132",
+   "role": "car set-up value: gear_ratio4",
+   "path": "title.race.race_car_setup.gear_ratio4"
+  },
+  {
+   "name": "gear_ratio5",
+   "at": 70,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x80092598 copies DbGear+20 (ratio5) from the row of the part id at set-up +16; 800762F8 list D_80092740 copies it to context +134",
+   "role": "car set-up value: gear_ratio5",
+   "path": "title.race.race_car_setup.gear_ratio5"
+  },
+  {
+   "name": "gear_ratio6",
+   "at": 72,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x80092598 copies DbGear+22 (ratio6) from the row of the part id at set-up +16; 800762F8 list D_80092740 copies it to context +136",
+   "role": "car set-up value: gear_ratio6",
+   "path": "title.race.race_car_setup.gear_ratio6"
+  },
+  {
+   "name": "gear_ratio7",
+   "at": 74,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x80092598 copies DbGear+24 (ratio7) from the row of the part id at set-up +16; 800762F8 list D_80092740 copies it to context +138",
+   "role": "car set-up value: gear_ratio7",
+   "path": "title.race.race_car_setup.gear_ratio7"
+  },
+  {
+   "name": "final",
+   "at": 76,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +58 (final) here; 80076ED0 list 0x80092598 copies DbGear+26 (final) from the row of the part id at set-up +16; 800762F8 list D_80092740 copies it to context +140",
+   "role": "car set-up value: final",
+   "path": "title.race.race_car_setup.final"
+  },
+  {
+   "name": "auto_level",
+   "at": 78,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +60 (auto_level) here; 80076ED0 list 0x80092598 copies DbGear+33 (auto_level) from the row of the part id at set-up +16; 800762F8 list D_80092740 copies it to context +142",
+   "role": "car set-up value: auto_level",
+   "path": "title.race.race_car_setup.auto_level"
+  },
+  {
+   "name": "drivetrain_center_split",
+   "at": 79,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x80092580 copies DbDrivetrain+7 (center_split) from the row of the part id at set-up +14",
+   "role": "car set-up value: drivetrain_center_split",
+   "path": "title.race.race_car_setup.drivetrain_center_split"
+  },
+  {
+   "name": "brake_controller_default",
+   "at": 80,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x800925C4 copies DbBrakeController+12 (default) from the row of the part id at set-up +6; 800762F8 list D_80092740 copies it to context +144",
+   "role": "car set-up value: brake_controller_default",
+   "path": "title.race.race_car_setup.brake_controller_default"
+  },
+  {
+   "name": "brake_controller_default_81",
+   "at": 81,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x800925C4 copies DbBrakeController+12 (default) from the row of the part id at set-up +6; 800762F8 list D_80092740 copies it to context +145",
+   "role": "car set-up value: brake_controller_default",
+   "path": "title.race.race_car_setup.brake_controller_default_81"
+  },
+  {
+   "name": "cl_f",
+   "at": 82,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +67 (cl_f) here; 80076ED0 list 0x800925D0 copies DbRacingModify+18 (cl_f) from the row of the part id at set-up +28; 800762F8 list D_80092740 copies it to context +146",
+   "role": "car set-up value: cl_f",
+   "path": "title.race.race_car_setup.cl_f"
+  },
+  {
+   "name": "cl_r",
+   "at": 83,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +68 (cl_r) here; 80076ED0 list 0x800925D0 copies DbRacingModify+21 (cl_r) from the row of the part id at set-up +28; 800762F8 list D_80092740 copies it to context +147",
+   "role": "car set-up value: cl_r",
+   "path": "title.race.race_car_setup.cl_r"
+  },
+  {
+   "name": "turbo_kit_s1_boost",
+   "at": 84,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x800925DC copies DbTurboKit+10 (s1_boost) from the row of the part id at set-up +40; 800762F8 list D_80092740 copies it to context +148",
+   "role": "car set-up value: turbo_kit_s1_boost",
+   "path": "title.race.race_car_setup.turbo_kit_s1_boost"
+  },
+  {
+   "name": "turbo_kit_s1_rpm",
+   "at": 85,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x800925DC copies DbTurboKit+11 (s1_rpm) from the row of the part id at set-up +40; 800762F8 list D_80092740 copies it to context +149",
+   "role": "car set-up value: turbo_kit_s1_rpm",
+   "path": "title.race.race_car_setup.turbo_kit_s1_rpm"
+  },
+  {
+   "name": "turbo_kit_s1_lag",
+   "at": 86,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x800925DC copies DbTurboKit+12 (s1_lag) from the row of the part id at set-up +40; 800762F8 list D_80092740 copies it to context +150",
+   "role": "car set-up value: turbo_kit_s1_lag",
+   "path": "title.race.race_car_setup.turbo_kit_s1_lag"
+  },
+  {
+   "name": "turbo_kit_s2_boost",
+   "at": 87,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x800925DC copies DbTurboKit+13 (s2_boost) from the row of the part id at set-up +40; 800762F8 list D_80092740 copies it to context +151",
+   "role": "car set-up value: turbo_kit_s2_boost",
+   "path": "title.race.race_car_setup.turbo_kit_s2_boost"
+  },
+  {
+   "name": "turbo_kit_s2_rpm",
+   "at": 88,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x800925DC copies DbTurboKit+14 (s2_rpm) from the row of the part id at set-up +40; 800762F8 list D_80092740 copies it to context +152",
+   "role": "car set-up value: turbo_kit_s2_rpm",
+   "path": "title.race.race_car_setup.turbo_kit_s2_rpm"
+  },
+  {
+   "name": "turbo_kit_s2_lag",
+   "at": 89,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x800925DC copies DbTurboKit+15 (s2_lag) from the row of the part id at set-up +40; 800762F8 list D_80092740 copies it to context +153",
+   "role": "car set-up value: turbo_kit_s2_lag",
+   "path": "title.race.race_car_setup.turbo_kit_s2_lag"
+  },
+  {
+   "name": "camber_f",
+   "at": 90,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +69 (camber_f) here; 80076ED0 list 0x800925F8 copies DbSuspension+11 (camber_f) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +154",
+   "role": "car set-up value: camber_f",
+   "path": "title.race.race_car_setup.camber_f"
+  },
+  {
+   "name": "camber_r",
+   "at": 91,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +70 (camber_r) here; 80076ED0 list 0x800925F8 copies DbSuspension+14 (camber_r) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +155",
+   "role": "car set-up value: camber_r",
+   "path": "title.race.race_car_setup.camber_r"
+  },
+  {
+   "name": "ride_f",
+   "at": 92,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +73 (ride_f) here; 80076ED0 list 0x800925F8 copies DbSuspension+21 (ride_f) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +156",
+   "role": "car set-up value: ride_f",
+   "path": "title.race.race_car_setup.ride_f"
+  },
+  {
+   "name": "ride_r",
+   "at": 93,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +74 (ride_r) here; 80076ED0 list 0x800925F8 copies DbSuspension+24 (ride_r) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +157",
+   "role": "car set-up value: ride_r",
+   "path": "title.race.race_car_setup.ride_r"
+  },
+  {
+   "name": "toe_f",
+   "at": 94,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +71 (toe_f) here; 800762F8 list D_80092740 copies it to context +158",
+   "role": "car set-up value: toe_f",
+   "path": "title.race.race_car_setup.toe_f"
+  },
+  {
+   "name": "toe_r",
+   "at": 95,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +72 (toe_r) here; 800762F8 list D_80092740 copies it to context +159",
+   "role": "car set-up value: toe_r",
+   "path": "title.race.race_car_setup.toe_r"
+  },
+  {
+   "name": "spring_f",
+   "at": 96,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +75 (spring_f) here; 80076ED0 list 0x800925F8 copies DbSuspension+31 (spring_f) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +160",
+   "role": "car set-up value: spring_f",
+   "path": "title.race.race_car_setup.spring_f"
+  },
+  {
+   "name": "spring_r",
+   "at": 97,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +76 (spring_r) here; 80076ED0 list 0x800925F8 copies DbSuspension+34 (spring_r) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +161",
+   "role": "car set-up value: spring_r",
+   "path": "title.race.race_car_setup.spring_r"
+  },
+  {
+   "name": "suspension_damper_speed_f",
+   "at": 98,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x800925F8 copies DbSuspension+35 (damper_speed_f) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +162",
+   "role": "car set-up value: suspension_damper_speed_f",
+   "path": "title.race.race_car_setup.suspension_damper_speed_f"
+  },
+  {
+   "name": "suspension_damper_speed_r",
+   "at": 99,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 list 0x800925F8 copies DbSuspension+36 (damper_speed_r) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +163",
+   "role": "car set-up value: suspension_damper_speed_r",
+   "path": "title.race.race_car_setup.suspension_damper_speed_r"
+  },
+  {
+   "name": "damper0",
+   "at": 100,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +77 (damper0) here; 80076ED0 list 0x800925F8 copies DbSuspension+42 (bound_f_lo_default) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +164",
+   "role": "car set-up value: damper0",
+   "path": "title.race.race_car_setup.damper0"
+  },
+  {
+   "name": "damper1",
+   "at": 101,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +78 (damper1) here; 80076ED0 list 0x800925F8 copies DbSuspension+45 (bound_f_hi_default) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +165",
+   "role": "car set-up value: damper1",
+   "path": "title.race.race_car_setup.damper1"
+  },
+  {
+   "name": "damper2",
+   "at": 102,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +79 (damper2) here; 80076ED0 list 0x800925F8 copies DbSuspension+49 (rebound_f_lo_default) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +166",
+   "role": "car set-up value: damper2",
+   "path": "title.race.race_car_setup.damper2"
+  },
+  {
+   "name": "damper3",
+   "at": 103,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +80 (damper3) here; 80076ED0 list 0x800925F8 copies DbSuspension+52 (rebound_f_hi_default) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +167",
+   "role": "car set-up value: damper3",
+   "path": "title.race.race_car_setup.damper3"
+  },
+  {
+   "name": "damper4",
+   "at": 104,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +81 (damper4) here; 80076ED0 list 0x800925F8 copies DbSuspension+56 (bound_r_lo_default) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +168",
+   "role": "car set-up value: damper4",
+   "path": "title.race.race_car_setup.damper4"
+  },
+  {
+   "name": "damper5",
+   "at": 105,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +82 (damper5) here; 80076ED0 list 0x800925F8 copies DbSuspension+59 (bound_r_hi_default) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +169",
+   "role": "car set-up value: damper5",
+   "path": "title.race.race_car_setup.damper5"
+  },
+  {
+   "name": "damper6",
+   "at": 106,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +83 (damper6) here; 80076ED0 list 0x800925F8 copies DbSuspension+63 (rebound_r_lo_default) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +170",
+   "role": "car set-up value: damper6",
+   "path": "title.race.race_car_setup.damper6"
+  },
+  {
+   "name": "damper7",
+   "at": 107,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +84 (damper7) here; 80076ED0 list 0x800925F8 copies DbSuspension+66 (rebound_r_hi_default) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +171",
+   "role": "car set-up value: damper7",
+   "path": "title.race.race_car_setup.damper7"
+  },
+  {
+   "name": "stab_f",
+   "at": 108,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +85 (stab_f) here; 80076ED0 list 0x800925F8 copies DbSuspension+70 (stab_default_f) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +172",
+   "role": "car set-up value: stab_f",
+   "path": "title.race.race_car_setup.stab_f"
+  },
+  {
+   "name": "stab_r",
+   "at": 109,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +86 (stab_r) here; 80076ED0 list 0x800925F8 copies DbSuspension+74 (stab_default_r) from the row of the part id at set-up +18; 800762F8 list D_80092740 copies it to context +173",
+   "role": "car set-up value: stab_r",
+   "path": "title.race.race_car_setup.stab_r"
+  },
+  {
+   "name": "lsd_init_f",
+   "at": 110,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +61 (lsd_init_f) here; 80076ED0 list 0x80092644 copies DbLsd+13 (initial_f) from the row of the part id at set-up +20; 800762F8 list D_80092740 copies it to context +174",
+   "role": "car set-up value: lsd_init_f",
+   "path": "title.race.race_car_setup.lsd_init_f"
+  },
+  {
+   "name": "lsd_init_r",
+   "at": 111,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +64 (lsd_init_r) here; 80076ED0 list 0x80092644 copies DbLsd+23 (initial_r) from the row of the part id at set-up +20; 800762F8 list D_80092740 copies it to context +175",
+   "role": "car set-up value: lsd_init_r",
+   "path": "title.race.race_car_setup.lsd_init_r"
+  },
+  {
+   "name": "lsd_accel_f",
+   "at": 112,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +62 (lsd_accel_f) here; 80076ED0 list 0x80092644 copies DbLsd+16 (accel_f) from the row of the part id at set-up +20; 800762F8 list D_80092740 copies it to context +176",
+   "role": "car set-up value: lsd_accel_f",
+   "path": "title.race.race_car_setup.lsd_accel_f"
+  },
+  {
+   "name": "lsd_accel_r",
+   "at": 113,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +65 (lsd_accel_r) here; 80076ED0 list 0x80092644 copies DbLsd+26 (accel_r) from the row of the part id at set-up +20; 800762F8 list D_80092740 copies it to context +177",
+   "role": "car set-up value: lsd_accel_r",
+   "path": "title.race.race_car_setup.lsd_accel_r"
+  },
+  {
+   "name": "lsd_decel_f",
+   "at": 114,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +63 (lsd_decel_f) here; 80076ED0 list 0x80092644 copies DbLsd+19 (decel_f) from the row of the part id at set-up +20; 800762F8 list D_80092740 copies it to context +178",
+   "role": "car set-up value: lsd_decel_f",
+   "path": "title.race.race_car_setup.lsd_decel_f"
+  },
+  {
+   "name": "lsd_decel_r",
+   "at": 115,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +66 (lsd_decel_r) here; 80076ED0 list 0x80092644 copies DbLsd+29 (decel_r) from the row of the part id at set-up +20; 800762F8 list D_80092740 copies it to context +179",
+   "role": "car set-up value: lsd_decel_r",
+   "path": "title.race.race_car_setup.lsd_decel_r"
+  },
+  {
+   "name": "asc",
+   "at": 116,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +87 (asc) here; 80076ED0 list 0x80092588 copies DbAsc+11 (default) from the row of the part id at set-up +52; 800762F8 list D_80092740 copies it to context +180",
+   "role": "car set-up value: asc",
+   "path": "title.race.race_car_setup.asc"
+  },
+  {
+   "name": "tcs",
+   "at": 117,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 80076ED0 lists D_800928AC / D_8009291C copy EnemyCar +88 (tcs) here; 80076ED0 list 0x80092590 copies DbTcs+12 (default) from the row of the part id at set-up +54; 800762F8 list D_80092740 copies it to context +181",
+   "role": "car set-up value: tcs",
+   "path": "title.race.race_car_setup.tcs"
+  },
+  {
+   "name": "out_118",
+   "at": 118,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 800762F8 list D_80092740 copies it to context +182; 800770BC writes it from the context (+198, +200, +202) after building the spec",
+   "role": "car set-up value: out_118",
+   "path": "title.race.race_car_setup.out_118"
+  },
+  {
+   "name": "out_120",
+   "at": 120,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 800762F8 list D_80092740 copies it to context +184; 800770BC writes it from the context (+198, +200, +202) after building the spec",
+   "role": "car set-up value: out_120",
+   "path": "title.race.race_car_setup.out_120"
+  },
+  {
+   "name": "w79",
+   "at": 121,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 800762F8 list D_80092740 copies it to context +185",
+   "role": "car set-up value: w79",
+   "path": "title.race.race_car_setup.w79"
+  },
+  {
+   "name": "out_122",
+   "at": 122,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 800762F8 list D_80092740 copies it to context +186; 800770BC writes it from the context (+198, +200, +202) after building the spec",
+   "role": "car set-up value: out_122",
+   "path": "title.race.race_car_setup.out_122"
+  },
+  {
+   "name": "w7b",
+   "at": 123,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 800762F8 list D_80092740 copies it to context +187",
+   "role": "car set-up value: w7b",
+   "path": "title.race.race_car_setup.w7b"
+  },
+  {
+   "name": "w7c",
+   "at": 124,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 800762F8 list D_80092740 copies it to context +188",
+   "role": "car set-up value: w7c",
+   "path": "title.race.race_car_setup.w7c"
+  },
+  {
+   "name": "w7e",
+   "at": 126,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 800762F8 list D_80092740 copies it to context +190",
+   "role": "car set-up value: w7e",
+   "path": "title.race.race_car_setup.w7e"
+  },
+  {
+   "name": "w80",
+   "at": 128,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; 800762F8 list D_80092740 copies it to context +192",
+   "role": "car set-up value: w80",
+   "path": "title.race.race_car_setup.w80"
+  },
+  {
+   "name": "w82",
+   "at": 130,
+   "ty": "u16",
+   "status": "open",
+   "evidence": "car set-up block (132 bytes: the garage car record a race entry carries at entry + 8). Builders: 80076ED0 (enemy car -> set-up: lists D_800928AC, D_8009291C, then part rows through 80076E3C), 80076150; reader: 800762F8 (set-up -> 200-byte context: list D_80092740 and the part table D_80092814), called by 800770BC (spec builder, which also writes +118, +120, +122 back) and 800762D0; no list and no reader of this byte found (80076ED0, 80076150, 800762F8, 800770BC checked)",
+   "role": "unknown"
+  }
+ ]
+}

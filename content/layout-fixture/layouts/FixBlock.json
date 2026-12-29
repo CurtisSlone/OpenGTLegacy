@@ -1,0 +1,6 @@
+{"title": "fixture", "name": "FixBlock", "size": 4, "samples": "../samples/FixBlock",
+ "fields": [
+  {"name": "lamps", "at": 0, "ty": "u8", "status": "decoded", "role": "lamp count; the lamps follow this header", "link": {"to": "FixLamp", "at": true, "after": true, "count": "lamps", "list": true, "base": "course.lighting.lamps"}},
+  {"name": "pad", "at": 1, "ty": "u8", "status": "unread", "role": "padding"},
+  {"name": "extra_at", "at": 2, "ty": "u16", "status": "decoded", "role": "offset of one more lamp, from this header's start", "link": {"to": "FixLamp", "at": true, "from": "self", "base": "course.lighting.lamps.2", "none": [0]}}
+ ]}

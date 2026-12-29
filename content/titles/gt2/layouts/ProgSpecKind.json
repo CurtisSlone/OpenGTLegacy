@@ -1,0 +1,36 @@
+{
+ "title": "gt2",
+ "name": "ProgSpecKind",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgSpecKind",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80077124 walks D_8009299C in 8-byte rows until the list pointer is 0 (the last of the 25 rows is that terminator: its kind and slot are 0 and not read); switch on +0 (7..20: per-part extras: NA, flywheel, propshaft, power %, lightweight, racing modify)",
+   "role": "part kind",
+   "path": "title.program.prog_spec_kind.kind"
+  },
+  {
+   "name": "ctx_offset",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "resident 80077124 walks D_8009299C in 8-byte rows until the list pointer is 0 (the last of the 25 rows is that terminator: its kind and slot are 0 and not read); the part row pointer is read at context + this",
+   "role": "context slot",
+   "unit": "bytes",
+   "path": "title.program.prog_spec_kind.ctx_offset"
+  },
+  {
+   "name": "list",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 80077124 walks D_8009299C in 8-byte rows until the list pointer is 0 (the last of the 25 rows is that terminator: its kind and slot are 0 and not read); descriptor list address (0 ends the table)",
+   "role": "descriptor list (RAM address)",
+   "path": "title.program.prog_spec_kind.list"
+  }
+ ]
+}

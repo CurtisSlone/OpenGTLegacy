@@ -1,0 +1,26 @@
+{
+ "title": "gt3",
+ "name": "Gt3CrssGroup",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CrssGroup",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "sound sources in the group",
+   "unit": "",
+   "evidence": "gt3-decomp T458 SoundSourceList (u059 tests count for groups 0 and 1)",
+   "path": "title.course.crss_group.count",
+   "link": {
+    "to": "Gt3CrssSourceOffset",
+    "at": true,
+    "after": true,
+    "count": "count",
+    "list": true,
+    "base": "title.course.crss.sources"
+   }
+  }
+ ]
+}

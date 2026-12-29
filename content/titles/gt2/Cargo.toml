@@ -1,0 +1,22 @@
+[package]
+name = "title-gt2"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+ovol.workspace = true
+title-disc.workspace = true
+miniz_oxide.workspace = true
+
+[build-dependencies]
+layout-check = { path = "../../layout-check" }
+
+[dev-dependencies]
+layout-check = { path = "../../layout-check" }
+# The game volume built from the repository's assets/ (the makers and the insert facts).
+assets.workspace = true
+
+[lints]
+workspace = true

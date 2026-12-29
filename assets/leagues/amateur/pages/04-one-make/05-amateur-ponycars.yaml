@@ -1,0 +1,19 @@
+version: 1
+id: gtl-event-amateur-ponycars
+name: "Mustang and Camaro Trophy"
+entry:
+  tags: [mustang, camaro]
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [99, 106]
+races:
+  - laps: 4
+    courses: [gt2-s_speed, gt3-super, gt4-oval, gt1-testline]
+  - laps: 3
+    courses: [gt3-seattle, gt4-seattle, gt2-seattle, gt1-highway]
+  - laps: 3
+    courses: [gt4-infineon-nascar, gt2-laguna, gt3-laguna, gt1-autumn]
+  - laps: 3
+    courses: [gt2-roma_night, gt1-highway, gt3-deepforest, gt4-seoul]
+prize:
+  cars: [gt4-slby0002, gt2-us36n, gt3-cv0023]

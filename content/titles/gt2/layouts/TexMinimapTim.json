@@ -1,0 +1,155 @@
+{
+ "title": "gt2",
+ "name": "TexMinimapTim",
+ "size": 4672,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexMinimapTim",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of TIM +0: ovl0 80027364: 8007BBB0(tim, D_8002F4F4, D_8002F4FC) with fixed rectangles; the scratch buffer is reused by the next load",
+   "role": "TIM id (0x10 in every file)"
+  },
+  {
+   "name": "pmode",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 0-2 (8007BB2C, 8007BB68 and the custom loaders test bit 3 only; the header never reaches the GPU): ovl0 80027364: 8007BBB0(tim, D_8002F4F4, D_8002F4FC) with fixed rectangles; the scratch buffer is reused by the next load",
+   "role": "TIM pixel mode",
+   "bits": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "has_clut",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80027364: 8007BBB0(tim, D_8002F4F4, D_8002F4FC) with fixed rectangles (8007BB2C bit 3)",
+   "role": "TIM flag: a CLUT block follows the header",
+   "bits": [
+    3,
+    1
+   ],
+   "path": "title.texture.tex_minimap_tim.has_clut"
+  },
+  {
+   "name": "flags_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 4-31: ovl0 80027364: 8007BBB0(tim, D_8002F4F4, D_8002F4FC) with fixed rectangles; the scratch buffer is reused by the next load",
+   "role": "TIM flags, unused bits",
+   "bits": [
+    4,
+    28
+   ]
+  },
+  {
+   "name": "len",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007BB2C returns block + len: the image block address",
+   "role": "CLUT block length in bytes (header + data)",
+   "unit": "bytes",
+   "path": "title.texture.tex_minimap_tim.len"
+  },
+  {
+   "name": "x",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 8007BAE4 gets rect D_8002F4F4 = (368, 508, 16, 1); the file value is never used",
+   "role": "CLUT VRAM x"
+  },
+  {
+   "name": "y",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 8007BAE4 gets rect D_8002F4F4 = (368, 508, 16, 1); the file value is never used",
+   "role": "CLUT VRAM y"
+  },
+  {
+   "name": "w",
+   "at": 16,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 8007BAE4 gets rect D_8002F4F4 = (368, 508, 16, 1); the file value is never used",
+   "role": "CLUT width"
+  },
+  {
+   "name": "h",
+   "at": 18,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: 8007BAE4 gets rect D_8002F4F4 = (368, 508, 16, 1); the file value is never used",
+   "role": "CLUT height"
+  },
+  {
+   "name": "colors",
+   "at": 20,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "8007BAE4 LoadImage (368, 508) 16 x 1 (rule 2)",
+   "role": "CLUT: 16 colors",
+   "len": 32,
+   "path": "title.texture.tex_minimap_tim.colors"
+  },
+  {
+   "name": "img_len",
+   "at": 52,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8007BBB0 return value discarded by 80027364 (33 of 119 files hold 9228, not 4620)",
+   "role": "image block length in bytes (header + data)"
+  },
+  {
+   "name": "img_x",
+   "at": 56,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: rect D_8002F4FC = (576, 144, 24, 96); the file value is never used",
+   "role": "image VRAM x"
+  },
+  {
+   "name": "img_y",
+   "at": 58,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: rect D_8002F4FC = (576, 144, 24, 96); the file value is never used",
+   "role": "image VRAM y"
+  },
+  {
+   "name": "img_w",
+   "at": 60,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: rect D_8002F4FC = (576, 144, 24, 96); the file value is never used",
+   "role": "image width"
+  },
+  {
+   "name": "img_h",
+   "at": 62,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overridden: rect D_8002F4FC = (576, 144, 24, 96); the file value is never used",
+   "role": "image height"
+  },
+  {
+   "name": "pixels",
+   "at": 64,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "8007BAE4 LoadImage (576, 144) 24 x 96 words = 4608 bytes (rule 2)",
+   "role": "minimap, 4-bit pixels (48 x 96)",
+   "len": 4608,
+   "path": "title.texture.tex_minimap_tim.pixels"
+  }
+ ]
+}

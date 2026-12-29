@@ -1,0 +1,30 @@
+{
+ "title": "gt4",
+ "name": "SpecdbWing",
+ "size": 6,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbWing",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_wing.price"
+  },
+  {
+   "name": "open_02",
+   "at": 2,
+   "ty": "bytes",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "no reader identified in CORE.GT4 (see GT4.md)",
+   "len": 4
+  }
+ ],
+ "tables": [
+  "WING"
+ ]
+}

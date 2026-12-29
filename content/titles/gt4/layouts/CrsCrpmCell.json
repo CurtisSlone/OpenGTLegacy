@@ -1,0 +1,146 @@
+{
+ "title": "gt4",
+ "name": "CrsCrpmCell",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsCrpmCell",
+ "fields": [
+  {
+   "name": "flags",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "role": "bit 0 a spot (one place: the shape's middle; the camera snaps to it)",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_crpm_cell.flags"
+  },
+  {
+   "name": "zero_02",
+   "at": 2,
+   "ty": "u16",
+   "status": "unread",
+   "role": "0 on all",
+   "evidence": "census"
+  },
+  {
+   "name": "shape",
+   "at": 4,
+   "ty": "u16",
+   "status": "p",
+   "role": "shape index (CrsCrpmShape) the camera stays inside",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_crpm_cell.shape"
+  },
+  {
+   "name": "targets_n",
+   "at": 6,
+   "ty": "u16",
+   "status": "p",
+   "role": "target count",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_crpm_cell.targets_n"
+  },
+  {
+   "name": "car_shapes_n",
+   "at": 8,
+   "ty": "u16",
+   "status": "p",
+   "role": "car shape count",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_crpm_cell.car_shapes_n"
+  },
+  {
+   "name": "zero_0a",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "role": "0 on all",
+   "evidence": "census"
+  },
+  {
+   "name": "zero_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 on all",
+   "evidence": "census"
+  },
+  {
+   "name": "targets",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the targets (CrsCrpmPoint x targets_n)",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_crpm_cell.targets"
+  },
+  {
+   "name": "car_shapes",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the car shape indices (CrsCrpmIndex x car_shapes_n)",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_crpm_cell.car_shapes"
+  },
+  {
+   "name": "look_x",
+   "at": 24,
+   "ty": "f32",
+   "status": "p",
+   "role": "what the camera looks at when put here, x",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_cell.look_x"
+  },
+  {
+   "name": "look_z",
+   "at": 28,
+   "ty": "f32",
+   "status": "p",
+   "role": "look at z",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_cell.look_z"
+  },
+  {
+   "name": "word_20",
+   "at": 32,
+   "ty": "f32",
+   "status": "open",
+   "role": "not identified (25 / 35 / 40 / 52 seen)",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap"
+  },
+  {
+   "name": "eye_min",
+   "at": 36,
+   "ty": "f32",
+   "status": "p",
+   "role": "least height of the eye above the ground",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_cell.eye_min"
+  },
+  {
+   "name": "eye_max",
+   "at": 40,
+   "ty": "f32",
+   "status": "p",
+   "role": "highest eye place",
+   "evidence": "GT4 Revisited photo.md:36-56 (CRPM, PhotoCourse::limits 0x3FEF60); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_crpm_cell.eye_max"
+  },
+  {
+   "name": "zero_2c",
+   "at": 44,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on all",
+   "evidence": "census",
+   "len": 20
+  }
+ ],
+ "note": "CRPM +0x1C table, +0x18 count: places for the camera (15 photo stages)"
+}

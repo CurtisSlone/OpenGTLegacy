@@ -1,0 +1,13 @@
+version: 1
+id: gtl-event-end-nurburgring
+name: "Nürburgring 4 Hours"
+opponents:
+  level: ia
+  pace_s: [88, 91]
+part_tier: 4
+races:
+  - minutes: 240
+    courses: [gt4-nurburgring, gt2-new_parmas, gt1-rev-outbahn, gt3-trialmt]
+pays: [300000, 180000, 120000, 84000, 60000, 36000]
+prize:
+  cars: [gt4-chap0001, gt3-li0002, gt2-iolln]

@@ -1,0 +1,16 @@
+{
+ "title": "gt4",
+ "name": "SpecdbPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbPad",
+ "fields": [
+  {
+   "name": "zero",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "pad to an even offset (0)",
+   "evidence": "census: the walker claims only zero pads"
+  }
+ ]
+}

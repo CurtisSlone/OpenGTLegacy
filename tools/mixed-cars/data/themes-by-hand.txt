@@ -1,0 +1,435 @@
+# The themes of GT2's events and the tags set by hand. Read by `mixed-cars themes`,
+# which derives what it can and writes systems/game/data/car-themes.tsv. A line that matches no installed car is an
+# error, so this list cannot go stale unseen.
+#
+#   event GROUP TAG...        the events of GT2's group GROUP take cars with one of these tags
+#   gt2  GROUP CAR  why       a car GT2 itself lists there that is not of the theme (checked: no others)
+#   TAG: MAKER WORDS          the tag goes on MAKER's cars whose name has these words in this order ("any": any maker;
+#                             "*" at a word's end: any ending; no WORDS: every car). Road cars only, but for jgtc and rally.
+#   race TAG: MAKER WORDS     the same for race and rally cars only
+#   -TAG: MAKER WORDS         the tag does not go there, whatever the tool derives
+#
+# Names are compared as the pool compares them: lowercase, without the maker's name, marks, years and what is in
+# brackets.
+
+event GBL country=gb
+event GFL country=fr
+event GGL country=de
+event GIL country=it
+event GJL country=jp
+event GUL country=us
+event EPL country=gb country=de country=fr country=it country=se country=es country=be country=nl
+event PFL country=jp country=us
+event WGN wagon
+event WOS open
+event WLK kcar
+event SLS luxury
+event GCC compact
+event MSC muscle
+event PSC sports
+event TCN tuner
+event TCT tuner
+event GT305 jgtc
+event GT505 jgtc
+
+gt2 GGL gt2-bvasn  a Vauxhall, the German Opel's British name
+gt2 GGL gt2-bvven  a Vauxhall, the German Opel's British name
+gt2 TCN gt2-fp36n  a Peugeot 306 S16 with its racing modification: no tuner's car
+gt2 TCT gt2-n2d8r  the HKS drag 180SX: a tuner's, but a race car, which this tag leaves out
+gt2 TCT gt2-t29nn  the Altezza 280T: its name has no tuner
+
+# wagons the name does not call one
+wagon: nissan stagea
+wagon: mitsubishi legnum
+wagon: toyota caldina
+wagon: subaru legacy wg
+wagon: audi rs 4
+# one-box K cars called wagons
+-wagon: suzuki wagon
+
+# open cars the name does not call one (what opens: a soft top, a hard top that folds or comes off)
+open: mazda mx5
+open: honda beat
+open: honda s2000
+open: mugen s2000
+open: spoon s2000
+open: honda s500
+open: honda s600
+open: honda s800
+open: toyota mrs
+open: toyota sports 800
+open: suzuki cappuccino
+open: suzuki capcino
+open: lexus sc430
+open: nissan silvia varietta
+open: mg-rover mgf
+open: mg-rover tf160
+open: lotus elan
+open: lotus elise
+open: caterham
+open: triumph
+open: tvr chimaera
+open: tvr griffith
+open: tvr tuscan
+open: tvr tamora
+open: tvr v8s
+open: vauxhall vx220
+open: peugeot 206cc
+open: bmw z4
+open: mercedes-benz slk*
+open: mercedes-benz sl 500
+open: mercedes-benz sl 55
+open: mercedes-benz sl 600
+open: mercedes-benz sl 65
+open: dodge viper rt10
+open: dodge viper srt10
+open: dodge concept car
+open: chrysler prowler
+open: shelby cobra
+open: shelby series 1
+open: hyundai hcd6
+
+# large or costly sedans
+luxury: jaguar xj sport
+luxury: jaguar xjr
+luxury: jaguar stype
+luxury: audi s4
+luxury: audi a4
+luxury: bmw 740i
+luxury: bmw 528i
+luxury: bmw m5
+luxury: mercedes-benz amg c
+luxury: mercedes-benz amg e
+luxury: mercedes-benz e 55
+luxury: alfa-romeo 166
+luxury: lotus carlton
+luxury: volvo s60
+luxury: ford taurus sho
+luxury: dodge intrepid
+luxury: chrysler 300c
+luxury: toyota aristo
+luxury: toyota chaser
+luxury: toyota mark ii
+luxury: toms x540 chaser
+luxury: lexus gs300
+luxury: infiniti g35 sedan
+luxury: nissan skyline sedan
+luxury: nissan gtr autech
+luxury: nissan r33 skyline gtr 4door
+
+# compacts the rule leaves out (small, but not 3.42 to 3.96 m long, or a year too early), and small coupes it takes
+compact: mini cooper
+compact: mg-rover mini
+compact: fiat 500
+compact: fiat 600
+compact: fiat panda
+compact: marcos mini
+-compact: honda crx
+-compact: honda insight
+-compact: opel tigra
+-compact: vauxhall tigra
+-compact: toyota sera
+-compact: mazda kusabi
+
+# two-seaters and sports cars proper (the mid-engined ones are derived)
+sports: mazda rx7
+sports: mazda mx5
+sports: mazda rx8
+sports: mazda 110s
+sports: honda s2000
+sports: mugen s2000
+sports: spoon s2000
+sports: honda s500
+sports: honda s600
+sports: honda s800
+sports: nissan fairlady
+sports: nissan 240z*
+sports: nissan 350z
+sports: nissan z
+sports: toyota 2000gt
+sports: toyota sports 800
+sports: lotus elan
+sports: caterham
+sports: ginetta
+sports: triumph
+sports: tvr
+sports: ruf
+sports: alpine
+sports: jaguar etype
+sports: bmw z4
+sports: bmw m coupe
+sports: chevrolet corvette
+sports: callaway
+sports: dodge viper
+sports: shelby cobra
+sports: shelby series 1
+sports: spyker
+sports: ac
+-sports: renault 5
+-sports: renault clio
+
+# tuners' cars sold under a maker's name
+tuner: any mugen
+tuner: any spoon
+tuner: any mine s
+tuner: any tom s
+tuner: any nismo
+tuner: any amuse
+tuner: any opera performance
+tuner: any trial
+tuner: any trd*
+tuner: any option stream
+tuner: volkswagen hpa
+tuner: mazda mazdaspeed
+tuner: mazda demio aspec
+tuner: suzuki alto works suzuki sport*
+-tuner: mazda mazdaspeed 6
+
+# the All Japan GT Championship's cars in GT2, which does not call them so
+jgtc: any skyline gt
+jgtc: any silvia gt
+jgtc: any nsx gt
+jgtc: any supra gt
+jgtc: any r33 gt
+jgtc: any 300zxgts gt
+jgtc: any gtr gt
+jgtc: any mr2 gt
+jgtc: any trueno gt
+jgtc: any celica gt
+jgtc: any impreza gt
+jgtc: any viper gt
+jgtc: any trampio fto
+jgtc: any matsukiyo rx7
+
+# sporty front-driven hatchbacks (the game's leagues' Hot Hatch Cup)
+hothatch: honda civic type*
+hothatch: honda civic sir*
+hothatch: honda civic 3door
+hothatch: honda civic 3
+hothatch: honda civic crx
+hothatch: honda crx
+hothatch: honda integra type*
+hothatch: acura integra type*
+hothatch: any mugen civic
+hothatch: volkswagen golf
+hothatch: volkswagen lupo gti
+hothatch: volkswagen polo gti
+hothatch: peugeot 106
+hothatch: peugeot 205
+hothatch: peugeot 206
+hothatch: peugeot 306
+hothatch: renault clio
+hothatch: renault megane
+hothatch: citroen saxo
+hothatch: citroen xsara
+hothatch: fiat punto
+hothatch: ford focus
+hothatch: opel corsa
+hothatch: opel astra
+hothatch: vauxhall corsa
+hothatch: vauxhall astra
+hothatch: toyota starlet
+hothatch: toyota vitz rs*
+hothatch: nissan pulsar vz*
+hothatch: nissan march super*
+hothatch: nissan micra
+hothatch: mini cooper
+hothatch: mazda demio
+hothatch: mitsubishi mirage
+hothatch: alfa-romeo 147
+hothatch: seat ibiza
+hothatch: subaru vivio
+
+# one-makes of the game's leagues
+mx5: mazda mx5
+civic: honda civic
+civic: honda crx
+mini: mini
+mini: mg-rover mini
+mini: marcos mini
+vwsmall: volkswagen beetle
+vwsmall: volkswagen golf
+vitz: toyota vitz
+vitz: toyota yaris
+silvia: nissan silvia
+silvia: nissan s13silvia
+silvia: nissan s14silvia
+silvia: nissan 200sx
+rx7: mazda rx7
+elise: lotus elise
+lancerevo: mitsubishi lancer evo*
+impreza: subaru impreza
+mustang: ford mustang
+mustang: shelby mustang
+mustang: shelby gt350
+mustang: shelby gt500*
+camaro: chevrolet camaro
+
+# a race car its record calls a road car (the game's leagues' rallies keep it out)
+racecar: toyota is200 lm race
+
+# a rally car its name does not call one
+rally: lancia delta s4
+
+# the Professional League's one-makes
+gtr: any skyline gtr
+gtr: nissan r32gtr*
+gtr: nissan r33gtr*
+gtr: nissan nismo gtr
+gtr: nissan gtr autech
+gtr: nismo gtr
+gtr: nissan skyline 2000gtr
+gtr: nissan skyline hard top 2000gtr
+nsx: honda nsx
+nsx: acura nsx
+nsx: honda nsxr
+race nsx: honda nsx
+race nsx: honda nsxr
+corvette: chevrolet corvette
+race corvette: chevrolet corvette
+tvr: tvr
+
+# grand tourers: large coupes and open cars with the engine in front and a lot of it (the game's Grand Touring Trophy)
+granturismo: aston-martin
+granturismo: jaguar xkr
+granturismo: jaguar xk8
+granturismo: lister storm
+granturismo: mercedes-benz sl 55
+granturismo: mercedes-benz sl 500
+granturismo: mercedes-benz sl 600
+granturismo: mercedes-benz sl 65
+granturismo: mercedes-benz cl 600
+granturismo: mercedes-benz clk 55
+granturismo: mercedes-benz cl600
+granturismo: mercedes-benz clk55
+granturismo: mercedes-benz slr
+granturismo: dodge viper gts
+granturismo: chevrolet corvette
+granturismo: callaway
+granturismo: tvr cerbera
+granturismo: toyota supra
+granturismo: toyota soarer
+granturismo: lexus sc*
+granturismo: toyota lexus sc
+# (a 300ZX is a Fairlady in a name's words; the Z32 of every game, not the Z33 or the Fairlady 2000)
+granturismo: nissan fairlady z 300zx
+granturismo: nissan fairlady turbo
+granturismo: nissan fairlady twinturbo
+granturismo: nissan fairlady ver*
+granturismo: nissan fairlady 2seater
+granturismo: nissan fairlady 2by2
+granturismo: nissan fairlady 22
+granturismo: nissan fairlady z vers
+granturismo: nissan fairlady z version s
+granturismo: nissan fairlady z version r
+granturismo: mitsubishi 3000gt
+
+# touring race cars: sedans, hatchbacks and coupes of a touring car series
+race touring: any touring car
+race touring: any m3 gtr
+race touring: alfa-romeo 155 25 v6
+race touring: any falcon xr8
+
+# the GT300 class of the All Japan GT Championship
+race gt300: any silvia gt
+race gt300: any razo silvia
+race gt300: any garaiya
+race gt300: any asparadrink
+race gt300: any matsukiyo rx7
+race gt300: any cusco subaru
+race gt300: any apex mrs
+race gt300: any mr2 gt
+race gt300: any celica gt
+race gt300: any wedssport celica
+race gt300: any trueno gt
+race gt300: any trampio fto
+
+# the Master League
+
+# road supercars: the fastest road cars of their day
+supercar: any zonda
+supercar: ford gt
+-supercar: ford mustang
+supercar: ford gt40
+supercar: any s7
+supercar: any cien
+supercar: volkswagen w12
+supercar: audi le mans quattro
+supercar: audi nuvolari
+supercar: jaguar xj220
+supercar: any storm v12
+supercar: any w8
+supercar: any m12
+supercar: ruf
+supercar: any speed 12
+supercar: any v16t
+supercar: mercedes-benz slr
+supercar: nissan r390gt1
+supercar: nissan r390 gt1
+supercar: toyota gtone
+supercar: dodge viper
+supercar: lotus esprit v8
+supercar: lotus esprit sport
+supercar: venturi atlantique 400gt
+supercar: spyker
+supercar: aston-martin vanquish
+supercar: aston-martin v8 vantage
+supercar: chevrolet corvette z06
+supercar: chevrolet corvette zr1
+supercar: callaway
+supercar: honda nsxr prototype lm
+supercar: shelby cobra
+supercar: ac 427
+
+# GT race cars: made from a road GT or sports car; no prototypes, touring cars or All Japan GT cars
+race gtcar: any lm
+race gtcar: any gt1
+race -gtcar: any r390 gt1
+race gtcar: any gtsr
+race gtcar: any c5r
+race gtcar: any gt race car
+race gtcar: any speed 12
+race gtcar: any storm v12
+race gtcar: any zonda race
+race gtcar: any vertigo
+race gtcar: any sr widebody
+race gtcar: any cobra coupe
+race gtcar: chevrolet corvette z06 race
+race gtcar: any camaro race
+race gtcar: any f1 gtr
+race gtcar: any new beetle gt
+race gtcar: any zzii
+race gtcar: any xj220 race
+
+# Group C and the prototypes before it
+race groupc: nissan r92cp
+race groupc: nissan r89c
+race groupc: jaguar xjr9
+race groupc: any 88cv
+race groupc: any c 9
+race groupc: mazda 787b
+race groupc: peugeot 905
+race groupc: toyota 7
+race groupc: any 2j
+race groupc: any 2d
+race groupc: ford gt40
+
+# Le Mans prototypes, and the GT1 cars that were prototypes in all but name
+race lmp: any gtone
+race lmp: any r390 gt1
+race lmp: any speed 8
+race lmp: audi r8
+race lmp: any v12 lmr
+race lmp: any pescarolo
+race lmp: any clkgtr
+race lmp: any esperante gtr1
+race lmp: ford gt90
+
+# formula cars (Formula Gran Turismo's record calls it a road car)
+race formula: any polyphony001
+race formula: any polyphony002
+formula: any formula gran turismo
+racecar: any formula gran turismo
+
+# GT2's CLK race car is a touring car
+race touring: mercedes-benz clk race

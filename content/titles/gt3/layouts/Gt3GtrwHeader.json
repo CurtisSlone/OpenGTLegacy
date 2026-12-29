@@ -1,0 +1,270 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrwHeader",
+ "size": 96,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrwHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"GTRW\"",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.tag",
+   "len": 4
+  },
+  {
+   "name": "self",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0 on disc)",
+   "unit": "",
+   "evidence": "runway_relocate",
+   "path": "title.course.gtrw_header.self"
+  },
+  {
+   "name": "unk_08",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "no reader in gt3-decomp",
+   "unit": "",
+   "evidence": "Runway.unk_08",
+   "path": "title.course.gtrw_header.unk_08"
+  },
+  {
+   "name": "unk_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "no reader",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.unk_0c"
+  },
+  {
+   "name": "version",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "role": "9 on all; no reader",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.version"
+  },
+  {
+   "name": "course_id",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "role": "equals GTRC +0x14; no reader in the runway code",
+   "unit": "",
+   "evidence": "legacy 16.2b",
+   "path": "title.course.gtrw_header.course_id"
+  },
+  {
+   "name": "lap_length",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "lap length",
+   "unit": "m",
+   "evidence": "getLapLength",
+   "path": "course.length_m"
+  },
+  {
+   "name": "finish",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "finish line lap distance, 0 = the start line",
+   "unit": "m",
+   "evidence": "DynamicsConductor::virtual_30 / hasFinishLine (GT3.md 2.4)",
+   "path": "title.course.gtrw_header.finish"
+  },
+  {
+   "name": "looped",
+   "at": 32,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "last lap line joins the first (0 = point-to-point; 1 on all)",
+   "unit": "",
+   "evidence": "runway_sector_lap_distance",
+   "path": "title.course.gtrw_header.looped"
+  },
+  {
+   "name": "has_lights",
+   "at": 33,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "point-light course",
+   "unit": "",
+   "evidence": "envmapAlloc / lamps",
+   "path": "title.course.gtrw_header.has_lights"
+  },
+  {
+   "name": "marker_count",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "runway_marker_count",
+   "path": "title.course.gtrw_header.marker_count"
+  },
+  {
+   "name": "markers",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.markers"
+  },
+  {
+   "name": "grid_count",
+   "at": 40,
+   "ty": "u32",
+   "status": "p",
+   "role": "start grid slots; no reader",
+   "unit": "",
+   "evidence": "Runway.unk_28",
+   "path": "title.course.gtrw_header.grid_count"
+  },
+  {
+   "name": "grid",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset",
+   "unit": "",
+   "evidence": "getGridPosition",
+   "path": "title.course.gtrw_header.grid"
+  },
+  {
+   "name": "sector_count",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.sector_count"
+  },
+  {
+   "name": "sectors",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.sectors"
+  },
+  {
+   "name": "wall_count",
+   "at": 56,
+   "ty": "u32",
+   "status": "p",
+   "role": "wall points; no reader (walls end by tag)",
+   "unit": "",
+   "evidence": "Runway.unk_38",
+   "path": "title.course.gtrw_header.wall_count"
+  },
+  {
+   "name": "walls",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.walls"
+  },
+  {
+   "name": "line_count",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "lap lines",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.line_count"
+  },
+  {
+   "name": "lines",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.lines"
+  },
+  {
+   "name": "tri_map",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the triangle cell map",
+   "unit": "",
+   "evidence": "runway_query",
+   "path": "title.course.gtrw_header.tri_map"
+  },
+  {
+   "name": "point_map",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the wall-point cell map",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.point_map"
+  },
+  {
+   "name": "object_count",
+   "at": 80,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "rigid bodies",
+   "unit": "",
+   "evidence": "setupRigidBodies",
+   "path": "title.course.gtrw_header.object_count"
+  },
+  {
+   "name": "objects",
+   "at": 84,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.objects"
+  },
+  {
+   "name": "lamp_count",
+   "at": 88,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "street lamps",
+   "unit": "",
+   "evidence": "CarRenderCtx (T181)",
+   "path": "title.course.gtrw_header.lamp_count"
+  },
+  {
+   "name": "lamps",
+   "at": 92,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtrw_header.lamps"
+  }
+ ],
+ "root": "course"
+}

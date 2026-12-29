@@ -1,0 +1,43 @@
+{
+ "title": "gt2",
+ "name": "BsoVertex",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/BsoVertex",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80018CA8 LWC2",
+   "role": "x",
+   "path": "title.sky.bso_vertex.x"
+  },
+  {
+   "name": "y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "LWC2",
+   "role": "y",
+   "path": "title.sky.bso_vertex.y"
+  },
+  {
+   "name": "z",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "LWC2",
+   "role": "z",
+   "path": "title.sky.bso_vertex.z"
+  },
+  {
+   "name": "pad",
+   "at": 6,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "GTE ignores VZ upper half; 0",
+   "role": "pad"
+  }
+ ]
+}

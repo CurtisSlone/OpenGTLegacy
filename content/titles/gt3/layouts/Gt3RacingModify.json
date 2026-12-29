@@ -1,0 +1,317 @@
+{
+ "title": "gt3",
+ "name": "Gt3RacingModify",
+ "size": 72,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3RacingModify",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.racing_modify.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.racing_modify.car"
+  },
+  {
+   "name": "race_body",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "stage: 1 racing-modified body",
+   "unit": "",
+   "evidence": "stage byte; 62 rows",
+   "path": "title.paramdb.racing_modify.race_body",
+   "also": [
+    {
+     "path": "car.facts.race_body"
+    }
+   ]
+  },
+  {
+   "name": "downforce_front_min",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front downforce setting (min)",
+   "unit": "% of the lift area",
+   "evidence": "Rev stock_equipment; CarDynamics_init aeroF x 0.01",
+   "path": "title.paramdb.racing_modify.downforce_front_min"
+  },
+  {
+   "name": "downforce_front_max",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front downforce setting (max)",
+   "unit": "% of the lift area",
+   "evidence": "Rev stock_equipment; CarDynamics_init aeroF x 0.01",
+   "path": "title.paramdb.racing_modify.downforce_front_max"
+  },
+  {
+   "name": "downforce_front_default",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front downforce setting (default)",
+   "unit": "% of the lift area",
+   "evidence": "Rev stock_equipment; CarDynamics_init aeroF x 0.01",
+   "path": "title.paramdb.racing_modify.downforce_front_default",
+   "also": [
+    {
+     "path": ".aero.cl.0",
+     "fill": "raw(downforce_front_default) / 100"
+    }
+   ]
+  },
+  {
+   "name": "price",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.racing_modify.price"
+  },
+  {
+   "name": "model",
+   "at": 24,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "car model file code (cars/day/<code>)",
+   "unit": "",
+   "evidence": "getModelCode 0x00234020",
+   "path": "title.paramdb.racing_modify.model",
+   "len": 8
+  },
+  {
+   "name": "body_front",
+   "at": 32,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "collision box: front extent from centre",
+   "unit": "mm",
+   "evidence": "specRacingModify -> bodyFront; 0 = length / 2",
+   "path": "title.paramdb.racing_modify.body_front"
+  },
+  {
+   "name": "body_rear",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "collision box: rear extent",
+   "unit": "mm",
+   "evidence": "",
+   "path": "title.paramdb.racing_modify.body_rear"
+  },
+  {
+   "name": "box_width",
+   "at": 40,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "collision box width",
+   "unit": "mm",
+   "evidence": "",
+   "path": "title.paramdb.racing_modify.box_width"
+  },
+  {
+   "name": "box_height",
+   "at": 44,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "collision box height",
+   "unit": "mm",
+   "evidence": "",
+   "path": "title.paramdb.racing_modify.box_height"
+  },
+  {
+   "name": "weight_permille",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "weight multiplier",
+   "unit": "per mille",
+   "evidence": "body(): x / 1000",
+   "path": "title.paramdb.racing_modify.weight_permille"
+  },
+  {
+   "name": "tread_front",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "front tread",
+   "unit": "mm",
+   "evidence": "halfTrack = (tread - 2 offset) / 2",
+   "path": "title.paramdb.racing_modify.tread_front",
+   "also": [
+    {
+     "path": ".body.track_m.0",
+     "fill": "(raw(tread_front) - 2 * raw(wheel_offset_front)) / 1000"
+    }
+   ]
+  },
+  {
+   "name": "tread_rear",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "rear tread",
+   "unit": "mm",
+   "evidence": "",
+   "path": "title.paramdb.racing_modify.tread_rear",
+   "also": [
+    {
+     "path": ".body.track_m.1",
+     "fill": "(raw(tread_rear) - 2 * raw(wheel_offset_rear)) / 1000"
+    }
+   ]
+  },
+  {
+   "name": "width",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "body width (menus)",
+   "unit": "m",
+   "evidence": "data",
+   "path": ".body.width_m",
+   "scale": 0.001
+  },
+  {
+   "name": "yaw_pct",
+   "at": 56,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "yaw inertia multiplier",
+   "unit": "%",
+   "evidence": "body()",
+   "path": "title.paramdb.racing_modify.yaw_pct"
+  },
+  {
+   "name": "cd",
+   "at": 57,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "drag coefficient",
+   "unit": "",
+   "evidence": "dragShare x 0.01",
+   "path": ".aero.cd",
+   "scale": 0.01
+  },
+  {
+   "name": "downforce_rear_min",
+   "at": 58,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear downforce setting (min)",
+   "unit": "%",
+   "evidence": "Rev stock_equipment",
+   "path": "title.paramdb.racing_modify.downforce_rear_min"
+  },
+  {
+   "name": "downforce_rear_max",
+   "at": 59,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear downforce setting (max)",
+   "unit": "%",
+   "evidence": "Rev stock_equipment",
+   "path": "title.paramdb.racing_modify.downforce_rear_max"
+  },
+  {
+   "name": "downforce_rear_default",
+   "at": 60,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear downforce setting (default)",
+   "unit": "%",
+   "evidence": "Rev stock_equipment",
+   "path": "title.paramdb.racing_modify.downforce_rear_default",
+   "also": [
+    {
+     "path": ".aero.cl.1",
+     "fill": "raw(downforce_rear_default) / 100"
+    }
+   ]
+  },
+  {
+   "name": "wheel_offset_front",
+   "at": 61,
+   "ty": "i8",
+   "status": "p",
+   "role": "hub inset per side: the wheel sits at (tread - 2 inset) / 2 (the track)",
+   "unit": "mm",
+   "evidence": "track = tread - 2 x offset",
+   "path": "title.paramdb.racing_modify.wheel_offset_front"
+  },
+  {
+   "name": "wheel_offset_rear",
+   "at": 62,
+   "ty": "i8",
+   "status": "p",
+   "role": "as front",
+   "unit": "mm",
+   "evidence": "",
+   "path": "title.paramdb.racing_modify.wheel_offset_rear"
+  },
+  {
+   "name": "swing_arm_front",
+   "at": 63,
+   "ty": "u8",
+   "status": "p",
+   "role": "swing arm",
+   "unit": "x 0.01",
+   "evidence": "CarDynamics_init swingArm x 0.01",
+   "path": "title.paramdb.racing_modify.swing_arm_front",
+   "scale": 0.01
+  },
+  {
+   "name": "swing_arm_rear",
+   "at": 64,
+   "ty": "u8",
+   "status": "p",
+   "role": "swing arm",
+   "unit": "x 0.01",
+   "evidence": "",
+   "path": "title.paramdb.racing_modify.swing_arm_rear",
+   "scale": 0.01
+  },
+  {
+   "name": "unused_41",
+   "at": 65,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "RacingModifyRecord.unk_41",
+   "path": "",
+   "len": 3
+  },
+  {
+   "name": "frontal_area",
+   "at": 68,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "frontal area",
+   "unit": "m^2",
+   "evidence": "x 10000 -> spec; CarDynamics_init / 10000",
+   "path": ".aero.frontal_area_m2"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t05"
+ ]
+}

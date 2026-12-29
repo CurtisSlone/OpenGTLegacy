@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "SystemArcadeBody",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/SystemArcadeBody",
+ "fields": [
+  {
+   "name": "body",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "GTMAIN 80069FB8 fills the header slots +0x18..+0x44 with the sections (legacy COURSE-FORMAT.md 13); +0x30, one per arcade car (+0x10 = 40); no reader found in GTMAIN / GTMENU / GTOS; by data CARCADE pair i is byte-identical to CAR.DAT body v on all 40",
+   "role": "CAR.DAT body CARCADE pair i copies",
+   "path": "title.gt1.system.system_arcade_body.body"
+  }
+ ]
+}

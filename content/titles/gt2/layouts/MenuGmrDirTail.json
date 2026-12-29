@@ -1,0 +1,64 @@
+{
+ "title": "gt2",
+ "name": "MenuGmrDirTail",
+ "size": 28,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGmrDirTail",
+ "fields": [
+  {
+   "name": "tail_0",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); the 28 bytes between directory entry 32 and the blocks (+0x1564) are never indexed",
+   "role": "unused (u32 0)"
+  },
+  {
+   "name": "tail_1",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); the 28 bytes between directory entry 32 and the blocks (+0x1564) are never indexed",
+   "role": "unused (u32 1)"
+  },
+  {
+   "name": "tail_2",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); the 28 bytes between directory entry 32 and the blocks (+0x1564) are never indexed",
+   "role": "unused (u32 2)"
+  },
+  {
+   "name": "tail_3",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); the 28 bytes between directory entry 32 and the blocks (+0x1564) are never indexed",
+   "role": "unused (u32 3)"
+  },
+  {
+   "name": "tail_4",
+   "at": 16,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); the 28 bytes between directory entry 32 and the blocks (+0x1564) are never indexed",
+   "role": "unused (u32 4)"
+  },
+  {
+   "name": "tail_5",
+   "at": 20,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); the 28 bytes between directory entry 32 and the blocks (+0x1564) are never indexed",
+   "role": "unused (u32 5)"
+  },
+  {
+   "name": "tail_6",
+   "at": 24,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A78: entry = file + 2440 + 92 p (p < demos); the 28 bytes between directory entry 32 and the blocks (+0x1564) are never indexed",
+   "role": "unused (u32 6)"
+  }
+ ]
+}

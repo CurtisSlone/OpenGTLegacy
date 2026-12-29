@@ -1,0 +1,16 @@
+{
+ "title": "gt2",
+ "name": "MenuCourseMapPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCourseMapPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "ovl2 80017CFC (map object at arcade state + 660, set up by 80017B60 from 80013BC8) reads entry i of course_mapinfo, then 80015824 -> 8007CEEC reads `size` bytes at course_map sector + entry sector; the callback 800179F8 inflates with resident 80083C1C(dst, member + 16, 18864) and uploads the TIM inside (8007BB2C / 8007BB68, x and y from the map object, not the file); bytes after a member's `size` up to the next member's sector: 8007CEEC reads only `size` bytes into the buffer and the inflater stops at its 18864 output bytes; 0 in all 78,971",
+   "role": "sector slack"
+  }
+ ]
+}

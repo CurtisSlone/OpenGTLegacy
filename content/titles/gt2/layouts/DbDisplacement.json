@@ -1,0 +1,62 @@
+{
+ "title": "gt2",
+ "name": "DbDisplacement",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbDisplacement",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "shop search 80076480 -> 80076658/80076728/80077D90",
+   "role": "owner car ID (key)",
+   "path": "title.cardb.db_displacement.owner"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076480 (UI price)",
+   "role": "price",
+   "unit": "credits",
+   "path": "title.cardb.db_displacement.price"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "shop search, ovl3 80011858, ovl4 800129B8",
+   "role": "stage",
+   "path": "title.cardb.db_displacement.stage"
+  },
+  {
+   "name": "power_pct",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80077124 (pm = rec+9): spec+0x1B0 = 1000*prod(1+pm/100)",
+   "role": "power gain",
+   "unit": "%",
+   "path": "title.cardb.db_displacement.power_pct"
+  },
+  {
+   "name": "unread_0a",
+   "at": 10,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "unread_0b",
+   "at": 11,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  }
+ ]
+}

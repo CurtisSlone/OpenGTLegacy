@@ -1,0 +1,31 @@
+[package]
+name = "render-check"
+description = "Draws and checks installed OVol content through the draw system: one car or course to a PNG or a window, the HUD and 2D art, reference shots against saved baselines, a texture reach census, a draw census against the records, and the courses' sky light."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "render-check"
+path = "src/main.rs"
+
+[features]
+default = ["window"]
+# The window command (winit, X11). Off: offscreen only.
+window = ["dep:winit"]
+
+[dependencies]
+ovol.workspace = true
+engine-render.workspace = true
+# PNG files in and out (`shot`).
+engine-ui.workspace = true
+draw.workspace = true
+hud.workspace = true
+serde_json.workspace = true
+winit = { workspace = true, optional = true }
+# The window's surface: wgpu's types (the renderer's own pin).
+wgpu.workspace = true
+
+[lints]
+workspace = true

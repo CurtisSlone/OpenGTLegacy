@@ -1,0 +1,1308 @@
+{
+ "title": "gt2",
+ "name": "EventRecord",
+ "size": 156,
+ "samples": "$GTL_SAMPLES/gt2/samples/EventRecord",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8005E458 (set-up +0x10), 8007821C",
+   "role": "event ID string index",
+   "path": "title.events.event_record.id"
+  },
+  {
+   "name": "course",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8005E500 (set-up +0x20, +0x40 hash)",
+   "role": "course base name string index",
+   "path": "title.events.event_record.course"
+  },
+  {
+   "name": "enemy0",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 0 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy0"
+  },
+  {
+   "name": "enemy1",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 1 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy1"
+  },
+  {
+   "name": "enemy2",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 2 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy2"
+  },
+  {
+   "name": "enemy3",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 3 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy3"
+  },
+  {
+   "name": "enemy4",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 4 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy4"
+  },
+  {
+   "name": "enemy5",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 5 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy5"
+  },
+  {
+   "name": "enemy6",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 6 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy6"
+  },
+  {
+   "name": "enemy7",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 7 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy7"
+  },
+  {
+   "name": "enemy8",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 8 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy8"
+  },
+  {
+   "name": "enemy9",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 9 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy9"
+  },
+  {
+   "name": "enemy10",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 10 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy10"
+  },
+  {
+   "name": "enemy11",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 11 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy11"
+  },
+  {
+   "name": "enemy12",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 12 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy12"
+  },
+  {
+   "name": "enemy13",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 13 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy13"
+  },
+  {
+   "name": "enemy14",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 14 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy14"
+  },
+  {
+   "name": "enemy15",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078048 (count), 80010714 (& 0xFFFF)",
+   "role": "enemy 15 entry (block 1 index)",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.events.event_record.enemy15"
+  },
+  {
+   "name": "enemy0_idx_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 0 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy0_idx_hi"
+  },
+  {
+   "name": "enemy1_idx_hi",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 1 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy1_idx_hi"
+  },
+  {
+   "name": "enemy2_idx_hi",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 2 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy2_idx_hi"
+  },
+  {
+   "name": "enemy3_idx_hi",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 3 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy3_idx_hi"
+  },
+  {
+   "name": "enemy4_idx_hi",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 4 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy4_idx_hi"
+  },
+  {
+   "name": "enemy5_idx_hi",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 5 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy5_idx_hi"
+  },
+  {
+   "name": "enemy6_idx_hi",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 6 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy6_idx_hi"
+  },
+  {
+   "name": "enemy7_idx_hi",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 7 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy7_idx_hi"
+  },
+  {
+   "name": "enemy8_idx_hi",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 8 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy8_idx_hi"
+  },
+  {
+   "name": "enemy9_idx_hi",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 9 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy9_idx_hi"
+  },
+  {
+   "name": "enemy10_idx_hi",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 10 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy10_idx_hi"
+  },
+  {
+   "name": "enemy11_idx_hi",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 11 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy11_idx_hi"
+  },
+  {
+   "name": "enemy12_idx_hi",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 12 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy12_idx_hi"
+  },
+  {
+   "name": "enemy13_idx_hi",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 13 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy13_idx_hi"
+  },
+  {
+   "name": "enemy14_idx_hi",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 14 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy14_idx_hi"
+  },
+  {
+   "name": "enemy15_idx_hi",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8004C6C0, ovl4 80010078, 80010368 take the entry index as word & 0x3FFFFFF (bits 0-25); 80010714 and its clones (ovl1 800101C4, ovl2 80010238, ovl3 80011EC0) take & 0xFFFF and drop these bits; 80078048 counts nonzero words; 0 in all 4,928 words",
+   "role": "enemy 15 entry index bits 16-25",
+   "bits": [
+    16,
+    10
+   ],
+   "path": "title.events.event_record.enemy15_idx_hi"
+  },
+  {
+   "name": "enemy0_paint",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 0 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy0_paint"
+  },
+  {
+   "name": "enemy1_paint",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 1 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy1_paint"
+  },
+  {
+   "name": "enemy2_paint",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 2 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy2_paint"
+  },
+  {
+   "name": "enemy3_paint",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 3 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy3_paint"
+  },
+  {
+   "name": "enemy4_paint",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 4 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy4_paint"
+  },
+  {
+   "name": "enemy5_paint",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 5 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy5_paint"
+  },
+  {
+   "name": "enemy6_paint",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 6 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy6_paint"
+  },
+  {
+   "name": "enemy7_paint",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 7 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy7_paint"
+  },
+  {
+   "name": "enemy8_paint",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 8 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy8_paint"
+  },
+  {
+   "name": "enemy9_paint",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 9 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy9_paint"
+  },
+  {
+   "name": "enemy10_paint",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 10 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy10_paint"
+  },
+  {
+   "name": "enemy11_paint",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 11 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy11_paint"
+  },
+  {
+   "name": "enemy12_paint",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 12 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy12_paint"
+  },
+  {
+   "name": "enemy13_paint",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 13 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy13_paint"
+  },
+  {
+   "name": "enemy14_paint",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 14 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy14_paint"
+  },
+  {
+   "name": "enemy15_paint",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "word >> 26: 80010714 (and clones), 8004C6C0, 80010078, 80010984: 0 = random paint from the car list (80060AFC); n = code char D_80091318[n] (\"-0123456789a..z\"), matched case-insensitively in the car paint letters (80060C38 -> 80060BA0) to a paint index",
+   "role": "enemy 15 paint code (0 random, 1..36 = \"0\"..\"9\",\"a\"..\"z\")",
+   "bits": [
+    26,
+    6
+   ],
+   "path": "title.events.event_record.enemy15_paint"
+  },
+  {
+   "name": "start_speed",
+   "at": 68,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "rules[0] D_801C9300: ovl0 80033330 (nonzero and set-up +0xD == 0) -> 800330C8 v * 1138 (= 4096 / 3.6: km/h to m/s x4096) as every wheel and car speed, v * 1000000 / 16093 (mph x100); 80010A30 & clones write set-up +0xD = (v == 0)",
+   "role": "rolling start speed (0 = standing start)",
+   "unit": "km/h",
+   "path": "title.events.event_record.start_speed"
+  },
+  {
+   "name": "laps",
+   "at": 69,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80010A30 & clones -> set-up +0xF; ovl0 800356C0 (finished when lap count >= v; 0 = never), 8003C3A0 (v == 99 sets D_80046E89), 80017024 (saves, forces 100); rules[1]: 8003D36C (test kind 5 lap compare)",
+   "role": "laps (0 = no lap limit)",
+   "unit": "laps",
+   "path": "title.events.event_record.laps"
+  },
+  {
+   "name": "test_kind",
+   "at": 70,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003D2C0, 8003D24C, 8003D190, 8002C718, 80033330 (D_801C9302)",
+   "role": "rules[2] licence test kind",
+   "path": "title.events.event_record.test_kind"
+  },
+  {
+   "name": "licence_required",
+   "at": 71,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8001928C (b47 -> info+0x1C bits 1-3) -> 8001973C switch (B, A, IC, IB, IA, S); the race-time copy D_801C9303 has no reader",
+   "role": "rules[3] licence required",
+   "enum": {
+    "0": "none",
+    "1": "B",
+    "2": "A",
+    "3": "IC",
+    "4": "IB",
+    "5": "IA",
+    "6": "S"
+   },
+   "path": "title.events.event_record.licence_required"
+  },
+  {
+   "name": "ai_grip0",
+   "at": 72,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80031954 (g0[4 + class])",
+   "role": "rules[4] AI grip, class 0",
+   "unit": "%",
+   "path": "title.events.event_record.ai_grip0"
+  },
+  {
+   "name": "ai_grip1",
+   "at": 73,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80031954 (g0[4 + class])",
+   "role": "rules[5] AI grip, class 1",
+   "unit": "%",
+   "path": "title.events.event_record.ai_grip1"
+  },
+  {
+   "name": "ai_grip2",
+   "at": 74,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80031954 (g0[4 + class])",
+   "role": "rules[6] AI grip, class 2",
+   "unit": "%",
+   "path": "title.events.event_record.ai_grip2"
+  },
+  {
+   "name": "ai_grip3",
+   "at": 75,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80031954 (g0[4 + class])",
+   "role": "rules[7] AI grip, class 3",
+   "unit": "%",
+   "path": "title.events.event_record.ai_grip3"
+  },
+  {
+   "name": "ai_grip_b0",
+   "at": 76,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80031954 (g0[8 + class])",
+   "role": "rules[8] AI grip b, class 0",
+   "unit": "%",
+   "path": "title.events.event_record.ai_grip_b0"
+  },
+  {
+   "name": "ai_grip_b1",
+   "at": 77,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80031954 (g0[8 + class])",
+   "role": "rules[9] AI grip b, class 1",
+   "unit": "%",
+   "path": "title.events.event_record.ai_grip_b1"
+  },
+  {
+   "name": "ai_grip_b2",
+   "at": 78,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80031954 (g0[8 + class])",
+   "role": "rules[10] AI grip b, class 2",
+   "unit": "%",
+   "path": "title.events.event_record.ai_grip_b2"
+  },
+  {
+   "name": "ai_grip_b3",
+   "at": 79,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80031954 (g0[8 + class])",
+   "role": "rules[11] AI grip b, class 3",
+   "unit": "%",
+   "path": "title.events.event_record.ai_grip_b3"
+  },
+  {
+   "name": "ai_throttle0",
+   "at": 80,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003BA10: D_801C80F0[class].+0x26 = min(v or 100, 100) * 4096 / 100; 800363E8 multiplies the AI throttle by it",
+   "role": "rules[12] AI throttle cap, class 0 (0 = 100)",
+   "unit": "%",
+   "path": "title.events.event_record.ai_throttle0"
+  },
+  {
+   "name": "ai_throttle1",
+   "at": 81,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003BA10: D_801C80F0[class].+0x26 = min(v or 100, 100) * 4096 / 100; 800363E8 multiplies the AI throttle by it",
+   "role": "rules[13] AI throttle cap, class 1 (0 = 100)",
+   "unit": "%",
+   "path": "title.events.event_record.ai_throttle1"
+  },
+  {
+   "name": "ai_throttle2",
+   "at": 82,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003BA10: D_801C80F0[class].+0x26 = min(v or 100, 100) * 4096 / 100; 800363E8 multiplies the AI throttle by it",
+   "role": "rules[14] AI throttle cap, class 2 (0 = 100)",
+   "unit": "%",
+   "path": "title.events.event_record.ai_throttle2"
+  },
+  {
+   "name": "ai_throttle3",
+   "at": 83,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003BA10: D_801C80F0[class].+0x26 = min(v or 100, 100) * 4096 / 100; 800363E8 multiplies the AI throttle by it",
+   "role": "rules[15] AI throttle cap, class 3 (0 = 100)",
+   "unit": "%",
+   "path": "title.events.event_record.ai_throttle3"
+  },
+  {
+   "name": "ai_brake0",
+   "at": 84,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003BA10: D_801C80F0[class].+0 = (409600 / table[0]) * 100 / min(v or 100, 100); 800363E8 adds (that - 4096) / 4096 x its distance term as a braking margin when above 4096",
+   "role": "rules[16] AI braking margin divisor, class 0 (0 = 100; lower = earlier braking)",
+   "unit": "%",
+   "path": "title.events.event_record.ai_brake0"
+  },
+  {
+   "name": "ai_brake1",
+   "at": 85,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003BA10: D_801C80F0[class].+0 = (409600 / table[0]) * 100 / min(v or 100, 100); 800363E8 adds (that - 4096) / 4096 x its distance term as a braking margin when above 4096",
+   "role": "rules[17] AI braking margin divisor, class 1 (0 = 100; lower = earlier braking)",
+   "unit": "%",
+   "path": "title.events.event_record.ai_brake1"
+  },
+  {
+   "name": "ai_brake2",
+   "at": 86,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003BA10: D_801C80F0[class].+0 = (409600 / table[0]) * 100 / min(v or 100, 100); 800363E8 adds (that - 4096) / 4096 x its distance term as a braking margin when above 4096",
+   "role": "rules[18] AI braking margin divisor, class 2 (0 = 100; lower = earlier braking)",
+   "unit": "%",
+   "path": "title.events.event_record.ai_brake2"
+  },
+  {
+   "name": "ai_brake3",
+   "at": 87,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003BA10: D_801C80F0[class].+0 = (409600 / table[0]) * 100 / min(v or 100, 100); 800363E8 adds (that - 4096) / 4096 x its distance term as a braking margin when above 4096",
+   "role": "rules[19] AI braking margin divisor, class 3 (0 = 100; lower = earlier braking)",
+   "unit": "%",
+   "path": "title.events.event_record.ai_brake3"
+  },
+  {
+   "name": "band0",
+   "at": 88,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80041DF8 (rules 20..28)",
+   "role": "rules[20] rubber band",
+   "path": "title.events.event_record.band0"
+  },
+  {
+   "name": "band1",
+   "at": 89,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80041DF8 (rules 20..28)",
+   "role": "rules[21] rubber band",
+   "path": "title.events.event_record.band1"
+  },
+  {
+   "name": "band2",
+   "at": 90,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80041DF8 (rules 20..28)",
+   "role": "rules[22] rubber band",
+   "path": "title.events.event_record.band2"
+  },
+  {
+   "name": "band3",
+   "at": 91,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80041DF8 (rules 20..28)",
+   "role": "rules[23] rubber band",
+   "path": "title.events.event_record.band3"
+  },
+  {
+   "name": "band4",
+   "at": 92,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80041DF8 (rules 20..28)",
+   "role": "rules[24] rubber band",
+   "path": "title.events.event_record.band4"
+  },
+  {
+   "name": "band5",
+   "at": 93,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80041DF8 (rules 20..28)",
+   "role": "rules[25] rubber band",
+   "path": "title.events.event_record.band5"
+  },
+  {
+   "name": "band6",
+   "at": 94,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80041DF8 (rules 20..28)",
+   "role": "rules[26] rubber band",
+   "path": "title.events.event_record.band6"
+  },
+  {
+   "name": "band7",
+   "at": 95,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80041DF8 (rules 20..28)",
+   "role": "rules[27] rubber band",
+   "path": "title.events.event_record.band7"
+  },
+  {
+   "name": "band8",
+   "at": 96,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80041DF8 (rules 20..28)",
+   "role": "rules[28] rubber band",
+   "path": "title.events.event_record.band8"
+  },
+  {
+   "name": "wear_limit",
+   "at": 97,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "rules[29] -> ovl0 8003BA10 D_80046E68 = v * 10000: 800399F8 caps each tire wear sum (wheel +0x64, summed in 80039F74) there; nonzero turns tire wear on; all gated on D_80046E68 != 0 (8003BA10 sets the 7 only when wear_limit != 0 and the 3 order checks pass); pass 3: the sum (wheel +0x64) is built in ovl0 80039F74 per wheel and tick: (((slip_a x rate_a >> 12) + (slip_b x rate_b >> 12)) x ((wheel +8 + car +1076) / 3) >> 12) x dt >> 16, rates = car +1100 / +1096 per axle (80031954: v x 35 / 100 and v x 8 / 100), dt = car +1790 (800422D8); a model-internal accumulator with no physical unit, so the unit stays \"10,000 wear-sum steps\" (p)",
+   "role": "tire wear sum at full wear (0 = wear off)",
+   "unit": "10000 wear-sum steps (the sum unit is not proved)",
+   "path": "title.events.event_record.wear_limit"
+  },
+  {
+   "name": "wear_grip_full",
+   "at": 98,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "rules[30] -> D_80046E6C = v * 4096 / 100: 800399F8 tire grip x (1 - v%) at full wear; all gated on D_80046E68 != 0 (8003BA10 sets the 7 only when wear_limit != 0 and the 3 order checks pass)",
+   "role": "grip loss at full wear",
+   "unit": "%",
+   "path": "title.events.event_record.wear_grip_full"
+  },
+  {
+   "name": "wear_pit_grip",
+   "at": 99,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "rules[31] -> D_80046E70 = (100 - v) * 4096 / 100: 80039F74 sets the car pit flag (+0x78D bit 2) when a worn tire grip falls below it; all gated on D_80046E68 != 0 (8003BA10 sets the 7 only when wear_limit != 0 and the 3 order checks pass)",
+   "role": "pit call when grip loss reaches v%",
+   "unit": "%",
+   "path": "title.events.event_record.wear_pit_grip"
+  },
+  {
+   "name": "wear_cold",
+   "at": 100,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "rules[32] -> D_80046E74 = -v * 10000: 800329C8 starts every tire wear sum there; 800399F8 ramps grip from (1 - cold%) up to 1 over it; all gated on D_80046E68 != 0 (8003BA10 sets the 7 only when wear_limit != 0 and the 3 order checks pass); pass 3: the sum (wheel +0x64) is built in ovl0 80039F74 per wheel and tick: (((slip_a x rate_a >> 12) + (slip_b x rate_b >> 12)) x ((wheel +8 + car +1076) / 3) >> 12) x dt >> 16, rates = car +1100 / +1096 per axle (80031954: v x 35 / 100 and v x 8 / 100), dt = car +1790 (800422D8); a model-internal accumulator with no physical unit, so the unit stays \"10,000 wear-sum steps\" (p)",
+   "role": "cold-tire sum at the start",
+   "unit": "10000 wear-sum steps (the sum unit is not proved)",
+   "path": "title.events.event_record.wear_cold"
+  },
+  {
+   "name": "wear_grip_cold",
+   "at": 101,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "rules[33] -> D_80046E78 = v * 4096 / 100: 800329C8 / 800399F8 grip x (1 - v%) on cold tires; all gated on D_80046E68 != 0 (8003BA10 sets the 7 only when wear_limit != 0 and the 3 order checks pass)",
+   "role": "grip loss on cold tires",
+   "unit": "%",
+   "path": "title.events.event_record.wear_grip_cold"
+  },
+  {
+   "name": "wear_knee",
+   "at": 102,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "rules[34] -> D_80046E7C = v * 10000: 800399F8 wear sum where the second slope starts; all gated on D_80046E68 != 0 (8003BA10 sets the 7 only when wear_limit != 0 and the 3 order checks pass); pass 3: the sum (wheel +0x64) is built in ovl0 80039F74 per wheel and tick: (((slip_a x rate_a >> 12) + (slip_b x rate_b >> 12)) x ((wheel +8 + car +1076) / 3) >> 12) x dt >> 16, rates = car +1100 / +1096 per axle (80031954: v x 35 / 100 and v x 8 / 100), dt = car +1790 (800422D8); a model-internal accumulator with no physical unit, so the unit stays \"10,000 wear-sum steps\" (p)",
+   "role": "wear sum at the knee",
+   "unit": "10000 wear-sum steps (the sum unit is not proved)",
+   "path": "title.events.event_record.wear_knee"
+  },
+  {
+   "name": "wear_grip_knee",
+   "at": 103,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "rules[35] -> D_80046E80 = v * 4096 / 100: 800399F8 grip loss at the knee; all gated on D_80046E68 != 0 (8003BA10 sets the 7 only when wear_limit != 0 and the 3 order checks pass)",
+   "role": "grip loss at the knee",
+   "unit": "%",
+   "path": "title.events.event_record.wear_grip_knee"
+  },
+  {
+   "name": "box_from",
+   "at": 104,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003D5A4 (p[36])",
+   "role": "rules[36] stop box start",
+   "unit": "10 m",
+   "path": "title.events.event_record.box_from"
+  },
+  {
+   "name": "box_len",
+   "at": 105,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8003D5A4 (p[37])",
+   "role": "rules[37] stop box length",
+   "unit": "m",
+   "path": "title.events.event_record.box_len"
+  },
+  {
+   "name": "rules38",
+   "at": 106,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader: copy D_801C9326 read by none of the 27 D_801C9300 users (offsets in pass2 notes); 8003D764 reads rules[38 + 2k] only for k = 1..4 (callers 8002B11C, 8002D2B4, 8004C9B0, 8004DCA0); no event-pointer holder reads +0x6A; 0 in all 308",
+   "role": "unread (target slot k = 0)"
+  },
+  {
+   "name": "rules39",
+   "at": 107,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader: as rules38 (D_801C9327); 0 in all 308",
+   "role": "unread (target slot k = 0)"
+  },
+  {
+   "name": "target0_min_sec",
+   "at": 108,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003D764(rules, k = i + 1): ms = (b0 / 100) * 60000 + (b0 % 100) * 1000 + b1 * 10; 8002B11C and 8004DCA0 (result tier), 8002D2B4 and 8004C9B0 (shown, i = 0..2)",
+   "role": "licence target 0 (gold) minutes x100 + seconds",
+   "unit": "min x100 + s",
+   "path": "title.events.event_record.target0_min_sec"
+  },
+  {
+   "name": "target1_min_sec",
+   "at": 110,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003D764(rules, k = i + 1): ms = (b0 / 100) * 60000 + (b0 % 100) * 1000 + b1 * 10; 8002B11C and 8004DCA0 (result tier), 8002D2B4 and 8004C9B0 (shown, i = 0..2)",
+   "role": "licence target 1 (silver) minutes x100 + seconds",
+   "unit": "min x100 + s",
+   "path": "title.events.event_record.target1_min_sec"
+  },
+  {
+   "name": "target2_min_sec",
+   "at": 112,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003D764(rules, k = i + 1): ms = (b0 / 100) * 60000 + (b0 % 100) * 1000 + b1 * 10; 8002B11C and 8004DCA0 (result tier), 8002D2B4 and 8004C9B0 (shown, i = 0..2)",
+   "role": "licence target 2 (bronze) minutes x100 + seconds",
+   "unit": "min x100 + s",
+   "path": "title.events.event_record.target2_min_sec"
+  },
+  {
+   "name": "target3_min_sec",
+   "at": 114,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003D764(rules, k = i + 1): ms = (b0 / 100) * 60000 + (b0 % 100) * 1000 + b1 * 10; 8002B11C and 8004DCA0 (result tier), 8002D2B4 and 8004C9B0 (shown, i = 0..2)",
+   "role": "licence target 3 (fourth tier) minutes x100 + seconds",
+   "unit": "min x100 + s",
+   "path": "title.events.event_record.target3_min_sec"
+  },
+  {
+   "name": "target0_centis",
+   "at": 109,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003D764(rules, k = i + 1): ms = (b0 / 100) * 60000 + (b0 % 100) * 1000 + b1 * 10; 8002B11C and 8004DCA0 (result tier), 8002D2B4 and 8004C9B0 (shown, i = 0..2)",
+   "role": "licence target 0 hundredths",
+   "unit": "s",
+   "scale": 0.01,
+   "path": "title.events.event_record.target0_centis"
+  },
+  {
+   "name": "target1_centis",
+   "at": 111,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003D764(rules, k = i + 1): ms = (b0 / 100) * 60000 + (b0 % 100) * 1000 + b1 * 10; 8002B11C and 8004DCA0 (result tier), 8002D2B4 and 8004C9B0 (shown, i = 0..2)",
+   "role": "licence target 1 hundredths",
+   "unit": "s",
+   "scale": 0.01,
+   "path": "title.events.event_record.target1_centis"
+  },
+  {
+   "name": "target2_centis",
+   "at": 113,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003D764(rules, k = i + 1): ms = (b0 / 100) * 60000 + (b0 % 100) * 1000 + b1 * 10; 8002B11C and 8004DCA0 (result tier), 8002D2B4 and 8004C9B0 (shown, i = 0..2)",
+   "role": "licence target 2 hundredths",
+   "unit": "s",
+   "scale": 0.01,
+   "path": "title.events.event_record.target2_centis"
+  },
+  {
+   "name": "target3_centis",
+   "at": 115,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl0 8003D764(rules, k = i + 1): ms = (b0 / 100) * 60000 + (b0 % 100) * 1000 + b1 * 10; 8002B11C and 8004DCA0 (result tier), 8002D2B4 and 8004C9B0 (shown, i = 0..2)",
+   "role": "licence target 3 hundredths",
+   "unit": "s",
+   "scale": 0.01,
+   "path": "title.events.event_record.target3_centis"
+  },
+  {
+   "name": "tier4_runs",
+   "at": 116,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "rules[48]: ovl0 8004DCA0 (event+0x44+48): a run inside only the fourth target counts up a per-test counter; the tier is given when the count reaches v",
+   "role": "runs inside the fourth target before that tier is given",
+   "unit": "runs",
+   "path": "title.events.event_record.tier4_runs"
+  },
+  {
+   "name": "rally",
+   "at": 117,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8001928C (b75 -> info bit 0)",
+   "role": "rules[49] rally / dirt tires",
+   "path": "title.events.event_record.rally"
+  },
+  {
+   "name": "eligible_list",
+   "at": 118,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8001928C (b76 -> 8001924C)",
+   "role": "rules[50] eligible-car list (1-based)",
+   "path": "title.events.event_record.eligible_list"
+  },
+  {
+   "name": "drivetrain",
+   "at": 119,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8001928C (b77 -> info bits 4-6)",
+   "role": "rules[51] drivetrain rule",
+   "path": "title.events.event_record.drivetrain"
+  },
+  {
+   "name": "prize0",
+   "at": 120,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8001928C (h78..h82 * 100)",
+   "role": "prize place 1",
+   "unit": "100 credits",
+   "path": "title.events.event_record.prize0"
+  },
+  {
+   "name": "prize1",
+   "at": 122,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8001928C (h78..h82 * 100)",
+   "role": "prize place 2",
+   "unit": "100 credits",
+   "path": "title.events.event_record.prize1"
+  },
+  {
+   "name": "prize2",
+   "at": 124,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8001928C (h78..h82 * 100)",
+   "role": "prize place 3",
+   "unit": "100 credits",
+   "path": "title.events.event_record.prize2"
+  },
+  {
+   "name": "prize3",
+   "at": 126,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8001928C (h78..h82 * 100)",
+   "role": "prize place 4",
+   "unit": "100 credits",
+   "path": "title.events.event_record.prize3"
+  },
+  {
+   "name": "prize4",
+   "at": 128,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8001928C (h78..h82 * 100)",
+   "role": "prize place 5",
+   "unit": "100 credits",
+   "path": "title.events.event_record.prize4"
+  },
+  {
+   "name": "prize5",
+   "at": 130,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8001928C (h78..h82 * 100)",
+   "role": "prize place 6",
+   "unit": "100 credits",
+   "path": "title.events.event_record.prize5"
+  },
+  {
+   "name": "prize_car0",
+   "at": 132,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80018C8C (event from 80021A58): the list stops at 0; 80076864 (car database 80077E64 search), 80060AFC (random paint), 8001EC0C (into the garage); all 128 nonzero values are DbCar ids",
+   "role": "prize car 0 (car code, 0 = none)",
+   "path": "title.events.event_record.prize_car0"
+  },
+  {
+   "name": "prize_car1",
+   "at": 136,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80018C8C (event from 80021A58): the list stops at 0; 80076864 (car database 80077E64 search), 80060AFC (random paint), 8001EC0C (into the garage); all 128 nonzero values are DbCar ids",
+   "role": "prize car 1 (car code, 0 = none)",
+   "path": "title.events.event_record.prize_car1"
+  },
+  {
+   "name": "prize_car2",
+   "at": 140,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80018C8C (event from 80021A58): the list stops at 0; 80076864 (car database 80077E64 search), 80060AFC (random paint), 8001EC0C (into the garage); all 128 nonzero values are DbCar ids",
+   "role": "prize car 2 (car code, 0 = none)",
+   "path": "title.events.event_record.prize_car2"
+  },
+  {
+   "name": "prize_car3",
+   "at": 144,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80018C8C (event from 80021A58): the list stops at 0; 80076864 (car database 80077E64 search), 80060AFC (random paint), 8001EC0C (into the garage); all 128 nonzero values are DbCar ids",
+   "role": "prize car 3 (car code, 0 = none)",
+   "path": "title.events.event_record.prize_car3"
+  },
+  {
+   "name": "category",
+   "at": 148,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80010A30 & clones: string 8007807C(v) copied to set-up +0x44; ovl0 80029984 compares it with \"One-Make\" (race music track 10, else 12); race db values General01, One-Make, 0, General02, FR, IT, JP, US, TUNE; licence db General01, 0, General02",
+   "role": "event category tag (race db string index)",
+   "path": "title.events.event_record.category"
+  },
+  {
+   "name": "power_limit",
+   "at": 150,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8001928C (h96 -> info +0x1E)",
+   "role": "power limit",
+   "unit": "PS",
+   "path": "title.events.event_record.power_limit"
+  },
+  {
+   "name": "champ_bonus",
+   "at": 152,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8001928C (h98 * 100)",
+   "role": "championship bonus",
+   "unit": "100 credits",
+   "path": "title.events.event_record.champ_bonus"
+  },
+  {
+   "name": "car_kind_rule",
+   "at": 154,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8001928C (b9A -> info bits 7-8)",
+   "role": "NA / turbo rule",
+   "path": "title.events.event_record.car_kind_rule"
+  },
+  {
+   "name": "mod_rule",
+   "at": 155,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8001928C (b9B -> info bits 9-10)",
+   "role": "modification rule",
+   "path": "title.events.event_record.mod_rule"
+  }
+ ]
+}

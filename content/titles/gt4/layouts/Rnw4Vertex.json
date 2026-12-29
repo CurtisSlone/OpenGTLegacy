@@ -1,0 +1,83 @@
+{
+ "title": "gt4",
+ "name": "Rnw4Vertex",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4Vertex",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "x",
+   "evidence": "GT4Course__RunwayData__checkHit",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_vertex.x"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "y",
+   "evidence": "checkHit",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_vertex.y"
+  },
+  {
+   "name": "z",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "z",
+   "evidence": "checkHit",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_vertex.z"
+  },
+  {
+   "name": "table5_ref",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "start of this vertex lamp list in table 5 (u16 units); 0xFFFF none",
+   "evidence": "003E6C60 (hit -> triangle +0 vertex -> vertex +12 -> table 5) (lh +12, < 0 none)",
+   "path": "title.gt4.runway.rnw4_vertex.table5_ref"
+  },
+  {
+   "name": "shade",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shade, raw / 255, interpolated to the hit",
+   "evidence": "checkHit (hit shade)",
+   "scale": 0.00392156862745098,
+   "path": "title.gt4.runway.rnw4_vertex.shade"
+  },
+  {
+   "name": "sky_light",
+   "at": 15,
+   "ty": "u8",
+   "status": "p",
+   "role": "likely a second light factor on the road (sky), (raw & 127) / 127, interpolated to the hit; pass 7 called it grip",
+   "evidence": "checkHit (& 127, / 127, to the hit record); pass 8 census C5: 886,303 vertices, 79 % have +0x0E and this at full (255 / 127), 13 % both below, the two move together (mean abs difference 0.077); GT4 Revisited course.md:740-744: +0x0E and +0x0F light the car (lights and shadow, 0x38E7F8); that consumer not traced here",
+   "bits": [
+    0,
+    7
+   ],
+   "scale": 0.007874015748031496,
+   "path": "title.gt4.runway.rnw4_vertex.sky_light"
+  },
+  {
+   "name": "sky_light_hi",
+   "at": 15,
+   "ty": "u8",
+   "status": "unread",
+   "role": "bit 7 (masked off; 0 everywhere)",
+   "evidence": "checkHit & 127; census",
+   "bits": [
+    7,
+    1
+   ]
+  }
+ ]
+}

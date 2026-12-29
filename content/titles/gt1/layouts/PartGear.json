@@ -1,0 +1,343 @@
+{
+ "title": "gt1",
+ "name": "PartGear",
+ "size": 68,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartGear",
+ "tables": [
+  "GEAR"
+ ],
+ "fields": [
+  {
+   "name": "gear_count",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006B898 descriptor op 1: copy; descriptor 80093FC0 -> spec+0x2A; GTMAIN settings reset 800428D8 -> EQUIP +0x3E",
+   "role": "forward gears",
+   "path": "title.part_gear.gear_count"
+  },
+  {
+   "name": "ratio_0",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C2C copies +0x02..+0x11 to EQUIP +0x2E; GTMAIN 800428D8 the same (-> spec+0x1A, 8006BC08)",
+   "role": "fitted ratio, gear 1",
+   "scale": 0.001,
+   "path": "title.part_gear.ratios.0"
+  },
+  {
+   "name": "ratio_1",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C2C copies +0x02..+0x11 to EQUIP +0x2E; GTMAIN 800428D8 the same (-> spec+0x1A, 8006BC08)",
+   "role": "fitted ratio, gear 2",
+   "scale": 0.001,
+   "path": "title.part_gear.ratios.1"
+  },
+  {
+   "name": "ratio_2",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C2C copies +0x02..+0x11 to EQUIP +0x2E; GTMAIN 800428D8 the same (-> spec+0x1A, 8006BC08)",
+   "role": "fitted ratio, gear 3",
+   "scale": 0.001,
+   "path": "title.part_gear.ratios.2"
+  },
+  {
+   "name": "ratio_3",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C2C copies +0x02..+0x11 to EQUIP +0x2E; GTMAIN 800428D8 the same (-> spec+0x1A, 8006BC08)",
+   "role": "fitted ratio, gear 4",
+   "scale": 0.001,
+   "path": "title.part_gear.ratios.3"
+  },
+  {
+   "name": "ratio_4",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C2C copies +0x02..+0x11 to EQUIP +0x2E; GTMAIN 800428D8 the same (-> spec+0x1A, 8006BC08)",
+   "role": "fitted ratio, gear 5",
+   "scale": 0.001,
+   "path": "title.part_gear.ratios.4"
+  },
+  {
+   "name": "ratio_5",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C2C copies +0x02..+0x11 to EQUIP +0x2E; GTMAIN 800428D8 the same (-> spec+0x1A, 8006BC08)",
+   "role": "fitted ratio, gear 6",
+   "scale": 0.001,
+   "path": "title.part_gear.ratios.5"
+  },
+  {
+   "name": "ratio_6",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C2C copies +0x02..+0x11 to EQUIP +0x2E; GTMAIN 800428D8 the same (-> spec+0x1A, 8006BC08)",
+   "role": "fitted ratio, gear 7",
+   "scale": 0.001,
+   "path": "title.part_gear.ratios.6"
+  },
+  {
+   "name": "ratio_7",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C2C copies +0x02..+0x11 to EQUIP +0x2E; GTMAIN 800428D8 the same (-> spec+0x1A, 8006BC08)",
+   "role": "fitted ratio, final",
+   "scale": 0.001,
+   "path": "title.part_gear.ratios.7"
+  },
+  {
+   "name": "ratio_min_0",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio min, gear 1",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.0.min"
+  },
+  {
+   "name": "ratio_max_0",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio max, gear 1",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.0.max"
+  },
+  {
+   "name": "ratio_min_1",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio min, gear 2",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.1.min"
+  },
+  {
+   "name": "ratio_max_1",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio max, gear 2",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.1.max"
+  },
+  {
+   "name": "ratio_min_2",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio min, gear 3",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.2.min"
+  },
+  {
+   "name": "ratio_max_2",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio max, gear 3",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.2.max"
+  },
+  {
+   "name": "ratio_min_3",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio min, gear 4",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.3.min"
+  },
+  {
+   "name": "ratio_max_3",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio max, gear 4",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.3.max"
+  },
+  {
+   "name": "ratio_min_4",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio min, gear 5",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.4.min"
+  },
+  {
+   "name": "ratio_max_4",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio max, gear 5",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.4.max"
+  },
+  {
+   "name": "ratio_min_5",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio min, gear 6",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.5.min"
+  },
+  {
+   "name": "ratio_max_5",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio max, gear 6",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.5.max"
+  },
+  {
+   "name": "ratio_min_6",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio min, gear 7",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.6.min"
+  },
+  {
+   "name": "ratio_max_6",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio max, gear 7",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.6.max"
+  },
+  {
+   "name": "ratio_min_7",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio min, final",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.7.min"
+  },
+  {
+   "name": "ratio_max_7",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN settings 80043110 (lhu)",
+   "role": "ratio max, final",
+   "scale": 0.001,
+   "path": "title.part_gear.ranges.7.max"
+  },
+  {
+   "name": "car",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C038 lh at table 800941B9[block]; GTMENU part list 80011294 compares it with the garage car + 1",
+   "role": "car (SPEC record + 1)",
+   "path": "title.part_gear.head.car"
+  },
+  {
+   "name": "stage",
+   "at": 1,
+   "ty": "i8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C098 lb at table 800941D1[block] (part check 8004AEF4, settings 80041B38); GTMENU part list 80011294 skips -1",
+   "role": "shop stage (-1 stock)",
+   "path": "title.part_gear.head.stage"
+  },
+  {
+   "name": "shop_name",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMENU part name 80014DC0: indexes the shop-name pointer table 80058590 (lhu +0x34)",
+   "role": "shop name variant (index in the kind's name table)",
+   "path": "title.part_gear.head.shop_name"
+  },
+  {
+   "name": "price",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU value sum 80012F78 and part price 80015424 (lw)",
+   "role": "price",
+   "unit": "Cr",
+   "scale": 0.01,
+   "path": "title.part_gear.head.price_cr"
+  },
+  {
+   "name": "name_index",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; GTMAIN 8006C0D4 returns the word address",
+   "role": "model name (string index)",
+   "path": "title.part_gear.head.name"
+  },
+  {
+   "name": "name_list",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 0 on all",
+   "role": "trailer list of the name (0)",
+   "path": "title.part_gear.head.name_list"
+  },
+  {
+   "name": "grade_index",
+   "at": 64,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string (second word)",
+   "role": "grade name (string index)",
+   "path": "title.part_gear.head.grade"
+  },
+  {
+   "name": "grade_list",
+   "at": 66,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 1 on all",
+   "role": "trailer list of the grade (1)",
+   "path": "title.part_gear.head.grade_list"
+  },
+  {
+   "name": "pad36",
+   "at": 54,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "no load of +0x36 / +0x37 in the GEAR readers",
+   "role": "zero (unread)",
+   "len": 2
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "title": "gt4",
+ "name": "CarHull",
+ "size": 664,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarHull",
+ "fields": [
+  {
+   "name": "points",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "role": "point count (12)",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "path": "title.gt4.car.car_hull.points"
+  },
+  {
+   "name": "planes",
+   "at": 1,
+   "ty": "u8",
+   "status": "p",
+   "role": "plane count (10)",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "path": "title.gt4.car.car_hull.planes"
+  },
+  {
+   "name": "edges",
+   "at": 2,
+   "ty": "u16",
+   "status": "p",
+   "role": "edge count (20)",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "path": "title.gt4.car.car_hull.edges"
+  },
+  {
+   "name": "point_table",
+   "at": 4,
+   "ty": "bytes",
+   "status": "p",
+   "role": "16 x {f32 x, y, z, f32 normal x, y, z}",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "len": 384,
+   "path": "title.gt4.car.car_hull.point_table"
+  },
+  {
+   "name": "plane_table",
+   "at": 388,
+   "ty": "bytes",
+   "status": "p",
+   "role": "12 x {nx, ny, nz, d}, n.p + d <= 0 inside",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "len": 192,
+   "path": "title.gt4.car.car_hull.plane_table"
+  },
+  {
+   "name": "edge_table",
+   "at": 580,
+   "ty": "bytes",
+   "status": "p",
+   "role": "28 x {u8 a, u8 b}",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "len": 56,
+   "path": "title.gt4.car.car_hull.edge_table"
+  },
+  {
+   "name": "min_x",
+   "at": 636,
+   "ty": "f32",
+   "status": "p",
+   "role": "box min, m",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "path": "title.gt4.car.car_hull.min_x"
+  },
+  {
+   "name": "min_y",
+   "at": 640,
+   "ty": "f32",
+   "status": "p",
+   "role": "box min, m",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "path": "title.gt4.car.car_hull.min_y"
+  },
+  {
+   "name": "min_z",
+   "at": 644,
+   "ty": "f32",
+   "status": "p",
+   "role": "box min, m",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "path": "title.gt4.car.car_hull.min_z"
+  },
+  {
+   "name": "max_x",
+   "at": 648,
+   "ty": "f32",
+   "status": "p",
+   "role": "box max, m",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "path": "title.gt4.car.car_hull.max_x"
+  },
+  {
+   "name": "max_y",
+   "at": 652,
+   "ty": "f32",
+   "status": "p",
+   "role": "box max, m",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "path": "title.gt4.car.car_hull.max_y"
+  },
+  {
+   "name": "max_z",
+   "at": 656,
+   "ty": "f32",
+   "status": "p",
+   "role": "box max, m",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "path": "title.gt4.car.car_hull.max_z"
+  },
+  {
+   "name": "diagonal",
+   "at": 660,
+   "ty": "f32",
+   "status": "p",
+   "role": "box diagonal, m",
+   "evidence": "legacy CAR-FORMAT.md 2.2 (geometry checks on 807 cars; reader not found)",
+   "path": "title.gt4.car.car_hull.diagonal"
+  }
+ ]
+}

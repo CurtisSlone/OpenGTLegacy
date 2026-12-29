@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-open-eighties
+name: "Eighties Cup"
+entry:
+  year: { min: 1980, max: 1989 }
+  power_hp: { max: 250 }
+opponents:
+  pace_s: [105, 118]
+races:
+  - laps: 2
+    courses: [gt4-autumn, gt2-autumn, gt1-autumn, gt3-midfield]
+  - laps: 2
+    courses: [gt4-route5-club, gt2-highway, gt1-highway, gt3-route5-dry]
+  - laps: 2
+    courses: [gt2-mountain, gt1-mountain, gt4-trialmt, gt3-trialmt]
+  - laps: 2
+    courses: [gt1-circuit, gt2-circuit, gt3-grandvalley, gt4-grandvalley]
+  - laps: 2
+    courses: [gt3-r-route11, gt1-rev-outbahn, gt2-rev_sprint2, gt4-r-route5]
+pays: [2500, 1500, 1000, 700, 500, 300]
+title_bonus: 10000
+prize:
+  cars: [gt4-toyt0005, gt2-ttr1n, gt3-ty0125]

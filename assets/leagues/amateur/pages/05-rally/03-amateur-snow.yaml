@@ -1,0 +1,15 @@
+version: 1
+id: gtl-event-amateur-snow
+name: "Snow Rally"
+entry:
+  tires: snow
+  power_hp: { max: 340 }
+races:
+  - laps: 4
+    courses: [gt4-icerace, gt2-nn_dirt_2, gt3-smtsouth]
+  - laps: 3
+    courses: [gt4-nursnow, gt3-smtnorth, gt2-no_name_dirt]
+  - laps: 3
+    courses: [gt4-r-nursnow, gt3-r-smtnorth, gt2-no_name_dirt_rev]
+prize:
+  cars: [gt4-fdeu0003, gt2-gas3n, gt3-au0007]

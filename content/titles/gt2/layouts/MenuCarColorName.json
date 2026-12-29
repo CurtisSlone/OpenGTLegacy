@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "MenuCarColorName",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCarColorName",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl4 800222D0 loads slot 0 (/.carcolor) and slot 4 (/.ccjapanese, language 0) or 5 (/.cclatain); 80022368: name index of the car's paint (index from 80060BFC) -> 8002239C in the color-name table",
+   "role": "color name index",
+   "path": "title.menu.menu_car_color_name.name"
+  }
+ ]
+}

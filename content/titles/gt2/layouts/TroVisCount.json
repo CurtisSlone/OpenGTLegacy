@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "TroVisCount",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroVisCount",
+ "fields": [
+  {
+   "name": "n",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "ovl0 8002009C: visible-section list length (lhu before the list)",
+   "role": "visible-section count",
+   "path": "title.course.tro_vis_count.n"
+  }
+ ]
+}

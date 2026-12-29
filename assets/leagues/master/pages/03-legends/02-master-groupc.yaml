@@ -1,0 +1,22 @@
+version: 1
+id: gtl-event-master-groupc
+name: "Group C Legends"
+entry:
+  tags: [groupc]
+opponents:
+  pace_s: [82, 84.5]
+races:
+  - laps: 4
+    courses: [gt4-fisco, gt2-testline, gt1-testline, gt3-apricot]
+  - laps: 3
+    courses: [gt4-suzuka, gt2-circuit, gt1-circuit, gt3-grandvalley]
+  - laps: 3
+    courses: [gt1-outbahn, gt3-route11, gt2-sprint2, gt4-route5]
+  - laps: 5
+    courses: [gt3-laguna, gt2-laguna, gt4-laguna, gt1-autumn]
+  - laps: 3
+    courses: [gt2-seattle, gt3-seattle, gt4-seattle, gt1-highway]
+pays: [20000, 12000, 8000, 5600, 4000, 2400]
+title_bonus: 90000
+prize:
+  cars: [gt4-mazd0013, gt3-ma0095, gt2-uf4lr]

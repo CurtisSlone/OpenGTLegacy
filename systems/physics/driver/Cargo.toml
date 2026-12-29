@@ -1,0 +1,20 @@
+[package]
+name = "computer-driver"
+description = "The game's own computer driver: the road it drives worked out from a course, each car's measured grip and speed plan, the traffic rules and the hands that give GT2's driver command. It runs in Classic's world through profile-classic's OwnDrivers hook"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+profile-classic.workspace = true
+modern-core.workspace = true
+race.workspace = true
+classic-core.workspace = true
+engine-core.workspace = true
+engine-storage.workspace = true
+course.workspace = true
+libm.workspace = true
+
+[lints]
+workspace = true

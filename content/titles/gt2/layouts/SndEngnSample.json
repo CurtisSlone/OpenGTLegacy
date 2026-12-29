@@ -1,0 +1,86 @@
+{
+ "title": "gt2",
+ "name": "SndEngnSample",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndEngnSample",
+ "fields": [
+  {
+   "name": "ref_rpm",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80078964: pitch = pitch_at_ref x rpm / ref_rpm (u32 divide), x layer scale >> 12, slewed one octave a frame",
+   "role": "engine speed the recording plays at pitch_at_ref",
+   "unit": "rpm",
+   "path": "title.sound.snd_engn_sample.ref_rpm"
+  },
+  {
+   "name": "lo_rpm",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80078B98: the entry plays alone while lo <= rpm <= hi (rpm = max(layer+8, 200)); between one entry's hi and the next one's lo the two crossfade (80078A10: (rpm - hi_prev) << 14 / (lo - hi_prev))",
+   "role": "low end of the solo range",
+   "unit": "rpm",
+   "path": "title.sound.snd_engn_sample.lo_rpm"
+  },
+  {
+   "name": "hi_rpm",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80078B98, 80078A10 (see lo_rpm)",
+   "role": "high end of the solo range",
+   "unit": "rpm",
+   "path": "title.sound.snd_engn_sample.hi_rpm"
+  },
+  {
+   "name": "volume",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "80078A10: volume = crossfade curve (D_80092E48) x volume >> 14, then x layer L / R >> 14",
+   "role": "recording level",
+   "unit": "1 (Q14)",
+   "scale": 6.103515625e-05,
+   "path": "title.sound.snd_engn_sample.volume"
+  },
+  {
+   "name": "pitch_at_ref",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078964 (see ref_rpm) -> layer slot +24 -> key-on request +4 (80078B98) or 8007A578 -> voice pitch -> 8007907C writes it to the SPU pitch register 0x1F801C04 (4096 = 44,100 Hz)",
+   "role": "SPU pitch at ref_rpm",
+   "unit": "x 44,100 Hz (SPU pitch / 4096)",
+   "scale": 0.000244140625,
+   "path": "title.sound.snd_engn_sample.pitch_at_ref"
+  },
+  {
+   "name": "offset_lo",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80078B98 shifts the relocated address right by 3 for the start register; bits 0-2 are 0 in every entry",
+   "role": "dropped bits",
+   "bits": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "offset",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80078F88 adds (sound RAM address - sample_base); 80078B98: start = addr >> 3 -> key-on request +6 -> 8007907C writes 0x1F801C06 (SPU start address, 8-byte units)",
+   "role": "start of the recording in the file's sample data",
+   "bits": [
+    3,
+    29
+   ],
+   "unit": "8 bytes",
+   "path": "title.sound.snd_engn_sample.offset"
+  }
+ ]
+}

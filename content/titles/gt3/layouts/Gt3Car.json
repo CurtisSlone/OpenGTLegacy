@@ -1,0 +1,751 @@
+{
+ "title": "gt3",
+ "name": "Gt3Car",
+ "size": 264,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Car",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "car label",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.car.id"
+  },
+  {
+   "name": "part_brake",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 0; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_brake",
+   "link": {
+    "to": "Gt3Brakes",
+    "table": "t00",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_brake_controller",
+   "at": 16,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 1; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_brake_controller",
+   "link": {
+    "to": "Gt3BrakeController",
+    "table": "t01",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_steer",
+   "at": 24,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 2; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_steer",
+   "link": {
+    "to": "Gt3Steering",
+    "table": "t02",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_chassis",
+   "at": 32,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 3; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_chassis",
+   "link": {
+    "to": "Gt3Chassis",
+    "table": "t03",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_lightweight",
+   "at": 40,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 4; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_lightweight",
+   "link": {
+    "to": "Gt3WeightReduction",
+    "table": "t04",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_racing_modify",
+   "at": 48,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 5; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_racing_modify",
+   "link": {
+    "to": "Gt3RacingModify",
+    "table": "t05",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_engine",
+   "at": 56,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 6; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_engine",
+   "link": {
+    "to": "Gt3Engine",
+    "table": "t06",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_port_polish",
+   "at": 64,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 7; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_port_polish",
+   "link": {
+    "to": "Gt3PowerPart",
+    "table": "t07",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_engine_balance",
+   "at": 72,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 8; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_engine_balance",
+   "link": {
+    "to": "Gt3EngineTune",
+    "table": "t08",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_displacement",
+   "at": 80,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 9; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_displacement",
+   "link": {
+    "to": "Gt3PowerPart",
+    "table": "t09",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_computer",
+   "at": 88,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 10; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_computer",
+   "link": {
+    "to": "Gt3PowerPart",
+    "table": "t10",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_na_tune",
+   "at": 96,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 11; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_na_tune",
+   "link": {
+    "to": "Gt3EngineTune",
+    "table": "t11",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_turbo",
+   "at": 104,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 12; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_turbo",
+   "link": {
+    "to": "Gt3Turbo",
+    "table": "t12",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_drivetrain",
+   "at": 112,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 13; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_drivetrain",
+   "link": {
+    "to": "Gt3Drivetrain",
+    "table": "t13",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_flywheel",
+   "at": 120,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 14; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_flywheel",
+   "link": {
+    "to": "Gt3Flywheel",
+    "table": "t14",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_clutch",
+   "at": 128,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 15; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_clutch",
+   "link": {
+    "to": "Gt3Clutch",
+    "table": "t15",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_propshaft",
+   "at": 136,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 16; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_propshaft",
+   "link": {
+    "to": "Gt3Propshaft",
+    "table": "t16",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_lsd",
+   "at": 144,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 21; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_lsd",
+   "link": {
+    "to": "Gt3Lsd",
+    "table": "t21",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_gear",
+   "at": 152,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 17; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_gear",
+   "link": {
+    "to": "Gt3Gearbox",
+    "table": "t17",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_suspension",
+   "at": 160,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 18; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_suspension",
+   "link": {
+    "to": "Gt3Suspension",
+    "table": "t18",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_intercooler",
+   "at": 168,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 19; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_intercooler",
+   "link": {
+    "to": "Gt3PowerPart",
+    "table": "t19",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_muffler",
+   "at": 176,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 20; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_muffler",
+   "link": {
+    "to": "Gt3PowerPart",
+    "table": "t20",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_tire_front",
+   "at": 184,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 28; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_tire_front",
+   "link": {
+    "to": "Gt3Tires",
+    "table": "t28",
+    "base": "car.spec.tires.0",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_tire_rear",
+   "at": 192,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 29; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_tire_rear",
+   "link": {
+    "to": "Gt3Tires",
+    "table": "t29",
+    "base": "car.spec.tires.1",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_ascc",
+   "at": 200,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 23; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_ascc",
+   "link": {
+    "to": "Gt3Asc",
+    "table": "t23",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_tcsc",
+   "at": 208,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 22; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_tcsc",
+   "link": {
+    "to": "Gt3Tcs",
+    "table": "t22",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_wheel",
+   "at": 216,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "stock part id (a row of paramdb table 24; 0: none)",
+   "unit": "",
+   "evidence": "CarParts (T482)",
+   "path": "title.paramdb.car.part_wheel",
+   "link": {
+    "to": "Gt3Wheel",
+    "table": "t24",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "maker",
+   "at": 224,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "maker index",
+   "unit": "",
+   "evidence": "getMakerIndex",
+   "path": "title.paramdb.car.maker"
+  },
+  {
+   "name": "brand",
+   "at": 226,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "brand index",
+   "unit": "",
+   "evidence": "getBrandIndex",
+   "path": "title.paramdb.car.brand"
+  },
+  {
+   "name": "name",
+   "at": 228,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "name (paramunistr)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.car.name"
+  },
+  {
+   "name": "name2",
+   "at": 230,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "name suffix",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.car.name2"
+  },
+  {
+   "name": "label",
+   "at": 232,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "short code name (paramstr)",
+   "unit": "",
+   "evidence": "getShortName",
+   "path": "title.paramdb.car.label"
+  },
+  {
+   "name": "year",
+   "at": 234,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "model year (real years by data, 0 none; no GT3 reader)",
+   "unit": "",
+   "evidence": "CarRecord.unk_0EA, no access (GT3.md 1.12); 0 or 1960..2001 on every row of the three paramdbs (GT3-CARS.md)",
+   "path": "car.description.year",
+   "when": "raw(year) != 0"
+  },
+  {
+   "name": "price",
+   "at": 236,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "price",
+   "unit": "credits",
+   "evidence": "x 100 in Japanese",
+   "path": "car.description.price"
+  },
+  {
+   "name": "not_at_dealer",
+   "at": 240,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop flag",
+   "unit": "",
+   "evidence": "getShopFlags",
+   "path": "title.paramdb.car.not_at_dealer",
+   "bits": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "not_sellable",
+   "at": 240,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop flag",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.car.not_sellable",
+   "bits": [
+    1,
+    1
+   ]
+  },
+  {
+   "name": "wheels_fixed",
+   "at": 240,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop flag",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.car.wheels_fixed",
+   "bits": [
+    2,
+    1
+   ]
+  },
+  {
+   "name": "flags_hi",
+   "at": 240,
+   "ty": "u8",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "never tested",
+   "path": "",
+   "bits": [
+    3,
+    5
+   ]
+  },
+  {
+   "name": "category",
+   "at": 241,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "race-car flag",
+   "unit": "",
+   "evidence": "carType; event +0x1F4",
+   "path": "car.description.kind",
+   "enum": {
+    "0": "road",
+    "1": "race",
+    "2": "rally"
+   }
+  },
+  {
+   "name": "name_jp",
+   "at": 242,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "Japanese name",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.car.name_jp"
+  },
+  {
+   "name": "name2_jp",
+   "at": 244,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.car.name2_jp"
+  },
+  {
+   "name": "steer_type",
+   "at": 246,
+   "ty": "u8",
+   "status": "p",
+   "role": "1 on F1 cars",
+   "unit": "",
+   "evidence": "getSteerType",
+   "path": "title.paramdb.car.steer_type"
+  },
+  {
+   "name": "region_lock",
+   "at": 247,
+   "ty": "u8",
+   "status": "p",
+   "role": "languages offered",
+   "unit": "",
+   "evidence": "F_0023AC80",
+   "path": "title.paramdb.car.region_lock"
+  },
+  {
+   "name": "unused_f8",
+   "at": 248,
+   "ty": "u32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "getter F_0023A858 has no callers",
+   "path": ""
+  },
+  {
+   "name": "unused_fc",
+   "at": 252,
+   "ty": "u32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "getter F_0023A888 has no callers",
+   "path": ""
+  },
+  {
+   "name": "name_uk",
+   "at": 256,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "British English name",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.car.name_uk"
+  },
+  {
+   "name": "name2_uk",
+   "at": 258,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.car.name2_uk"
+  },
+  {
+   "name": "maker_name",
+   "at": 260,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "maker display name",
+   "unit": "",
+   "evidence": "getMakerDisplayName",
+   "path": "title.paramdb.car.maker_name"
+  },
+  {
+   "name": "pad",
+   "at": 262,
+   "ty": "u16",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the last field",
+   "path": ""
+  }
+ ],
+ "root": "car",
+ "key": "id",
+ "tables": [
+  "t30"
+ ]
+}

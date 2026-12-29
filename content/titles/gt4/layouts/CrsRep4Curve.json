@@ -1,0 +1,18 @@
+{
+ "title": "gt4",
+ "name": "CrsRep4Curve",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsRep4Curve",
+ "fields": [
+  {
+   "name": "keys",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "key count n; n {time, value} keys follow (the first at time 0; n = 0: an empty curve, 4 bytes)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap; 003DDC70 relocates the shot pointers",
+   "path": "title.gt4.course.crs_rep4_curve.keys"
+  }
+ ],
+ "note": "REP4 shot curve (shot +0x34..+0x58, +0x64..+0x70): camera / target x, y, z, zoom, two pairs, roll"
+}

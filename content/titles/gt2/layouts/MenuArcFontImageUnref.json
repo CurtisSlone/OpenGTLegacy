@@ -1,0 +1,16 @@
+{
+ "title": "gt2",
+ "name": "MenuArcFontImageUnref",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcFontImageUnref",
+ "fields": [
+  {
+   "name": "desc",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "image descriptor k at glyph table + 0x7FC + 4k (k = overlay 1..7, or image + 7), read by 8007DC4C into a SPRT 0x64 + DR_TPAGE (rule 2: the GPU takes the words); no glyph names this index (font 0 overlay 6; font 3 images 151, 152): the only readers index by a glyph's image / overlay field",
+   "role": "unreferenced image descriptor"
+  }
+ ]
+}

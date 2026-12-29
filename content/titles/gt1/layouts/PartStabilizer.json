@@ -1,0 +1,122 @@
+{
+ "title": "gt1",
+ "name": "PartStabilizer",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartStabilizer",
+ "tables": [
+  "STABILZ31",
+  "STABILZ32"
+ ],
+ "fields": [
+  {
+   "name": "default",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C5C / 80031C88; GTMAIN settings 80042468 / 80042588 (reset), 80042EFC / 800435B0 (sliders): -> EQUIP +0x42 / +0x4F -> spec+0x6F / +0x7B (8006BC44 / 8006BC50)",
+   "role": "stabilizer default",
+   "path": "title.part_stabilizer.setting.default"
+  },
+  {
+   "name": "steps",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C5C / 80031C88; GTMAIN settings 80042468 / 80042588 (reset), 80042EFC / 800435B0 (sliders): slider steps (-> EQUIP +0x4B / +0x58)",
+   "role": "slider steps",
+   "path": "title.part_stabilizer.steps"
+  },
+  {
+   "name": "min",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C5C / 80031C88; GTMAIN settings 80042468 / 80042588 (reset), 80042EFC / 800435B0 (sliders)",
+   "role": "stabilizer min",
+   "path": "title.part_stabilizer.setting.min"
+  },
+  {
+   "name": "max",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part fit 80031C5C / 80031C88; GTMAIN settings 80042468 / 80042588 (reset), 80042EFC / 800435B0 (sliders)",
+   "role": "stabilizer max",
+   "path": "title.part_stabilizer.setting.max"
+  },
+  {
+   "name": "car",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C038 lh at table 800941B9[block]; GTMENU part list 80011294 compares it with the garage car + 1",
+   "role": "car (SPEC record + 1)",
+   "path": "title.part_stabilizer.head.car"
+  },
+  {
+   "name": "stage",
+   "at": 6,
+   "ty": "i8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006C098 lb at table 800941D1[block] (part check 8004AEF4, settings 80041B38); GTMENU part list 80011294 skips -1",
+   "role": "shop stage (-1 stock)",
+   "path": "title.part_stabilizer.head.stage"
+  },
+  {
+   "name": "shop_name",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU part name 80014DC0: indexes the shop-name pointer table 800585D0 (lbu +0x07; front and rear the same table)",
+   "role": "shop name variant (index in the kind's name table)",
+   "path": "title.part_stabilizer.head.shop_name"
+  },
+  {
+   "name": "price",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMENU value sum 80012F78 and part price 80015424 (lw)",
+   "role": "price",
+   "unit": "Cr",
+   "scale": 0.01,
+   "path": "title.part_stabilizer.head.price_cr"
+  },
+  {
+   "name": "name_index",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; GTMAIN 8006C0D4 returns the word address",
+   "role": "model name (string index)",
+   "path": "title.part_stabilizer.head.name"
+  },
+  {
+   "name": "name_list",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 0 on all",
+   "role": "trailer list of the name (0)",
+   "path": "title.part_stabilizer.head.name_list"
+  },
+  {
+   "name": "grade_index",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string (second word)",
+   "role": "grade name (string index)",
+   "path": "title.part_stabilizer.head.grade"
+  },
+  {
+   "name": "grade_list",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8001EBF4 / GTMENU 80014DC0: word low half = string index, high half = trailer list; list slot = block +0x10 (trailer pointer) + 4 + 4 x list; 8006C1D8 walks to the string; 1 on all",
+   "role": "trailer list of the grade (1)",
+   "path": "title.part_stabilizer.head.grade_list"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "title": "gt2",
+ "name": "MenuEventCarList",
+ "size": 128,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuEventCarList",
+ "fields": [
+  {
+   "name": "car0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 0 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car0"
+  },
+  {
+   "name": "car1",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 1 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car1"
+  },
+  {
+   "name": "car2",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 2 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car2"
+  },
+  {
+   "name": "car3",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 3 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car3"
+  },
+  {
+   "name": "car4",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 4 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car4"
+  },
+  {
+   "name": "car5",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 5 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car5"
+  },
+  {
+   "name": "car6",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 6 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car6"
+  },
+  {
+   "name": "car7",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 7 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car7"
+  },
+  {
+   "name": "car8",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 8 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car8"
+  },
+  {
+   "name": "car9",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 9 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car9"
+  },
+  {
+   "name": "car10",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 10 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car10"
+  },
+  {
+   "name": "car11",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 11 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car11"
+  },
+  {
+   "name": "car12",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 12 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car12"
+  },
+  {
+   "name": "car13",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 13 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car13"
+  },
+  {
+   "name": "car14",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 14 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car14"
+  },
+  {
+   "name": "car15",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 15 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car15"
+  },
+  {
+   "name": "car16",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 16 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car16"
+  },
+  {
+   "name": "car17",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 17 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car17"
+  },
+  {
+   "name": "car18",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 18 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car18"
+  },
+  {
+   "name": "car19",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 19 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car19"
+  },
+  {
+   "name": "car20",
+   "at": 80,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 20 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car20"
+  },
+  {
+   "name": "car21",
+   "at": 84,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 21 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car21"
+  },
+  {
+   "name": "car22",
+   "at": 88,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 22 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car22"
+  },
+  {
+   "name": "car23",
+   "at": 92,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 23 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car23"
+  },
+  {
+   "name": "car24",
+   "at": 96,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 24 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car24"
+  },
+  {
+   "name": "car25",
+   "at": 100,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 25 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car25"
+  },
+  {
+   "name": "car26",
+   "at": 104,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 26 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car26"
+  },
+  {
+   "name": "car27",
+   "at": 108,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 27 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car27"
+  },
+  {
+   "name": "car28",
+   "at": 112,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 28 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car28"
+  },
+  {
+   "name": "car29",
+   "at": 116,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 29 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car29"
+  },
+  {
+   "name": "car30",
+   "at": 120,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 30 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car30"
+  },
+  {
+   "name": "car31",
+   "at": 124,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "gtmode_race block 2 (record size 128, D_80092188): ovl4 8001928C takes record (event +0x76) - 1 (8001924C) and copies words until a 0 (at most 32) into D_800B7E60; 8001973C refuses the entry (-8) when the garage car's code (garage car +0) is not among them; words after the first 0 are never read (all 0)",
+   "role": "allowed car code 31 (0 ends the list)",
+   "path": "title.menu.menu_event_car_list.car31"
+  }
+ ]
+}

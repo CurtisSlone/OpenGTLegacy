@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3CarColorCode",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CarColorCode",
+ "fields": [
+  {
+   "name": "code",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "color code (a key of the color table); list order = the car file palette order",
+   "unit": "",
+   "evidence": "getColor",
+   "path": "title.car_color.car_color_code.code"
+  }
+ ]
+}

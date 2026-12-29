@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "SndMovieOffset",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndMovieOffset",
+ "fields": [
+  {
+   "name": "sector",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "Arcade ovl5 800100A4 / ovl2 80025924: segment i plays from STREAM.DAT LBA (D_801C8E2C) + T[i] for T[i+1] - T[i] - 25 sectors; the last entry (163,580) only ends segment 26",
+   "role": "segment start",
+   "unit": "sectors from STREAM.DAT's start",
+   "path": "title.sound.snd_movie_offset.sector"
+  }
+ ]
+}

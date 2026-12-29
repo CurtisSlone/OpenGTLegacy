@@ -1,0 +1,97 @@
+{
+ "title": "gt1",
+ "name": "CarFaceWord0",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/CarFaceWord0",
+ "fields": [
+  {
+   "name": "v0",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "body draw 80072528",
+   "role": "vertex index 0",
+   "bits": [
+    0,
+    9
+   ],
+   "path": "title.gt1.car_face_word0.v.0"
+  },
+  {
+   "name": "v1",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "as v0",
+   "role": "vertex index 1",
+   "bits": [
+    9,
+    9
+   ],
+   "path": "title.gt1.car_face_word0.v.1"
+  },
+  {
+   "name": "v2",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "as v0",
+   "role": "vertex index 2",
+   "bits": [
+    18,
+    9
+   ],
+   "path": "title.gt1.car_face_word0.v.2"
+  },
+  {
+   "name": "b27",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no test of bit 27 in the body draw 80072528 / 800743A0 or elsewhere (scans: lui 0x0800 masks, srl 27, sll 4 + sign, byte-3 & 8)",
+   "role": "unread flag",
+   "bits": [
+    27,
+    1
+   ]
+  },
+  {
+   "name": "reflective",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "face loops AND with ctx[0x390] = 0x10000000",
+   "role": "gets the refrect.tim overlay",
+   "bits": [
+    28,
+    1
+   ],
+   "path": "title.gt1.car_face_word0.reflective"
+  },
+  {
+   "name": "b29_30",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "never set (census) and never tested",
+   "role": "unused",
+   "bits": [
+    29,
+    2
+   ]
+  },
+  {
+   "name": "cull",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "(nclip sign) & w0 < 0 skips",
+   "role": "back faces culled",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.gt1.car_face_word0.cull"
+  }
+ ]
+}

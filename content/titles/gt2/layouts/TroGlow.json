@@ -1,0 +1,101 @@
+{
+ "title": "gt2",
+ "name": "TroGlow",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroGlow",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "8002009C / 8001F784 (VXY0)",
+   "role": "x",
+   "path": "title.course.tro_glow.x"
+  },
+  {
+   "name": "y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "VXY0",
+   "role": "y",
+   "path": "title.course.tro_glow.y"
+  },
+  {
+   "name": "z",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "VZ0",
+   "role": "z",
+   "path": "title.course.tro_glow.z"
+  },
+  {
+   "name": "size",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "w1 >> 16 -> GTE DQA: screen size = size*H/SZ",
+   "role": "glow size",
+   "path": "title.course.tro_glow.size"
+  },
+  {
+   "name": "dir_x",
+   "at": 8,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader (w[0], w[1], w[4] only); static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "facing x (4.12 unit vector in 2,680 of 2,683)"
+  },
+  {
+   "name": "dir_y",
+   "at": 10,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader; static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "facing y"
+  },
+  {
+   "name": "dir_z",
+   "at": 12,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader; static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "facing z"
+  },
+  {
+   "name": "pad",
+   "at": 14,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "no reader; 0; static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "pad"
+  },
+  {
+   "name": "color",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "(c & 0xFEFEFE) >> 1, /8, /64 for the 4 additive GT4 corners",
+   "role": "glow color BBGGRR",
+   "bits": [
+    0,
+    24
+   ],
+   "path": "title.course.tro_glow.color"
+  },
+  {
+   "name": "color_hi",
+   "at": 16,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "masked off by & 0xFEFEFE; 0",
+   "role": "pad",
+   "bits": [
+    24,
+    8
+   ]
+  }
+ ]
+}

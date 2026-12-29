@@ -1,0 +1,21 @@
+version: 1
+id: gtl-event-amateur-4wd
+name: "4WD Trophy"
+entry:
+  drivetrain: "4WD"
+  power_hp: { max: 340 }
+opponents:
+  pace_s: [99, 104]
+races:
+  - laps: 3
+    courses: [gt4-r-hongkong, gt2-seatt_s, gt3-seattle, gt1-highway]
+  - laps: 3
+    courses: [gt2-grindel, gt1-outbahn, gt4-apricot, gt3-apricot]
+  - laps: 3
+    courses: [gt3-rome, gt2-roma, gt4-paris-tarmac, gt1-mountain]
+  - laps: 2
+    courses: [gt4-grandvalley, gt3-grandvalley, gt2-circuit, gt1-circuit]
+  - laps: 3
+    courses: [gt1-rev-testline, gt2-rev_testline, gt4-r-highspeedring, gt3-r-apricot]
+prize:
+  cars: [gt2-m2ttn, gt4-mits0068, gt3-mi1033]

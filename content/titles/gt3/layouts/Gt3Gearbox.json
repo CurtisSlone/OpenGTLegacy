@@ -1,0 +1,233 @@
+{
+ "title": "gt3",
+ "name": "Gt3Gearbox",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Gearbox",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.gearbox.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.gearbox.car"
+  },
+  {
+   "name": "kind",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "stage / gearbox kind (non-zero: race whine)",
+   "unit": "",
+   "evidence": "findPart; Rev sound",
+   "path": "title.paramdb.gearbox.kind"
+  },
+  {
+   "name": "gears",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "forward gears",
+   "unit": "",
+   "evidence": "specGear gearCount",
+   "path": "title.paramdb.gearbox.gears"
+  },
+  {
+   "name": "reverse",
+   "at": 18,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "reverse ratio",
+   "unit": ":1",
+   "evidence": "x 1000",
+   "path": ".gearbox.reverse",
+   "scale": 0.001
+  },
+  {
+   "name": "gear_1",
+   "at": 20,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "gear ratio (-999 = set by the slider)",
+   "unit": ":1",
+   "evidence": "settings init",
+   "path": ".gearbox.ratios.0",
+   "scale": 0.001,
+   "when": "min(gears - 0, raw(gear_1)) > 0"
+  },
+  {
+   "name": "gear_2",
+   "at": 22,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "gear ratio (-999 = set by the slider)",
+   "unit": ":1",
+   "evidence": "settings init",
+   "path": ".gearbox.ratios.1",
+   "scale": 0.001,
+   "when": "min(gears - 1, raw(gear_2)) > 0"
+  },
+  {
+   "name": "gear_3",
+   "at": 24,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "gear ratio (-999 = set by the slider)",
+   "unit": ":1",
+   "evidence": "settings init",
+   "path": ".gearbox.ratios.2",
+   "scale": 0.001,
+   "when": "min(gears - 2, raw(gear_3)) > 0"
+  },
+  {
+   "name": "gear_4",
+   "at": 26,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "gear ratio (-999 = set by the slider)",
+   "unit": ":1",
+   "evidence": "settings init",
+   "path": ".gearbox.ratios.3",
+   "scale": 0.001,
+   "when": "min(gears - 3, raw(gear_4)) > 0"
+  },
+  {
+   "name": "gear_5",
+   "at": 28,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "gear ratio (-999 = set by the slider)",
+   "unit": ":1",
+   "evidence": "settings init",
+   "path": ".gearbox.ratios.4",
+   "scale": 0.001,
+   "when": "min(gears - 4, raw(gear_5)) > 0"
+  },
+  {
+   "name": "gear_6",
+   "at": 30,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "gear ratio (-999 = set by the slider)",
+   "unit": ":1",
+   "evidence": "settings init",
+   "path": ".gearbox.ratios.5",
+   "scale": 0.001,
+   "when": "min(gears - 5, raw(gear_6)) > 0"
+  },
+  {
+   "name": "gear_7",
+   "at": 32,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "gear ratio (-999 = set by the slider)",
+   "unit": ":1",
+   "evidence": "settings init",
+   "path": ".gearbox.ratios.6",
+   "scale": 0.001,
+   "when": "min(gears - 6, raw(gear_7)) > 0"
+  },
+  {
+   "name": "final",
+   "at": 34,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "final drive default",
+   "unit": ":1",
+   "evidence": "Rev stock_equipment",
+   "path": ".gearbox.final_drive",
+   "scale": 0.001
+  },
+  {
+   "name": "final_max",
+   "at": 36,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "final drive max",
+   "unit": ":1",
+   "evidence": "",
+   "path": "title.paramdb.gearbox.final_max",
+   "scale": 0.001
+  },
+  {
+   "name": "final_min",
+   "at": 38,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "final drive min",
+   "unit": ":1",
+   "evidence": "",
+   "path": "title.paramdb.gearbox.final_min",
+   "scale": 0.001
+  },
+  {
+   "name": "adjustable",
+   "at": 40,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "ratios adjustable",
+   "unit": "",
+   "evidence": "Rev apply_gear_slider",
+   "path": ".gearbox.adjustable"
+  },
+  {
+   "name": "top_speed_default",
+   "at": 41,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "top speed setting (default)",
+   "unit": "km/h",
+   "evidence": "Rev clamp(+29, +2A, +2B)",
+   "path": ".gearbox.top_speed_kmh.2",
+   "scale": 10.0
+  },
+  {
+   "name": "top_speed_min",
+   "at": 42,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "top speed setting (min)",
+   "unit": "km/h",
+   "evidence": "Rev clamp(+29, +2A, +2B)",
+   "path": ".gearbox.top_speed_kmh.0",
+   "scale": 10.0
+  },
+  {
+   "name": "top_speed_max",
+   "at": 43,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "top speed setting (max)",
+   "unit": "km/h",
+   "evidence": "Rev clamp(+29, +2A, +2B)",
+   "path": ".gearbox.top_speed_kmh.1",
+   "scale": 10.0
+  },
+  {
+   "name": "price",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.gearbox.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t17"
+ ]
+}

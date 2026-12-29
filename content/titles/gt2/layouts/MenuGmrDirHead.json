@@ -1,0 +1,41 @@
+{
+ "title": "gt2",
+ "name": "MenuGmrDirHead",
+ "size": 6,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGmrDirHead",
+ "fields": [
+  {
+   "name": "demos",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); 80020A30 returns (s8) file[0x200]; 800112D0 plays demo r and steps r modulo it",
+   "role": "demo count",
+   "path": "title.menu.menu_gmr_dir_head.demos"
+  },
+  {
+   "name": "b201",
+   "at": 1,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; 0",
+   "role": "unused"
+  },
+  {
+   "name": "w202",
+   "at": 2,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; = blocks in the file (405 us, 917 eu/jp)",
+   "role": "block count"
+  },
+  {
+   "name": "w204",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader (the link table starts at +0x206); = w202",
+   "role": "unknown"
+  }
+ ]
+}

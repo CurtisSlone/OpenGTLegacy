@@ -1,0 +1,21 @@
+[package]
+name = "profile-classic"
+description = "The Classic physics profile: GT2's race tick on plain typed state built from OVol's Gt2Classic records, with GT2's race flow, its computer driver, its cameras' constants and the race's loading. The modern physics and the game's own computer driver run inside it through two traits (hooks)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+cardb.workspace = true
+engine-core.workspace = true
+classic-core.workspace = true
+engine-storage.workspace = true
+course.workspace = true
+race.workspace = true
+ovol.workspace = true
+vehicle.workspace = true
+libm.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "SkyNameHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/SkyNameHead",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN sky resolver 8001C498: lw after face set B, loop count of the name lookup; 0..40",
+   "role": "TIM name count",
+   "path": "title.sky.tim_names.count"
+  }
+ ]
+}

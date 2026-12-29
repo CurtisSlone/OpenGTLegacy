@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3FontKernPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3FontKernPad",
+ "fields": [
+  {
+   "name": "byte",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "kerning profile byte past rows, up to the 16-byte step (0x55 fill)",
+   "unit": "",
+   "evidence": "gt3-decomp G001 u114_glyph_kerning (pgl_font_internal.h): the loads run in 16-byte steps and a byte at i >= rows gets + 0x7F, so its value never sets the gap",
+   "path": ""
+  }
+ ]
+}

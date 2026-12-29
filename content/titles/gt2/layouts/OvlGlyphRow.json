@@ -1,0 +1,61 @@
+{
+ "title": "gt2",
+ "name": "OvlGlyphRow",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/OvlGlyphRow",
+ "fields": [
+  {
+   "name": "uv",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "ovl4 D_80051220 (24 rows) and D_80051340 (267 rows): 12-byte glyph rows (S_80051220 / S_80051340: s32 +0, s32 +4, u16 +8), read by ovl4 8001F96C with the metrics D_80051FC4; low half of word +0",
+   "role": "texture u, v",
+   "path": "title.program.ovl_glyph_row.uv"
+  },
+  {
+   "name": "clut",
+   "at": 2,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "ovl4 D_80051220 (24 rows) and D_80051340 (267 rows): 12-byte glyph rows (S_80051220 / S_80051340: s32 +0, s32 +4, u16 +8), read by ovl4 8001F96C with the metrics D_80051FC4; high half of word +0",
+   "role": "CLUT / page word",
+   "path": "title.program.ovl_glyph_row.clut"
+  },
+  {
+   "name": "w",
+   "at": 4,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "ovl4 D_80051220 (24 rows) and D_80051340 (267 rows): 12-byte glyph rows (S_80051220 / S_80051340: s32 +0, s32 +4, u16 +8), read by ovl4 8001F96C with the metrics D_80051FC4; low half of word +4",
+   "role": "width",
+   "path": "title.program.ovl_glyph_row.w"
+  },
+  {
+   "name": "h",
+   "at": 6,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "ovl4 D_80051220 (24 rows) and D_80051340 (267 rows): 12-byte glyph rows (S_80051220 / S_80051340: s32 +0, s32 +4, u16 +8), read by ovl4 8001F96C with the metrics D_80051FC4; high half of word +4",
+   "role": "height",
+   "path": "title.program.ovl_glyph_row.h"
+  },
+  {
+   "name": "h8",
+   "at": 8,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "ovl4 D_80051220 (24 rows) and D_80051340 (267 rows): 12-byte glyph rows (S_80051220 / S_80051340: s32 +0, s32 +4, u16 +8), read by ovl4 8001F96C with the metrics D_80051FC4; u16 +8",
+   "role": "value +8",
+   "path": "title.program.ovl_glyph_row.h8"
+  },
+  {
+   "name": "pad",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl4 D_80051220 (24 rows) and D_80051340 (267 rows): 12-byte glyph rows (S_80051220 / S_80051340: s32 +0, s32 +4, u16 +8), read by ovl4 8001F96C with the metrics D_80051FC4; no access at +10 (S_80051220 pad)",
+   "role": "pad"
+  }
+ ]
+}

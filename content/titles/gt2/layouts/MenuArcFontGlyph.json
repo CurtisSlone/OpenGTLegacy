@@ -1,0 +1,170 @@
+{
+ "title": "gt2",
+ "name": "MenuArcFontGlyph",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcFontGlyph",
+ "fields": [
+  {
+   "name": "advance",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DB88: advance = font +9 + bits 0-5 - kerning",
+   "role": "advance",
+   "bits": [
+    0,
+    6
+   ],
+   "unit": "pixels",
+   "path": "title.menu.menu_arc_font_glyph.advance"
+  },
+  {
+   "name": "image",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DC4C: image descriptor index - 7 (0 = nothing drawn)",
+   "role": "image index",
+   "bits": [
+    6,
+    8
+   ],
+   "path": "title.menu.menu_arc_font_glyph.image"
+  },
+  {
+   "name": "overlay",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DC4C: overlay descriptor index 1..7, 0 = none",
+   "role": "overlay image index",
+   "bits": [
+    14,
+    3
+   ],
+   "path": "title.menu.menu_arc_font_glyph.overlay"
+  },
+  {
+   "name": "pre_advance",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DC4C with id bit 8 (digits, 8006AE50 / 8007D9BC): x += bits 17-22",
+   "role": "digit pre-advance",
+   "bits": [
+    17,
+    6
+   ],
+   "unit": "pixels",
+   "path": "title.menu.menu_arc_font_glyph.pre_advance"
+  },
+  {
+   "name": "kern_left",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DB88 (this glyph on the left): bit 31 clear = kerning row (bits 23-30); bit 31 set = subtract bits 23-28 instead (bits 29-30 then ignored; 3 in 4 such glyphs)",
+   "role": "kerning row, or fixed kerning",
+   "bits": [
+    23,
+    8
+   ],
+   "path": "title.menu.menu_arc_font_glyph.kern_left"
+  },
+  {
+   "name": "kern_left_fixed",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DB88: w0 < 0 selects the fixed kerning",
+   "role": "fixed kerning flag (left)",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.menu.menu_arc_font_glyph.kern_left_fixed"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DC4C: sprite x += bits 0-5",
+   "role": "image x offset",
+   "bits": [
+    0,
+    6
+   ],
+   "unit": "pixels",
+   "path": "title.menu.menu_arc_font_glyph.x"
+  },
+  {
+   "name": "y",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DC4C: sprite y = y - bits 6-11",
+   "role": "image y offset (up)",
+   "bits": [
+    6,
+    6
+   ],
+   "unit": "pixels",
+   "path": "title.menu.menu_arc_font_glyph.y"
+  },
+  {
+   "name": "overlay_x",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DC4C overlay sprite x += bits 12-17",
+   "role": "overlay x offset",
+   "bits": [
+    12,
+    6
+   ],
+   "unit": "pixels",
+   "path": "title.menu.menu_arc_font_glyph.overlay_x"
+  },
+  {
+   "name": "overlay_y",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DC4C overlay sprite y -= bits 18-22",
+   "role": "overlay y offset (up)",
+   "bits": [
+    18,
+    5
+   ],
+   "unit": "pixels",
+   "path": "title.menu.menu_arc_font_glyph.overlay_y"
+  },
+  {
+   "name": "kern_right",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DB88 (this glyph on the right, w1 of the next character, NUL included): bit 31 clear = kerning column (bits 23-30); set = subtract bits 23-28",
+   "role": "kerning column, or fixed kerning (bits 29-30 then ignored; 3 in 5 such glyphs)",
+   "bits": [
+    23,
+    8
+   ],
+   "path": "title.menu.menu_arc_font_glyph.kern_right"
+  },
+  {
+   "name": "kern_right_fixed",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "glyph c (8 bytes at table + 8c): resident 8007DC4C (draw, kept asm; asm-c C) and 8007DB88 (advance, kept asm) through 8006ABA0 / 8006AE50 / 8006AC4C / 8007DAAC / 8007D9BC; 8007DB88: w1 < 0 selects the fixed kerning",
+   "role": "fixed kerning flag (right)",
+   "bits": [
+    31,
+    1
+   ],
+   "path": "title.menu.menu_arc_font_glyph.kern_right_fixed"
+  }
+ ]
+}

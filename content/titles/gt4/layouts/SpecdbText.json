@@ -1,0 +1,18 @@
+{
+ "title": "gt4",
+ "name": "SpecdbText",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbText",
+ "fields": [
+  {
+   "name": "length",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "text bytes with the NUL (TextByte run follows; then a zero pad byte to even)",
+   "evidence": "the earlier port's SPECDB.md 1 (labels / strings); every entry of the 79 .idi / 10 .sdb resolves to a length-prefixed, NUL-ended text",
+   "unit": "bytes",
+   "path": "title.gt4.specdb.specdb_text.length"
+  }
+ ]
+}

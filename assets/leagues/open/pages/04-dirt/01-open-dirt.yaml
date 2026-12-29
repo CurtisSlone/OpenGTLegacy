@@ -1,0 +1,24 @@
+version: 1
+id: gtl-event-open-dirt
+name: "Dirt Trial"
+entry:
+  tires: dirt
+  power_hp: { max: 280 }
+opponents:
+  pace_s: [103, 116]
+  grid: 2
+races:
+  - laps: 2
+    courses: [gt3-smtsouth, gt4-smtsouth, gt2-no_name_dirt]
+  - laps: 2
+    courses: [gt2-no_name_dirt, gt4-grandcanyon, gt3-tahitidirt]
+  - laps: 2
+    courses: [gt3-tahitidirt, gt2-tahiti_d_new, gt4-grandcanyon]
+  - laps: 2
+    courses: [gt2-nn_dirt_3, gt3-r-smtnorth, gt4-yosemite-dirt]
+  - laps: 3
+    courses: [gt4-yosemite-dirt-short, gt2-tahiti_test7, gt3-r-smtnorth]
+pays: [3000, 1500]
+title_bonus: 12000
+prize:
+  cars: [gt2-ilden, gt4-lnca0005, gt3-sb0074]

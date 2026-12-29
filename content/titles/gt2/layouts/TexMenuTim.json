@@ -1,0 +1,53 @@
+{
+ "title": "gt2",
+ "name": "TexMenuTim",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexMenuTim",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of TIM +0: tpage loaders (ovl2 80013658, ovl4 80013B60, ovl1 800110FC, ovl0 80046ED0 / 80047BCC, ovl0 80059770): skip the CLUT block by its length when bit 3 is set, then 8007BAE4(image, rect)",
+   "role": "TIM id (0x10 in every file)"
+  },
+  {
+   "name": "pmode",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 0-2 (8007BB2C, 8007BB68 and the custom loaders test bit 3 only; the header never reaches the GPU): tpage loaders (ovl2 80013658, ovl4 80013B60, ovl1 800110FC, ovl0 80046ED0 / 80047BCC, ovl0 80059770): skip the CLUT block by its length when bit 3 is set, then 8007BAE4(image, rect)",
+   "role": "TIM pixel mode",
+   "bits": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "has_clut",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "tpage loaders (ovl2 80013658, ovl4 80013B60, ovl1 800110FC, ovl0 80046ED0 / 80047BCC, ovl0 80059770): skip the CLUT block by its length when bit 3 is set, then 8007BAE4(image, rect)",
+   "role": "TIM flag: a CLUT block follows the header",
+   "bits": [
+    3,
+    1
+   ],
+   "path": "title.texture.tex_menu_tim.has_clut"
+  },
+  {
+   "name": "flags_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 4-31: tpage loaders (ovl2 80013658, ovl4 80013B60, ovl1 800110FC, ovl0 80046ED0 / 80047BCC, ovl0 80059770): skip the CLUT block by its length when bit 3 is set, then 8007BAE4(image, rect)",
+   "role": "TIM flags, unused bits",
+   "bits": [
+    4,
+    28
+   ]
+  }
+ ]
+}

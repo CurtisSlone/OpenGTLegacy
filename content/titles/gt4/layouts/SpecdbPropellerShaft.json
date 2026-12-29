@@ -1,0 +1,80 @@
+{
+ "title": "gt4",
+ "name": "SpecdbPropellerShaft",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbPropellerShaft",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_propeller_shaft.price"
+  },
+  {
+   "name": "stage",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage (0 stock)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_propeller_shaft.stage"
+  },
+  {
+   "name": "engine_drag_pct",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x DRIVETRAIN +2",
+   "evidence": "00442DE8",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_propeller_shaft.engine_drag_pct"
+  },
+  {
+   "name": "wheel_inertia_front_pct",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x DRIVETRAIN +4",
+   "evidence": "00442DE8",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_propeller_shaft.wheel_inertia_front_pct"
+  },
+  {
+   "name": "wheel_inertia_rear_pct",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x DRIVETRAIN +6",
+   "evidence": "00442DE8",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_propeller_shaft.wheel_inertia_rear_pct"
+  },
+  {
+   "name": "driveline_front_pct",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x DRIVETRAIN +8",
+   "evidence": "00442DE8",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_propeller_shaft.driveline_front_pct"
+  },
+  {
+   "name": "driveline_rear_pct",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "x DRIVETRAIN +10",
+   "evidence": "00442DE8",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_propeller_shaft.driveline_rear_pct"
+  }
+ ],
+ "tables": [
+  "PROPELLERSHAFT"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "CrsSlack",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsSlack",
+ "fields": [
+  {
+   "name": "value",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "a byte past the section's used size (header +0x0C): stale tool data, not zero",
+   "evidence": "census: every instance lies at or past the section header's used size; no reader reads past it (the loaders copy and relocate the used part)"
+  }
+ ],
+ "note": "the bytes after a REP4 / Mot1 section's used size that are not all zero (zero runs are CrsPad)"
+}

@@ -1,0 +1,63 @@
+# GT2's insert facts, keyed by content ID. The GT2 installer applies them as the last step of each
+# car, on every install. They are never disc bytes. Each applied value is marked in the item's Origin
+# record (step "ovol-install insert": the field and value, then "insert" and "<this file>:<line>").
+#
+# Sections (schema: content/assets/src/insert.rs), each a map by content ID: makers (a car's maker, a maker id
+# of makers.yaml) and notes (free text on a car, kept in its Origin only); maker_spellings: how GT2's shown
+# names spell each maker, lowercase, to the maker id.
+
+version: 1
+
+# Car makers the car database does not give, set only where the car's shown name names the maker. These car files
+# have no row in the US Simulation disc's car database, so no maker byte. The bytes 12, 15 and 20 stay unnamed: no
+# row of that database uses them.
+makers:
+  gt2-ne14n: nissan  # shown name starts with the maker (Nissan 200SX '95)
+  gt2-ne14r: nissan  # shown name starts with the maker (Nissan 200SX '95, race car)
+  gt2-ne15n: nissan  # shown name starts with the maker (Nissan 200SX '98)
+  gt2-ne15r: nissan  # shown name starts with the maker (Nissan 200SX '98, race car)
+  gt2-h2msn: mugen  # shown name starts with the tuner (Mugen S2000); mugen's parent is honda
+  gt2-ildrr: lancia  # shown name is the Lancia Delta HF Integrale rally car
+  gt2-mlrnr: mitsubishi  # shown name is the Mitsubishi Lancer Evolution IV rally car
+  gt2-mlror: mitsubishi  # shown name is the Mitsubishi Lancer Evolution III rally car
+
+# How GT2's shown names spell each maker (lowercase), for a model with no row of the car database: a name whose
+# first words are one of these is that maker's (the longest that fits).
+maker_spellings:
+  acura: acura
+  alfa romeo: alfa-romeo
+  aston martin: aston-martin
+  audi: audi
+  bmw: bmw
+  chevrolet: chevrolet
+  citroen: citroen
+  daihatsu: daihatsu
+  dodge: dodge
+  fiat: fiat
+  ford: ford
+  honda: honda
+  jaguar: jaguar
+  lancia: lancia
+  lister: lister
+  lotus: lotus
+  mazda: mazda
+  mercedes-benz: mercedes-benz
+  mg: mg-rover
+  rover: mg-rover
+  mitsubishi: mitsubishi
+  nissan: nissan
+  opel: opel
+  peugeot: peugeot
+  plymouth: plymouth
+  renault: renault
+  ruf: ruf
+  shelby: shelby
+  subaru: subaru
+  suzuki: suzuki
+  tommykaira: tommykaira
+  toyota: toyota
+  tvr: tvr
+  vauxhall: vauxhall
+  vector: vector
+  venturi: venturi
+  volkswagen: volkswagen

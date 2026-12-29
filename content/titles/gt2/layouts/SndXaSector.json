@@ -1,0 +1,80 @@
+{
+ "title": "gt2",
+ "name": "SndXaSector",
+ "size": 2336,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndXaSector",
+ "fields": [
+  {
+   "name": "file",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "the CD engine asks for file 1 (80080E34 request +0x22; movies: script 5 at mode 0xE8); the CD controller matches it (hardware); filter mode bits not re-checked here",
+   "role": "CD-XA file number",
+   "path": "title.sound.snd_xa_sector.file"
+  },
+  {
+   "name": "channel",
+   "at": 1,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "track t = channel t + 1 (80080E34 request +0x23); movies: channel 7; controller filter (hardware)",
+   "role": "CD-XA channel",
+   "path": "title.sound.snd_xa_sector.channel"
+  },
+  {
+   "name": "submode",
+   "at": 2,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "CD controller (hardware): audio bit 2 sends the sector to the XA decoder, form bit 5 picks the 2324 / 2048-byte payload; other bits not settled",
+   "role": "CD-XA submode",
+   "path": "title.sound.snd_xa_sector.submode"
+  },
+  {
+   "name": "coding",
+   "at": 3,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "XA ADPCM decoder (hardware): 1 = stereo, 37.8 kHz, 4 bit; 0 on data sectors",
+   "role": "CD-XA coding info",
+   "path": "title.sound.snd_xa_sector.coding"
+  },
+  {
+   "name": "subheader_copy",
+   "at": 4,
+   "ty": "bytes",
+   "status": "open",
+   "evidence": "the drive's use of the second copy not settled",
+   "role": "subheader copy",
+   "len": 4
+  },
+  {
+   "name": "audio",
+   "at": 8,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "decoded by the CD controller's XA ADPCM decoder into the SPU CD input (volume 8007C59C) when the channel is playing (rule 2: hardware read)",
+   "role": "18 sound groups of 128 bytes",
+   "len": 2304,
+   "path": "title.sound.snd_xa_sector.audio"
+  },
+  {
+   "name": "pad",
+   "at": 2312,
+   "ty": "bytes",
+   "status": "open",
+   "evidence": "zero in every sector; the decoder's use not settled",
+   "role": "form 2 tail",
+   "len": 20
+  },
+  {
+   "name": "edc",
+   "at": 2332,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "form 2 EDC; drive use not settled",
+   "role": "error detection code"
+  }
+ ]
+}

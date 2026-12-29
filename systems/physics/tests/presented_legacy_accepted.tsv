@@ -1,0 +1,9 @@
+# Differences to the reference's presented specs that are by design. Read by presented_legacy.rs (same folder).
+# title	cars (* = every car, else content IDs)	field names in the presented spec's text (the last name)	reason	why
+gt3	*	downforce	gt3-downforce	GT_Legacy's layout reads RACINGMODIFY +17..+19 as the front downforce and +58..+60 as the rear; legacy read +17..+19 as the rear and made the front three fifths of it
+gt3	*	track,wheel_x	gt3-track	the track is the tread less twice the hub inset (+50 / +52, +61 / +62: where GT3 puts the wheels); legacy took the tread (equal where the inset is 0); the model box's wheel x follows the track
+gt3	*	center_split	gt3-center-split	DRIVETRAIN +19, the 4WD split's default; legacy took +17, the minimum
+gt4	gt4-mazd0018,gt4-mits0048,gt4-mits0049,gt4-mits0051,gt4-mits0052,gt4-mits0053,gt4-vxhl0006	*	gt4-link	the insertion file links these car files to the car with the same body (data::same_body); legacy linked them by code number to another car: its level 0 box is 4 to 14 mm taller and shares fewer level 0 vertices (mits0051..0053: legacy took a Pajero rally car for a 3000GT body)
+gt1	gt1-car-001,gt1-car-025,gt1-car-058,gt1-car-059,gt1-car-065,gt1-car-100,gt1-car-188,gt1-car-263,gt1-car-280,gt1-car-283,gt1-car-324,gt1-car-337	drag,track,width,rim_inches,wheel_x	gt1-stock-part	the record holds SPEC with the car's stock EQUIP racing part applied (the car as the game sells it); the part replaces these values, so SPEC's own cannot be derived exactly; legacy presented SPEC's own
+gt4	gt4-dmlr0001	rim_inches,x	gt4-rim-code	the 1886 Daimler's wheels: ours read the rim with the game's rule; legacy's 3 and 5 inch rims were a misread, and its model box follows them
+gt4	gt4-niss0092	gear_count,ratios	gt4-zero-gear	GEAR +36 says 5 gears but the fifth ratio is stored 0; ours drives the 4 stored gears, legacy kept a fifth gear of ratio 0

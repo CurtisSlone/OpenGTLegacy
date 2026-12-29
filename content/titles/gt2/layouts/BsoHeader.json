@@ -1,0 +1,199 @@
+{
+ "title": "gt2",
+ "name": "BsoHeader",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt2/samples/BsoHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader",
+   "role": "BG\\0\\0"
+  },
+  {
+   "name": "fill_a_r",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80019648 (& 0xFFFFFF) -> GP0 0x28 fill via 8007CF34/8007CF70; corner rays dotted with view matrix column 1 (view+0xA/+0x10/+0x16): the c >= 0 side gets A; +Y = up from TV camera heights (112/128 above the grid) and the sky domes",
+   "role": "backdrop fill toward world +Y (above the horizon), R",
+   "bits": [
+    0,
+    8
+   ],
+   "path": "course.scene.sky.above.0"
+  },
+  {
+   "name": "fill_a_g",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80019648 (& 0xFFFFFF) -> GP0 0x28 fill via 8007CF34/8007CF70; corner rays dotted with view matrix column 1 (view+0xA/+0x10/+0x16): the c >= 0 side gets A; +Y = up from TV camera heights (112/128 above the grid) and the sky domes",
+   "role": "backdrop fill toward world +Y (above the horizon), G",
+   "bits": [
+    8,
+    8
+   ],
+   "path": "course.scene.sky.above.1"
+  },
+  {
+   "name": "fill_a_b",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80019648 (& 0xFFFFFF) -> GP0 0x28 fill via 8007CF34/8007CF70; corner rays dotted with view matrix column 1 (view+0xA/+0x10/+0x16): the c >= 0 side gets A; +Y = up from TV camera heights (112/128 above the grid) and the sky domes",
+   "role": "backdrop fill toward world +Y (above the horizon), B",
+   "bits": [
+    16,
+    8
+   ],
+   "path": "course.scene.sky.above.2"
+  },
+  {
+   "name": "fill_a_code",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "masked off; the primitive code comes from the resident helpers; 0x28 in all",
+   "role": "unread code byte",
+   "bits": [
+    24,
+    8
+   ]
+  },
+  {
+   "name": "fill_b_r",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80019648 (& 0xFFFFFF) -> GP0 0x28 fill via 8007CF34/8007CF70; corner rays dotted with view matrix column 1 (view+0xA/+0x10/+0x16): the c >= 0 side gets A; +Y = up from TV camera heights (112/128 above the grid) and the sky domes",
+   "role": "backdrop fill away from +Y (below the horizon), R",
+   "bits": [
+    0,
+    8
+   ],
+   "path": "course.scene.sky.below.0"
+  },
+  {
+   "name": "fill_b_g",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80019648 (& 0xFFFFFF) -> GP0 0x28 fill via 8007CF34/8007CF70; corner rays dotted with view matrix column 1 (view+0xA/+0x10/+0x16): the c >= 0 side gets A; +Y = up from TV camera heights (112/128 above the grid) and the sky domes",
+   "role": "backdrop fill away from +Y (below the horizon), G",
+   "bits": [
+    8,
+    8
+   ],
+   "path": "course.scene.sky.below.1"
+  },
+  {
+   "name": "fill_b_b",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80019648 (& 0xFFFFFF) -> GP0 0x28 fill via 8007CF34/8007CF70; corner rays dotted with view matrix column 1 (view+0xA/+0x10/+0x16): the c >= 0 side gets A; +Y = up from TV camera heights (112/128 above the grid) and the sky domes",
+   "role": "backdrop fill away from +Y (below the horizon), B",
+   "bits": [
+    16,
+    8
+   ],
+   "path": "course.scene.sky.below.2"
+  },
+  {
+   "name": "fill_b_code",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "masked off; the primitive code comes from the resident helpers; 0x28 in all",
+   "role": "unread code byte",
+   "bits": [
+    24,
+    8
+   ]
+  },
+  {
+   "name": "n_vertices",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "vertex count",
+   "path": "title.sky.bso_header.n_vertices"
+  },
+  {
+   "name": "n_f3",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "F3 count",
+   "path": "title.sky.bso_header.n_f3"
+  },
+  {
+   "name": "n_f4",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "F4 count",
+   "path": "title.sky.bso_header.n_f4"
+  },
+  {
+   "name": "n_g3",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "G3 count",
+   "path": "title.sky.bso_header.n_g3"
+  },
+  {
+   "name": "n_g4",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "G4 count",
+   "path": "title.sky.bso_header.n_g4"
+  },
+  {
+   "name": "n_ft3",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "FT3 count",
+   "path": "title.sky.bso_header.n_ft3"
+  },
+  {
+   "name": "n_ft4",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "FT4 count",
+   "path": "title.sky.bso_header.n_ft4"
+  },
+  {
+   "name": "n_gt3",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "GT3 count",
+   "path": "title.sky.bso_header.n_gt3"
+  },
+  {
+   "name": "n_gt4",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80018CA8",
+   "role": "GT4 count",
+   "path": "title.sky.bso_header.n_gt4"
+  }
+ ]
+}

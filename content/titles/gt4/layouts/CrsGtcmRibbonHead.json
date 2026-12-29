@@ -1,0 +1,51 @@
+{
+ "title": "gt4",
+ "name": "CrsGtcmRibbonHead",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsGtcmRibbonHead",
+ "fields": [
+  {
+   "name": "ribbon",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "GTCM +0x30: offset of the ribbon pairs {x0, z0, x1, z1}",
+   "evidence": "003BEB58 (GTCM relocate) and its reader at 0x3BEBC8",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_gtcm_ribbon_head.ribbon"
+  },
+  {
+   "name": "half_34",
+   "at": 4,
+   "ty": "u16",
+   "status": "open",
+   "role": "GTCM +0x34 (0 without a lap)",
+   "evidence": "legacy COURSE-FORMAT.md 13.1"
+  },
+  {
+   "name": "half_36",
+   "at": 6,
+   "ty": "u16",
+   "status": "open",
+   "role": "GTCM +0x36",
+   "evidence": "legacy COURSE-FORMAT.md 13.1"
+  },
+  {
+   "name": "zero_38",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "zero_3c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  }
+ ],
+ "note": "GTCM +0x30..+0x3F on the 96 courses whose picture is at 0x80"
+}

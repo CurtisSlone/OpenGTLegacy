@@ -1,0 +1,26 @@
+{
+ "title": "gt1",
+ "name": "MessagesHelpHead",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/MessagesHelpHead",
+ "fields": [
+  {
+   "name": "paragraphs",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 80029134 reads it (paragraph loop); then 1 title paragraph + n body paragraphs, each u8 word count + words {u8 size incl. NUL, text}",
+   "role": "body paragraph count",
+   "path": "title.text.messages_help_head.paragraphs"
+  },
+  {
+   "name": "title_words",
+   "at": 1,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "1 on all 144; 80029150 skips the two head bytes and reads the title word",
+   "role": "title paragraph word count",
+   "path": "title.text.messages_help_head.title_words"
+  }
+ ]
+}

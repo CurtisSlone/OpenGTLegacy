@@ -1,0 +1,98 @@
+{
+ "title": "gt3",
+ "name": "Gt3PmbImageRef",
+ "size": 36,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3PmbImageRef",
+ "fields": [
+  {
+   "name": "image",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "image index",
+   "unit": "",
+   "evidence": "Rev menu.md (facts only)",
+   "path": "title.menu.pmb_image_ref.image"
+  },
+  {
+   "name": "u0",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner uv",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_image_ref.u0"
+  },
+  {
+   "name": "v0",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner uv",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_image_ref.v0"
+  },
+  {
+   "name": "u1",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner uv",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_image_ref.u1"
+  },
+  {
+   "name": "v1",
+   "at": 16,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner uv",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_image_ref.v1"
+  },
+  {
+   "name": "u2",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner uv",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_image_ref.u2"
+  },
+  {
+   "name": "v2",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner uv",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_image_ref.v2"
+  },
+  {
+   "name": "u3",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner uv",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_image_ref.u3"
+  },
+  {
+   "name": "v3",
+   "at": 32,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "corner uv",
+   "unit": "",
+   "evidence": "",
+   "path": "title.menu.pmb_image_ref.v3"
+  }
+ ]
+}

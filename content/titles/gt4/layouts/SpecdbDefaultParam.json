@@ -1,0 +1,324 @@
+{
+ "title": "gt4",
+ "name": "SpecdbDefaultParam",
+ "size": 37,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbDefaultParam",
+ "fields": [
+  {
+   "name": "torque_permille",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "enemy engine torque scale; replaces spec +0x108 (ENGINE +0x6F x 10) when the car came from ENEMY_CARS",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x15E -> 004413C8 spec +0x108 -> 0034EF30",
+   "scale": 0.1,
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_default_param.torque_permille"
+  },
+  {
+   "name": "final_gear",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "final drive setting",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x128 -> 00441E78 spec +0x150 (as GEAR +0x18..)",
+   "scale": 0.001,
+   "path": "title.gt4.specdb.specdb_default_param.final_gear"
+  },
+  {
+   "name": "ride_height_front",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "ride height setting",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x13C -> 00441EE0 spec +0x9A (as SUSPENSION +0)",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_default_param.ride_height_front"
+  },
+  {
+   "name": "ride_height_rear",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "ride height setting",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x13E -> spec +0x9C",
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_default_param.ride_height_rear"
+  },
+  {
+   "name": "spring_front",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "spring setting; N/m = raw x 980",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x142 -> 00441EE0 spec +0x58 (as SUSPENSION +0x34..)",
+   "scale": 980.0,
+   "unit": "N/m",
+   "path": "title.gt4.specdb.specdb_default_param.spring_front"
+  },
+  {
+   "name": "pad_9",
+   "at": 9,
+   "ty": "u8",
+   "status": "unread",
+   "role": "0; not read",
+   "evidence": "00444860 skips it; census"
+  },
+  {
+   "name": "spring_rear",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "spring setting; N/m = raw x 980",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x143 -> spec +0x70",
+   "scale": 980.0,
+   "unit": "N/m",
+   "path": "title.gt4.specdb.specdb_default_param.spring_rear"
+  },
+  {
+   "name": "pad_b",
+   "at": 11,
+   "ty": "u8",
+   "status": "unread",
+   "role": "0; not read",
+   "evidence": "00444860 skips it; census"
+  },
+  {
+   "name": "cl_front",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front downforce setting (Cl x 100)",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x131 -> 00442800 spec +0x43 (as RACINGMODIFY +0x0D..)",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_default_param.cl_front"
+  },
+  {
+   "name": "cl_rear",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear downforce setting (Cl x 100)",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x132 -> spec +0x44",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_default_param.cl_rear"
+  },
+  {
+   "name": "lsd_front_1",
+   "at": 14,
+   "ty": "u8",
+   "status": "p",
+   "role": "LSD setting, front channel 1 (LSD +3.. triple 1)",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x150 -> 004421D0 spec +0x16A",
+   "path": "title.gt4.specdb.specdb_default_param.lsd_front_1"
+  },
+  {
+   "name": "lsd_front_2",
+   "at": 15,
+   "ty": "u8",
+   "status": "p",
+   "role": "LSD setting, front channel 2",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x152 -> spec +0x16C",
+   "path": "title.gt4.specdb.specdb_default_param.lsd_front_2"
+  },
+  {
+   "name": "lsd_front_3",
+   "at": 16,
+   "ty": "u8",
+   "status": "p",
+   "role": "LSD setting, front channel 3",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x154 -> spec +0x16E",
+   "path": "title.gt4.specdb.specdb_default_param.lsd_front_3"
+  },
+  {
+   "name": "lsd_rear_1",
+   "at": 17,
+   "ty": "u8",
+   "status": "p",
+   "role": "LSD setting, rear channel 1",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x151 -> spec +0x16B",
+   "path": "title.gt4.specdb.specdb_default_param.lsd_rear_1"
+  },
+  {
+   "name": "lsd_rear_2",
+   "at": 18,
+   "ty": "u8",
+   "status": "p",
+   "role": "LSD setting, rear channel 2",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x153 -> spec +0x16D",
+   "path": "title.gt4.specdb.specdb_default_param.lsd_rear_2"
+  },
+  {
+   "name": "lsd_rear_3",
+   "at": 19,
+   "ty": "u8",
+   "status": "p",
+   "role": "LSD setting, rear channel 3",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x155 -> spec +0x16F",
+   "path": "title.gt4.specdb.specdb_default_param.lsd_rear_3"
+  },
+  {
+   "name": "top_speed",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "gear top speed setting (ratios built from it when GEAR +0x25 = 1); 0 = none",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x12A -> 00443240 -> 00354FF8 (x 10, / 3.6)",
+   "scale": 10.0,
+   "unit": "km/h",
+   "path": "title.gt4.specdb.specdb_default_param.top_speed"
+  },
+  {
+   "name": "camber_front",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "camber setting",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x139 -> 00441EE0 spec +0x88 (as SUSPENSION +0x0F..)",
+   "scale": 0.1,
+   "unit": "deg",
+   "path": "title.gt4.specdb.specdb_default_param.camber_front"
+  },
+  {
+   "name": "camber_rear",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "camber setting",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x13A -> spec +0x89",
+   "scale": 0.1,
+   "unit": "deg",
+   "path": "title.gt4.specdb.specdb_default_param.camber_rear"
+  },
+  {
+   "name": "toe_front",
+   "at": 23,
+   "ty": "u8",
+   "status": "p",
+   "role": "toe setting, GT2 toe byte (128 = none; 128 on every row)",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x140 -> 00441EE0 spec +0x8E (as SUSPENSION +0x29)",
+   "path": "title.gt4.specdb.specdb_default_param.toe_front"
+  },
+  {
+   "name": "toe_rear",
+   "at": 24,
+   "ty": "u8",
+   "status": "p",
+   "role": "toe setting (128 on every row)",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x141 -> spec +0x8F (as SUSPENSION +0x2C)",
+   "path": "title.gt4.specdb.specdb_default_param.toe_rear"
+  },
+  {
+   "name": "damper_1",
+   "at": 25,
+   "ty": "u8",
+   "status": "p",
+   "role": "damper step (1..8), front pair A",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x146 -> 00441EE0 R4 steps on SUSPENSION +0x48.. -> spec +0x5D / +0x61",
+   "path": "title.gt4.specdb.specdb_default_param.damper_1"
+  },
+  {
+   "name": "damper_2",
+   "at": 26,
+   "ty": "u8",
+   "status": "p",
+   "role": "damper step, front pair B",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x147 -> spec +0x5F / +0x63",
+   "path": "title.gt4.specdb.specdb_default_param.damper_2"
+  },
+  {
+   "name": "damper_3",
+   "at": 27,
+   "ty": "u8",
+   "status": "p",
+   "role": "damper step; garage +0x148 is not read by the race reader (garage getter only)",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x148",
+   "path": "title.gt4.specdb.specdb_default_param.damper_3"
+  },
+  {
+   "name": "damper_4",
+   "at": 28,
+   "ty": "u8",
+   "status": "p",
+   "role": "damper step; garage +0x149 not read by the race reader",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x149",
+   "path": "title.gt4.specdb.specdb_default_param.damper_4"
+  },
+  {
+   "name": "damper_5",
+   "at": 29,
+   "ty": "u8",
+   "status": "p",
+   "role": "damper step, rear",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x14A -> spec +0x75",
+   "path": "title.gt4.specdb.specdb_default_param.damper_5"
+  },
+  {
+   "name": "damper_6",
+   "at": 30,
+   "ty": "u8",
+   "status": "p",
+   "role": "damper step, rear",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x14B -> spec +0x77",
+   "path": "title.gt4.specdb.specdb_default_param.damper_6"
+  },
+  {
+   "name": "damper_7",
+   "at": 31,
+   "ty": "u8",
+   "status": "p",
+   "role": "damper step, rear",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x14C -> spec +0x79",
+   "path": "title.gt4.specdb.specdb_default_param.damper_7"
+  },
+  {
+   "name": "damper_8",
+   "at": 32,
+   "ty": "u8",
+   "status": "p",
+   "role": "damper step, rear",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x14D -> spec +0x7B",
+   "path": "title.gt4.specdb.specdb_default_param.damper_8"
+  },
+  {
+   "name": "stabilizer_front",
+   "at": 33,
+   "ty": "u8",
+   "status": "p",
+   "role": "stabilizer step (1 or 6)",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x14E -> 00441EE0 spec +0x59 (R4 on SUSPENSION +0x66..)",
+   "path": "title.gt4.specdb.specdb_default_param.stabilizer_front"
+  },
+  {
+   "name": "stabilizer_rear",
+   "at": 34,
+   "ty": "u8",
+   "status": "p",
+   "role": "stabilizer step",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x14F -> spec +0x71",
+   "path": "title.gt4.specdb.specdb_default_param.stabilizer_rear"
+  },
+  {
+   "name": "ascc_step",
+   "at": 35,
+   "ty": "u8",
+   "status": "p",
+   "role": "ASCC channel a step (1 on every row)",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x157 (as 004450D8 sets from ASCC) -> 00442F10",
+   "path": "title.gt4.specdb.specdb_default_param.ascc_step"
+  },
+  {
+   "name": "tcs_step",
+   "at": 36,
+   "ty": "u8",
+   "status": "p",
+   "role": "TCS level step (1, 4, 6)",
+   "evidence": "00444860 (sole DEFAULT_PARAM reader: the ENEMY_CARS +0x10 ref from 00444690 <- RaceSpec__getEnemy) -> garage car +0x156 (as 004451A0 sets from TCSC +6..)",
+   "path": "title.gt4.specdb.specdb_default_param.tcs_step"
+  }
+ ],
+ "note": "ENEMY_CARS +0x10 ref: the enemy car setup written over the garage defaults (00444690 -> 00444860)",
+ "tables": [
+  "DEFAULT_PARAM"
+ ]
+}

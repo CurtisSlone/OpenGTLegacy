@@ -1,0 +1,20 @@
+version: 1
+id: gtl-event-pro-dirt
+name: "Dirt Rally"
+entry:
+  tires: dirt
+  not_tags: [racecar, jgtc, touring, gt300]
+  power_hp: { max: 500 }
+opponents:
+  pace_s: [92, 96]
+races:
+  - laps: 3
+    courses: [gt4-grandcanyon, gt2-nn_dirt_3, gt3-tahitimaze]
+  - laps: 4
+    courses: [gt2-no_name_dirt, gt3-smtnorth, gt4-yosemite-dirt]
+  - laps: 4
+    courses: [gt3-r-tahitidirt, gt2-tahiti_d_new_rev, gt4-r-smtsouth]
+  - laps: 4
+    courses: [gt2-nn_dirt_2_rev, gt3-r-smtsouth, gt4-yosemite-dirt-short]
+prize:
+  cars: [gt4-fdeu0001, gt2-effwr, gt3-fo0025]

@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "TroGridFaceRef",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroGridFaceRef",
+ "fields": [
+  {
+   "name": "face",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80027974 walks list[cell][0..count[cell]) as face pointers (relocated by 80026D98 from file offsets), loads the face words and tests the point against it",
+   "role": "face (file offset of a high-mesh face)",
+   "path": "title.course.tro_grid_face_ref.face"
+  }
+ ]
+}

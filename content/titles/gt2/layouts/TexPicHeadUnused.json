@@ -1,0 +1,44 @@
+{
+ "title": "gt2",
+ "name": "TexPicHeadUnused",
+ "size": 16384,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexPicHeadUnused",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "picture named by no page of any language (picture id = page word after flags and parent, 800213B0): never loaded",
+   "role": "\"GTMP\"",
+   "len": 4
+  },
+  {
+   "name": "cells",
+   "at": 4,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "picture named by no page of any language (picture id = page word after flags and parent, 800213B0): never loaded",
+   "role": "tilemap: 63 rows x 32 cell words",
+   "len": 8064
+  },
+  {
+   "name": "cluts",
+   "at": 8068,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "picture named by no page of any language (picture id = page word after flags and parent, 800213B0): never loaded",
+   "role": "16 CLUTs of 256 colors",
+   "len": 8192
+  },
+  {
+   "name": "tail",
+   "at": 16260,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "picture named by no page of any language (picture id = page word after flags and parent, 800213B0): never loaded",
+   "role": "leftover bytes",
+   "len": 124
+  }
+ ]
+}

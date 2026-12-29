@@ -1,0 +1,43 @@
+{
+ "title": "gt2",
+ "name": "TroLodLevel",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroLodLevel",
+ "fields": [
+  {
+   "name": "dist_lo",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8007ACD8 squares dist >> 14 in place at load",
+   "role": "dropped bits",
+   "bits": [
+    0,
+    14
+   ]
+  },
+  {
+   "name": "dist",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007ACD8 (key = (dist>>14)^2), 8007AE04 (unsigned compare)",
+   "role": "LOD switch: sqrt-free key in 1/4 m at sc 4096, zoom 4096",
+   "bits": [
+    14,
+    18
+   ],
+   "unit": "1/4 m",
+   "path": "title.course.tro_lod_level.dist"
+  },
+  {
+   "name": "model_ptr",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80026F9C; 8001F784",
+   "role": "model",
+   "path": "title.course.tro_lod_level.model_ptr"
+  }
+ ]
+}

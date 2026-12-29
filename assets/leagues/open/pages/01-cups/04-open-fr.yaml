@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-open-fr
+name: "FR Challenge"
+entry:
+  drivetrain: FR
+  power_hp: { max: 250 }
+opponents:
+  pace_s: [104, 113]
+races:
+  - laps: 2
+    courses: [gt2-laguna, gt4-laguna, gt3-laguna, gt1-short]
+  - laps: 2
+    courses: [gt4-route5-club, gt2-highway, gt3-route5-dry, gt1-highway]
+  - laps: 2
+    courses: [gt1-test-in2, gt2-test_in2, gt4-deepforest, gt3-deepforest]
+  - laps: 2
+    courses: [gt3-r-trialmt, gt1-rev-mountain, gt2-rev_mountain, gt4-r-trialmt]
+  - laps: 2
+    courses: [gt2-tahiti_t_rev, gt3-r-apricot, gt1-rev-mountain, gt4-r-trialmt]
+pays: [2500, 1500, 1000, 700, 500, 300]
+title_bonus: 10000
+prize:
+  cars: [gt3-ty0005, gt2-t291n, gt4-niss0101]

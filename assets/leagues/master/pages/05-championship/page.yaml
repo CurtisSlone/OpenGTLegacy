@@ -1,0 +1,6 @@
+version: 1
+name: "Championship"
+values:
+  opponents:
+    level: s
+  part_tier: 4

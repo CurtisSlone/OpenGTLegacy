@@ -1,0 +1,49 @@
+{
+ "title": "gt4",
+ "name": "CrsBlbdType",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsBlbdType",
+ "fields": [
+  {
+   "name": "half_width",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "half width",
+   "evidence": "GT3 Revisited course.md:566-590 (BLBd, unchanged in GT4 per GT4 Revisited course.md:569); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_blbd_type.half_width"
+  },
+  {
+   "name": "height",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "height",
+   "evidence": "GT3 Revisited course.md:566-590 (BLBd, unchanged in GT4 per GT4 Revisited course.md:569); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_blbd_type.height"
+  },
+  {
+   "name": "uvs",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the 4 corner UVs (CrsBlbdUv)",
+   "evidence": "GT3 Revisited course.md:566-590 (BLBd, unchanged in GT4 per GT4 Revisited course.md:569); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_blbd_type.uvs"
+  },
+  {
+   "name": "colors",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the 4 corner colors (CrsBlbdColor)",
+   "evidence": "GT3 Revisited course.md:566-590 (BLBd, unchanged in GT4 per GT4 Revisited course.md:569); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_blbd_type.colors"
+  }
+ ],
+ "note": "BLBd +0x24 table, +0x14 count"
+}

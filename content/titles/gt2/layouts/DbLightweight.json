@@ -1,0 +1,56 @@
+{
+ "title": "gt2",
+ "name": "DbLightweight",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbLightweight",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "shop search 80076480 -> 80076658/80076728/80077D90",
+   "role": "owner car ID (key)",
+   "path": "title.cardb.db_lightweight.owner"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076480 (UI price)",
+   "role": "price",
+   "unit": "credits",
+   "path": "title.cardb.db_lightweight.price"
+  },
+  {
+   "name": "mass_factor",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "0x80092340[0x5A, u16 /1000]; 80077124 also scales spec+0x57",
+   "role": "weight and yaw factor",
+   "unit": "permille",
+   "path": "title.cardb.db_lightweight.mass_factor"
+  },
+  {
+   "name": "roll_factor",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "[0x59<-0x0A, /100] (s8*s8/100)",
+   "role": "roll factor",
+   "unit": "%",
+   "path": "title.cardb.db_lightweight.roll_factor"
+  },
+  {
+   "name": "stage",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "shop, 80011858",
+   "role": "stage",
+   "path": "title.cardb.db_lightweight.stage"
+  }
+ ]
+}

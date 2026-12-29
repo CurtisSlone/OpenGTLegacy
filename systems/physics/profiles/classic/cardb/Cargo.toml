@@ -1,0 +1,20 @@
+[package]
+name = "cardb"
+description = "GT2's car database as the classic physics and the garage read it: the race spec, the engine block and the gearbox fill, the parts shop's items and the fitting of a part, the car settings and set-up, and another title's car with parts. Built from OVol's Gt2Classic rows"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-core.workspace = true
+classic-core.workspace = true
+ovol.workspace = true
+vehicle.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+# Test only: the install's shop lookup, compared with this crate's (tests/shop_lookups.rs).
+title-gt2 = { path = "../../../../../content/titles/gt2" }

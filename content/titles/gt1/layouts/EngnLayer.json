@@ -1,0 +1,68 @@
+{
+ "title": "gt1",
+ "name": "EngnLayer",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt1/samples/EngnLayer",
+ "fields": [
+  {
+   "name": "ref_rpm",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8007D640 (= GT2 layer pitch in 80078A10): pitch = v8 x rpm / v (lh, divu)",
+   "role": "rpm the recording was made at",
+   "unit": "rpm",
+   "path": "title.engn_layer.ref_rpm"
+  },
+  {
+   "name": "lo_rpm",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN pick 8007D918 / crossfade 8007D740: the layer plays from this rpm",
+   "role": "range low",
+   "unit": "rpm",
+   "path": "title.engn_layer.lo_rpm"
+  },
+  {
+   "name": "hi_rpm",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN pick 8007D92C / crossfade 8007D754: to this rpm (32767 on the last)",
+   "role": "range high",
+   "unit": "rpm",
+   "path": "title.engn_layer.hi_rpm"
+  },
+  {
+   "name": "volume",
+   "at": 6,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN crossfade 8007D814: x v (Q14)",
+   "role": "layer volume",
+   "scale": 6.103515625e-05,
+   "path": "title.engn_layer.volume"
+  },
+  {
+   "name": "pitch",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 8007D640 (= GT2 layer pitch in 80078A10): v x rpm / ref, then x the car scale >> 12 -> SPU pitch (4096 = 44,100 Hz)",
+   "role": "SPU pitch at ref_rpm",
+   "unit": "1/4096 of 44.1 kHz",
+   "path": "title.engn_layer.pitch"
+  },
+  {
+   "name": "sample",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocate 8007DC84 adds the sound RAM base; pick 8007DAB4: >> 3 -> the key-on start",
+   "role": "sample start in sound RAM (relocated from the data offset)",
+   "unit": "bytes",
+   "path": "title.engn_layer.sample"
+  }
+ ]
+}

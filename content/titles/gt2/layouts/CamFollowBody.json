@@ -1,0 +1,34 @@
+{
+ "title": "gt2",
+ "name": "CamFollowBody",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/CamFollowBody",
+ "fields": [
+  {
+   "name": "zoom0",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800111A8: H = z0 + ((z1 - z0)*progress >> 12)",
+   "role": "zoom at start",
+   "path": "title.tv_cameras.cam_follow_body.zoom0"
+  },
+  {
+   "name": "zoom1",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800111A8",
+   "role": "zoom at end",
+   "path": "title.tv_cameras.cam_follow_body.zoom1"
+  },
+  {
+   "name": "w14",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "800111A8 reads +6, +0x10, +0x12, path +0x18 only; 25 on 4 records",
+   "role": "unread"
+  }
+ ]
+}

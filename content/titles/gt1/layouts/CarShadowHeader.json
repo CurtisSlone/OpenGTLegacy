@@ -1,0 +1,135 @@
+{
+ "title": "gt1",
+ "name": "CarShadowHeader",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt1/samples/CarShadowHeader",
+ "fields": [
+  {
+   "name": "triangles",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007964C sizes the triangle list (24 B each); GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558) loops lhu +0; 0 on all",
+   "role": "triangle count",
+   "path": "title.car_shadow.triangles"
+  },
+  {
+   "name": "quads",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558) loops lhu +2; 4 on 686, 3 on pairs 100 / 444",
+   "role": "quad count",
+   "path": "title.car_shadow.quads"
+  },
+  {
+   "name": "scale",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): lhu +4 into the body's shift code (one unit = 2^(scale - 16) / 4096 m); 15..17",
+   "role": "unit exponent",
+   "path": "title.car_shadow.scale"
+  },
+  {
+   "name": "w06",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558) and 8007964C read +0, +2, +4, +8..+0x14 (x, y words and lh z), +0x18, +0x1C only; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "box_lo_x",
+   "at": 8,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): 8 box corners from +0x08..+0x14 clipped by 8006EB94; equal to the corners' min / max on every file",
+   "role": "box lo x",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.box.lo.x"
+  },
+  {
+   "name": "box_lo_y",
+   "at": 10,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): 8 box corners from +0x08..+0x14 clipped by 8006EB94; equal to the corners' min / max on every file",
+   "role": "box lo y",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.box.lo.y"
+  },
+  {
+   "name": "box_lo_z",
+   "at": 12,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): 8 box corners from +0x08..+0x14 clipped by 8006EB94; equal to the corners' min / max on every file",
+   "role": "box lo z",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.box.lo.z"
+  },
+  {
+   "name": "box_lo_w",
+   "at": 14,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "as w06; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "box_hi_x",
+   "at": 16,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): 8 box corners from +0x08..+0x14 clipped by 8006EB94; equal to the corners' min / max on every file",
+   "role": "box hi x",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.box.hi.x"
+  },
+  {
+   "name": "box_hi_y",
+   "at": 18,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): 8 box corners from +0x08..+0x14 clipped by 8006EB94; equal to the corners' min / max on every file",
+   "role": "box hi y",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.box.hi.y"
+  },
+  {
+   "name": "box_hi_z",
+   "at": 20,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN shadow draw 8006D668 (race 80021D74, showroom 8003D558): 8 box corners from +0x08..+0x14 clipped by 8006EB94; equal to the corners' min / max on every file",
+   "role": "box hi z",
+   "unit": "shadow units (scale)",
+   "path": "title.car_shadow.box.hi.z"
+  },
+  {
+   "name": "box_hi_w",
+   "at": 22,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "as w06; 0 on all",
+   "role": "unread"
+  },
+  {
+   "name": "triangle_slot",
+   "at": 24,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8007964C stores the triangle list address (block + 0x20) before any read; 0 on all",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "quad_slot",
+   "at": 28,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8007964C stores the quad list address; 0 on all",
+   "role": "pointer slot (unread)"
+  }
+ ]
+}

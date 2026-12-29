@@ -1,0 +1,453 @@
+{
+ "title": "gt3",
+ "name": "Gt3Steering",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Steering",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.steering.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "car id (0: shared rows n, n1)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.steering.car",
+   "len": 8
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.steering.stage"
+  },
+  {
+   "name": "lock",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "full steering lock",
+   "unit": "rad",
+   "evidence": "CarDynamics_init steerLock = raw x deg2rad",
+   "path": ".steering.max_angle_rad",
+   "scale": 0.017453292519943295
+  },
+  {
+   "name": "wheel_kmh_0",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.wheel_kmh_0"
+  },
+  {
+   "name": "wheel_kmh_1",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.wheel_kmh_1"
+  },
+  {
+   "name": "wheel_kmh_2",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.wheel_kmh_2"
+  },
+  {
+   "name": "wheel_kmh_3",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.wheel_kmh_3"
+  },
+  {
+   "name": "wheel_kmh_4",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.wheel_kmh_4"
+  },
+  {
+   "name": "wheel_kmh_5",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.wheel_kmh_5"
+  },
+  {
+   "name": "wheel_lock_0",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.wheel_lock_0",
+   "scale": 0.2
+  },
+  {
+   "name": "wheel_lock_1",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.wheel_lock_1",
+   "scale": 0.2
+  },
+  {
+   "name": "wheel_lock_2",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.wheel_lock_2",
+   "scale": 0.2
+  },
+  {
+   "name": "wheel_lock_3",
+   "at": 27,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.wheel_lock_3",
+   "scale": 0.2
+  },
+  {
+   "name": "wheel_lock_4",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.wheel_lock_4",
+   "scale": 0.2
+  },
+  {
+   "name": "wheel_lock_5",
+   "at": 29,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for a steering wheel: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.wheel_lock_5",
+   "scale": 0.2
+  },
+  {
+   "name": "pad_kmh_0",
+   "at": 30,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.pad_kmh_0"
+  },
+  {
+   "name": "pad_kmh_1",
+   "at": 31,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.pad_kmh_1"
+  },
+  {
+   "name": "pad_kmh_2",
+   "at": 32,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.pad_kmh_2"
+  },
+  {
+   "name": "pad_kmh_3",
+   "at": 33,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.pad_kmh_3"
+  },
+  {
+   "name": "pad_kmh_4",
+   "at": 34,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.pad_kmh_4"
+  },
+  {
+   "name": "pad_kmh_5",
+   "at": 35,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.pad_kmh_5"
+  },
+  {
+   "name": "pad_lock_0",
+   "at": 36,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.pad_lock_0",
+   "scale": 0.2
+  },
+  {
+   "name": "pad_lock_1",
+   "at": 37,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.pad_lock_1",
+   "scale": 0.2
+  },
+  {
+   "name": "pad_lock_2",
+   "at": 38,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.pad_lock_2",
+   "scale": 0.2
+  },
+  {
+   "name": "pad_lock_3",
+   "at": 39,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.pad_lock_3",
+   "scale": 0.2
+  },
+  {
+   "name": "pad_lock_4",
+   "at": 40,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.pad_lock_4",
+   "scale": 0.2
+  },
+  {
+   "name": "pad_lock_5",
+   "at": 41,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve for pads on tarmac / wet: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.pad_lock_5",
+   "scale": 0.2
+  },
+  {
+   "name": "dirt_kmh_0",
+   "at": 42,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.dirt_kmh_0"
+  },
+  {
+   "name": "dirt_kmh_1",
+   "at": 43,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.dirt_kmh_1"
+  },
+  {
+   "name": "dirt_kmh_2",
+   "at": 44,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.dirt_kmh_2"
+  },
+  {
+   "name": "dirt_kmh_3",
+   "at": 45,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.dirt_kmh_3"
+  },
+  {
+   "name": "dirt_kmh_4",
+   "at": 46,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.dirt_kmh_4"
+  },
+  {
+   "name": "dirt_kmh_5",
+   "at": 47,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: speed",
+   "unit": "km/h",
+   "evidence": "curve_setup_kmh_deg; car_process_input picks the curve (GT3.md 1.10)",
+   "path": "title.paramdb.steering.dirt_kmh_5"
+  },
+  {
+   "name": "dirt_lock_0",
+   "at": 48,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.dirt_lock_0",
+   "scale": 0.2
+  },
+  {
+   "name": "dirt_lock_1",
+   "at": 49,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.dirt_lock_1",
+   "scale": 0.2
+  },
+  {
+   "name": "dirt_lock_2",
+   "at": 50,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.dirt_lock_2",
+   "scale": 0.2
+  },
+  {
+   "name": "dirt_lock_3",
+   "at": 51,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.dirt_lock_3",
+   "scale": 0.2
+  },
+  {
+   "name": "dirt_lock_4",
+   "at": 52,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.dirt_lock_4",
+   "scale": 0.2
+  },
+  {
+   "name": "dirt_lock_5",
+   "at": 53,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "lock curve on dirt courses: lock",
+   "unit": "deg",
+   "evidence": "raw x 0.2 deg",
+   "path": "title.paramdb.steering.dirt_lock_5",
+   "scale": 0.2
+  },
+  {
+   "name": "unused_36",
+   "at": 54,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "SteerRecord.unk_36",
+   "path": "",
+   "len": 6
+  },
+  {
+   "name": "price",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.steering.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t02"
+ ]
+}

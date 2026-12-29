@@ -1,0 +1,23 @@
+[package]
+name = "career"
+description = "The career's rules over the generic Event and License records: what a result pays (money by place, series points and bonus, prize candidates and the pick from a draw the caller hands in), a license's prizes, the day advance and who may enter. Pure and title-neutral: no save, no screens, no random source inside. The career state (today `game::garage`) calls it"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-core.workspace = true
+ovol.workspace = true
+
+[dev-dependencies]
+# The `legacy` test: GT2's events mapped to the generic records, and GT2's own generator for the prize car draw.
+title-gt2 = { path = "../../content/titles/gt2" }
+# The `legacy` test opens the disc image.
+title-disc.workspace = true
+classic-core.workspace = true
+# The exclusives test: the list in `assets/parts/exclusives.yaml` against the built-in one.
+assets.workspace = true
+
+[lints]
+workspace = true

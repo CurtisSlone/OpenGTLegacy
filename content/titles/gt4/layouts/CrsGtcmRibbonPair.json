@@ -1,0 +1,49 @@
+{
+ "title": "gt4",
+ "name": "CrsGtcmRibbonPair",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsGtcmRibbonPair",
+ "fields": [
+  {
+   "name": "x0",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "ribbon pair x0 (NaN on courses without a lap)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_gtcm_ribbon_pair.x0"
+  },
+  {
+   "name": "z0",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "ribbon pair z0 (NaN on courses without a lap)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_gtcm_ribbon_pair.z0"
+  },
+  {
+   "name": "x1",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "ribbon pair x1 (NaN on courses without a lap)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_gtcm_ribbon_pair.x1"
+  },
+  {
+   "name": "z1",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "ribbon pair z1 (NaN on courses without a lap)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap",
+   "unit": "m",
+   "path": "title.gt4.course.crs_gtcm_ribbon_pair.z1"
+  }
+ ],
+ "note": "GTCM +0x30, +0x2C pairs: the HUD map course line"
+}

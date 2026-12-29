@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "ProgAngleEntry",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgAngleEntry",
+ "fields": [
+  {
+   "name": "v",
+   "at": 0,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_800A0780 (first 4,096 entries): resident 800810C0 reads tbl[|x|] for |x| < 4096 (else 0) while turning a matrix into angles; a library lookup (shape of the curve not checked)",
+   "role": "angle lookup value",
+   "path": "title.program.prog_angle_entry.v"
+  }
+ ]
+}

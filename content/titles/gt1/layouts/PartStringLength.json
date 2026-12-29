@@ -1,0 +1,18 @@
+{
+ "title": "gt1",
+ "name": "PartStringLength",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/PartStringLength",
+ "fields": [
+  {
+   "name": "length",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8006C1D8 / 80031FD4 step = length + 2 (length byte, text, NUL); text = the next byte on",
+   "role": "text bytes",
+   "unit": "bytes",
+   "path": "title.part_string_length.length"
+  }
+ ]
+}

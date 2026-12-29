@@ -1,0 +1,48 @@
+{
+ "title": "gt2",
+ "name": "TexTsdNeverPixels",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexTsdNeverPixels",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "the only board whose id is 19 in all 10 sets: 80027574 never uploads it (the filler uses the per-type default TIMs)",
+   "role": "image block length in bytes (header + data)"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the only board whose id is 19 in all 10 sets: 80027574 never uploads it (the filler uses the per-type default TIMs)",
+   "role": "image VRAM x"
+  },
+  {
+   "name": "y",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the only board whose id is 19 in all 10 sets: 80027574 never uploads it (the filler uses the per-type default TIMs)",
+   "role": "image VRAM y"
+  },
+  {
+   "name": "w",
+   "at": 8,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the only board whose id is 19 in all 10 sets: 80027574 never uploads it (the filler uses the per-type default TIMs)",
+   "role": "image width"
+  },
+  {
+   "name": "h",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the only board whose id is 19 in all 10 sets: 80027574 never uploads it (the filler uses the per-type default TIMs)",
+   "role": "image height"
+  }
+ ]
+}

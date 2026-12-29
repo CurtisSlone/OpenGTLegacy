@@ -1,0 +1,246 @@
+{
+ "title": "gt4",
+ "name": "SpecdbLsd",
+ "size": 27,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbLsd",
+ "fields": [
+  {
+   "name": "price",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_lsd.price"
+  },
+  {
+   "name": "stage",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage (0 stock)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_lsd.stage"
+  },
+  {
+   "name": "front_kind",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "kind letter (GT2's: f not driven, n open, m mechanical, h, v viscous, y, t)",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "car.spec.diffs.0.kind_raw"
+  },
+  {
+   "name": "front_initial_min",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "initial torque, min (GT2 step)",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.front_initial_min"
+  },
+  {
+   "name": "front_initial_max",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "initial torque, max",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.front_initial_max"
+  },
+  {
+   "name": "front_initial_default",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "initial torque, default (the stock setting)",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "car.spec.diffs.0.initial_step"
+  },
+  {
+   "name": "front_accel_stock",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "acceleration locking, first of {default, min, max, default}: the stock setting (legacy accel[0])",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "car.spec.diffs.0.accel_step"
+  },
+  {
+   "name": "front_accel_min",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "acceleration locking, min",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.front_accel_min"
+  },
+  {
+   "name": "front_accel_max",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "acceleration locking, max",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.front_accel_max"
+  },
+  {
+   "name": "front_accel_default",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "acceleration locking, last of the four (default)",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.front_accel_default"
+  },
+  {
+   "name": "front_decel_stock",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "deceleration locking, first of {default, min, max, default}: the stock setting (legacy decel[0])",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "car.spec.diffs.0.decel_step"
+  },
+  {
+   "name": "front_decel_min",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "deceleration locking, min",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.front_decel_min"
+  },
+  {
+   "name": "front_decel_max",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "deceleration locking, max",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.front_decel_max"
+  },
+  {
+   "name": "front_decel_default",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "deceleration locking, last of the four (default)",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.front_decel_default"
+  },
+  {
+   "name": "rear_kind",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "kind letter (GT2's: f not driven, n open, m mechanical, h, v viscous, y, t)",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "car.spec.diffs.1.kind_raw"
+  },
+  {
+   "name": "rear_initial_min",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "initial torque, min (GT2 step)",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.rear_initial_min"
+  },
+  {
+   "name": "rear_initial_max",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "initial torque, max",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.rear_initial_max"
+  },
+  {
+   "name": "rear_initial_default",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "initial torque, default (the stock setting)",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "car.spec.diffs.1.initial_step"
+  },
+  {
+   "name": "rear_accel_stock",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "acceleration locking, first of {default, min, max, default}: the stock setting (legacy accel[0])",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "car.spec.diffs.1.accel_step"
+  },
+  {
+   "name": "rear_accel_min",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "acceleration locking, min",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.rear_accel_min"
+  },
+  {
+   "name": "rear_accel_max",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "acceleration locking, max",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.rear_accel_max"
+  },
+  {
+   "name": "rear_accel_default",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "acceleration locking, last of the four (default)",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.rear_accel_default"
+  },
+  {
+   "name": "rear_decel_stock",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "deceleration locking, first of {default, min, max, default}: the stock setting (legacy decel[0])",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "car.spec.diffs.1.decel_step"
+  },
+  {
+   "name": "rear_decel_min",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "deceleration locking, min",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.rear_decel_min"
+  },
+  {
+   "name": "rear_decel_max",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "deceleration locking, max",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.rear_decel_max"
+  },
+  {
+   "name": "rear_decel_default",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "deceleration locking, last of the four (default)",
+   "evidence": "00442358..; SPECDB.md 4.4; legacy gt4-format LsdAxle",
+   "path": "title.gt4.specdb.specdb_lsd.rear_decel_default"
+  }
+ ],
+ "tables": [
+  "LSD"
+ ]
+}

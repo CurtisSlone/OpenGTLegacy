@@ -1,0 +1,65 @@
+{
+ "title": "gt4",
+ "name": "CrsMot1Sequence",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsMot1Sequence",
+ "fields": [
+  {
+   "name": "entries_n",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "entry count",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_mot1_sequence.entries_n"
+  },
+  {
+   "name": "entries",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the entries (CrsMot1Entry)",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_mot1_sequence.entries"
+  },
+  {
+   "name": "seconds",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "length of the sequence (the sum of its entries)",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "s",
+   "path": "title.gt4.course.crs_mot1_sequence.seconds"
+  },
+  {
+   "name": "zero_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 on all",
+   "evidence": "census"
+  },
+  {
+   "name": "name",
+   "at": 16,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the sequence name",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "unit": "byte offset",
+   "path": "title.gt4.course.crs_mot1_sequence.name"
+  },
+  {
+   "name": "zero_14",
+   "at": 20,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on all",
+   "evidence": "census",
+   "len": 12
+  }
+ ],
+ "note": "Mot1 object +0x08 table, object +0x02 count"
+}

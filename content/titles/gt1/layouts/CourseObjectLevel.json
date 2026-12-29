@@ -1,0 +1,25 @@
+{
+ "title": "gt1",
+ "name": "CourseObjectLevel",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseObjectLevel",
+ "fields": [
+  {
+   "name": "distance",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "8006EA24 squares (v >> 14) at load; the LOD pick 80070810 takes the first level whose value exceeds the scaled squared distance",
+   "role": "switch distance",
+   "unit": "course units"
+  },
+  {
+   "name": "model",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "object LODs 80024884: model table +4 + 4v (-1 = none, kept)",
+   "role": "model index (-1 none)"
+  }
+ ]
+}

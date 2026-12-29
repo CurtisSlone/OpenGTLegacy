@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3ListByte",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3ListByte",
+ "fields": [
+  {
+   "name": "char",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "role": "a byte of the folder's name list (names separated by 0x0A)",
+   "unit": "",
+   "evidence": "cars/.list, courses/.list are named by the PAL core (named.py); format from the bytes: P for the reader",
+   "path": "title.common.list_byte.char"
+  }
+ ]
+}

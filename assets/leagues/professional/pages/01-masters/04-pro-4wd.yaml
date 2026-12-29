@@ -1,0 +1,19 @@
+version: 1
+id: gtl-event-pro-4wd
+name: "4WD Masters"
+entry:
+  drivetrain: "4WD"
+  power_hp: { max: 500 }
+opponents:
+  pace_s: [90, 94]
+races:
+  - laps: 4
+    courses: [gt2-grindel, gt1-short, gt3-apricot, gt4-apricot]
+  - laps: 4
+    courses: [gt3-r-deepforest, gt1-rev-test-in2, gt2-rev_test_in2, gt4-r-deepforest]
+  - laps: 3
+    courses: [gt4-new-fisco, gt1-testline, gt2-testline, gt3-apricot]
+  - laps: 3
+    courses: [gt1-outbahn, gt3-route11, gt2-sprint2, gt4-route5]
+prize:
+  cars: [gt4-nism0004, gt2-n24pn, gt3-nm0006]

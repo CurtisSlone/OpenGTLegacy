@@ -1,0 +1,26 @@
+{
+ "title": "gt2",
+ "name": "MenuSoloCar",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuSoloCar",
+ "fields": [
+  {
+   "name": "car_id",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80020E38 loads the language's solodata (D_80052968[lang] +4) and sets D_800529A0 = file, D_800529A4 = file + 4 + 2 x round_up_even(count); 80020F40 compares it (unsigned, sorted ascending in all 5 files) with the cursor car (8001D698: menu state +0x2FC +0x14), from 80014380 action 5",
+   "role": "DbCar id",
+   "path": "title.menu.menu_solo_car.car_id"
+  },
+  {
+   "name": "page",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "ovl4 80020E38 loads the language's solodata (D_80052968[lang] +4) and sets D_800529A0 = file, D_800529A4 = file + 4 + 2 x round_up_even(count); 80020F40 returns it -> menu state +0x1BC (next page)",
+   "role": "car information page (gtmenudat member)",
+   "path": "title.menu.menu_solo_car.page"
+  }
+ ]
+}

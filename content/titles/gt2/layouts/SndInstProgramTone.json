@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "SndInstProgramTone",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndInstProgramTone",
+ "fields": [
+  {
+   "name": "tone",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80079370: tone record = tones_offset + 20 x this (every value < n_tones)",
+   "role": "tone index",
+   "path": "title.sound.snd_inst_program_tone.tone"
+  }
+ ]
+}

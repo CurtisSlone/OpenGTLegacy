@@ -1,0 +1,18 @@
+{
+ "title": "gt4",
+ "name": "CrsF32",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsF32",
+ "fields": [
+  {
+   "name": "value",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "REP4 zone: a distance along the course (V) gating the on-board camera",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap",
+   "path": "title.gt4.course.crs_f32.value"
+  }
+ ],
+ "note": "REP4 header +0x38, +0x34 values"
+}

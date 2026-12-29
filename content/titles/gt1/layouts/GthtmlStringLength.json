@@ -1,0 +1,34 @@
+{
+ "title": "gt1",
+ "name": "GthtmlStringLength",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/GthtmlStringLength",
+ "fields": [
+  {
+   "name": "length",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMENU 8001BE20 page interpreter (GT1.md 15.E): strings are u8 n (8002AD10) + n bytes when n < 0x80",
+   "role": "string length",
+   "bits": [
+    0,
+    7
+   ],
+   "path": "title.gt1.menu.gthtml_string_length.length"
+  },
+  {
+   "name": "long",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8002AD10: bit 7 set = a 2-byte length (0x80 | high, low); 0 on every string of the 1,043 pages (no 2-byte length occurs)",
+   "role": "long form flag",
+   "bits": [
+    7,
+    1
+   ],
+   "path": "title.gt1.menu.gthtml_string_length.long"
+  }
+ ]
+}

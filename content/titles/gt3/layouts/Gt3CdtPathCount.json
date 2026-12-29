@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3CdtPathCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CdtPathCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "path records",
+   "unit": "",
+   "evidence": "our walk of the 30 files (offsets and counts agree on every file); legacy COURSE-FORMAT 16.6. The PAL core names no .cdt path (named.py): reader not found",
+   "path": "title.course_menu.cdt_path_count.count"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "title": "gt2",
+ "name": "TexTrpPixels",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexTrpPixels",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8007BAE4 return value: 80027254 steps to (end + 3) & ~3, the next TIM",
+   "role": "image block length in bytes (header + data)",
+   "unit": "bytes",
+   "path": "title.texture.tex_trp_pixels.len"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007BAE4 with rect 0: LoadImage to the block's own rectangle (rule 2)",
+   "role": "image VRAM x",
+   "unit": "VRAM column (16-bit units)",
+   "path": "title.texture.tex_trp_pixels.x"
+  },
+  {
+   "name": "y",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as x",
+   "role": "image VRAM y",
+   "unit": "VRAM line",
+   "path": "title.texture.tex_trp_pixels.y"
+  },
+  {
+   "name": "w",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as x",
+   "role": "image width",
+   "unit": "16-bit VRAM words",
+   "path": "title.texture.tex_trp_pixels.w"
+  },
+  {
+   "name": "h",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as x",
+   "role": "image height",
+   "unit": "lines",
+   "path": "title.texture.tex_trp_pixels.h"
+  }
+ ]
+}

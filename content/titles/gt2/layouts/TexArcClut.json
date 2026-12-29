@@ -1,0 +1,64 @@
+{
+ "title": "gt2",
+ "name": "TexArcClut",
+ "size": 44,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexArcClut",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80027460 reads +8 to find the image block; 8007BB2C returns block + len",
+   "role": "CLUT block length in bytes (header + data)",
+   "unit": "bytes",
+   "path": "title.texture.tex_arc_clut.len"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overwritten by 80027460 before the upload (element 0: CLUT 368, 509, image 608, 64; reflection 3/4/5: CLUT 368, 511, image 576, 0)",
+   "role": "CLUT VRAM x"
+  },
+  {
+   "name": "y",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overwritten by 80027460 before the upload (element 0: CLUT 368, 509, image 608, 64; reflection 3/4/5: CLUT 368, 511, image 576, 0)",
+   "role": "CLUT VRAM y"
+  },
+  {
+   "name": "w",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007BBB0(tim, 0, 0): LoadImage uses the block w, h (rule 2)",
+   "role": "CLUT width",
+   "unit": "16-bit VRAM words",
+   "path": "title.texture.tex_arc_clut.w"
+  },
+  {
+   "name": "h",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007BBB0(tim, 0, 0): LoadImage uses the block w, h (rule 2)",
+   "role": "CLUT height",
+   "unit": "lines",
+   "path": "title.texture.tex_arc_clut.h"
+  },
+  {
+   "name": "colors",
+   "at": 12,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "uploaded (rule 2)",
+   "role": "CLUT: 16 colors",
+   "len": 32,
+   "path": "title.texture.tex_arc_clut.colors"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "title": "gt4",
+ "name": "CrsPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsPad",
+ "fields": [
+  {
+   "name": "zero",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "zero padding (sections start 16 / 64-byte aligned)",
+   "evidence": "census: every pad byte is zero (the walker claims only zero runs)"
+  }
+ ]
+}

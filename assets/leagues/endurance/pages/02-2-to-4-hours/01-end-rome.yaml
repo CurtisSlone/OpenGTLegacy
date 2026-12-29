@@ -1,0 +1,14 @@
+version: 1
+id: gtl-event-end-rome
+name: "Rome 2 Hours"
+entry:
+  car_kind: road
+opponents:
+  level: ic
+  pace_s: [94, 96.5]
+races:
+  - minutes: 120
+    courses: [gt3-rome, gt2-roma, gt4-newyork, gt1-circuit]
+pays: [200000, 120000, 80000, 56000, 40000, 24000]
+prize:
+  cars: [gt4-pgni0004, gt2-n24nn]

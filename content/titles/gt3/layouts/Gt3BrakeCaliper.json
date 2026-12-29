@@ -1,0 +1,59 @@
+{
+ "title": "gt3",
+ "name": "Gt3BrakeCaliper",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BrakeCaliper",
+ "fields": [
+  {
+   "name": "half_u",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "half size of the quad (u)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_caliper.half_u"
+  },
+  {
+   "name": "half_v",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "half size (v)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_caliper.half_v"
+  },
+  {
+   "name": "center_u",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "center on the disc plane (u)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_caliper.center_u"
+  },
+  {
+   "name": "center_v",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "center (v)",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08",
+   "path": "title.car_model.brake_caliper.center_v"
+  },
+  {
+   "name": "unk_10",
+   "at": 16,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "gt3-decomp T449 BrakeFile / BrakeDisc / BrakeCaliper, brake_file_load 0x00222028, BrakeFile::relocate 0x00221E08 unk_10",
+   "path": "",
+   "len": 16
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "gt2",
+ "name": "ProgCopyDescriptor",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgCopyDescriptor",
+ "fields": [
+  {
+   "name": "dst",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 80077544 interprets 0-terminated u32 lists: dst = p2 + (w & 0x3FF), src = p1 + (w >> 10 & 0x3FF), shape = w >> 20 & 15, op = w >> 24; lists passed by 800762D0, 80076E6C, 80076150, 80076210, 800779D4, 80076ED0, 80077C3C and 80077124 (direct and through the kind table D_8009299C); byte offset into the destination record (set-up, context or race spec)",
+   "role": "destination offset",
+   "bits": [
+    0,
+    10
+   ],
+   "unit": "bytes",
+   "path": "title.program.prog_copy_descriptor.dst"
+  },
+  {
+   "name": "src",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 80077544 interprets 0-terminated u32 lists: dst = p2 + (w & 0x3FF), src = p1 + (w >> 10 & 0x3FF), shape = w >> 20 & 15, op = w >> 24; lists passed by 800762D0, 80076E6C, 80076150, 80076210, 800779D4, 80076ED0, 80077C3C and 80077124 (direct and through the kind table D_8009299C); byte offset into the source record (database part row, set-up, context)",
+   "role": "source offset",
+   "bits": [
+    10,
+    10
+   ],
+   "unit": "bytes",
+   "path": "title.program.prog_copy_descriptor.src"
+  },
+  {
+   "name": "shape",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 80077544 interprets 0-terminated u32 lists: dst = p2 + (w & 0x3FF), src = p1 + (w >> 10 & 0x3FF), shape = w >> 20 & 15, op = w >> 24; lists passed by 800762D0, 80076E6C, 80076150, 80076210, 800779D4, 80076ED0, 80077C3C and 80077124 (direct and through the kind table D_8009299C); element size x count: 0 1x1, 1 2x1, 2 4x1, 3 1x4, 4 1x6, 5 1x8, 6 1x16, 7 2x8, 8 2x16 (switch at 80077544)",
+   "role": "element width and count",
+   "bits": [
+    20,
+    4
+   ],
+   "enum": {
+    "0": "u8",
+    "1": "u16",
+    "2": "u32",
+    "3": "u8x4",
+    "4": "u8x6",
+    "5": "u8x8",
+    "6": "u8x16",
+    "7": "u16x8",
+    "8": "u16x16"
+   },
+   "path": "title.program.prog_copy_descriptor.shape"
+  },
+  {
+   "name": "op",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 80077544 interprets 0-terminated u32 lists: dst = p2 + (w & 0x3FF), src = p1 + (w >> 10 & 0x3FF), shape = w >> 20 & 15, op = w >> 24; lists passed by 800762D0, 80076E6C, 80076150, 80076210, 800779D4, 80076ED0, 80077C3C and 80077124 (direct and through the kind table D_8009299C); 0 dst = dst x src / 100 (800777F4), 1 / 1000, 2 add to each (80077790), 3 add mod 256 (80077710), 4 copy (8008DED4)",
+   "role": "operation",
+   "bits": [
+    24,
+    8
+   ],
+   "enum": {
+    "0": "mul_div100",
+    "1": "mul_div1000",
+    "2": "add_each",
+    "3": "add_mod256",
+    "4": "copy"
+   },
+   "path": "title.program.prog_copy_descriptor.op"
+  }
+ ]
+}

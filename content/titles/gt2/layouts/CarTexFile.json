@@ -1,0 +1,309 @@
+{
+ "title": "gt2",
+ "name": "CarTexFile",
+ "size": 45984,
+ "samples": "$GTL_SAMPLES/gt2/samples/CarTexFile",
+ "fields": [
+  {
+   "name": "paint_count",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80061544 (loop bound, modulo)",
+   "role": "paint count",
+   "path": "title.car_model.car_tex_file.paint_count"
+  },
+  {
+   "name": "codes_0",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 0)",
+   "path": "title.car_model.car_tex_file.codes_0"
+  },
+  {
+   "name": "codes_1",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 1)",
+   "path": "title.car_model.car_tex_file.codes_1"
+  },
+  {
+   "name": "codes_2",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 2)",
+   "path": "title.car_model.car_tex_file.codes_2"
+  },
+  {
+   "name": "codes_3",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 3)",
+   "path": "title.car_model.car_tex_file.codes_3"
+  },
+  {
+   "name": "codes_4",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 4)",
+   "path": "title.car_model.car_tex_file.codes_4"
+  },
+  {
+   "name": "codes_5",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 5)",
+   "path": "title.car_model.car_tex_file.codes_5"
+  },
+  {
+   "name": "codes_6",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 6)",
+   "path": "title.car_model.car_tex_file.codes_6"
+  },
+  {
+   "name": "codes_7",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 7)",
+   "path": "title.car_model.car_tex_file.codes_7"
+  },
+  {
+   "name": "codes_8",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 8)",
+   "path": "title.car_model.car_tex_file.codes_8"
+  },
+  {
+   "name": "codes_9",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 9)",
+   "path": "title.car_model.car_tex_file.codes_9"
+  },
+  {
+   "name": "codes_10",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 10)",
+   "path": "title.car_model.car_tex_file.codes_10"
+  },
+  {
+   "name": "codes_11",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 11)",
+   "path": "title.car_model.car_tex_file.codes_11"
+  },
+  {
+   "name": "codes_12",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 12)",
+   "path": "title.car_model.car_tex_file.codes_12"
+  },
+  {
+   "name": "codes_13",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 13)",
+   "path": "title.car_model.car_tex_file.codes_13"
+  },
+  {
+   "name": "codes_14",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 14)",
+   "path": "title.car_model.car_tex_file.codes_14"
+  },
+  {
+   "name": "codes_15",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 15)",
+   "path": "title.car_model.car_tex_file.codes_15"
+  },
+  {
+   "name": "codes_16",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 16)",
+   "path": "title.car_model.car_tex_file.codes_16"
+  },
+  {
+   "name": "codes_17",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 17)",
+   "path": "title.car_model.car_tex_file.codes_17"
+  },
+  {
+   "name": "codes_18",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 18)",
+   "path": "title.car_model.car_tex_file.codes_18"
+  },
+  {
+   "name": "codes_19",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 19)",
+   "path": "title.car_model.car_tex_file.codes_19"
+  },
+  {
+   "name": "codes_20",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 20)",
+   "path": "title.car_model.car_tex_file.codes_20"
+  },
+  {
+   "name": "codes_21",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 21)",
+   "path": "title.car_model.car_tex_file.codes_21"
+  },
+  {
+   "name": "codes_22",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 22)",
+   "path": "title.car_model.car_tex_file.codes_22"
+  },
+  {
+   "name": "codes_23",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 23)",
+   "path": "title.car_model.car_tex_file.codes_23"
+  },
+  {
+   "name": "codes_24",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 24)",
+   "path": "title.car_model.car_tex_file.codes_24"
+  },
+  {
+   "name": "codes_25",
+   "at": 27,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 25)",
+   "path": "title.car_model.car_tex_file.codes_25"
+  },
+  {
+   "name": "codes_26",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 26)",
+   "path": "title.car_model.car_tex_file.codes_26"
+  },
+  {
+   "name": "codes_27",
+   "at": 29,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 27)",
+   "path": "title.car_model.car_tex_file.codes_27"
+  },
+  {
+   "name": "codes_28",
+   "at": 30,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 28)",
+   "path": "title.car_model.car_tex_file.codes_28"
+  },
+  {
+   "name": "codes_29",
+   "at": 31,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80061544: code[n] matched case-folded; bytes past the count are 0 and unread",
+   "role": "one ASCII color code per paint (u8 29)",
+   "path": "title.car_model.car_tex_file.codes_29"
+  },
+  {
+   "name": "paints",
+   "at": 32,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "CarPaint layout; slots >= count are 0 (race never indexes them; garage 8001A5B8 indexes the menu choice unchecked)",
+   "role": "30 paint slots",
+   "len": 17280,
+   "media": true,
+   "path": "title.car_model.car_tex_file.paints"
+  },
+  {
+   "name": "bitmap",
+   "at": 17312,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "8006779C / 8007B980 upload to VRAM: GPU 4bpp texture 256x224; top-left 48x48 overwritten by the hub TIM with a wheel id",
+   "role": "texture bitmap",
+   "len": 28672,
+   "path": "title.car_model.car_tex_file.bitmap",
+   "media": true
+  }
+ ]
+}

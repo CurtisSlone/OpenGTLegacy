@@ -1,0 +1,269 @@
+{
+ "title": "gt3",
+ "name": "Gt3Lsd",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Lsd",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.lsd.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.lsd.car"
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.lsd.stage"
+  },
+  {
+   "name": "kind_front",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "front diff kind (letter f r n m h v y t)",
+   "unit": "",
+   "evidence": "specLsd diffCode",
+   "path": ".diffs.0.kind_raw"
+  },
+  {
+   "name": "front_initial_default",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD initial setting (default)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": ".diffs.0.initial_step",
+   "fill": "min(max(raw(front_initial_default), raw(front_initial_min)), raw(front_initial_max))"
+  },
+  {
+   "name": "front_initial_min",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD initial setting (min)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.front_initial_min"
+  },
+  {
+   "name": "front_initial_max",
+   "at": 20,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD initial setting (max)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.front_initial_max"
+  },
+  {
+   "name": "front_accel_default",
+   "at": 21,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD accel setting (default)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": ".diffs.0.accel_step",
+   "fill": "min(max(raw(front_accel_default), raw(front_accel_min)), raw(front_accel_max))"
+  },
+  {
+   "name": "front_accel_min",
+   "at": 22,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD accel setting (min)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.front_accel_min"
+  },
+  {
+   "name": "front_accel_max",
+   "at": 23,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD accel setting (max)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.front_accel_max"
+  },
+  {
+   "name": "front_decel_default",
+   "at": 24,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD decel setting (default)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": ".diffs.0.decel_step",
+   "fill": "min(max(raw(front_decel_default), raw(front_decel_min)), raw(front_decel_max))"
+  },
+  {
+   "name": "front_decel_min",
+   "at": 25,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD decel setting (min)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.front_decel_min"
+  },
+  {
+   "name": "front_decel_max",
+   "at": 26,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD decel setting (max)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.front_decel_max"
+  },
+  {
+   "name": "kind_rear",
+   "at": 27,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rear diff kind",
+   "unit": "",
+   "evidence": "specLsd",
+   "path": ".diffs.1.kind_raw"
+  },
+  {
+   "name": "rear_initial_default",
+   "at": 28,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD initial setting (default)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": ".diffs.1.initial_step",
+   "fill": "min(max(raw(rear_initial_default), raw(rear_initial_min)), raw(rear_initial_max))"
+  },
+  {
+   "name": "rear_initial_min",
+   "at": 29,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD initial setting (min)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.rear_initial_min"
+  },
+  {
+   "name": "rear_initial_max",
+   "at": 30,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD initial setting (max)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.rear_initial_max"
+  },
+  {
+   "name": "rear_accel_default",
+   "at": 31,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD accel setting (default)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": ".diffs.1.accel_step",
+   "fill": "min(max(raw(rear_accel_default), raw(rear_accel_min)), raw(rear_accel_max))"
+  },
+  {
+   "name": "rear_accel_min",
+   "at": 32,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD accel setting (min)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.rear_accel_min"
+  },
+  {
+   "name": "rear_accel_max",
+   "at": 33,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD accel setting (max)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.rear_accel_max"
+  },
+  {
+   "name": "rear_decel_default",
+   "at": 34,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD decel setting (default)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": ".diffs.1.decel_step",
+   "fill": "min(max(raw(rear_decel_default), raw(rear_decel_min)), raw(rear_decel_max))"
+  },
+  {
+   "name": "rear_decel_min",
+   "at": 35,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD decel setting (min)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.rear_decel_min"
+  },
+  {
+   "name": "rear_decel_max",
+   "at": 36,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "LSD decel setting (max)",
+   "unit": "",
+   "evidence": "Rev stock_equipment clamp",
+   "path": "title.paramdb.lsd.rear_decel_max"
+  },
+  {
+   "name": "unused_25",
+   "at": 37,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "LsdRecord.unk_25",
+   "path": "",
+   "len": 7
+  },
+  {
+   "name": "price",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.lsd.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t21"
+ ]
+}

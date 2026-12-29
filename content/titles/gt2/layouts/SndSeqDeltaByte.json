@@ -1,0 +1,34 @@
+{
+ "title": "gt2",
+ "name": "SndSeqDeltaByte",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndSeqDeltaByte",
+ "fields": [
+  {
+   "name": "bits",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80079654 (per tick and track) reads the event stream; 7 bits per byte, high group first; bit 7 set = another byte follows (8007A210 for the first delta, 80079654 L25..L28 for the rest, L7 for a note's duration); the delta is added to the track timer; events run while it is <= 0",
+   "role": "delta-time group (ticks; 480 per quarter note)",
+   "bits": [
+    0,
+    7
+   ],
+   "path": "title.sound.snd_seq_delta_byte.bits"
+  },
+  {
+   "name": "more",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80079654 (per tick and track) reads the event stream; 7 bits per byte, high group first; bit 7 set = another byte follows (8007A210 for the first delta, 80079654 L25..L28 for the rest, L7 for a note's duration); ",
+   "role": "continue flag",
+   "bits": [
+    7,
+    1
+   ],
+   "path": "title.sound.snd_seq_delta_byte.more"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3SaveSlack",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3SaveSlack",
+ "fields": [
+  {
+   "name": "byte",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "slack up to the 64-byte save size (leftover buffer bytes)",
+   "unit": "",
+   "evidence": "gt3-decomp T509 Serialize::Header / Base::writeHeader 0x00242CC0 / readHeader 0x00242D70 / unseal 0x00242EE0 saveSize rounds up to 64: nothing reads past data_size",
+   "path": ""
+  }
+ ]
+}

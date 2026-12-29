@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3KanjiMap",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3KanjiMap",
+ "fields": [
+  {
+   "name": "glyph",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "glyph index of code lo + i",
+   "unit": "",
+   "evidence": "gt3-decomp G001 kanjifile_relocate 0x00249CE8 (KanjiFontFile, KanjiFont), font_put_kanji 0x0024A6B0",
+   "path": "title.font.kanji_map.glyph"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "title": "gt1",
+ "name": "StreamRecord",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/StreamRecord",
+ "fields": [
+  {
+   "name": "start_sector",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTOS 80029D44 / GTEND 80011D0C: + STREAM.DAT start -> movie player 8002A86C",
+   "role": "first sector in STREAM.DAT.xa",
+   "path": "title.gt1.stream_record.start_sector"
+  },
+  {
+   "name": "sectors",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "same: the read end = start + span - 1",
+   "role": "sector count",
+   "path": "title.gt1.stream_record.sectors"
+  }
+ ]
+}

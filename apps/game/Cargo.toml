@@ -1,0 +1,46 @@
+[package]
+name = "game-app"
+description = "The GT Legacy game's window (apps/game): a thin binary that opens the window, the GPU and the pads and drives systems/game's 30 Hz tick, or runs a headless script to PNGs and a state dump. Hosts the OVol Explorer (a tool) as a screen."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "game"
+path = "src/main.rs"
+
+[features]
+default = ["window"]
+# The window mode (winit). Off: headless only.
+window = ["dep:winit", "engine-ui/window"]
+
+[dependencies]
+game.workspace = true
+menu.workspace = true
+screens.workspace = true
+engine-core.workspace = true
+engine-storage.workspace = true
+engine-render.workspace = true
+draw.workspace = true
+engine-ui.workspace = true
+engine-controller.workspace = true
+input.workspace = true
+ovol-explorer.workspace = true
+installer.workspace = true
+winit = { workspace = true, optional = true }
+audio.workspace = true
+engine-audio.workspace = true
+log.workspace = true
+nvml-wrapper.workspace = true
+sysinfo.workspace = true
+
+# The audio device: Windows and Linux builds always have it.
+[target.'cfg(any(windows, target_os = "linux"))'.dependencies]
+engine-audio = { workspace = true, features = ["device"] }
+
+[target.'cfg(windows)'.dependencies]
+winsafe.workspace = true
+
+[lints]
+workspace = true

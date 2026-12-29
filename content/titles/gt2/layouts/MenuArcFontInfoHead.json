@@ -1,0 +1,96 @@
+{
+ "title": "gt2",
+ "name": "MenuArcFontInfoHead",
+ "size": 36,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcFontInfoHead",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 80047DC0 (state 0 loads slot 12 to D_801A88F0; state 1 sets the four font objects) and ovl2 80013BC8 (same offsets) read +4..+32 as file-relative pointers: font object +0 = glyph table, +4 = kerning table, +8 = fixed digit width 12 / 7 / 5 / 4 (ovl2: 12 / 7 / 5 / 3), +9 = 0; no reader of +0; 8 (the offsets that follow)",
+   "role": "offset count"
+  },
+  {
+   "name": "glyphs0",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80047DC0 (state 0 loads slot 12 to D_801A88F0; state 1 sets the four font objects) and ovl2 80013BC8 (same offsets) read +4..+32 as file-relative pointers: font object +0 = glyph table, +4 = kerning table, +8 = fixed digit width 12 / 7 / 5 / 4 (ovl2: 12 / 7 / 5 / 3), +9 = 0; font 0 (D_801C8B90 / ovl2 D_801294F0) +0",
+   "role": "font 0 glyph table offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_arc_font_info_head.glyphs0"
+  },
+  {
+   "name": "kern0",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80047DC0 (state 0 loads slot 12 to D_801A88F0; state 1 sets the four font objects) and ovl2 80013BC8 (same offsets) read +4..+32 as file-relative pointers: font object +0 = glyph table, +4 = kerning table, +8 = fixed digit width 12 / 7 / 5 / 4 (ovl2: 12 / 7 / 5 / 3), +9 = 0; font 0 (D_801C8B90 / ovl2 D_801294F0) +4",
+   "role": "font 0 kerning table offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_arc_font_info_head.kern0"
+  },
+  {
+   "name": "glyphs1",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80047DC0 (state 0 loads slot 12 to D_801A88F0; state 1 sets the four font objects) and ovl2 80013BC8 (same offsets) read +4..+32 as file-relative pointers: font object +0 = glyph table, +4 = kerning table, +8 = fixed digit width 12 / 7 / 5 / 4 (ovl2: 12 / 7 / 5 / 3), +9 = 0; font 1 (D_801C8BB0 / D_801294E0) +0",
+   "role": "font 1 glyph table offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_arc_font_info_head.glyphs1"
+  },
+  {
+   "name": "kern1",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80047DC0 (state 0 loads slot 12 to D_801A88F0; state 1 sets the four font objects) and ovl2 80013BC8 (same offsets) read +4..+32 as file-relative pointers: font object +0 = glyph table, +4 = kerning table, +8 = fixed digit width 12 / 7 / 5 / 4 (ovl2: 12 / 7 / 5 / 3), +9 = 0; font 1 (D_801C8BB0 / D_801294E0) +4",
+   "role": "font 1 kerning table offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_arc_font_info_head.kern1"
+  },
+  {
+   "name": "glyphs2",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80047DC0 (state 0 loads slot 12 to D_801A88F0; state 1 sets the four font objects) and ovl2 80013BC8 (same offsets) read +4..+32 as file-relative pointers: font object +0 = glyph table, +4 = kerning table, +8 = fixed digit width 12 / 7 / 5 / 4 (ovl2: 12 / 7 / 5 / 3), +9 = 0; font 2 (D_801C8B80 / D_801234D0) +0",
+   "role": "font 2 glyph table offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_arc_font_info_head.glyphs2"
+  },
+  {
+   "name": "kern2",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80047DC0 (state 0 loads slot 12 to D_801A88F0; state 1 sets the four font objects) and ovl2 80013BC8 (same offsets) read +4..+32 as file-relative pointers: font object +0 = glyph table, +4 = kerning table, +8 = fixed digit width 12 / 7 / 5 / 4 (ovl2: 12 / 7 / 5 / 3), +9 = 0; font 2 (D_801C8B80 / D_801234D0) +4",
+   "role": "font 2 kerning table offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_arc_font_info_head.kern2"
+  },
+  {
+   "name": "glyphs3",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80047DC0 (state 0 loads slot 12 to D_801A88F0; state 1 sets the four font objects) and ovl2 80013BC8 (same offsets) read +4..+32 as file-relative pointers: font object +0 = glyph table, +4 = kerning table, +8 = fixed digit width 12 / 7 / 5 / 4 (ovl2: 12 / 7 / 5 / 3), +9 = 0; font 3 (D_801C8B70 / D_80129500) +0",
+   "role": "font 3 glyph table offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_arc_font_info_head.glyphs3"
+  },
+  {
+   "name": "kern3",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 80047DC0 (state 0 loads slot 12 to D_801A88F0; state 1 sets the four font objects) and ovl2 80013BC8 (same offsets) read +4..+32 as file-relative pointers: font object +0 = glyph table, +4 = kerning table, +8 = fixed digit width 12 / 7 / 5 / 4 (ovl2: 12 / 7 / 5 / 3), +9 = 0; font 3 (D_801C8B70 / D_80129500) +4",
+   "role": "font 3 kerning table offset",
+   "unit": "bytes",
+   "path": "title.menu.menu_arc_font_info_head.kern3"
+  }
+ ]
+}

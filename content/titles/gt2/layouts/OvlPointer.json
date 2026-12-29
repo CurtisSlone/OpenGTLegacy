@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "OvlPointer",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/OvlPointer",
+ "fields": [
+  {
+   "name": "ptr",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "pointer tables of the overlays (ovl2 D_80052810: function pointers; ovl4 D_80050CA0: char * strings); the leading words that are overlay or resident addresses",
+   "role": "address",
+   "path": "title.program.ovl_pointer.ptr"
+  }
+ ]
+}

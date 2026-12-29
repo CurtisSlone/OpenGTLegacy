@@ -1,0 +1,117 @@
+{
+ "title": "gt3",
+ "name": "Gt3CrssEmitter",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CrssEmitter",
+ "fields": [
+  {
+   "name": "point_count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "emitter points after the source head",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2); gt3-decomp T458 SoundSource.emitterCount",
+   "path": "title.course.crss_emitter.point_count",
+   "link": {
+    "to": "Gt3CrssPoint",
+    "at": true,
+    "after": true,
+    "count": "point_count",
+    "list": true,
+    "base": "title.course.crss.points"
+   }
+  },
+  {
+   "name": "words",
+   "at": 4,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 (+0x0C the run-time gain)",
+   "unit": "",
+   "evidence": "",
+   "path": "",
+   "len": 12
+  },
+  {
+   "name": "gate_a_x",
+   "at": 16,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "gate A",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.crss_emitter.gate_a_x"
+  },
+  {
+   "name": "gate_a_y",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "gate A",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.crss_emitter.gate_a_y"
+  },
+  {
+   "name": "gate_a_z",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "gate A",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.crss_emitter.gate_a_z"
+  },
+  {
+   "name": "gate_a_w",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "gate A",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.crss_emitter.gate_a_w"
+  },
+  {
+   "name": "gate_b_x",
+   "at": 32,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "gate B",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.crss_emitter.gate_b_x"
+  },
+  {
+   "name": "gate_b_y",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "gate B",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.crss_emitter.gate_b_y"
+  },
+  {
+   "name": "gate_b_z",
+   "at": 40,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "gate B",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.crss_emitter.gate_b_z"
+  },
+  {
+   "name": "gate_b_w",
+   "at": 44,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "gate B",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.course.crss_emitter.gate_b_w"
+  }
+ ]
+}

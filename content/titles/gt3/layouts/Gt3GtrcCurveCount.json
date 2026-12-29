@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtrcCurveCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtrcCurveCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "points of a piecewise-linear table (zoom, camera x / y / z, look-at x / y / z)",
+   "unit": "",
+   "evidence": "gt3-decomp T172 CourseCameraRecord, interpolate_table 0x001A3EA8 (InterpTable / InterpPoint); PAL GT3.md P4.1",
+   "path": "title.course.gtrc_curve_count.count"
+  }
+ ]
+}

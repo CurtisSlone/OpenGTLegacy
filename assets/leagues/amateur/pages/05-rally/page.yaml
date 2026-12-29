@@ -1,0 +1,10 @@
+version: 1
+name: "Rally"
+values:
+  entry:
+    not_tags: [rally, racecar]
+  opponents:
+    pace_s: [99, 104]
+    grid: 2
+  pays: [6000, 3000]
+  title_bonus: 20000

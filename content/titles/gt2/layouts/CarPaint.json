@@ -1,0 +1,37 @@
+{
+ "title": "gt2",
+ "name": "CarPaint",
+ "size": 576,
+ "samples": "$GTL_SAMPLES/gt2/samples/CarPaint",
+ "fields": [
+  {
+   "name": "colors",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "80067870 (GTE INTPL shading per light row) -> VRAM CLUT (GPU BGR555 + STP)",
+   "role": "256 colors, 16 sub-palettes",
+   "len": 512,
+   "path": "title.car_model.car_paint.colors"
+  },
+  {
+   "name": "keep_masks",
+   "at": 512,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "80067870: bit k set = color k not shaded",
+   "role": "16 x u16 keep masks",
+   "len": 32,
+   "path": "title.car_model.car_paint.keep_masks"
+  },
+  {
+   "name": "tail",
+   "at": 544,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "80067870 stops at 0x220; no other reader of the buffer; nonzero in 9,162 of 9,258",
+   "role": "unread tail",
+   "len": 32
+  }
+ ]
+}

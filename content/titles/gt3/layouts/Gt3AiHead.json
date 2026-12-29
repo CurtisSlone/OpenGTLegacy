@@ -1,0 +1,187 @@
+{
+ "title": "gt3",
+ "name": "Gt3AiHead",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3AiHead",
+ "fields": [
+  {
+   "name": "size",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table size (= the end of the last line)",
+   "unit": "bytes",
+   "evidence": "Rev course.md \"AI lines\" (facts only); gt3-format course.rs ai_lines; EnemyLines (T179 +0x7C); EnemyLines.state (> 0 as loaded)",
+   "path": "title.course.ai_head.size"
+  },
+  {
+   "name": "version",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "8 (7 on the stub JP tahitiroad: no build stamp); the build stamp follows the head when 8",
+   "unit": "",
+   "evidence": "Rev course.md \"AI lines\" (facts only); gt3-format course.rs ai_lines; EnemyLines (T179 +0x7C)",
+   "path": "title.course.ai_head.version",
+   "link": {
+    "to": "Gt3AiStamp",
+    "at": true,
+    "after": true,
+    "count": "version >= 8",
+    "base": "title.course.ai.stamp"
+   }
+  },
+  {
+   "name": "line_0",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "line 0 (no kind names it; empty on all 320 PAL files); offset from the section start (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T368 EnemyLines.line[8] (offsets from the section start until lines_prepare); line kinds in src/game/race/ai/enemy_lines_internal.h",
+   "path": "title.course.ai_head.line_0",
+   "link": {
+    "to": "Gt3AiLine",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.ai.line_0"
+   }
+  },
+  {
+   "name": "line_1",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "side line 1 of the racing line; offset from the section start (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T368 EnemyLines.line[8] (offsets from the section start until lines_prepare); line kinds in src/game/race/ai/enemy_lines_internal.h",
+   "path": "title.course.ai_head.line_1",
+   "link": {
+    "to": "Gt3AiLine",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.ai.line_1"
+   }
+  },
+  {
+   "name": "line_2",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "side line 2 of the racing line; offset from the section start (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T368 EnemyLines.line[8] (offsets from the section start until lines_prepare); line kinds in src/game/race/ai/enemy_lines_internal.h",
+   "path": "title.course.ai_head.line_2",
+   "link": {
+    "to": "Gt3AiLine",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.ai.line_2"
+   }
+  },
+  {
+   "name": "line_3",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "pit-in line; offset from the section start (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T368 EnemyLines.line[8] (offsets from the section start until lines_prepare); line kinds in src/game/race/ai/enemy_lines_internal.h",
+   "path": "title.course.ai_head.line_3",
+   "link": {
+    "to": "Gt3AiLine",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.ai.line_3"
+   }
+  },
+  {
+   "name": "line_4",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "pit lane (its distances run on past the lap); offset from the section start (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T368 EnemyLines.line[8] (offsets from the section start until lines_prepare); line kinds in src/game/race/ai/enemy_lines_internal.h",
+   "path": "title.course.ai_head.line_4",
+   "link": {
+    "to": "Gt3AiLine",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.ai.line_4"
+   }
+  },
+  {
+   "name": "line_5",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "arcs-only line (only its arcs are used, T369 side test); offset from the section start (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T368 EnemyLines.line[8] (offsets from the section start until lines_prepare); line kinds in src/game/race/ai/enemy_lines_internal.h",
+   "path": "title.course.ai_head.line_5",
+   "link": {
+    "to": "Gt3AiLine",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.ai.line_5"
+   }
+  },
+  {
+   "name": "line_6",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "racing line (on all 320 files); offset from the section start (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T368 EnemyLines.line[8] (offsets from the section start until lines_prepare); line kinds in src/game/race/ai/enemy_lines_internal.h",
+   "path": "title.course.ai_head.line_6",
+   "link": {
+    "to": "Gt3AiLine",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.ai.line_6"
+   }
+  },
+  {
+   "name": "line_7",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "line 7: car_mode_driver asks for it (T367), falls back to 6 (absent on 40 files); offset from the section start (0 = none)",
+   "unit": "bytes",
+   "evidence": "gt3-decomp T368 EnemyLines.line[8] (offsets from the section start until lines_prepare); line kinds in src/game/race/ai/enemy_lines_internal.h",
+   "path": "title.course.ai_head.line_7",
+   "link": {
+    "to": "Gt3AiLine",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.ai.line_7"
+   }
+  }
+ ]
+}

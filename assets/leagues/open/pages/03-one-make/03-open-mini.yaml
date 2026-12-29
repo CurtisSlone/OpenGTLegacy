@@ -1,0 +1,18 @@
+version: 1
+id: gtl-event-open-mini
+name: "Mini Trophy"
+entry:
+  tags: [mini]
+opponents:
+  pace_s: [106, 136]
+races:
+  - laps: 2
+    courses: [gt4-mini, gt1-mini, gt2-short, gt3-midfield]
+  - laps: 2
+    courses: [gt4-tsukuba, gt2-roma_short, gt3-rome, gt1-short]
+  - laps: 2
+    courses: [gt1-rev-short, gt4-r-grandvalley-east, gt3-r-deepforest, gt2-rev_short]
+  - laps: 2
+    courses: [gt2-seatt_s_r, gt1-rev-highway, gt3-r-deepforest, gt4-r-hongkong]
+prize:
+  cars: [gt4-mrcs0001, gt4-mini0001, gt3-mr0001, gt2-brmin]

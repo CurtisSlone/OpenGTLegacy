@@ -1,0 +1,65 @@
+{
+ "title": "gt3",
+ "name": "Gt3TireSize",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3TireSize",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.tire_size.id"
+  },
+  {
+   "name": "rim",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rim diameter",
+   "unit": "in",
+   "evidence": "tyre_dimensions",
+   "path": "title.paramdb.tire_size.rim"
+  },
+  {
+   "name": "aspect",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "aspect ratio",
+   "unit": "%",
+   "evidence": "x 5",
+   "path": "title.paramdb.tire_size.aspect",
+   "scale": 5.0
+  },
+  {
+   "name": "width",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "section width",
+   "unit": "mm",
+   "evidence": "x 5",
+   "path": "title.paramdb.tire_size.width",
+   "scale": 5.0
+  },
+  {
+   "name": "unused_0b",
+   "at": 11,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "TireSizeRecord ends at +0x0A (tyre_dimensions)",
+   "path": "",
+   "len": 5
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t25"
+ ]
+}

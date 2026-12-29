@@ -1,0 +1,18 @@
+{
+ "title": "gt3",
+ "name": "Gt3Vls0PartTail",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Vls0PartTail",
+ "fields": [
+  {
+   "name": "part",
+   "at": 0,
+   "ty": "u16",
+   "status": "unread",
+   "role": "u16 value after part[n], up to the next list (values in the part-index range; not read)",
+   "unit": "",
+   "evidence": "gt3-decomp T453 VisionPoint.parts {n, part[n]}; every reader stops at n: T179 course_draw_parts 0x001A93B0, course_draw_reflection_a / _b, course_submit_flares 0x001A9628, T276 envmap",
+   "path": ""
+  }
+ ]
+}

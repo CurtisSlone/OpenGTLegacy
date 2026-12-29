@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "MenuGtdtNameLen",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGtdtNameLen",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "name table {u16 count, then per name u8 len, len chars, NUL}; readers: 80076B84 (linear search: steps len + 2, strcmp 8008CE10 on each name until the match; from 800780F0 and ovl4 80021A58 via 80077C98) and 80076AF4 (steps len + 2 to name k, returns the text; from 8007807C, 80077C98: event names copied by 8008CDEC or kept as pointers, e.g. ovl0 8004C6C0, 8004C9B0, ovl1 800104E0, ovl2 80010C84, ovl4 80010078, 80018A84); the tables reached: arcade / licence index entry n + 30 (8007807C p0 + 248 + 8n) and gtmode_race entry n + 0 (D_80092570 = 2 path, 80077C98 with block 0); the step to the next name is len + 2; len = strlen in all 414",
+   "role": "text length",
+   "unit": "bytes",
+   "path": "title.menu.menu_gtdt_name_len.len"
+  }
+ ]
+}

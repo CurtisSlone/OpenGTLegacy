@@ -1,0 +1,167 @@
+{
+ "title": "gt2",
+ "name": "SndStrSector",
+ "size": 2336,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndStrSector",
+ "fields": [
+  {
+   "name": "file",
+   "at": 0,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "data sectors of a movie stream reach the CPU through the controller (hardware); GT2 reads only the user data (8007CEE4)",
+   "role": "CD-XA file number",
+   "path": "title.sound.snd_str_sector.file"
+  },
+  {
+   "name": "channel",
+   "at": 1,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "data sectors of a movie stream reach the CPU through the controller (hardware); GT2 reads only the user data (8007CEE4)",
+   "role": "CD-XA channel",
+   "path": "title.sound.snd_str_sector.channel"
+  },
+  {
+   "name": "submode",
+   "at": 2,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "CD controller (hardware): audio bit 2 sends the sector to the XA decoder, form bit 5 picks the 2324 / 2048-byte payload; other bits not settled",
+   "role": "CD-XA submode",
+   "path": "title.sound.snd_str_sector.submode"
+  },
+  {
+   "name": "coding",
+   "at": 3,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "XA ADPCM decoder (hardware): 1 = stereo, 37.8 kHz, 4 bit; 0 on data sectors",
+   "role": "CD-XA coding info",
+   "path": "title.sound.snd_str_sector.coding"
+  },
+  {
+   "name": "subheader_copy",
+   "at": 4,
+   "ty": "bytes",
+   "status": "open",
+   "evidence": "the drive's use of the second copy not settled",
+   "role": "subheader copy",
+   "len": 4
+  },
+  {
+   "name": "magic",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "Arcade ovl5 800106EC (CdGetSector 8 words to the stack): the sector is taken only when this is 0x0160",
+   "role": "STR sector tag",
+   "path": "title.sound.snd_str_sector.magic"
+  },
+  {
+   "name": "type",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800106EC: only 0x5349",
+   "role": "STR type",
+   "path": "title.sound.snd_str_sector.type"
+  },
+  {
+   "name": "sector_index",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800106EC: 0 starts a frame buffer; index = sectors - 1 ends the frame",
+   "role": "sector in the frame",
+   "path": "title.sound.snd_str_sector.sector_index"
+  },
+  {
+   "name": "sectors",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800106EC (index == sectors - 1)",
+   "role": "sectors in the frame",
+   "path": "title.sound.snd_str_sector.sectors"
+  },
+  {
+   "name": "frame",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "800106EC: a new frame number restarts the frame; frame >= last_frame sets the end flag 4",
+   "role": "frame number (from 1)",
+   "path": "title.sound.snd_str_sector.frame"
+  },
+  {
+   "name": "frame_bytes",
+   "at": 20,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "800106EC reads header +0, 2, 4, 6, 8 and +0x10 only (ovl2 copies the same)",
+   "role": "frame size in bytes"
+  },
+  {
+   "name": "last_frame",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "800106EC: & 0x3FFFFFFF, compared with frame",
+   "role": "frame count of the clip",
+   "bits": [
+    0,
+    30
+   ],
+   "path": "title.sound.snd_str_sector.last_frame"
+  },
+  {
+   "name": "last_frame_hi",
+   "at": 24,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "800106EC masks them off",
+   "role": "flag bits",
+   "bits": [
+    30,
+    2
+   ]
+  },
+  {
+   "name": "hdr_rest",
+   "at": 28,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "copied to the stack with the header, never read",
+   "role": "header tail",
+   "len": 12
+  },
+  {
+   "name": "data",
+   "at": 40,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "800106EC copies 504 words to the frame buffer (8007CEE4); the movie decoder reads the frame (legacy psx-mdec.md; which tail bytes it consumes not settled)",
+   "role": "frame data",
+   "len": 2016,
+   "path": "title.sound.snd_str_sector.data"
+  },
+  {
+   "name": "edc",
+   "at": 2056,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "form 1 EDC; drive use not settled",
+   "role": "error detection code"
+  },
+  {
+   "name": "ecc",
+   "at": 2060,
+   "ty": "bytes",
+   "status": "open",
+   "evidence": "form 1 ECC; drive use not settled",
+   "role": "error correction code",
+   "len": 276
+  }
+ ]
+}

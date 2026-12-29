@@ -1,0 +1,368 @@
+{
+ "title": "gt1",
+ "name": "MessagesHelpIndex",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt1/samples/MessagesHelpIndex",
+ "fields": [
+  {
+   "name": "offset_00",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license B test 1",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_00"
+   },
+   "path": "title.text.messages_help_index.offset_00"
+  },
+  {
+   "name": "offset_01",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license B test 2",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_01"
+   },
+   "path": "title.text.messages_help_index.offset_01"
+  },
+  {
+   "name": "offset_02",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license B test 3",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_02"
+   },
+   "path": "title.text.messages_help_index.offset_02"
+  },
+  {
+   "name": "offset_03",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license B test 4",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_03"
+   },
+   "path": "title.text.messages_help_index.offset_03"
+  },
+  {
+   "name": "offset_04",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license B test 5",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_04"
+   },
+   "path": "title.text.messages_help_index.offset_04"
+  },
+  {
+   "name": "offset_05",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license B test 6",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_05"
+   },
+   "path": "title.text.messages_help_index.offset_05"
+  },
+  {
+   "name": "offset_06",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license B test 7",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_06"
+   },
+   "path": "title.text.messages_help_index.offset_06"
+  },
+  {
+   "name": "offset_07",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license B test 8",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_07"
+   },
+   "path": "title.text.messages_help_index.offset_07"
+  },
+  {
+   "name": "offset_08",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license A test 1",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_08"
+   },
+   "path": "title.text.messages_help_index.offset_08"
+  },
+  {
+   "name": "offset_09",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license A test 2",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_09"
+   },
+   "path": "title.text.messages_help_index.offset_09"
+  },
+  {
+   "name": "offset_10",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license A test 3",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_10"
+   },
+   "path": "title.text.messages_help_index.offset_10"
+  },
+  {
+   "name": "offset_11",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license A test 4",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_11"
+   },
+   "path": "title.text.messages_help_index.offset_11"
+  },
+  {
+   "name": "offset_12",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license A test 5",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_12"
+   },
+   "path": "title.text.messages_help_index.offset_12"
+  },
+  {
+   "name": "offset_13",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license A test 6",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_13"
+   },
+   "path": "title.text.messages_help_index.offset_13"
+  },
+  {
+   "name": "offset_14",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license A test 7",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_14"
+   },
+   "path": "title.text.messages_help_index.offset_14"
+  },
+  {
+   "name": "offset_15",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license A test 8",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_15"
+   },
+   "path": "title.text.messages_help_index.offset_15"
+  },
+  {
+   "name": "offset_16",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license IA test 1",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_16"
+   },
+   "path": "title.text.messages_help_index.offset_16"
+  },
+  {
+   "name": "offset_17",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license IA test 2",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_17"
+   },
+   "path": "title.text.messages_help_index.offset_17"
+  },
+  {
+   "name": "offset_18",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license IA test 3",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_18"
+   },
+   "path": "title.text.messages_help_index.offset_18"
+  },
+  {
+   "name": "offset_19",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license IA test 4",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_19"
+   },
+   "path": "title.text.messages_help_index.offset_19"
+  },
+  {
+   "name": "offset_20",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license IA test 5",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_20"
+   },
+   "path": "title.text.messages_help_index.offset_20"
+  },
+  {
+   "name": "offset_21",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license IA test 6",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_21"
+   },
+   "path": "title.text.messages_help_index.offset_21"
+  },
+  {
+   "name": "offset_22",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license IA test 7",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_22"
+   },
+   "path": "title.text.messages_help_index.offset_22"
+  },
+  {
+   "name": "offset_23",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8002BF2C loads entry lang + 18 to 8019D00C when the handoff u16 800CB824 = 0x402 (license); 80029C9C / 80029CFC / 80029D5C take 8 offsets each (+0, +0x10, +0x20) -> 800B3960; 80029134 reads the record at base + v",
+   "role": "record offset, license IA test 8",
+   "unit": "bytes",
+   "link": {
+    "to": "MessagesHelpHead",
+    "at": true,
+    "base": "title.text.messages_help_index.record_23"
+   },
+   "path": "title.text.messages_help_index.offset_23"
+  }
+ ]
+}

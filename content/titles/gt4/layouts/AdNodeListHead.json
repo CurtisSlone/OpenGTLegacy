@@ -1,0 +1,26 @@
+{
+ "title": "gt4",
+ "name": "AdNodeListHead",
+ "size": 64,
+ "samples": "$GTL_SAMPLES/gt4/samples/AdNodeListHead",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "node count",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "path": "title.gt4.ai.ad_node_list_head.count"
+  },
+  {
+   "name": "rest",
+   "at": 4,
+   "ty": "bytes",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "samples.py ad() (the pass-1 framing of the .ad line blocks); census on all 110 .ad files",
+   "len": 60
+  }
+ ]
+}

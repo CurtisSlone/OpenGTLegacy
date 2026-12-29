@@ -1,0 +1,22 @@
+version: 1
+id: gtl-event-master-proto
+name: "Prototype Series"
+entry:
+  tags: [lmp]
+opponents:
+  pace_s: [80, 83.3]
+races:
+  - laps: 2
+    courses: [gt4-sarthe, gt1-outbahn, gt3-route11, gt2-sprint2]
+  - laps: 5
+    courses: [gt2-laguna, gt4-laguna, gt3-laguna, gt1-autumn]
+  - laps: 4
+    courses: [gt3-grandvalley, gt4-grandvalley, gt2-circuit, gt1-circuit]
+  - laps: 4
+    courses: [gt4-motegi, gt1-mountain, gt2-mountain, gt3-trialmt]
+  - laps: 5
+    courses: [gt1-rev-testline, gt2-rev_testline, gt4-r-highspeedring, gt3-r-apricot]
+pays: [20000, 12000, 8000, 5600, 4000, 2400]
+title_bonus: 90000
+prize:
+  cars: [gt4-audi0015, gt2-t2g9r, gt3-ni0062]

@@ -1,0 +1,28 @@
+{
+ "title": "gt4",
+ "name": "Rnw4CheckpointSet",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4CheckpointSet",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "number of V values",
+   "evidence": "GT4Course__RunwayData__checkPointCount",
+   "path": "title.gt4.runway.rnw4_checkpoint_set.count"
+  },
+  {
+   "name": "values",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of count f32 V values",
+   "evidence": "003E6CE0 relocates; GT4Course__RunwayData__Section__getCheckPoint",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.runway.rnw4_checkpoint_set.values"
+  }
+ ],
+ "note": "set 0 = timing splits (GetNumberOfSplits), set 1 = data logger (legacy 11.2); also in sub-courses"
+}

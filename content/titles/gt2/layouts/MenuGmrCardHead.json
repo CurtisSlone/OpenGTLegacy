@@ -1,0 +1,122 @@
+{
+ "title": "gt2",
+ "name": "MenuGmrCardHead",
+ "size": 512,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuGmrCardHead",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader below +0x200; \"SC\" (a memory card file image, PS1 card file convention); this copy is on the disc, so no BIOS card code sees it",
+   "role": "card file magic"
+  },
+  {
+   "name": "icon_flag",
+   "at": 2,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; 0x13",
+   "role": "icon frames code"
+  },
+  {
+   "name": "blocks",
+   "at": 3,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; 7 (us) / 15 (eu, jp)",
+   "role": "card blocks"
+  },
+  {
+   "name": "title",
+   "at": 4,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; Shift-JIS title",
+   "role": "card title",
+   "len": 64,
+   "elem": [
+    {
+     "to": "MenuTextChar"
+    }
+   ]
+  },
+  {
+   "name": "pad_0",
+   "at": 68,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; zeros",
+   "role": "reserved (u32 0)"
+  },
+  {
+   "name": "pad_1",
+   "at": 72,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; zeros",
+   "role": "reserved (u32 1)"
+  },
+  {
+   "name": "pad_2",
+   "at": 76,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; zeros",
+   "role": "reserved (u32 2)"
+  },
+  {
+   "name": "pad_3",
+   "at": 80,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; zeros",
+   "role": "reserved (u32 3)"
+  },
+  {
+   "name": "pad_4",
+   "at": 84,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; zeros",
+   "role": "reserved (u32 4)"
+  },
+  {
+   "name": "pad_5",
+   "at": 88,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; zeros",
+   "role": "reserved (u32 5)"
+  },
+  {
+   "name": "pad_6",
+   "at": 92,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader; zeros",
+   "role": "reserved (u32 6)"
+  },
+  {
+   "name": "clut",
+   "at": 96,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader",
+   "role": "icon palette",
+   "len": 32,
+   "media": true
+  },
+  {
+   "name": "icons",
+   "at": 128,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "ovl1 80020A30 loads D_8004BD5C[language] = 29 (jp), 30 (us), 28 (others) with 8005D844 (read + inflate); the demo path (800112D0, 800123F0) reads the file only through 80020A30 (+0x200) and 80020A78 (directory, block links, blocks); no reader",
+   "role": "icon frames (3 x 128)",
+   "len": 384,
+   "media": true
+  }
+ ]
+}

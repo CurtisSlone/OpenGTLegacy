@@ -1,0 +1,83 @@
+{
+ "title": "gt2",
+ "name": "DbTiresFront",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt2/samples/DbTiresFront",
+ "fields": [
+  {
+   "name": "owner",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "shop search 80076480 -> 80076658/80076728/80077D90",
+   "role": "owner car ID (key)",
+   "path": "title.cardb.db_tires_front.owner"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80076480 (UI price)",
+   "role": "price",
+   "unit": "credits",
+   "path": "title.cardb.db_tires_front.price"
+  },
+  {
+   "name": "stage",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "shop search, ovl3 80011858, ovl4 800129B8",
+   "role": "stage",
+   "path": "title.cardb.db_tires_front.stage"
+  },
+  {
+   "name": "unread_09",
+   "at": 9,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "no reader (descriptor lists and direct reads listed in GT2.md); 0 in data",
+   "role": "unread"
+  },
+  {
+   "name": "size",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800762F8",
+   "role": "tire_size index",
+   "link": {
+    "to": "DbTireSize",
+    "base": "car.spec.tires.0"
+   },
+   "path": "title.cardb.db_tires_front.size"
+  },
+  {
+   "name": "compound",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800762F8",
+   "role": "tire_compound index",
+   "link": {
+    "to": "DbTireCompound",
+    "base": "car.spec.tires.0"
+   },
+   "path": "title.cardb.db_tires_front.compound"
+  },
+  {
+   "name": "force_vol",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800762F8",
+   "role": "tire_force_vol index",
+   "link": {
+    "to": "DbTireForceVol",
+    "base": "car.spec"
+   },
+   "path": "title.cardb.db_tires_front.force_vol"
+  }
+ ]
+}

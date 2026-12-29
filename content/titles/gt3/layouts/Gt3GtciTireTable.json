@@ -1,0 +1,328 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtciTireTable",
+ "size": 128,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtciTireTable",
+ "fields": [
+  {
+   "name": "tire_0",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_0"
+  },
+  {
+   "name": "tire_1",
+   "at": 4,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_1"
+  },
+  {
+   "name": "tire_2",
+   "at": 8,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_2"
+  },
+  {
+   "name": "tire_3",
+   "at": 12,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_3"
+  },
+  {
+   "name": "tire_4",
+   "at": 16,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_4"
+  },
+  {
+   "name": "tire_5",
+   "at": 20,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_5"
+  },
+  {
+   "name": "tire_6",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_6"
+  },
+  {
+   "name": "tire_7",
+   "at": 28,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_7"
+  },
+  {
+   "name": "tire_8",
+   "at": 32,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_8"
+  },
+  {
+   "name": "tire_9",
+   "at": 36,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_9"
+  },
+  {
+   "name": "tire_10",
+   "at": 40,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_10"
+  },
+  {
+   "name": "tire_11",
+   "at": 44,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_11"
+  },
+  {
+   "name": "tire_12",
+   "at": 48,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_12"
+  },
+  {
+   "name": "tire_13",
+   "at": 52,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_13"
+  },
+  {
+   "name": "tire_14",
+   "at": 56,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_14"
+  },
+  {
+   "name": "tire_15",
+   "at": 60,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "tire file per tire part (second 8: the alternate set)",
+   "unit": "",
+   "evidence": "carmodelinfo_tire (T455): [16]",
+   "path": "title.car_model.gtci_tire_table.tire_15"
+  },
+  {
+   "name": "tire_16",
+   "at": 64,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_17",
+   "at": 68,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_18",
+   "at": 72,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_19",
+   "at": 76,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_20",
+   "at": 80,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_21",
+   "at": 84,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_22",
+   "at": 88,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_23",
+   "at": 92,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_24",
+   "at": 96,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_25",
+   "at": 100,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_26",
+   "at": 104,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_27",
+   "at": 108,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_28",
+   "at": 112,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_29",
+   "at": 116,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_30",
+   "at": 120,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  },
+  {
+   "name": "tire_31",
+   "at": 124,
+   "ty": "i32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "past the 16 the game reads",
+   "path": ""
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "title": "gt2",
+ "name": "TexTsdPixels",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexTsdPixels",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8007BBB0 return value discarded by 80027574",
+   "role": "image block length in bytes (header + data)"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overwritten by 80027574 before the upload: x, y from D_8002F550[type] (CLUT 384 or 400, 496 + slot row; image from the slot table)",
+   "role": "image VRAM x"
+  },
+  {
+   "name": "y",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overwritten by 80027574 before the upload: x, y from D_8002F550[type] (CLUT 384 or 400, 496 + slot row; image from the slot table)",
+   "role": "image VRAM y"
+  },
+  {
+   "name": "w",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007BBB0(tim, 0, 0): LoadImage uses the block w, h (rule 2)",
+   "role": "image width",
+   "unit": "16-bit VRAM words",
+   "path": "title.texture.tex_tsd_pixels.w"
+  },
+  {
+   "name": "h",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007BBB0(tim, 0, 0): LoadImage uses the block w, h (rule 2)",
+   "role": "image height",
+   "unit": "lines",
+   "path": "title.texture.tex_tsd_pixels.h"
+  }
+ ]
+}

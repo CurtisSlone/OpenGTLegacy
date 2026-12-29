@@ -1,0 +1,5 @@
+{"title": "fixture", "name": "FixLamp", "size": 2, "samples": "../samples/FixLamp",
+ "fields": [
+  {"name": "kind", "at": 0, "ty": "u8", "path": ".kind", "status": "decoded", "role": "lamp kind"},
+  {"name": "law", "at": 1, "ty": "u8", "path": ".distance_law", "status": "decoded", "role": "1 = dimmed with distance"}
+ ]}

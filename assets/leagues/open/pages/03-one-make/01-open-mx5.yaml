@@ -1,0 +1,18 @@
+version: 1
+id: gtl-event-open-mx5
+name: "MX-5 Trophy"
+entry:
+  tags: [mx5]
+opponents:
+  pace_s: [106, 118]
+races:
+  - laps: 3
+    courses: [gt4-tsukuba, gt1-mini, gt2-short, gt3-deepforest]
+  - laps: 2
+    courses: [gt2-laguna, gt4-laguna, gt3-laguna, gt1-autumn]
+  - laps: 2
+    courses: [gt1-testline, gt2-testline, gt4-highspeedring, gt3-apricot]
+  - laps: 2
+    courses: [gt3-route5-dry, gt1-highway, gt2-highway, gt4-route5]
+prize:
+  cars: [gt2-a2ran, gt4-mazd0049, gt3-ma0112]

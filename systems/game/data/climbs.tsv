@@ -1,0 +1,303 @@
+# The cars that pull away weakly and how steep the courses are: numbers of the game's own, measured by tools/mixed-cars (climbs).
+# The format: systems/game/src/mixed/climbs.rs.
+version	1
+tool	mixed-cars	2
+car	gt2-h2ben	3.000	2.400
+car	gt2-h2bfn	3.000	2.400
+car	gt2-h2bzn	3.000	2.400
+car	gt2-h2mbn	3.000	2.400
+car	gt2-iio5n	1.714	1.371
+car	gt2-s236n	1.171	0.923
+car	gt2-s2pmn	1.846	1.655
+car	gt2-s2psn	2.526	2.000
+car	gt4-citr0005	2.400	1.714
+car	gt4-dmlr0001	0.304	0.181
+car	gt4-fiat0001	1.714	1.455
+car	gt4-fiat0006	1.778	1.297
+car	gt4-fiat0007	1.920	1.548
+car	gt4-ford0013	1.116	0.727
+car	gt4-hond0011	3.000	2.400
+car	gt4-hond0013	0.889	0.706
+car	gt4-hond0016	2.526	2.000
+car	gt4-hond0039	0.889	0.696
+car	gt4-hond0062	3.200	2.182
+car	gt4-hond0063	2.000	1.714
+car	gt4-hond0066	2.087	1.548
+car	gt4-hond0067	2.182	1.714
+car	gt4-hond0068	3.000	2.286
+car	gt4-hond0069	3.000	2.400
+car	gt4-hond0070	3.000	2.400
+car	gt4-mazd0015	1.778	1.333
+car	gt4-subr0030	1.500	1.143
+car	gt4-suzk0009	1.778	1.600
+car	gt4-toyt0076	2.824	2.182
+car	gt4-vw--0004	3.429	2.286
+course	gt1-2p-autumn	10.1
+course	gt1-2p-circuit	6.5
+course	gt1-2p-highway	6.5
+course	gt1-2p-mini	6.1
+course	gt1-2p-mountain	13.2
+course	gt1-2p-outbahn	5.7
+course	gt1-2p-short	8.5
+course	gt1-2p-shortway	6.0
+course	gt1-2p-test-in2	13.8
+course	gt1-arcade-autumn	10.1
+course	gt1-arcade-circuit	6.5
+course	gt1-arcade-highway	6.5
+course	gt1-arcade-mini	6.1
+course	gt1-arcade-mountain	13.2
+course	gt1-arcade-outbahn	5.7
+course	gt1-arcade-rev-outbahn	6.8
+course	gt1-arcade-short	8.5
+course	gt1-arcade-shortway	6.0
+course	gt1-arcade-test-in2	13.8
+course	gt1-autumn	10.1
+course	gt1-autumn-license	7.7
+course	gt1-circuit	6.5
+course	gt1-df-lisence	13.8
+course	gt1-df-lisence-2	13.8
+course	gt1-df-lisence-3	14.9
+course	gt1-end	2.8
+course	gt1-gv1-license	5.4
+course	gt1-gv2-license	4.4
+course	gt1-gv3-license	6.5
+course	gt1-hifi-highway	6.5
+course	gt1-hifi-outbahn	5.5
+course	gt1-hifi-shortway	6.0
+course	gt1-highway	6.5
+course	gt1-maxspeed	2.4
+course	gt1-mini	6.1
+course	gt1-mountain	13.2
+course	gt1-outbahn	5.7
+course	gt1-rev-autumn	11.8
+course	gt1-rev-circuit	6.2
+course	gt1-rev-highway	8.2
+course	gt1-rev-mini	11.8
+course	gt1-rev-mountain	13.5
+course	gt1-rev-outbahn	6.8
+course	gt1-rev-short	8.5
+course	gt1-rev-shortway	5.5
+course	gt1-rev-test-in2	12.0
+course	gt1-rogotest	7.3
+course	gt1-short	8.5
+course	gt1-shortway	6.0
+course	gt1-special-stage-city	6.8
+course	gt1-speed	2.4
+course	gt1-test-in2	13.8
+course	gt1-tmt-lisence	13.1
+course	gt2-autumn	9.6
+course	gt2-circuit	6.5
+course	gt2-grindel	12.3
+course	gt2-highway	6.3
+course	gt2-l_mid1	16.9
+course	gt2-l_mid2	52.0
+course	gt2-l_pikes_climb	15.1
+course	gt2-l_pikes_down	39.0
+course	gt2-l_plam	6.9
+course	gt2-l_screw	27.3
+course	gt2-l_tahiti_dirt	23.0
+course	gt2-laguna	14.5
+course	gt2-lic_seattle	10.4
+course	gt2-license_roma	4.9
+course	gt2-mountain	12.9
+course	gt2-new_parmas	9.0
+course	gt2-new_parmas_rev	7.6
+course	gt2-nn_dirt_2	10.1
+course	gt2-nn_dirt_2_rev	10.8
+course	gt2-nn_dirt_3	10.3
+course	gt2-no_name_dirt	18.5
+course	gt2-no_name_dirt_rev	13.0
+course	gt2-parma	11.9
+course	gt2-parma_rev	14.0
+course	gt2-pikes	16.7
+course	gt2-pikes_rev	372.0
+course	gt2-rev_autumn	11.3
+course	gt2-rev_circuit	6.2
+course	gt2-rev_mountain	12.8
+course	gt2-rev_roma	4.7
+course	gt2-rev_roma_night	12.8
+course	gt2-rev_short	8.2
+course	gt2-rev_sprint2	4.6
+course	gt2-rev_test_in2	11.7
+course	gt2-reverse	9.5
+course	gt2-rhighway	7.6
+course	gt2-roma	5.0
+course	gt2-roma_night	9.4
+course	gt2-roma_short	4.3
+course	gt2-rshortway	5.0
+course	gt2-seatt_s	10.6
+course	gt2-seatt_s_r	6.5
+course	gt2-seattle	12.6
+course	gt2-seattle_r	9.7
+course	gt2-short	8.2
+course	gt2-shortway	6.0
+course	gt2-smtn_license1	10.8
+course	gt2-smtn_license2	43.1
+course	gt2-spl1	15.3
+course	gt2-spl2	15.4
+course	gt2-spl3	9.2
+course	gt2-sprint2	9.1
+course	gt2-tahiti_d_new	10.5
+course	gt2-tahiti_d_new_rev	7.6
+course	gt2-tahiti_t	11.5
+course	gt2-tahiti_t_rev	9.5
+course	gt2-tahiti_test7	21.6
+course	gt2-test_20	7.7
+course	gt2-test_hs1	18.4
+course	gt2-test_in2	12.7
+course	gt2-test_j1	5.5
+course	gt2-test_ko	13.7
+course	gt2-test_ko_brind	14.0
+course	gt2-test_l2	4.2
+course	gt2-test_s1	17.4
+course	gt2-test_ul1	45.0
+course	gt2-test_ur1	8.2
+course	gt2-test_w1	17.9
+course	gt2-test_w2	13.5
+course	gt2-test_z	13.8
+course	gt3-akasaka	6.4
+course	gt3-apricot	9.5
+course	gt3-deepforest	13.8
+course	gt3-grandvalley	6.4
+course	gt3-l-akasaka1	6.4
+course	gt3-l-akasaka2	6.4
+course	gt3-l-apricot1	9.3
+course	gt3-l-apricot2	9.5
+course	gt3-l-deepforest1	13.8
+course	gt3-l-deepforest1a	13.8
+course	gt3-l-deepforest1b	13.8
+course	gt3-l-deepforest2	13.8
+course	gt3-l-deepforest2a	13.8
+course	gt3-l-deepforest2b	13.8
+course	gt3-l-grandvalley1	6.5
+course	gt3-l-grandvalley2	6.5
+course	gt3-l-grandvalley2a	6.5
+course	gt3-l-grandvalley2b	6.5
+course	gt3-l-grandvalley3	6.5
+course	gt3-l-laguna1	15.0
+course	gt3-l-laguna2	15.0
+course	gt3-l-midfield1	12.7
+course	gt3-l-midfield2	12.9
+course	gt3-l-midfield3	12.7
+course	gt3-l-rome1	5.1
+course	gt3-l-seattle1	14.1
+course	gt3-l-seattle2	14.1
+course	gt3-l-seattle3	14.1
+course	gt3-l-slalom80r1	5.9
+course	gt3-l-slalom80r2	5.2
+course	gt3-l-slalom80r3	5.9
+course	gt3-l-slalom80r4	5.9
+course	gt3-l-smtnorth1	18.8
+course	gt3-l-smtsouth1	13.8
+course	gt3-l-smtsouth2	13.8
+course	gt3-l-tahitidirt1	11.2
+course	gt3-l-tahitidirt2	11.2
+course	gt3-l-tahitimaze1	21.8
+course	gt3-l-tahitimaze2	8.3
+course	gt3-l-trialmt1	13.2
+course	gt3-l-trialmt2	13.2
+course	gt3-laguna	15.1
+course	gt3-midfield	12.7
+course	gt3-montecarlo	9.4
+course	gt3-r-akasaka	5.8
+course	gt3-r-apricot	7.8
+course	gt3-r-deepforest	11.1
+course	gt3-r-grandvalley	6.2
+course	gt3-r-midfield	13.9
+course	gt3-r-rome	4.7
+course	gt3-r-route11	6.1
+course	gt3-r-route5	8.2
+course	gt3-r-route5-dry	8.1
+course	gt3-r-seattle	10.2
+course	gt3-r-slalom80r	5.8
+course	gt3-r-smtnorth	12.8
+course	gt3-r-smtsouth	12.6
+course	gt3-r-tahitidirt	7.8
+course	gt3-r-tahitimaze	8.7
+course	gt3-r-trialmt	13.6
+course	gt3-rome	5.1
+course	gt3-route11	5.6
+course	gt3-route5	6.6
+course	gt3-route5-dry	6.6
+course	gt3-seattle	14.1
+course	gt3-slalom80r	5.9
+course	gt3-smtnorth	18.8
+course	gt3-smtsouth	14.0
+course	gt3-tahitidirt	11.8
+course	gt3-tahitimaze	21.8
+course	gt3-trialmt	13.2
+course	gt4-akasaka	6.3
+course	gt4-apricot	9.4
+course	gt4-assisi	18.4
+course	gt4-autumn	9.9
+course	gt4-capri	17.8
+course	gt4-deepforest	13.7
+course	gt4-fisco	7.0
+course	gt4-fisco-old	7.0
+course	gt4-grandcanyon	12.8
+course	gt4-grandvalley	5.3
+course	gt4-grandvalley-east	8.2
+course	gt4-highspeedring	2.3
+course	gt4-hongkong	3.1
+course	gt4-infineon	15.6
+course	gt4-infineon-nascar	15.6
+course	gt4-kashiwa	4.2
+course	gt4-laguna	12.3
+course	gt4-lasvegas	12.0
+course	gt4-midfield	12.7
+course	gt4-mini	7.6
+course	gt4-montecarlo	9.4
+course	gt4-motegi	5.3
+course	gt4-motegi-east	5.4
+course	gt4-motegi-west	2.5
+course	gt4-new-fisco	8.2
+course	gt4-new-fisco-gt	7.9
+course	gt4-nurburgring	14.3
+course	gt4-nursnow	13.6
+course	gt4-paris-rally	3.5
+course	gt4-r-akasaka	5.8
+course	gt4-r-apricot	7.9
+course	gt4-r-assisi	20.2
+course	gt4-r-autumn	11.7
+course	gt4-r-capri	19.5
+course	gt4-r-deepforest	11.2
+course	gt4-r-grandcanyon	13.5
+course	gt4-r-grandvalley	7.1
+course	gt4-r-grandvalley-east	9.2
+course	gt4-r-highspeedring	2.7
+course	gt4-r-hongkong	2.8
+course	gt4-r-kashiwa	7.1
+course	gt4-r-midfield	13.9
+course	gt4-r-mini	11.7
+course	gt4-r-nursnow	8.8
+course	gt4-r-paris-rally	2.9
+course	gt4-r-route5	8.2
+course	gt4-r-route5-club	5.3
+course	gt4-r-seattle	10.1
+course	gt4-r-smtsouth	11.8
+course	gt4-r-tahiti-maze	11.3
+course	gt4-r-trialmt	13.6
+course	gt4-r-yosemite	14.7
+course	gt4-r-yosemite-dirt	10.8
+course	gt4-r-yosemite-dirt-short	10.6
+course	gt4-route5	6.5
+course	gt4-route5-club	4.8
+course	gt4-sarthe	5.7
+course	gt4-sarthe-old	5.7
+course	gt4-sarthe-old24	5.7
+course	gt4-sarthe24	5.7
+course	gt4-seattle	14.1
+course	gt4-smtsouth	12.3
+course	gt4-ss-louisburg	6.5
+course	gt4-ss-sagano	2.3
+course	gt4-ss-snow	5.6
+course	gt4-suzuka	7.7
+course	gt4-suzuka-east	7.5
+course	gt4-suzuka-west	5.0
+course	gt4-tahiti-maze	20.8
+course	gt4-trialmt	13.1
+course	gt4-tsukuba	3.8
+course	gt4-tsukuba-wet	3.8
+course	gt4-yosemite	19.5
+course	gt4-yosemite-dirt	13.4
+course	gt4-yosemite-dirt-short	13.4

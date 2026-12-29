@@ -1,0 +1,27 @@
+{
+ "title": "gt4",
+ "name": "DinfHeader",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/DinfHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'DINF'",
+   "evidence": "gt4-decomp DisabledInfo::searchInfo 0x447DD0 (name only); census",
+   "path": "title.gt4.misc.dinf_header.magic"
+  },
+  {
+   "name": "count",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "disabled car entries (0 on this disc: no entry layout to type)",
+   "evidence": "census",
+   "path": "title.gt4.misc.dinf_header.count"
+  }
+ ],
+ "note": "specdb/GT4_US2560/DISABLED_CAR"
+}

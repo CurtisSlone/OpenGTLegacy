@@ -1,0 +1,78 @@
+{
+ "title": "gt3",
+ "name": "Gt3GtfxHeader",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3GtfxHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"GTFX\"",
+   "unit": "",
+   "evidence": "",
+   "path": "title.course.gtfx_header.tag",
+   "len": 4
+  },
+  {
+   "name": "base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation base (0)",
+   "unit": "",
+   "evidence": "gt3-decomp T195 FlareSourceData::relocate 0x0019AB38",
+   "path": "title.course.gtfx_header.base"
+  },
+  {
+   "name": "w08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-decomp FlareSourceData.unk_08[8]: no access (P4)",
+   "path": ""
+  },
+  {
+   "name": "size",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "bytes",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.gtfx_header.size"
+  },
+  {
+   "name": "has_table",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "gt3-format blocks.rs (Rev course.md, facts only), checked on all 80 EU courses (COURSE-FORMAT 16.2)",
+   "path": "title.course.gtfx_header.has_table"
+  },
+  {
+   "name": "table",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "list table offset (from the GTFX header)",
+   "unit": "bytes",
+   "evidence": "course_submit_flares",
+   "path": "title.course.gtfx_header.table",
+   "link": {
+    "to": "Gt3GtfxListTable",
+    "at": true,
+    "from": "self",
+    "none": [
+     0
+    ],
+    "base": "title.course.gtfx.lists"
+   }
+  }
+ ]
+}

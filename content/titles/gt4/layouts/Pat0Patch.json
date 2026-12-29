@@ -1,0 +1,26 @@
+{
+ "title": "gt4",
+ "name": "Pat0Patch",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/Pat0Patch",
+ "fields": [
+  {
+   "name": "target",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "byte offset in the body model set written by the patch",
+   "evidence": "legacy CAR-FORMAT.md 5 (paints render)",
+   "path": "title.gt4.car.pat0_patch.target"
+  },
+  {
+   "name": "bytes",
+   "at": 4,
+   "ty": "u32",
+   "status": "p",
+   "role": "patch length; the bytes follow",
+   "evidence": "legacy CAR-FORMAT.md 5",
+   "path": "title.gt4.car.pat0_patch.bytes"
+  }
+ ]
+}

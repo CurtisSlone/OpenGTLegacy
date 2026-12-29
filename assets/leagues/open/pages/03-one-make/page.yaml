@@ -1,0 +1,5 @@
+version: 1
+name: "One-Make"
+values:
+  pays: [2000, 1200, 800, 500, 400, 300]
+  title_bonus: 7000

@@ -1,0 +1,126 @@
+{
+ "title": "gt2",
+ "name": "TexStatusIndex",
+ "size": 48,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexStatusIndex",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]) never reads +0 (the buffer's other users load other files)",
+   "role": "TIM count (11)"
+  },
+  {
+   "name": "offset0",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim0 = file + offset0",
+   "role": "HUD TIM byte offset",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset0"
+  },
+  {
+   "name": "offset1",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim = file + offset[k], k - 1 = 8002BD30 redline class (thresholds D_8002F814: 6, 7, 8, 9, 10, 11, 12, 14, 16, 18 thousand rpm)",
+   "role": "tachometer face TIM for redline class 0",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset1"
+  },
+  {
+   "name": "offset2",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim = file + offset[k], k - 1 = 8002BD30 redline class (thresholds D_8002F814: 6, 7, 8, 9, 10, 11, 12, 14, 16, 18 thousand rpm)",
+   "role": "tachometer face TIM for redline class 1",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset2"
+  },
+  {
+   "name": "offset3",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim = file + offset[k], k - 1 = 8002BD30 redline class (thresholds D_8002F814: 6, 7, 8, 9, 10, 11, 12, 14, 16, 18 thousand rpm)",
+   "role": "tachometer face TIM for redline class 2",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset3"
+  },
+  {
+   "name": "offset4",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim = file + offset[k], k - 1 = 8002BD30 redline class (thresholds D_8002F814: 6, 7, 8, 9, 10, 11, 12, 14, 16, 18 thousand rpm)",
+   "role": "tachometer face TIM for redline class 3",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset4"
+  },
+  {
+   "name": "offset5",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim = file + offset[k], k - 1 = 8002BD30 redline class (thresholds D_8002F814: 6, 7, 8, 9, 10, 11, 12, 14, 16, 18 thousand rpm)",
+   "role": "tachometer face TIM for redline class 4",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset5"
+  },
+  {
+   "name": "offset6",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim = file + offset[k], k - 1 = 8002BD30 redline class (thresholds D_8002F814: 6, 7, 8, 9, 10, 11, 12, 14, 16, 18 thousand rpm)",
+   "role": "tachometer face TIM for redline class 5",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset6"
+  },
+  {
+   "name": "offset7",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim = file + offset[k], k - 1 = 8002BD30 redline class (thresholds D_8002F814: 6, 7, 8, 9, 10, 11, 12, 14, 16, 18 thousand rpm)",
+   "role": "tachometer face TIM for redline class 6",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset7"
+  },
+  {
+   "name": "offset8",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim = file + offset[k], k - 1 = 8002BD30 redline class (thresholds D_8002F814: 6, 7, 8, 9, 10, 11, 12, 14, 16, 18 thousand rpm)",
+   "role": "tachometer face TIM for redline class 7",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset8"
+  },
+  {
+   "name": "offset9",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim = file + offset[k], k - 1 = 8002BD30 redline class (thresholds D_8002F814: 6, 7, 8, 9, 10, 11, 12, 14, 16, 18 thousand rpm)",
+   "role": "tachometer face TIM for redline class 8",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset9"
+  },
+  {
+   "name": "offset10",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl0 8002E33C (slot 31 into D_8018E8F0, once per race: p0[743]): tim = file + offset[k], k - 1 = 8002BD30 redline class (thresholds D_8002F814: 6, 7, 8, 9, 10, 11, 12, 14, 16, 18 thousand rpm)",
+   "role": "tachometer face TIM for redline class 9",
+   "unit": "bytes",
+   "path": "title.texture.tex_status_index.offset10"
+  }
+ ]
+}

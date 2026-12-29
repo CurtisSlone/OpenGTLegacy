@@ -1,0 +1,152 @@
+{
+ "title": "gt1",
+ "name": "GameFontClut",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt1/samples/GameFontClut",
+ "fields": [
+  {
+   "name": "color_00",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 0: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_00"
+  },
+  {
+   "name": "color_01",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 1: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_01"
+  },
+  {
+   "name": "color_02",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 2: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_02"
+  },
+  {
+   "name": "color_03",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 3: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_03"
+  },
+  {
+   "name": "color_04",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 4: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_04"
+  },
+  {
+   "name": "color_05",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 5: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_05"
+  },
+  {
+   "name": "color_06",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 6: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_06"
+  },
+  {
+   "name": "color_07",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 7: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_07"
+  },
+  {
+   "name": "color_08",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 8: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_08"
+  },
+  {
+   "name": "color_09",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 9: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_09"
+  },
+  {
+   "name": "color_10",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 10: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_10"
+  },
+  {
+   "name": "color_11",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 11: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_11"
+  },
+  {
+   "name": "color_12",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 12: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_12"
+  },
+  {
+   "name": "color_13",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 13: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_13"
+  },
+  {
+   "name": "color_14",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 14: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_14"
+  },
+  {
+   "name": "color_15",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 800788F4 sets the CLUT word to the image top-left; 8006C770 adds 0x40 (one VRAM row) per font size 0..3 (cell 6 / 8 / 12 / 24)",
+   "role": "CLUT color 15: PS1 15-bit BGR + STP bit",
+   "path": "title.font.game_font_clut.color_15"
+  }
+ ]
+}

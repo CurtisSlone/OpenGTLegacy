@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "ZeroPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt4/samples/ZeroPad",
+ "fields": [
+  {
+   "name": "zero",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "zero padding between records (alignment)",
+   "evidence": "census: the walker claims only all-zero runs"
+  }
+ ],
+ "note": "padding of the pass-8 record files (replays, text tables, pit scenes, small files)"
+}

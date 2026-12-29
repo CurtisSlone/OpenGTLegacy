@@ -1,0 +1,88 @@
+{
+ "title": "gt1",
+ "name": "AiHead",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt1/samples/AiHead",
+ "fields": [
+  {
+   "name": "size",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): while +0 > 0 the line offsets are relocated (800538CC), then +0 is negated (80053A5C): a relocated-once guard; the value is the block size in bytes",
+   "role": "block bytes (relocate guard)"
+  },
+  {
+   "name": "lines",
+   "at": 4,
+   "ty": "i32",
+   "status": "unread",
+   "evidence": "the AI code loops over 7 lines with a constant (80053A38 slti 7); every load from 800BF54C takes +0 or +8..+0x20; 7 on all",
+   "role": "line slots (not read)"
+  },
+  {
+   "name": "line_0",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): offset from the block start, relocated to an address; 0 = no line; AI readers 80053B5C.. take +8..+0x20",
+   "role": "line 0 offset"
+  },
+  {
+   "name": "line_1",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): offset from the block start, relocated to an address; 0 = no line; AI readers 80053B5C.. take +8..+0x20",
+   "role": "line 1 offset"
+  },
+  {
+   "name": "line_2",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): offset from the block start, relocated to an address; 0 = no line; AI readers 80053B5C.. take +8..+0x20",
+   "role": "line 2 offset"
+  },
+  {
+   "name": "line_3",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): offset from the block start, relocated to an address; 0 = no line; AI readers 80053B5C.. take +8..+0x20",
+   "role": "line 3 offset"
+  },
+  {
+   "name": "line_4",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): offset from the block start, relocated to an address; 0 = no line; AI readers 80053B5C.. take +8..+0x20",
+   "role": "line 4 offset"
+  },
+  {
+   "name": "line_5",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): offset from the block start, relocated to an address; 0 = no line; AI readers 80053B5C.. take +8..+0x20",
+   "role": "line 5 offset"
+  },
+  {
+   "name": "line_6",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "AI init 80053860 (the resolver's last return, kept at 800BF54C): offset from the block start, relocated to an address; 0 = no line; AI readers 80053B5C.. take +8..+0x20",
+   "role": "line 6 offset"
+  },
+  {
+   "name": "w24",
+   "at": 36,
+   "ty": "i32",
+   "status": "unread",
+   "evidence": "no load of +0x24 from 800BF54C; 0 on all (GT2 has the same zero word)",
+   "role": "unused"
+  }
+ ]
+}

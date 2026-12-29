@@ -1,0 +1,163 @@
+{
+ "title": "gt2",
+ "name": "TexWheelTim",
+ "size": 1216,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexWheelTim",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of TIM +0: resident 800614F8 loads /carwheel/<key>.tim; 800677F8(tim, slot, clut) uploads it (race ovl0 80028D88 with clut 0; menus ovl4 8001AC20, 8001AEF8, ovl2 80015DB8 with clut 1)",
+   "role": "TIM id (0x10 in every file)"
+  },
+  {
+   "name": "pmode",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 0-2 (8007BB2C, 8007BB68 and the custom loaders test bit 3 only; the header never reaches the GPU): resident 800614F8 loads /carwheel/<key>.tim; 800677F8(tim, slot, clut) uploads it (race ovl0 80028D88 with clut 0; menus ovl4 8001AC20, 8001AEF8, ovl2 80015DB8 with clut 1)",
+   "role": "TIM pixel mode",
+   "bits": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "has_clut",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 800614F8 loads /carwheel/<key>.tim; 800677F8(tim, slot, clut) uploads it (race ovl0 80028D88 with clut 0; menus ovl4 8001AC20, 8001AEF8, ovl2 80015DB8 with clut 1); 8007BB68 and 8007BB2C test bit 3",
+   "role": "TIM flag: a CLUT block follows the header",
+   "bits": [
+    3,
+    1
+   ],
+   "path": "title.texture.tex_wheel_tim.has_clut"
+  },
+  {
+   "name": "flags_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 4-31: resident 800614F8 loads /carwheel/<key>.tim; 800677F8(tim, slot, clut) uploads it (race ovl0 80028D88 with clut 0; menus ovl4 8001AC20, 8001AEF8, ovl2 80015DB8 with clut 1)",
+   "role": "TIM flags, unused bits",
+   "bits": [
+    4,
+    28
+   ]
+  },
+  {
+   "name": "len",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "800677F8 reads +8 to place the image block; 8007BB68 skips the CLUT by it",
+   "role": "CLUT block length in bytes (header + data)",
+   "unit": "bytes",
+   "path": "title.texture.tex_wheel_tim.len"
+  },
+  {
+   "name": "x",
+   "at": 12,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overwritten by 800677F8 before the upload: x = (slot & 15) << 6, y = (slot << 4 & 256) + 224 (CLUT) / + 0 (image)",
+   "role": "CLUT VRAM x"
+  },
+  {
+   "name": "y",
+   "at": 14,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overwritten by 800677F8 before the upload: x = (slot & 15) << 6, y = (slot << 4 & 256) + 224 (CLUT) / + 0 (image)",
+   "role": "CLUT VRAM y"
+  },
+  {
+   "name": "w",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "menus: 8007BB2C -> 8007BAE4 LoadImage uses the block w, h (rule 2)",
+   "role": "CLUT width",
+   "unit": "16-bit VRAM words",
+   "path": "title.texture.tex_wheel_tim.w"
+  },
+  {
+   "name": "h",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as w",
+   "role": "CLUT height",
+   "unit": "lines",
+   "path": "title.texture.tex_wheel_tim.h"
+  },
+  {
+   "name": "colors",
+   "at": 20,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "race: copied by 80028D88 (8008CEF0, 32 bytes) into the car CLUT, shaded and uploaded (80067870 / 80067734); color 0 is the tread color (8006146C, +20); menus: uploaded by 8007BB2C",
+   "role": "wheel CLUT: 16 colors",
+   "len": 32,
+   "path": "title.texture.tex_wheel_tim.colors"
+  },
+  {
+   "name": "img_len",
+   "at": 52,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "8007BB68 return value discarded by 800677F8",
+   "role": "image block length in bytes (header + data)"
+  },
+  {
+   "name": "img_x",
+   "at": 56,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overwritten by 800677F8 before the upload: x = (slot & 15) << 6, y = (slot << 4 & 256) + 224 (CLUT) / + 0 (image)",
+   "role": "image VRAM x"
+  },
+  {
+   "name": "img_y",
+   "at": 58,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "overwritten by 800677F8 before the upload: x = (slot & 15) << 6, y = (slot << 4 & 256) + 224 (CLUT) / + 0 (image)",
+   "role": "image VRAM y"
+  },
+  {
+   "name": "img_w",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007BB68 -> 8007BAE4 LoadImage uses the block w, h (rule 2)",
+   "role": "image width",
+   "unit": "16-bit VRAM words",
+   "path": "title.texture.tex_wheel_tim.img_w"
+  },
+  {
+   "name": "img_h",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as w",
+   "role": "image height",
+   "unit": "lines",
+   "path": "title.texture.tex_wheel_tim.img_h"
+  },
+  {
+   "name": "pixels",
+   "at": 64,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "8007BAE4 LoadImage, 12 x 48 words (rule 2)",
+   "role": "wheel, 4-bit pixels (48 x 48)",
+   "len": 1152,
+   "path": "title.texture.tex_wheel_tim.pixels"
+  }
+ ]
+}

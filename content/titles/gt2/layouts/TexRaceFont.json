@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "TexRaceFont",
+ "size": 65536,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexRaceFont",
+ "fields": [
+  {
+   "name": "pixels",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "resident 8007DF30 streams slot 175 (8007CEEC); 8007DE38 LoadImage per 512-byte sector to the rect in D_801C8F60+4 (rule 2)",
+   "role": "race font image (raw VRAM block)",
+   "len": 65536,
+   "path": "title.texture.tex_race_font.pixels"
+  }
+ ]
+}

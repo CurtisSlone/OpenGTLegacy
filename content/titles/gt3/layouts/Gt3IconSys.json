@@ -1,0 +1,554 @@
+{
+ "title": "gt3",
+ "name": "Gt3IconSys",
+ "size": 964,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3IconSys",
+ "fields": [
+  {
+   "name": "head",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "\"PS2D\"",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.head",
+   "len": 4
+  },
+  {
+   "name": "reserv1",
+   "at": 4,
+   "ty": "u16",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": ""
+  },
+  {
+   "name": "offs_lf",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "byte offset of the title's second line (set by writeIconSys)",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.offs_lf"
+  },
+  {
+   "name": "reserv2",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": ""
+  },
+  {
+   "name": "trans_rate",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "background transparency (0x80)",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.trans_rate"
+  },
+  {
+   "name": "bg0_r",
+   "at": 16,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 0 r",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg0_r"
+  },
+  {
+   "name": "bg0_g",
+   "at": 20,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 0 g",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg0_g"
+  },
+  {
+   "name": "bg0_b",
+   "at": 24,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 0 b",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg0_b"
+  },
+  {
+   "name": "bg0_pad",
+   "at": 28,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 0 pad",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg0_pad"
+  },
+  {
+   "name": "bg1_r",
+   "at": 32,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 1 r",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg1_r"
+  },
+  {
+   "name": "bg1_g",
+   "at": 36,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 1 g",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg1_g"
+  },
+  {
+   "name": "bg1_b",
+   "at": 40,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 1 b",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg1_b"
+  },
+  {
+   "name": "bg1_pad",
+   "at": 44,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 1 pad",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg1_pad"
+  },
+  {
+   "name": "bg2_r",
+   "at": 48,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 2 r",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg2_r"
+  },
+  {
+   "name": "bg2_g",
+   "at": 52,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 2 g",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg2_g"
+  },
+  {
+   "name": "bg2_b",
+   "at": 56,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 2 b",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg2_b"
+  },
+  {
+   "name": "bg2_pad",
+   "at": 60,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 2 pad",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg2_pad"
+  },
+  {
+   "name": "bg3_r",
+   "at": 64,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 3 r",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg3_r"
+  },
+  {
+   "name": "bg3_g",
+   "at": 68,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 3 g",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg3_g"
+  },
+  {
+   "name": "bg3_b",
+   "at": 72,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 3 b",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg3_b"
+  },
+  {
+   "name": "bg3_pad",
+   "at": 76,
+   "ty": "i32",
+   "status": "decoded",
+   "role": "background corner 3 pad",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.bg3_pad"
+  },
+  {
+   "name": "light0_dir_0",
+   "at": 80,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 0 direction lane 0",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light0_dir_0"
+  },
+  {
+   "name": "light0_dir_1",
+   "at": 84,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 0 direction lane 1",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light0_dir_1"
+  },
+  {
+   "name": "light0_dir_2",
+   "at": 88,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 0 direction lane 2",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light0_dir_2"
+  },
+  {
+   "name": "light0_dir_3",
+   "at": 92,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 0 direction lane 3",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light0_dir_3"
+  },
+  {
+   "name": "light1_dir_0",
+   "at": 96,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 1 direction lane 0",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light1_dir_0"
+  },
+  {
+   "name": "light1_dir_1",
+   "at": 100,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 1 direction lane 1",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light1_dir_1"
+  },
+  {
+   "name": "light1_dir_2",
+   "at": 104,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 1 direction lane 2",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light1_dir_2"
+  },
+  {
+   "name": "light1_dir_3",
+   "at": 108,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 1 direction lane 3",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light1_dir_3"
+  },
+  {
+   "name": "light2_dir_0",
+   "at": 112,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 2 direction lane 0",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light2_dir_0"
+  },
+  {
+   "name": "light2_dir_1",
+   "at": 116,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 2 direction lane 1",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light2_dir_1"
+  },
+  {
+   "name": "light2_dir_2",
+   "at": 120,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 2 direction lane 2",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light2_dir_2"
+  },
+  {
+   "name": "light2_dir_3",
+   "at": 124,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 2 direction lane 3",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light2_dir_3"
+  },
+  {
+   "name": "light0_color_0",
+   "at": 128,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 0 color lane 0",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light0_color_0"
+  },
+  {
+   "name": "light0_color_1",
+   "at": 132,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 0 color lane 1",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light0_color_1"
+  },
+  {
+   "name": "light0_color_2",
+   "at": 136,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 0 color lane 2",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light0_color_2"
+  },
+  {
+   "name": "light0_color_3",
+   "at": 140,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 0 color lane 3",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light0_color_3"
+  },
+  {
+   "name": "light1_color_0",
+   "at": 144,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 1 color lane 0",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light1_color_0"
+  },
+  {
+   "name": "light1_color_1",
+   "at": 148,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 1 color lane 1",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light1_color_1"
+  },
+  {
+   "name": "light1_color_2",
+   "at": 152,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 1 color lane 2",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light1_color_2"
+  },
+  {
+   "name": "light1_color_3",
+   "at": 156,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 1 color lane 3",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light1_color_3"
+  },
+  {
+   "name": "light2_color_0",
+   "at": 160,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 2 color lane 0",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light2_color_0"
+  },
+  {
+   "name": "light2_color_1",
+   "at": 164,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 2 color lane 1",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light2_color_1"
+  },
+  {
+   "name": "light2_color_2",
+   "at": 168,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 2 color lane 2",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light2_color_2"
+  },
+  {
+   "name": "light2_color_3",
+   "at": 172,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "light 2 color lane 3",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.light2_color_3"
+  },
+  {
+   "name": "ambient_0",
+   "at": 176,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "ambient lane 0",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.ambient_0"
+  },
+  {
+   "name": "ambient_1",
+   "at": 180,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "ambient lane 1",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.ambient_1"
+  },
+  {
+   "name": "ambient_2",
+   "at": 184,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "ambient lane 2",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.ambient_2"
+  },
+  {
+   "name": "ambient_3",
+   "at": 188,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "ambient lane 3",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.ambient_3"
+  },
+  {
+   "name": "title",
+   "at": 192,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "title (zero: writeIconSys fills it)",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "",
+   "len": 68
+  },
+  {
+   "name": "icon_view",
+   "at": 260,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "list icon file name (zero here: filled by the save code)",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.icon_view",
+   "len": 64
+  },
+  {
+   "name": "icon_copy",
+   "at": 324,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "copy icon file name",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.icon_copy",
+   "len": 64
+  },
+  {
+   "name": "icon_delete",
+   "at": 388,
+   "ty": "bytes",
+   "status": "decoded",
+   "role": "delete icon file name",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "title.memory_card.icon_sys.icon_delete",
+   "len": 64
+  },
+  {
+   "name": "reserve3",
+   "at": 452,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "Reserve3 (zero; T108 keeps only 0x1C4 bytes)",
+   "unit": "",
+   "evidence": "gt3-decomp T108 MemorycardIconSys (sceMcIconSys) / MemorycardPS2File::writeIconSys 0x00143B50 (template menu/icon/icon.sys); PS2 memory card icon.sys",
+   "path": "",
+   "len": 512
+  }
+ ]
+}

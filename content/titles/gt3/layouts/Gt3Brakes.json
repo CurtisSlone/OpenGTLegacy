@@ -1,0 +1,85 @@
+{
+ "title": "gt3",
+ "name": "Gt3Brakes",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3Brakes",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "row id (label hash)",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.brakes.id"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "the car this row belongs to",
+   "unit": "",
+   "evidence": "CarEquipments::findPart 0x00233F98 matches it",
+   "path": "title.paramdb.brakes.car"
+  },
+  {
+   "name": "stage",
+   "at": 16,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage: 0 stock, 1.. upgrades",
+   "unit": "",
+   "evidence": "findPart compares +0x10 with the shop stage",
+   "path": "title.paramdb.brakes.stage"
+  },
+  {
+   "name": "torque_front",
+   "at": 17,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "brake torque per front wheel",
+   "unit": "N.m",
+   "evidence": "CarDynamics_init: raw x 10 x 9.8; car_brake_torques applies it per wheel (GT3.md 1.7)",
+   "path": ".brakes.torque_nm.0",
+   "scale": 98.0
+  },
+  {
+   "name": "torque_rear",
+   "at": 18,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "brake torque per rear wheel",
+   "unit": "N.m",
+   "evidence": "as front",
+   "path": ".brakes.torque_nm.1",
+   "scale": 98.0
+  },
+  {
+   "name": "handbrake",
+   "at": 19,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "handbrake torque added to each rear wheel",
+   "unit": "N.m",
+   "evidence": "car_brake_torques (T296): rear wheels only",
+   "path": ".brakes.handbrake_nm",
+   "scale": 98.0
+  },
+  {
+   "name": "price",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shop price",
+   "unit": "credits",
+   "evidence": "CarInformation price reader (T483); both",
+   "path": "title.paramdb.brakes.price"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t00"
+ ]
+}

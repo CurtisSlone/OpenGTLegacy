@@ -1,0 +1,350 @@
+{
+ "title": "gt4",
+ "name": "MdlsHeader",
+ "size": 128,
+ "samples": "$GTL_SAMPLES/gt4/samples/MdlsHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "MDLS",
+   "evidence": "00454580",
+   "path": "title.gt4.model.mdls_header.magic"
+  },
+  {
+   "name": "reloc_offset",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "relocation stream offset",
+   "evidence": "0057A128 (RelocatorBase) via 00454410 (ModelSet2 relocation)",
+   "path": "title.gt4.model.mdls_header.reloc_offset"
+  },
+  {
+   "name": "reloc_bytes",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "relocation stream length (= size - reloc_offset on the census)",
+   "evidence": "census",
+   "path": "title.gt4.model.mdls_header.reloc_bytes"
+  },
+  {
+   "name": "zero_0c",
+   "at": 12,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every model set",
+   "evidence": "census (constant on every instance)",
+   "len": 4
+  },
+  {
+   "name": "size",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "model set bytes",
+   "evidence": "00454410 (ModelSet2 relocation)",
+   "path": "title.gt4.model.mdls_header.size"
+  },
+  {
+   "name": "open_14",
+   "at": 20,
+   "ty": "bytes",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "no reader identified in CORE.GT4 (see GT4.md)",
+   "len": 2
+  },
+  {
+   "name": "models",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "model count (records at +0x38)",
+   "evidence": "ModelSet2__render loops +0x16",
+   "path": "title.gt4.model.mdls_header.models"
+  },
+  {
+   "name": "shapes",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shape count (table at +0x3C)",
+   "evidence": "00454410 (ModelSet2 relocation)",
+   "path": "title.gt4.model.mdls_header.shapes"
+  },
+  {
+   "name": "open_1a",
+   "at": 26,
+   "ty": "bytes",
+   "status": "open",
+   "role": "not identified",
+   "evidence": "no reader identified in CORE.GT4 (see GT4.md)",
+   "len": 2
+  },
+  {
+   "name": "sets_per_list",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "texture sets per list",
+   "evidence": "00454410 (ModelSet2 relocation); ModelSet2__DMAsafe",
+   "path": "title.gt4.model.mdls_header.sets_per_list"
+  },
+  {
+   "name": "set_lists",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "texture set lists (table at +0x44)",
+   "evidence": "00454410 (ModelSet2 relocation); ModelSet2__DMAsafe",
+   "path": "title.gt4.model.mdls_header.set_lists"
+  },
+  {
+   "name": "count_20",
+   "at": 32,
+   "ty": "u16",
+   "status": "p",
+   "role": "count summed with +0x22 and +0x24 into a size ((a + b + c) x 4 + 32) when +0x36 holds none",
+   "evidence": "00454598 (lhu +0x20)",
+   "path": "title.gt4.model.mdls_header.count_20"
+  },
+  {
+   "name": "count_22",
+   "at": 34,
+   "ty": "u16",
+   "status": "p",
+   "role": "count summed with +0x20 and +0x24",
+   "evidence": "00454598 (lhu +0x22)",
+   "path": "title.gt4.model.mdls_header.count_22"
+  },
+  {
+   "name": "host_methods",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "host method count (entries at +0x4C)",
+   "evidence": "ModelSet2__evalHostMethod",
+   "path": "title.gt4.model.mdls_header.host_methods"
+  },
+  {
+   "name": "count_26",
+   "at": 38,
+   "ty": "u16",
+   "status": "p",
+   "role": "count of the 8-byte records at +0x50 (0 on every set)",
+   "evidence": "00454598 (lhu +0x26 loop over +0x50), 004549B0",
+   "path": "title.gt4.model.mdls_header.count_26"
+  },
+  {
+   "name": "count_28",
+   "at": 40,
+   "ty": "u16",
+   "status": "p",
+   "role": "count of the sorted table at +0x54 (searched by key)",
+   "evidence": "004549F0 (lhu +0x28, lw +0x54 -> 0x604620 search)",
+   "path": "title.gt4.model.mdls_header.count_28"
+  },
+  {
+   "name": "model_names",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "named model count (table at +0x58)",
+   "evidence": "ModelSet2__searchModelName",
+   "path": "title.gt4.model.mdls_header.model_names"
+  },
+  {
+   "name": "setup_flag",
+   "at": 44,
+   "ty": "u8",
+   "status": "p",
+   "role": "nonzero: begin calls 004551D0",
+   "evidence": "ModelSet2__begin",
+   "path": "title.gt4.model.mdls_header.setup_flag"
+  },
+  {
+   "name": "runtime_flag",
+   "at": 45,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "cleared at load",
+   "evidence": "00454410 (ModelSet2 relocation)",
+   "path": "title.gt4.model.mdls_header.runtime_flag"
+  },
+  {
+   "name": "count_2e",
+   "at": 46,
+   "ty": "u16",
+   "status": "p",
+   "role": "count of the sorted table at +0x48 (searched by key; 32 sets)",
+   "evidence": "00454970 (lhu +0x2E, lw +0x48 -> 0x6045A0 search)",
+   "path": "title.gt4.model.mdls_header.count_2e"
+  },
+  {
+   "name": "variables",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "named variable count (table at +0x64: {name, id}; DISK_FL ...)",
+   "evidence": "GT4Model__CarData__offsetBrake",
+   "path": "title.gt4.model.mdls_header.variables"
+  },
+  {
+   "name": "zero_32",
+   "at": 50,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every model set",
+   "evidence": "census (constant on every instance)",
+   "len": 4
+  },
+  {
+   "name": "size_cache",
+   "at": 54,
+   "ty": "i16",
+   "status": "p",
+   "role": "cached record size: used when > 0, else computed from +0x20..+0x24 (disc: -32 .. -88)",
+   "evidence": "00454598 (lh +0x36)",
+   "path": "title.gt4.model.mdls_header.size_cache"
+  },
+  {
+   "name": "model_table",
+   "at": 56,
+   "ty": "u32",
+   "status": "p",
+   "role": "model records offset (0x28 bytes each)",
+   "evidence": "legacy CAR-FORMAT.md 3",
+   "path": "title.gt4.model.mdls_header.model_table"
+  },
+  {
+   "name": "shape_table",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "shape offsets table",
+   "evidence": "00454410 (ModelSet2 relocation)",
+   "path": "title.gt4.model.mdls_header.shape_table"
+  },
+  {
+   "name": "materials",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "material offset; 0 = taken from the source at +0x60",
+   "evidence": "00454410 (ModelSet2 relocation)",
+   "path": "title.gt4.model.mdls_header.materials"
+  },
+  {
+   "name": "set_table",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "texture set list table",
+   "evidence": "00454410 (ModelSet2 relocation); ModelSet2__DMAsafe",
+   "path": "title.gt4.model.mdls_header.set_table"
+  },
+  {
+   "name": "table_48",
+   "at": 72,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the +0x2E table",
+   "evidence": "00454970 (lw +0x48)",
+   "path": "title.gt4.model.mdls_header.table_48"
+  },
+  {
+   "name": "host_method_table",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "host method entries {u32, u16, u16 slot}",
+   "evidence": "ModelSet2__evalHostMethod",
+   "path": "title.gt4.model.mdls_header.host_method_table"
+  },
+  {
+   "name": "table_50",
+   "at": 80,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the +0x26 records (0 on every set)",
+   "evidence": "00454598 (lw +0x50); census 0",
+   "path": "title.gt4.model.mdls_header.table_50"
+  },
+  {
+   "name": "table_54",
+   "at": 84,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the +0x28 table",
+   "evidence": "004549F0 (lw +0x54)",
+   "path": "title.gt4.model.mdls_header.table_54"
+  },
+  {
+   "name": "model_name_table",
+   "at": 88,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "model names {name, u32}",
+   "evidence": "ModelSet2__searchModelName",
+   "path": "title.gt4.model.mdls_header.model_name_table"
+  },
+  {
+   "name": "word_5c",
+   "at": 92,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset read next to the host methods",
+   "evidence": "00457278 0x4572D4, 00457300 0x457370 (lw +0x5C)",
+   "path": "title.gt4.model.mdls_header.word_5c"
+  },
+  {
+   "name": "source",
+   "at": 96,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "pointer whose word gives the materials when +0x40 is 0",
+   "evidence": "00454410 (ModelSet2 relocation)",
+   "path": "title.gt4.model.mdls_header.source"
+  },
+  {
+   "name": "variable_table",
+   "at": 100,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "variable names {name, id}",
+   "evidence": "GT4Model__CarData__offsetBrake",
+   "path": "title.gt4.model.mdls_header.variable_table"
+  },
+  {
+   "name": "list_68",
+   "at": 104,
+   "ty": "u32",
+   "status": "p",
+   "role": "head of a record list searched by id (word 0 bits 8..31)",
+   "evidence": "00454B08 (lw +0x68)",
+   "path": "title.gt4.model.mdls_header.list_68"
+  },
+  {
+   "name": "zero_6c",
+   "at": 108,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "0 on every model set",
+   "evidence": "census (constant on every instance)",
+   "len": 16
+  },
+  {
+   "name": "owner_slot",
+   "at": 124,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the word the loader sets to the model set (0x80 on every one)",
+   "evidence": "00454410 (ModelSet2 relocation)",
+   "path": "title.gt4.model.mdls_header.owner_slot"
+  }
+ ]
+}

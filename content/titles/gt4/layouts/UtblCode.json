@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "UtblCode",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt4/samples/UtblCode",
+ "fields": [
+  {
+   "name": "unicode",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "Unicode value (0 unmapped)",
+   "evidence": "GT3 Revisited text.md:56 (UTBL, jis2uni.dat)",
+   "path": "title.gt4.misc.utbl_code.unicode"
+  }
+ ]
+}

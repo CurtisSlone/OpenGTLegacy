@@ -1,0 +1,58 @@
+{
+ "title": "gt3",
+ "name": "Gt3BgmTrack",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3BgmTrack",
+ "fields": [
+  {
+   "name": "group",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the group name",
+   "unit": "bytes",
+   "evidence": "BgmTrack.group",
+   "path": "title.bgm.bgm_track.group"
+  },
+  {
+   "name": "name",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the file name (bgm/<name>)",
+   "unit": "bytes",
+   "evidence": "BgmTrack.name",
+   "path": "title.bgm.bgm_track.name"
+  },
+  {
+   "name": "title",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the song title",
+   "unit": "bytes",
+   "evidence": "BgmTrack.title (relocated; shown by the BGM menus)",
+   "path": "title.bgm.bgm_track.title"
+  },
+  {
+   "name": "artist",
+   "at": 12,
+   "ty": "u32",
+   "status": "p",
+   "role": "offset of the artist",
+   "unit": "bytes",
+   "evidence": "BgmTrack.artist",
+   "path": "title.bgm.bgm_track.artist"
+  },
+  {
+   "name": "markers",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the loop markers (0: none)",
+   "unit": "bytes",
+   "evidence": "BgmTrack.markers; bgm_markers_relocate",
+   "path": "title.bgm.bgm_track.markers"
+  }
+ ]
+}

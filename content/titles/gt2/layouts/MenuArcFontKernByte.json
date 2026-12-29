@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "MenuArcFontKernByte",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuArcFontKernByte",
+ "fields": [
+  {
+   "name": "cells",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "kerning table (font +4), read only by resident 8007DB88 (kept asm): value = bits at row * stride + column * width, width bits wide, subtracted from the advance; packed cells, row = left glyph class, column = right glyph class (which cells are reached depends on the strings drawn; up to 2 bits at the end of a row belong to no column)",
+   "role": "packed kerning cells",
+   "unit": "pixels per cell",
+   "path": "title.menu.menu_arc_font_kern_byte.cells"
+  }
+ ]
+}

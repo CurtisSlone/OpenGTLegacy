@@ -1,0 +1,88 @@
+{
+ "title": "gt1",
+ "name": "CarLodSlots",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt1/samples/CarLodSlots",
+ "fields": [
+  {
+   "name": "vertex_ptr",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80071284 writes record +0 = the vertex address",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "normal_ptr",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80071284 writes record +4",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "f3_ptr",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80071284 writes record +8 + 4k = list k's address",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "f4_ptr",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80071284 writes record +8 + 4k = list k's address",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "g3_ptr",
+   "at": 16,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80071284 writes record +8 + 4k = list k's address",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "g4_ptr",
+   "at": 20,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80071284 writes record +8 + 4k = list k's address",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "ft3_ptr",
+   "at": 24,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80071284 writes record +8 + 4k = list k's address",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "ft4_ptr",
+   "at": 28,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80071284 writes record +8 + 4k = list k's address",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "gt3_ptr",
+   "at": 32,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80071284 writes record +8 + 4k = list k's address",
+   "role": "pointer slot (unread)"
+  },
+  {
+   "name": "gt4_ptr",
+   "at": 36,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80071284 writes record +8 + 4k = list k's address",
+   "role": "pointer slot (unread)"
+  }
+ ]
+}

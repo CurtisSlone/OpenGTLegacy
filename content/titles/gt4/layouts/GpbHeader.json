@@ -1,0 +1,45 @@
+{
+ "title": "gt4",
+ "name": "GpbHeader",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt4/samples/GpbHeader",
+ "fields": [
+  {
+   "name": "magic",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'gpb1' or 'gpb2' (entry size 8 / 16)",
+   "evidence": "0048F320 / 0048F3C0 (gpb open: magic gpb1 -> 0048F008, gpb2 -> 0048F128)",
+   "path": "title.gt4.misc.gpb_header.magic"
+  },
+  {
+   "name": "base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load base (0 on disc; the relocator stores the buffer address)",
+   "evidence": "0048F008 (gpb1 relocate: +4 base subtracted, +0xC entries of 8 bytes, 0048EFD8 per entry); 0048F128 (gpb2 relocate: +4 base subtracted, +0xC entries of 16 bytes)",
+   "unit": "address",
+   "path": "title.gt4.misc.gpb_header.base"
+  },
+  {
+   "name": "zero_08",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 on all 575 packs",
+   "evidence": "census (constant on every instance)"
+  },
+  {
+   "name": "count",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "entry count",
+   "evidence": "0048F008 (gpb1 relocate: +4 base subtracted, +0xC entries of 8 bytes, 0048EFD8 per entry); 0048F0B8 (gpb1 lookup: bsearch over +0xC entries of 8 bytes by name, returns entry +4); 0048F1D8 (gpb2 lookup: bsearch over 16-byte entries, returns +4, stores +8 to the caller)",
+   "path": "title.gt4.misc.gpb_header.count"
+  }
+ ],
+ "note": "image / object packs (projects, race_display, description); entries follow at +0x10, sorted by name"
+}

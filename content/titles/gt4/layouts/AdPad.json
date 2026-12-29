@@ -1,0 +1,16 @@
+{
+ "title": "gt4",
+ "name": "AdPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt4/samples/AdPad",
+ "fields": [
+  {
+   "name": "zero",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "role": "zero padding",
+   "evidence": "census: the walker claims only zero runs"
+  }
+ ]
+}

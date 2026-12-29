@@ -1,0 +1,52 @@
+{
+ "title": "gt2",
+ "name": "TexTitleArcTim",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexTitleArcTim",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of TIM +0: title_arcade_jp / _us (slots 39 / 40): no loader found in the C (no constant 39 / 40 slot load, no table)",
+   "role": "TIM id (0x10 in every file)"
+  },
+  {
+   "name": "pmode",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 0-2 (8007BB2C, 8007BB68 and the custom loaders test bit 3 only; the header never reaches the GPU): title_arcade_jp / _us (slots 39 / 40): no loader found in the C (no constant 39 / 40 slot load, no table)",
+   "role": "TIM pixel mode",
+   "bits": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "has_clut",
+   "at": 4,
+   "ty": "u32",
+   "status": "open",
+   "evidence": "title_arcade_jp / _us (slots 39 / 40): no loader found in the C (no constant 39 / 40 slot load, no table)",
+   "role": "TIM flag: a CLUT block follows the header",
+   "bits": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "flags_hi",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "no reader of flags bits 4-31: title_arcade_jp / _us (slots 39 / 40): no loader found in the C (no constant 39 / 40 slot load, no table)",
+   "role": "TIM flags, unused bits",
+   "bits": [
+    4,
+    28
+   ]
+  }
+ ]
+}

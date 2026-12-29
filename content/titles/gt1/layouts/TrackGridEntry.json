@@ -1,0 +1,44 @@
+{
+ "title": "gt1",
+ "name": "TrackGridEntry",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackGridEntry",
+ "fields": [
+  {
+   "name": "index",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610: (w & 0xFFFF) x the list's face size",
+   "role": "face index in its list",
+   "bits": [
+    0,
+    16
+   ]
+  },
+  {
+   "name": "list",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "grid 80024610: (w >> 16) & 7 picks the face list (high mesh section + 0xA8 + 4l)",
+   "role": "face list (0..7)",
+   "bits": [
+    16,
+    3
+   ]
+  },
+  {
+   "name": "rest",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "grid 80024610 masks with 7; 0 on all",
+   "role": "unused",
+   "bits": [
+    19,
+    13
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "title": "gt4",
+ "name": "CrsGdgtHeader",
+ "size": 32,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsGdgtHeader",
+ "fields": [
+  {
+   "name": "tag",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "'GDGT'",
+   "evidence": "003BAD50 (GDGT relocate)",
+   "path": "title.gt4.course.crs_gdgt_header.tag"
+  },
+  {
+   "name": "load_base",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "load base (0 on disc)",
+   "evidence": "003BAD50 (GDGT relocate)",
+   "unit": "address",
+   "path": "title.gt4.course.crs_gdgt_header.load_base"
+  },
+  {
+   "name": "used",
+   "at": 8,
+   "ty": "u32",
+   "status": "p",
+   "role": "bytes used",
+   "evidence": "legacy COURSE-FORMAT.md 13.2",
+   "path": "title.gt4.course.crs_gdgt_header.used"
+  },
+  {
+   "name": "zero_0c",
+   "at": 12,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "model_set",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the MDLS (two models per type)",
+   "evidence": "003BAD50 (GDGT relocate): 00454410",
+   "unit": "byte offset from the section tag",
+   "path": "title.gt4.course.crs_gdgt_header.model_set"
+  },
+  {
+   "name": "zero_14",
+   "at": 20,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "zero_18",
+   "at": 24,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0",
+   "evidence": "census"
+  },
+  {
+   "name": "types_n",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "type count",
+   "evidence": "003BAD50 (GDGT relocate) (lw +0x1C)",
+   "path": "title.gt4.course.crs_gdgt_header.types_n"
+  }
+ ]
+}

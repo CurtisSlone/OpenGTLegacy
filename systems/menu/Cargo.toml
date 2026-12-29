@@ -1,0 +1,32 @@
+[package]
+name = "menu"
+description = "The tile menu: the layout (a data file), the menu's state and rules (pages, selection, slide, panel, notes, pointer), its drawing (GT2's fonts from the Ui2d record, the parallax background, tile pictures and turntables from installed content) and the Dealerships screen in the menu's own look. Time is a value the caller hands in (the game's tick time); no window, no clock of its own."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+engine-core.workspace = true
+catalog.workspace = true
+ovol.workspace = true
+draw.workspace = true
+camera.workspace = true
+engine-render.workspace = true
+engine-ui.workspace = true
+content-library.workspace = true
+hud.workspace = true
+glyph-trace.workspace = true
+skrifa.workspace = true
+epaint_default_fonts.workspace = true
+input.workspace = true
+screens.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+# The makers record built from the repository's assets/insert/ (the dealers' tests).
+assets.workspace = true
+
+[lints]
+workspace = true

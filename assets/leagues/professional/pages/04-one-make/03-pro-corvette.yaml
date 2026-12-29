@@ -1,0 +1,18 @@
+version: 1
+id: gtl-event-pro-corvette
+name: "Corvette Trophy"
+entry:
+  car_kind: road
+  tags: [corvette]
+  power_hp: { max: 440 }
+opponents:
+  pace_s: [94, 97.7]
+races:
+  - laps: 4
+    courses: [gt4-infineon, gt1-outbahn, gt2-sprint2, gt3-apricot]
+  - laps: 4
+    courses: [gt2-seattle_r, gt3-r-seattle, gt4-r-seattle, gt1-rev-highway]
+  - laps: 6
+    courses: [gt3-super, gt2-s_speed, gt4-oval, gt1-testline]
+prize:
+  cars: [gt4-chev0010, gt2-czr1n, gt3-cv0022]

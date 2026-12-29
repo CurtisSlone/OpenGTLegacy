@@ -1,0 +1,15 @@
+version: 1
+id: gtl-event-master-wind
+name: "Like the Wind"
+format: single
+entry:
+  power_hp: { min: 580 }
+opponents:
+  pace_s: [80, 83]
+races:
+  - laps: 4
+    courses: [gt4-testcourse, gt3-testcourse, gt2-s_speed]
+    stand_in_laps: { gt2-s_speed: 14 }
+pays: [105000, 63000, 42000, 29000, 21000, 13000]
+prize:
+  cars: [gt4-vw--0008, gt2-uf90n, gt3-ty0141]

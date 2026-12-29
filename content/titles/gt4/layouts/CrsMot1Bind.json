@@ -1,0 +1,17 @@
+{
+ "title": "gt4",
+ "name": "CrsMot1Bind",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsMot1Bind",
+ "fields": [
+  {
+   "name": "value",
+   "at": 0,
+   "ty": "u8",
+   "status": "open",
+   "role": "a byte of the object's channel binding program (ops such as 0x0B eye / target / up, 0x0A lens on the cameras; 0x10 named values and bone names such as PELVIS on the pit crews); grammar not decoded",
+   "evidence": "GT4 Revisited camera.md:541-553 (Mot1 in course slots 52 / 53) and pit_scene.md:20-36 (objects, sequences, entries, clip events); framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap; framed from object +0x0C to the next record"
+  }
+ ],
+ "note": "Mot1 object +0x0C: a byte program, its extent framed by the walker (no length field found)"
+}

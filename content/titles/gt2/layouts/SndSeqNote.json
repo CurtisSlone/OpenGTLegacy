@@ -1,0 +1,43 @@
+{
+ "title": "gt2",
+ "name": "SndSeqNote",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndSeqNote",
+ "fields": [
+  {
+   "name": "key",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80079654 (per tick and track) reads the event stream; bit 7 set: 80079370 picks the tones whose key range (tone +12..+13) holds the key and pitches the voice at key << 8 (1/256 semitone)",
+   "role": "key (semitones)",
+   "bits": [
+    0,
+    7
+   ],
+   "path": "title.sound.snd_seq_note.key"
+  },
+  {
+   "name": "is_note",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80079654 (per tick and track) reads the event stream; bit 7 = note event",
+   "role": "note flag (1)",
+   "bits": [
+    7,
+    1
+   ],
+   "path": "title.sound.snd_seq_note.is_note"
+  },
+  {
+   "name": "velocity",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "resident 80079654 (per tick and track) reads the event stream; 80079370: level x D_8008FDFC[velocity] >> 14 (the exe's volume curve)",
+   "role": "velocity (index into the volume curve)",
+   "path": "title.sound.snd_seq_note.velocity"
+  }
+ ]
+}

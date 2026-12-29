@@ -1,0 +1,44 @@
+{
+ "title": "gt2",
+ "name": "TroSectionTable",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/TroSectionTable",
+ "fields": [
+  {
+   "name": "length",
+   "at": 0,
+   "ty": "i32",
+   "status": "decoded",
+   "evidence": "80028514 and 13 more (distance wrap)",
+   "role": "track length",
+   "unit": "track distance units",
+   "path": "title.course.tro_section_table.length"
+  },
+  {
+   "name": "n_sections",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80026E9C, 80028214 (lhu)",
+   "role": "section count",
+   "path": "title.course.tro_section_table.n_sections"
+  },
+  {
+   "name": "n_textures",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "no reader (only lhu of +4); equals the texture count in 125/125; static census: no reader among the 30 root and about 55 holder functions of the .tro buffer (resident + ovl0 + asm-c; pass2-course-traces.md section 5)",
+   "role": "texture count"
+  },
+  {
+   "name": "textures_ptr",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80026E9C; 8002009C -> scratch 0x3A0",
+   "role": "texture table",
+   "path": "title.course.tro_section_table.textures_ptr"
+  }
+ ]
+}

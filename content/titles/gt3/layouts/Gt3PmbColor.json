@@ -1,0 +1,168 @@
+{
+ "title": "gt3",
+ "name": "Gt3PmbColor",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3PmbColor",
+ "fields": [
+  {
+   "name": "r0",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 0 color r (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.r0"
+  },
+  {
+   "name": "g0",
+   "at": 1,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 0 color g (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.g0"
+  },
+  {
+   "name": "b0",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 0 color b (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.b0"
+  },
+  {
+   "name": "a0",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 0 color a (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.a0"
+  },
+  {
+   "name": "r1",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 1 color r (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.r1"
+  },
+  {
+   "name": "g1",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 1 color g (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.g1"
+  },
+  {
+   "name": "b1",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 1 color b (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.b1"
+  },
+  {
+   "name": "a1",
+   "at": 7,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 1 color a (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.a1"
+  },
+  {
+   "name": "r2",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 2 color r (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.r2"
+  },
+  {
+   "name": "g2",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 2 color g (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.g2"
+  },
+  {
+   "name": "b2",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 2 color b (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.b2"
+  },
+  {
+   "name": "a2",
+   "at": 11,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 2 color a (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.a2"
+  },
+  {
+   "name": "r3",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 3 color r (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.r3"
+  },
+  {
+   "name": "g3",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 3 color g (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.g3"
+  },
+  {
+   "name": "b3",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 3 color b (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.b3"
+  },
+  {
+   "name": "a3",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "corner 3 color a (bottom-left, bottom-right, top-right, top-left; alpha 0xFF opaque)",
+   "unit": "",
+   "evidence": "GT3 Revisited menu.md (.pmb layout; facts only); our walk of the 945 loaded-layout files",
+   "path": "title.menu.pmb_color.a3"
+  }
+ ]
+}

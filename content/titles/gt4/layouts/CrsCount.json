@@ -1,0 +1,18 @@
+{
+ "title": "gt4",
+ "name": "CrsCount",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsCount",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "role": "record count of the run that follows",
+   "evidence": "framed by typed_coverage.py (pass 8) on every instance on the disc with no overlap",
+   "path": "title.gt4.course.crs_count.count"
+  }
+ ],
+ "note": "list heads in course sections: GTFX lamp lists, BLBd billboard lists, the GTFX list table"
+}

@@ -1,0 +1,55 @@
+{
+ "title": "gt4",
+ "name": "SpecdbEnginePart7",
+ "size": 7,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbEnginePart7",
+ "fields": [
+  {
+   "name": "power_top_pct",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "top gain (PORTPOLISH, DISPLACEMENT, COMPUTER, INTERCOOLER, MUFFLER, SUPERCHARGER)",
+   "evidence": "00442A58/AA0/E80/EC8/4428B8/4431F8",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_engine_part7.power_top_pct"
+  },
+  {
+   "name": "power_bottom_pct",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "bottom gain",
+   "evidence": "same readers",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_engine_part7.power_bottom_pct"
+  },
+  {
+   "name": "price",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shop price",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_engine_part7.price"
+  },
+  {
+   "name": "stage",
+   "at": 6,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "shop stage",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_engine_part7.stage"
+  }
+ ],
+ "tables": [
+  "PORTPOLISH",
+  "DISPLACEMENT",
+  "COMPUTER",
+  "INTERCOOLER",
+  "MUFFLER",
+  "SUPERCHARGER"
+ ]
+}

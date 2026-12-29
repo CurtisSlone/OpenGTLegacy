@@ -1,0 +1,4 @@
+# Baseline of the `home-path` source rule (tools/xtask/src/rules.rs): lines accepted per file.
+# `cargo xtask check` fails when a file has more, or a file not listed has any.
+# Rewritten by `cargo xtask baseline`. Each line: path, a space, the count.
+systems/game/src/tests.rs 2

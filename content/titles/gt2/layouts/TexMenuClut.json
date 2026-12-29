@@ -1,0 +1,50 @@
+{
+ "title": "gt2",
+ "name": "TexMenuClut",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexMenuClut",
+ "fields": [
+  {
+   "name": "len",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "arc_font: 80013658 / 800110FC skip the CLUT by it",
+   "role": "CLUT block length in bytes (header + data)",
+   "unit": "bytes",
+   "path": "title.texture.tex_menu_clut.len"
+  },
+  {
+   "name": "x",
+   "at": 4,
+   "ty": "u16",
+   "status": "open",
+   "evidence": "arc_font: not uploaded by 80013658 / 800110FC; other users of the buffers D_80129520 / D_800E12C0 not checked",
+   "role": "CLUT VRAM x"
+  },
+  {
+   "name": "y",
+   "at": 6,
+   "ty": "u16",
+   "status": "open",
+   "evidence": "as x",
+   "role": "CLUT VRAM y"
+  },
+  {
+   "name": "w",
+   "at": 8,
+   "ty": "u16",
+   "status": "open",
+   "evidence": "as x",
+   "role": "CLUT width"
+  },
+  {
+   "name": "h",
+   "at": 10,
+   "ty": "u16",
+   "status": "open",
+   "evidence": "as x",
+   "role": "CLUT height"
+  }
+ ]
+}

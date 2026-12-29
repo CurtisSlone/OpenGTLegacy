@@ -1,0 +1,69 @@
+{
+ "title": "gt2",
+ "name": "MenuCarInfoIndex",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuCarInfoIndex",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 80060908 loads slot 1 (/.carinfoa) to D_801C8E38; 80060934 binary search key (a missing car gives index 0)",
+   "role": "car ID",
+   "path": "title.menu.menu_car_info_index.id"
+  },
+  {
+   "name": "offset",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 80060908 loads slot 1 (/.carinfoa) to D_801C8E38; 80060998: body = file + (v & 0x3FFFF)",
+   "role": "body offset",
+   "bits": [
+    0,
+    18
+   ],
+   "unit": "bytes",
+   "path": "title.menu.menu_car_info_index.offset"
+  },
+  {
+   "name": "colors",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 80060908 loads slot 1 (/.carinfoa) to D_801C8E38; 80060998: n = ((v >> 18) & 31) + 1",
+   "role": "colors - 1",
+   "bits": [
+    18,
+    5
+   ],
+   "path": "title.menu.menu_car_info_index.colors"
+  },
+  {
+   "name": "region",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "resident 80060908 loads slot 1 (/.carinfoa) to D_801C8E38; 80060A40 ((v >> 23) & 15) -> 80060A80 by language: bit 0 jpn, bit 1 usa, bit 3 eng, bit 2 others; set = hidden",
+   "role": "region hide flags",
+   "bits": [
+    23,
+    4
+   ],
+   "path": "title.menu.menu_car_info_index.region"
+  },
+  {
+   "name": "high",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "resident 80060908 loads slot 1 (/.carinfoa) to D_801C8E38; every reader masks to bits 0-26; 0 in all",
+   "role": "unused",
+   "bits": [
+    27,
+    5
+   ]
+  }
+ ]
+}

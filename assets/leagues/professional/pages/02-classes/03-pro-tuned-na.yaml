@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-pro-tuned-na
+name: "Tuned NA Cup"
+entry:
+  car_kind: road
+  tags: [tuner]
+  aspiration: na
+  power_hp: { max: 400 }
+opponents:
+  pace_s: [94, 101]
+races:
+  - laps: 5
+    courses: [gt4-motegi-east, gt1-testline, gt2-testline, gt3-trialmt]
+  - laps: 4
+    courses: [gt2-mountain, gt1-mountain, gt3-trialmt, gt4-trialmt]
+  - laps: 5
+    courses: [gt1-rev-short, gt2-rev_short, gt4-r-grandvalley-east, gt3-r-deepforest]
+  - laps: 4
+    courses: [gt3-apricot, gt2-new_parmas, gt4-apricot, gt1-mountain]
+pays: [9000, 5400, 3600, 2500, 1800, 1100]
+title_bonus: 30000
+prize:
+  cars: [gt4-opra0001, gt2-h2ssn, gt3-sp0003]

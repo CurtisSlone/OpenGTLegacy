@@ -1,0 +1,32 @@
+version: 1
+id: gtl-event-master-formula
+name: "Formula Championship"
+entry:
+  tags: [formula]
+opponents:
+  pace_s: [85.5, 88]
+races:
+  - laps: 3
+    courses: [gt4-suzuka, gt2-circuit, gt1-circuit, gt3-grandvalley]
+  - laps: 4
+    courses: [gt3-rome, gt2-roma, gt4-seoul, gt1-short]
+  - laps: 4
+    courses: [gt4-new-fisco, gt2-testline, gt1-testline, gt3-apricot]
+  - laps: 4
+    courses: [gt1-autumn, gt2-autumn, gt4-autumn, gt3-trialmt]
+  - laps: 4
+    courses: [gt1-mountain, gt4-motegi, gt2-mountain, gt3-midfield]
+  - laps: 4
+    courses: [gt2-laguna, gt3-laguna, gt4-laguna, gt1-rev-autumn]
+  - laps: 4
+    courses: [gt3-deepforest, gt1-test-in2, gt2-test_in2, gt4-deepforest]
+  - laps: 4
+    courses: [gt4-infineon, gt2-sprint2, gt1-outbahn, gt3-seattle]
+  - laps: 4
+    courses: [gt2-new_parmas, gt4-apricot, gt3-r-apricot, gt1-rev-mountain]
+  - laps: 3
+    courses: [gt1-rev-circuit, gt2-rev_circuit, gt3-r-grandvalley, gt4-r-grandvalley]
+pays: [30000, 18000, 12000, 8400, 6000, 3600]
+title_bonus: 200000
+prize:
+  cars: [gt4-org-0001, gt3-pd0011]

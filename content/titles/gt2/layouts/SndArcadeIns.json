@@ -1,0 +1,17 @@
+{
+ "title": "gt2",
+ "name": "SndArcadeIns",
+ "size": 175676,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndArcadeIns",
+ "fields": [
+  {
+   "name": "file",
+   "at": 0,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "/sound/arcade.ins is not among the 229 names of the executable's file table (0x80090ED0, turned into VOL ids D_801E2950 by boot 80010228); the bank loaders load by that index (boot 80011CE4: 228, ovl0 80018734: 218, ovl4 80022700: 217, ovl2 8002566C: 216) or by VOL id relative to /engine (index 172, ovl0 800187B8); nothing loads it (a valid INST: 22 tones, 4 programs)",
+   "role": "whole file, never loaded",
+   "len": 175676
+  }
+ ]
+}

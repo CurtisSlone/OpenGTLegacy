@@ -1,0 +1,15 @@
+version: 1
+id: gtl-event-end-tokyo
+name: "Tokyo R246 300 km"
+entry:
+  car_kind: race
+opponents:
+  level: ib
+  pace_s: [86, 88.5]
+races:
+  - laps: 59
+    courses: [gt3-akasaka, gt4-akasaka, gt1-special-stage-city, gt2-seattle]
+    stand_in_laps: { gt1-special-stage-city: 29, gt2-seattle: 64 }
+pays: [180000, 108000, 72000, 50400, 36000, 21600]
+prize:
+  cars: [gt4-mcln0001, gt2-t2scr]

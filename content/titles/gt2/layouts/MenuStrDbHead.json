@@ -1,0 +1,33 @@
+{
+ "title": "gt2",
+ "name": "MenuStrDbHead",
+ "size": 10,
+ "samples": "$GTL_SAMPLES/gt2/samples/MenuStrDbHead",
+ "fields": [
+  {
+   "name": "file_size",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80076998 loads the file and returns word +0 (its caller ovl4 80013CF8 drops it); 80076B50 (via 80076B24) skips the 10 header bytes and steps {s16 len, len UTF-16 units, u16 0} records; the returned word is never used; = file size",
+   "role": "file size (dead read)",
+   "unit": "bytes"
+  },
+  {
+   "name": "magic",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "80076998 loads the file and returns word +0 (its caller ovl4 80013CF8 drops it); 80076B50 (via 80076B24) skips the 10 header bytes and steps {s16 len, len UTF-16 units, u16 0} records; no reader; \"WSDB\"",
+   "role": "tag"
+  },
+  {
+   "name": "count",
+   "at": 8,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "80076998 loads the file and returns word +0 (its caller ovl4 80013CF8 drops it); 80076B50 (via 80076B24) skips the 10 header bytes and steps {s16 len, len UTF-16 units, u16 0} records; no bound check reads it; = string count (851 usa, 764 jpn)",
+   "role": "string count"
+  }
+ ]
+}

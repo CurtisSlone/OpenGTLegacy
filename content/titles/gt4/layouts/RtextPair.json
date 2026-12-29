@@ -1,0 +1,29 @@
+{
+ "title": "gt4",
+ "name": "RtextPair",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/RtextPair",
+ "fields": [
+  {
+   "name": "key",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the key text",
+   "evidence": "GT4 Revisited src/gt4r/menu/text_table.cpp:19-21 (RT03 facts: page and pair records); RT01 the same pair form (census on rtext/US.rtt)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.rtext_pair.key"
+  },
+  {
+   "name": "text",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "offset of the text (UTF-8)",
+   "evidence": "GT4 Revisited src/gt4r/menu/text_table.cpp:19-21 (RT03 facts: page and pair records)",
+   "unit": "byte offset",
+   "path": "title.gt4.misc.rtext_pair.text"
+  }
+ ],
+ "note": "RT03 page pairs and the RT01 pair table"
+}

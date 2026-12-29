@@ -1,0 +1,98 @@
+{
+ "title": "gt3",
+ "name": "Gt3FontGlyph",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3FontGlyph",
+ "fields": [
+  {
+   "name": "bearing_x",
+   "at": 0,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "cell x offset",
+   "unit": "px",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_glyph.bearing_x"
+  },
+  {
+   "name": "bearing_y",
+   "at": 1,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "cell y offset",
+   "unit": "px",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_glyph.bearing_y"
+  },
+  {
+   "name": "w",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "cell width (0 nothing drawn)",
+   "unit": "px",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_glyph.w"
+  },
+  {
+   "name": "h",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "cell height",
+   "unit": "px",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_glyph.h"
+  },
+  {
+   "name": "advance",
+   "at": 4,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "pen advance",
+   "unit": "px",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_glyph.advance"
+  },
+  {
+   "name": "u",
+   "at": 5,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "texel u in the font texture",
+   "unit": "texels",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_glyph.u"
+  },
+  {
+   "name": "v",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "texel v",
+   "unit": "texels",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_glyph.v"
+  },
+  {
+   "name": "left",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "left kerning profile offset",
+   "unit": "bytes",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_glyph.left"
+  },
+  {
+   "name": "right",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "right kerning profile offset",
+   "unit": "bytes",
+   "evidence": "gt3-decomp G001 fontset_relocate 0x00249B40 (FontSet, PglFont, FontGlyph), font_putc",
+   "path": "title.font.font_glyph.right"
+  }
+ ]
+}

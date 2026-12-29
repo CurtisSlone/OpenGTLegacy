@@ -1,0 +1,48 @@
+{
+ "title": "gt1",
+ "name": "CourseCameraBody3",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt1/samples/CourseCameraBody3",
+ "fields": [
+  {
+   "name": "zoom_max",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "kind 3 step 8001D5FC: the zoom from the car distance x scale is clamped to [+0x12, +0x10]",
+   "role": "zoom upper bound"
+  },
+  {
+   "name": "zoom_min",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "as zoom_max",
+   "role": "zoom lower bound"
+  },
+  {
+   "name": "scale",
+   "at": 4,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "8001D5F0: distance x 41 << 8 scaled by the car model's +0x4C / +0x4E, x v >> 12",
+   "role": "zoom per distance"
+  },
+  {
+   "name": "h16",
+   "at": 6,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "the kind 3 step 8001D4DC reads +6, +0x10, +0x12, +0x14 and the path at +0x1C only; 0 on all",
+   "role": "unused"
+  },
+  {
+   "name": "w18",
+   "at": 8,
+   "ty": "u32",
+   "status": "unread",
+   "evidence": "as h16; 0 on all",
+   "role": "unused"
+  }
+ ]
+}

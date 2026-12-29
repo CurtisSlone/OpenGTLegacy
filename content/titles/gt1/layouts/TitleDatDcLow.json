@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "TitleDatDcLow",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/TitleDatDcLow",
+ "fields": [
+  {
+   "name": "dc_low",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "8002B098 (second 6 x mb bytes of the inflated table)",
+   "role": "DC coefficient bits 0..7",
+   "path": "title.title_screen.title_dat_dc_low.dc_low"
+  }
+ ]
+}

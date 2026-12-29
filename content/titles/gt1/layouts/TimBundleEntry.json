@@ -1,0 +1,28 @@
+{
+ "title": "gt1",
+ "name": "TimBundleEntry",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt1/samples/TimBundleEntry",
+ "fields": [
+  {
+   "name": "name",
+   "at": 0,
+   "ty": "bytes",
+   "status": "decoded",
+   "evidence": "GTMAIN 800310E8 (sky loader 8001C7A0, course loader 80024E68): strcpy (7BD70) into the row, matched by 80030E4C (strcmp); NUL-terminated on 9,179 of 9,199; the 20 that fill all 16 bytes (COURSE.DAT row 1, the minimap names) run on into the offset bytes, which 80030EC8 then overwrites in the row",
+   "role": "TIM name",
+   "len": 16,
+   "path": "title.tim_bundle.name"
+  },
+  {
+   "name": "offset",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 800310E8 (sky loader 8001C7A0, course loader 80024E68): lw row +0x14, the TIM at bundle + offset (80030EC8 CLUT, 80030FC4 image); the first is 4 + 20 count and each TIM ends where the next starts on all 73 bundles",
+   "role": "TIM offset in the bundle",
+   "unit": "bytes",
+   "path": "title.tim_bundle.offset"
+  }
+ ]
+}

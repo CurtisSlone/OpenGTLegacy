@@ -1,0 +1,16 @@
+{
+ "title": "gt1",
+ "name": "SystemPad",
+ "size": 1,
+ "samples": "$GTL_SAMPLES/gt1/samples/SystemPad",
+ "fields": [
+  {
+   "name": "pad",
+   "at": 0,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "GTMAIN 80069FB8 fills the header slots +0x18..+0x44 with the sections (legacy COURSE-FORMAT.md 13): each section starts 4-byte aligned; the readers index from the slots",
+   "role": "alignment"
+  }
+ ]
+}

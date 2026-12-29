@@ -1,0 +1,52 @@
+{
+ "title": "gt2",
+ "name": "OvlSpriteRow",
+ "size": 12,
+ "samples": "$GTL_SAMPLES/gt2/samples/OvlSpriteRow",
+ "fields": [
+  {
+   "name": "uv",
+   "at": 0,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "ovl1 D_8004B688 (10 rows of 12 bytes, Spr { s32 uv; s16 w; s16 h; u16 attr; u16 pad; }): ovl1 80019B90, 80018F54 pick a row and draw it; ",
+   "role": "texture word",
+   "path": "title.program.ovl_sprite_row.uv"
+  },
+  {
+   "name": "w",
+   "at": 4,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "ovl1 D_8004B688 (10 rows of 12 bytes, Spr { s32 uv; s16 w; s16 h; u16 attr; u16 pad; }): ovl1 80019B90, 80018F54 pick a row and draw it; ",
+   "role": "width",
+   "path": "title.program.ovl_sprite_row.w"
+  },
+  {
+   "name": "h",
+   "at": 6,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "ovl1 D_8004B688 (10 rows of 12 bytes, Spr { s32 uv; s16 w; s16 h; u16 attr; u16 pad; }): ovl1 80019B90, 80018F54 pick a row and draw it; ",
+   "role": "height",
+   "path": "title.program.ovl_sprite_row.h"
+  },
+  {
+   "name": "attr",
+   "at": 8,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "ovl1 D_8004B688 (10 rows of 12 bytes, Spr { s32 uv; s16 w; s16 h; u16 attr; u16 pad; }): ovl1 80019B90, 80018F54 pick a row and draw it; ",
+   "role": "attribute",
+   "path": "title.program.ovl_sprite_row.attr"
+  },
+  {
+   "name": "pad",
+   "at": 10,
+   "ty": "u16",
+   "status": "unread",
+   "evidence": "ovl1 D_8004B688 (10 rows of 12 bytes, Spr { s32 uv; s16 w; s16 h; u16 attr; u16 pad; }): ovl1 80019B90, 80018F54 pick a row and draw it; pad in the C type",
+   "role": "pad"
+  }
+ ]
+}

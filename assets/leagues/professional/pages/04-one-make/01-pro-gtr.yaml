@@ -1,0 +1,18 @@
+version: 1
+id: gtl-event-pro-gtr
+name: "Skyline GT-R Trophy"
+entry:
+  car_kind: road
+  tags: [gtr]
+  power_hp: { max: 450 }
+opponents:
+  pace_s: [92, 96.5]
+races:
+  - laps: 3
+    courses: [gt4-new-fisco-gt, gt2-circuit, gt1-circuit, gt3-grandvalley]
+  - laps: 4
+    courses: [gt2-rev_testline, gt1-rev-testline, gt4-r-highspeedring, gt3-r-apricot]
+  - laps: 4
+    courses: [gt1-rev-autumn, gt2-rev_autumn, gt4-r-autumn, gt3-r-trialmt]
+prize:
+  cars: [gt4-nism0003, gt2-nv34n, gt3-ni0162]

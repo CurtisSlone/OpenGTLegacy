@@ -1,0 +1,15 @@
+version: 1
+id: gtl-event-end-seattle
+name: "Seattle 100 Miles"
+entry:
+  car_kind: road
+opponents:
+  level: a
+  pace_s: [97.5, 99.5]
+races:
+  - laps: 42
+    courses: [gt3-seattle, gt4-seattle, gt2-seattle, gt1-highway]
+    stand_in_laps: { gt2-seattle: 43, gt1-highway: 43 }
+pays: [140000, 84000, 56000, 39200, 28000, 16800]
+prize:
+  cars: [gt4-jagu0004, gt2-bistn]

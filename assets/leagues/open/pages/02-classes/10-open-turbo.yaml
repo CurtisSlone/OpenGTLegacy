@@ -1,0 +1,23 @@
+version: 1
+id: gtl-event-open-turbo
+name: "Turbo Cup"
+entry:
+  aspiration: turbo
+  power_hp: { max: 250 }
+opponents:
+  pace_s: [103, 112]
+races:
+  - laps: 2
+    courses: [gt4-fisco, gt2-testline, gt1-testline, gt3-midfield]
+  - laps: 2
+    courses: [gt4-seoul, gt2-highway, gt1-highway, gt3-route5-dry]
+  - laps: 2
+    courses: [gt3-deepforest, gt4-deepforest, gt2-test_in2, gt1-test-in2]
+  - laps: 2
+    courses: [gt1-autumn, gt2-autumn, gt4-autumn, gt3-trialmt]
+  - laps: 2
+    courses: [gt2-seattle, gt3-seattle, gt4-seattle, gt1-highway]
+pays: [3000, 1800, 1200, 800, 600, 400]
+title_bonus: 12000
+prize:
+  cars: [gt4-mazd0018, gt2-afc7n, gt3-ma0056]

@@ -1,0 +1,46 @@
+{
+ "title": "gt1",
+ "name": "SkyVertex",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt1/samples/SkyVertex",
+ "fields": [
+  {
+   "name": "x",
+   "at": 0,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN sky draw 8001A79C: lwc2 of the vertex words (slot +0x18 = header + 0x38) by the 12-bit face indices; camera-centered dome",
+   "role": "vertex x",
+   "unit": "sky units",
+   "path": "title.sky.vertex.x"
+  },
+  {
+   "name": "y",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN sky draw 8001A79C: lwc2 of the vertex words (slot +0x18 = header + 0x38) by the 12-bit face indices; camera-centered dome",
+   "role": "vertex y",
+   "unit": "sky units",
+   "path": "title.sky.vertex.y"
+  },
+  {
+   "name": "z",
+   "at": 4,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "GTMAIN sky draw 8001A79C: lwc2 of the vertex words (slot +0x18 = header + 0x38) by the 12-bit face indices; camera-centered dome",
+   "role": "vertex z",
+   "unit": "sky units",
+   "path": "title.sky.vertex.z"
+  },
+  {
+   "name": "w",
+   "at": 6,
+   "ty": "i16",
+   "status": "unread",
+   "evidence": "loaded as two words into a GTE vector (lwc2 VXY / VZ): the GTE takes VZ from the low half only; 0 on all",
+   "role": "unread"
+  }
+ ]
+}

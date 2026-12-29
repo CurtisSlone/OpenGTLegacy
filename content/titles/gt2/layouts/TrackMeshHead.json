@@ -1,0 +1,206 @@
+{
+ "title": "gt2",
+ "name": "TrackMeshHead",
+ "size": 68,
+ "samples": "$GTL_SAMPLES/gt2/samples/TrackMeshHead",
+ "fields": [
+  {
+   "name": "vertices_ptr",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "80026D3C / 80020048 relocate; renderers, 80027974, 80027BFC, 80027F50",
+   "role": "vertices",
+   "path": "title.course.track_mesh_head.vertices_ptr"
+  },
+  {
+   "name": "f3_ptr",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "F3 list",
+   "path": "title.course.track_mesh_head.f3_ptr"
+  },
+  {
+   "name": "f4_ptr",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "F4 list",
+   "path": "title.course.track_mesh_head.f4_ptr"
+  },
+  {
+   "name": "g3_ptr",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "G3 list",
+   "path": "title.course.track_mesh_head.g3_ptr"
+  },
+  {
+   "name": "g4_ptr",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "G4 list",
+   "path": "title.course.track_mesh_head.g4_ptr"
+  },
+  {
+   "name": "ft3_ptr",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "FT3 list",
+   "path": "title.course.track_mesh_head.ft3_ptr"
+  },
+  {
+   "name": "ft4_ptr",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "FT4 list",
+   "path": "title.course.track_mesh_head.ft4_ptr"
+  },
+  {
+   "name": "gt3_ptr",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "GT3 list",
+   "path": "title.course.track_mesh_head.gt3_ptr"
+  },
+  {
+   "name": "gt4_ptr",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "relocation; renderers",
+   "role": "GT4 list",
+   "path": "title.course.track_mesh_head.gt4_ptr"
+  },
+  {
+   "name": "billboards_ptr",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002009C / 8001F784",
+   "role": "billboards",
+   "path": "title.course.track_mesh_head.billboards_ptr"
+  },
+  {
+   "name": "glows_ptr",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "8002009C / 8001F784",
+   "role": "glows",
+   "path": "title.course.track_mesh_head.glows_ptr"
+  },
+  {
+   "name": "n_vertices",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "read by the course mesh drawer ovl0 80023484 (lw 0x2C; 0 skips the draw, n x 8 + 8 ends the per-vertex transform loop); equals (list0 - vertices) / 8 in every file",
+   "role": "vertex count (transform loop bound)",
+   "path": "title.course.track_mesh_head.n_vertices"
+  },
+  {
+   "name": "n_f3",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "F3 count",
+   "path": "title.course.track_mesh_head.n_f3"
+  },
+  {
+   "name": "n_f4",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "F4 count",
+   "path": "title.course.track_mesh_head.n_f4"
+  },
+  {
+   "name": "n_g3",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "G3 count",
+   "path": "title.course.track_mesh_head.n_g3"
+  },
+  {
+   "name": "n_g4",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "G4 count",
+   "path": "title.course.track_mesh_head.n_g4"
+  },
+  {
+   "name": "n_ft3",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "FT3 count",
+   "path": "title.course.track_mesh_head.n_ft3"
+  },
+  {
+   "name": "n_ft4",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "FT4 count",
+   "path": "title.course.track_mesh_head.n_ft4"
+  },
+  {
+   "name": "n_gt3",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "GT3 count",
+   "path": "title.course.track_mesh_head.n_gt3"
+  },
+  {
+   "name": "n_gt4",
+   "at": 62,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "renderers (80020FF8/80023484 or 80019AE4/8001C108)",
+   "role": "GT4 count",
+   "path": "title.course.track_mesh_head.n_gt4"
+  },
+  {
+   "name": "n_billboards",
+   "at": 64,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002009C, 8001F784",
+   "role": "billboard count",
+   "path": "title.course.track_mesh_head.n_billboards"
+  },
+  {
+   "name": "n_glows",
+   "at": 66,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8002009C, 8001F784",
+   "role": "glow count",
+   "path": "title.course.track_mesh_head.n_glows"
+  }
+ ]
+}

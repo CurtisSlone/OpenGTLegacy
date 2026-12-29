@@ -1,0 +1,307 @@
+{
+ "title": "gt3",
+ "name": "Gt3CarLamp",
+ "size": 128,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CarLamp",
+ "fields": [
+  {
+   "name": "axis_x",
+   "at": 0,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "long axis of a bar lamp",
+   "unit": "",
+   "evidence": "CarLamp.axis",
+   "path": "title.car_model.car_lamp.axis_x"
+  },
+  {
+   "name": "axis_y",
+   "at": 4,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "long axis of a bar lamp",
+   "unit": "",
+   "evidence": "CarLamp.axis",
+   "path": "title.car_model.car_lamp.axis_y"
+  },
+  {
+   "name": "axis_z",
+   "at": 8,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "long axis of a bar lamp",
+   "unit": "",
+   "evidence": "CarLamp.axis",
+   "path": "title.car_model.car_lamp.axis_z"
+  },
+  {
+   "name": "axis_w",
+   "at": 12,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "long axis of a bar lamp",
+   "unit": "",
+   "evidence": "CarLamp.axis",
+   "path": "title.car_model.car_lamp.axis_w"
+  },
+  {
+   "name": "yaxis_x",
+   "at": 16,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "matrix y row (not read for the glow)",
+   "unit": "",
+   "evidence": "CarLamp.unk_10",
+   "path": "title.car_model.car_lamp.yaxis_x"
+  },
+  {
+   "name": "yaxis_y",
+   "at": 20,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "matrix y row (not read for the glow)",
+   "unit": "",
+   "evidence": "CarLamp.unk_10",
+   "path": "title.car_model.car_lamp.yaxis_y"
+  },
+  {
+   "name": "yaxis_z",
+   "at": 24,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "matrix y row (not read for the glow)",
+   "unit": "",
+   "evidence": "CarLamp.unk_10",
+   "path": "title.car_model.car_lamp.yaxis_z"
+  },
+  {
+   "name": "yaxis_w",
+   "at": 28,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "matrix y row (not read for the glow)",
+   "unit": "",
+   "evidence": "CarLamp.unk_10",
+   "path": "title.car_model.car_lamp.yaxis_w"
+  },
+  {
+   "name": "facing_x",
+   "at": 32,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "facing axis",
+   "unit": "",
+   "evidence": "CarLamp.dir",
+   "path": "title.car_model.car_lamp.facing_x"
+  },
+  {
+   "name": "facing_y",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "facing axis",
+   "unit": "",
+   "evidence": "CarLamp.dir",
+   "path": "title.car_model.car_lamp.facing_y"
+  },
+  {
+   "name": "facing_z",
+   "at": 40,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "facing axis",
+   "unit": "",
+   "evidence": "CarLamp.dir",
+   "path": "title.car_model.car_lamp.facing_z"
+  },
+  {
+   "name": "facing_w",
+   "at": 44,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "facing axis",
+   "unit": "",
+   "evidence": "CarLamp.dir",
+   "path": "title.car_model.car_lamp.facing_w"
+  },
+  {
+   "name": "pos_x",
+   "at": 48,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "lamp position",
+   "unit": "m",
+   "evidence": "CarLamp.pos",
+   "path": "title.car_model.car_lamp.pos_x"
+  },
+  {
+   "name": "pos_y",
+   "at": 52,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "lamp position",
+   "unit": "m",
+   "evidence": "CarLamp.pos",
+   "path": "title.car_model.car_lamp.pos_y"
+  },
+  {
+   "name": "pos_z",
+   "at": 56,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "lamp position",
+   "unit": "m",
+   "evidence": "CarLamp.pos",
+   "path": "title.car_model.car_lamp.pos_z"
+  },
+  {
+   "name": "pos_w",
+   "at": 60,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "1.0",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_model.car_lamp.pos_w"
+  },
+  {
+   "name": "size_a",
+   "at": 64,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "glow size",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.car_model.car_lamp.size_a"
+  },
+  {
+   "name": "size_b",
+   "at": 68,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "glow size (= a: round)",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.car_model.car_lamp.size_b"
+  },
+  {
+   "name": "size_c",
+   "at": 72,
+   "ty": "f32",
+   "status": "unread",
+   "role": "third size",
+   "unit": "m",
+   "evidence": "CarLamp.unk_48: neither reads (GT3.md 4.1)",
+   "path": ""
+  },
+  {
+   "name": "flare_x",
+   "at": 76,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "glow test point",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.car_model.car_lamp.flare_x"
+  },
+  {
+   "name": "flare_y",
+   "at": 80,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "glow test point",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.car_model.car_lamp.flare_y"
+  },
+  {
+   "name": "flare_z",
+   "at": 84,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "glow test point",
+   "unit": "m",
+   "evidence": "",
+   "path": "title.car_model.car_lamp.flare_z"
+  },
+  {
+   "name": "r",
+   "at": 88,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_model.car_lamp.r"
+  },
+  {
+   "name": "g",
+   "at": 92,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_model.car_lamp.g"
+  },
+  {
+   "name": "b",
+   "at": 96,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_model.car_lamp.b"
+  },
+  {
+   "name": "exponent",
+   "at": 100,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "spot exponent",
+   "unit": "",
+   "evidence": "",
+   "path": "title.car_model.car_lamp.exponent"
+  },
+  {
+   "name": "fade",
+   "at": 104,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "lit at the body lamp fraction (list C)",
+   "unit": "",
+   "evidence": "addLamps",
+   "path": "title.car_model.car_lamp.fade",
+   "bits": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "flags_hi",
+   "at": 104,
+   "ty": "u32",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "",
+   "path": "",
+   "bits": [
+    1,
+    31
+   ]
+  },
+  {
+   "name": "unused_6c",
+   "at": 108,
+   "ty": "bytes",
+   "status": "unread",
+   "role": "zero on every PAL row, no reader",
+   "unit": "",
+   "evidence": "CarLamp.unk_6C",
+   "path": "",
+   "len": 20
+  }
+ ]
+}

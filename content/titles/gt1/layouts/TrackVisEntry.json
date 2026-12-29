@@ -1,0 +1,32 @@
+{
+ "title": "gt1",
+ "name": "TrackVisEntry",
+ "size": 2,
+ "samples": "$GTL_SAMPLES/gt1/samples/TrackVisEntry",
+ "fields": [
+  {
+   "name": "section",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "scene draw 800251D4: v & 0x3FFF indexes the section table",
+   "role": "visible section",
+   "bits": [
+    0,
+    14
+   ]
+  },
+  {
+   "name": "level",
+   "at": 0,
+   "ty": "u16",
+   "status": "p",
+   "evidence": "scene draw 800251D4: v >> 14; below 3 the box test picks the main / clipped list, 3 goes to the far list (80025334)",
+   "role": "draw level",
+   "bits": [
+    14,
+    2
+   ]
+  }
+ ]
+}

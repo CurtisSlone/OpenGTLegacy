@@ -1,0 +1,179 @@
+{
+ "title": "gt2",
+ "name": "ProgListState",
+ "size": 38,
+ "samples": "$GTL_SAMPLES/gt2/samples/ProgListState",
+ "fields": [
+  {
+   "name": "h00",
+   "at": 0,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; read and written",
+   "role": "list value +0x0",
+   "path": "title.program.prog_list_state.h00"
+  },
+  {
+   "name": "h02",
+   "at": 2,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x2",
+   "path": "title.program.prog_list_state.h02"
+  },
+  {
+   "name": "h04",
+   "at": 4,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x4",
+   "path": "title.program.prog_list_state.h04"
+  },
+  {
+   "name": "h06",
+   "at": 6,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; read and written",
+   "role": "list value +0x6",
+   "path": "title.program.prog_list_state.h06"
+  },
+  {
+   "name": "h08",
+   "at": 8,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x8",
+   "path": "title.program.prog_list_state.h08"
+  },
+  {
+   "name": "h0a",
+   "at": 10,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0xA",
+   "path": "title.program.prog_list_state.h0a"
+  },
+  {
+   "name": "h0c",
+   "at": 12,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0xC",
+   "path": "title.program.prog_list_state.h0c"
+  },
+  {
+   "name": "h0e",
+   "at": 14,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0xE",
+   "path": "title.program.prog_list_state.h0e"
+  },
+  {
+   "name": "h10",
+   "at": 16,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x10",
+   "path": "title.program.prog_list_state.h10"
+  },
+  {
+   "name": "h12",
+   "at": 18,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x12",
+   "path": "title.program.prog_list_state.h12"
+  },
+  {
+   "name": "h14",
+   "at": 20,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; read and written",
+   "role": "list value +0x14",
+   "path": "title.program.prog_list_state.h14"
+  },
+  {
+   "name": "h16",
+   "at": 22,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x16",
+   "path": "title.program.prog_list_state.h16"
+  },
+  {
+   "name": "h18",
+   "at": 24,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x18",
+   "path": "title.program.prog_list_state.h18"
+  },
+  {
+   "name": "h1a",
+   "at": 26,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x1A",
+   "path": "title.program.prog_list_state.h1a"
+  },
+  {
+   "name": "h1c",
+   "at": 28,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x1C",
+   "path": "title.program.prog_list_state.h1c"
+  },
+  {
+   "name": "h1e",
+   "at": 30,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x1E",
+   "path": "title.program.prog_list_state.h1e"
+  },
+  {
+   "name": "h20",
+   "at": 32,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x20",
+   "path": "title.program.prog_list_state.h20"
+  },
+  {
+   "name": "h22",
+   "at": 34,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; initial value",
+   "role": "list value +0x22",
+   "path": "title.program.prog_list_state.h22"
+  },
+  {
+   "name": "h24",
+   "at": 36,
+   "ty": "i16",
+   "status": "p",
+   "evidence": "D_80091CDC (38 bytes, S_80091CDC: s16 +0, +6, +0x14, +0x24): a list / cursor object passed whole to resident 8006CDE8, 8006CD80, 8006D41C; the menu code writes h0 = n + 1, h6 = n; read and written",
+   "role": "list value +0x24",
+   "path": "title.program.prog_list_state.h24"
+  }
+ ]
+}

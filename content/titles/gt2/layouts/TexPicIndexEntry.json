@@ -1,0 +1,18 @@
+{
+ "title": "gt2",
+ "name": "TexPicIndexEntry",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt2/samples/TexPicIndexEntry",
+ "fields": [
+  {
+   "name": "offset",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "ovl4 80021168: member at sector(slot 0xB0) * 2048 + (offset & ~3), size = next offset - offset",
+   "role": "byte offset of picture k (entry N = end)",
+   "unit": "bytes",
+   "path": "title.texture.tex_pic_index_entry.offset"
+  }
+ ]
+}

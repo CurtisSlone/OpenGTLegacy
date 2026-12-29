@@ -1,0 +1,765 @@
+{
+ "title": "gt1",
+ "name": "Equip",
+ "size": 108,
+ "samples": "$GTL_SAMPLES/gt1/samples/Equip",
+ "tables": [
+  "EQUIP00",
+  "EQUIP01",
+  "EQUIP02",
+  "EQUIP03",
+  "EQUIP04",
+  "EQUIP05",
+  "EQUIP06",
+  "EQUIP07",
+  "EQUIP08",
+  "EQUIP09",
+  "EQUIP10",
+  "EQUIP11",
+  "EQUIP12"
+ ],
+ "fields": [
+  {
+   "name": "car",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 masks 0xFFF: SPEC record + 1",
+   "role": "car (SPEC record + 1)",
+   "path": "title.gt1.equip.car"
+  },
+  {
+   "name": "adjust",
+   "at": 2,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8006BAB4 slot 1 -> ADJUST record (1-based, 0 none)",
+   "role": "ADJUST record (1-based, 0 none)",
+   "link": {
+    "to": "PartAdjust",
+    "table": "ADJUST",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_balance",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted balance part (record, 1-based)",
+   "link": {
+    "to": "PartBalance",
+    "table": "BALANCE",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_brake",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted brake part (record, 1-based)",
+   "link": {
+    "to": "PartBrake",
+    "table": "BRAKE",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_brake_controller",
+   "at": 8,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted brake_controller part (record, 1-based)",
+   "link": {
+    "to": "PartBrakeController",
+    "table": "BRKCTRL",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_clutch",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted clutch part (record, 1-based)",
+   "link": {
+    "to": "PartClutch",
+    "table": "CLUTCH",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_compressor",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; COMPRES has no records, 0 on all 803",
+   "role": "fitted compressor part (record, 1-based; always 0)",
+   "path": "title.gt1.equip.parts.compressor"
+  },
+  {
+   "name": "part_computer",
+   "at": 14,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted computer part (record, 1-based)",
+   "link": {
+    "to": "PartComputer",
+    "table": "COMPUTE",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_displacement",
+   "at": 16,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted displacement part (record, 1-based)",
+   "link": {
+    "to": "PartDisplacement",
+    "table": "DISPLAC",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_flywheel",
+   "at": 18,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted flywheel part (record, 1-based)",
+   "link": {
+    "to": "PartFlywheel",
+    "table": "FLYWHEL",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_gear",
+   "at": 20,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted gear part (record, 1-based)",
+   "link": {
+    "to": "PartGear",
+    "table": "GEAR",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_intercooler",
+   "at": 22,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted intercooler part (record, 1-based)",
+   "link": {
+    "to": "PartIntercooler",
+    "table": "INCOOL",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_lightweight",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted lightweight part (record, 1-based)",
+   "link": {
+    "to": "PartLightweight",
+    "table": "LWEIGHT",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_muffler",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted muffler part (record, 1-based)",
+   "link": {
+    "to": "PartMuffler",
+    "table": "MUFFLER",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_na_tune",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted na_tune part (record, 1-based)",
+   "link": {
+    "to": "PartNaTune",
+    "table": "NATUNE",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_port_polish",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted port_polish part (record, 1-based)",
+   "link": {
+    "to": "PartPortPolish",
+    "table": "POLISH",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_propshaft",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted propshaft part (record, 1-based)",
+   "link": {
+    "to": "PartPropshaft",
+    "table": "PRPSHFT",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_racing",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted racing part (record, 1-based)",
+   "link": {
+    "to": "PartRacing",
+    "table": "RACING",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_stabilizer_front",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted stabilizer_front part (record, 1-based)",
+   "link": {
+    "to": "PartStabilizer",
+    "table": "STABILZ31",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_stabilizer_rear",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted stabilizer_rear part (record, 1-based)",
+   "link": {
+    "to": "PartStabilizer",
+    "table": "STABILZ32",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_suspension",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted suspension part (record, 1-based)",
+   "link": {
+    "to": "PartSuspension",
+    "table": "SUSPENS",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_tire",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted tire part (record, 1-based)",
+   "link": {
+    "to": "PartTire",
+    "table": "TIRE",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "part_turbine",
+   "at": 44,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "GTMAIN 8006BAB4 part table 80094108; (v - 1) x size (8006BB44), 0 = none",
+   "role": "fitted turbine part (record, 1-based)",
+   "link": {
+    "to": "Turbine",
+    "table": "TURBINE",
+    "base": "car.spec",
+    "none": [
+     0
+    ]
+   }
+  },
+  {
+   "name": "gear_ratio_0",
+   "at": 46,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "-> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.gt1.equip.setup.ratios.0"
+  },
+  {
+   "name": "gear_ratio_1",
+   "at": 48,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "-> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.gt1.equip.setup.ratios.1"
+  },
+  {
+   "name": "gear_ratio_2",
+   "at": 50,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "-> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.gt1.equip.setup.ratios.2"
+  },
+  {
+   "name": "gear_ratio_3",
+   "at": 52,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "-> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.gt1.equip.setup.ratios.3"
+  },
+  {
+   "name": "gear_ratio_4",
+   "at": 54,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "-> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.gt1.equip.setup.ratios.4"
+  },
+  {
+   "name": "gear_ratio_5",
+   "at": 56,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "-> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.gt1.equip.setup.ratios.5"
+  },
+  {
+   "name": "gear_ratio_6",
+   "at": 58,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "-> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.gt1.equip.setup.ratios.6"
+  },
+  {
+   "name": "gear_ratio_7",
+   "at": 60,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "-> spec+0x1A (8006BC08)",
+   "role": "gear ratio setting (1st..7th, final)",
+   "scale": 0.001,
+   "path": "title.gt1.equip.setup.ratios.7"
+  },
+  {
+   "name": "gear_count",
+   "at": 62,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "equals the fitted GEAR record +0 on all 803; pass 4: written by GTMAIN 800428D8 (settings reset stores GEAR +0 here, with the ratios to +0x2E; GT1.md 15.D); the race reads the GEAR record itself",
+   "role": "fitted gearbox gears",
+   "path": "title.gt1.equip.setup.gear_count"
+  },
+  {
+   "name": "boost",
+   "at": 63,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "-> spec+0x2D",
+   "role": "boost gauge setting",
+   "unit": "bar",
+   "scale": 0.1,
+   "path": "title.gt1.equip.setup.boost_bar"
+  },
+  {
+   "name": "front_brake_balance",
+   "at": 64,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front brake_balance",
+   "path": "title.gt1.equip.setup.front.brake_balance"
+  },
+  {
+   "name": "front_downforce",
+   "at": 65,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front downforce",
+   "path": "title.gt1.equip.setup.front.downforce"
+  },
+  {
+   "name": "front_stabilizer",
+   "at": 66,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front stabilizer",
+   "path": "title.gt1.equip.setup.front.stabilizer"
+  },
+  {
+   "name": "front_camber",
+   "at": 67,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front camber",
+   "path": "title.gt1.equip.setup.front.camber"
+  },
+  {
+   "name": "front_ride_height",
+   "at": 68,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front ride_height",
+   "path": "title.gt1.equip.setup.front.ride_height"
+  },
+  {
+   "name": "front_spring",
+   "at": 69,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front spring",
+   "path": "title.gt1.equip.setup.front.spring"
+  },
+  {
+   "name": "front_damper_bound_low",
+   "at": 70,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_bound_low",
+   "path": "title.gt1.equip.setup.front.damper_bound_low"
+  },
+  {
+   "name": "front_damper_rebound_low",
+   "at": 71,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_rebound_low",
+   "path": "title.gt1.equip.setup.front.damper_rebound_low"
+  },
+  {
+   "name": "front_damper_bound_high",
+   "at": 72,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_bound_high",
+   "path": "title.gt1.equip.setup.front.damper_bound_high"
+  },
+  {
+   "name": "front_damper_rebound_high",
+   "at": 73,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_rebound_high",
+   "path": "title.gt1.equip.setup.front.damper_rebound_high"
+  },
+  {
+   "name": "front_brake_balance_step",
+   "at": 74,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front brake_balance_step",
+   "path": "title.gt1.equip.setup.front.brake_balance_step"
+  },
+  {
+   "name": "front_stabilizer_step",
+   "at": 75,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front stabilizer_step",
+   "path": "title.gt1.equip.setup.front.stabilizer_step"
+  },
+  {
+   "name": "front_damper_step",
+   "at": 76,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "front damper_step",
+   "path": "title.gt1.equip.setup.front.damper_step"
+  },
+  {
+   "name": "rear_brake_balance",
+   "at": 77,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear brake_balance",
+   "path": "title.gt1.equip.setup.rear.brake_balance"
+  },
+  {
+   "name": "rear_downforce",
+   "at": 78,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear downforce",
+   "path": "title.gt1.equip.setup.rear.downforce"
+  },
+  {
+   "name": "rear_stabilizer",
+   "at": 79,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear stabilizer",
+   "path": "title.gt1.equip.setup.rear.stabilizer"
+  },
+  {
+   "name": "rear_camber",
+   "at": 80,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear camber",
+   "path": "title.gt1.equip.setup.rear.camber"
+  },
+  {
+   "name": "rear_ride_height",
+   "at": 81,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear ride_height",
+   "path": "title.gt1.equip.setup.rear.ride_height"
+  },
+  {
+   "name": "rear_spring",
+   "at": 82,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear spring",
+   "path": "title.gt1.equip.setup.rear.spring"
+  },
+  {
+   "name": "rear_damper_bound_low",
+   "at": 83,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_bound_low",
+   "path": "title.gt1.equip.setup.rear.damper_bound_low"
+  },
+  {
+   "name": "rear_damper_rebound_low",
+   "at": 84,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_rebound_low",
+   "path": "title.gt1.equip.setup.rear.damper_rebound_low"
+  },
+  {
+   "name": "rear_damper_bound_high",
+   "at": 85,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_bound_high",
+   "path": "title.gt1.equip.setup.rear.damper_bound_high"
+  },
+  {
+   "name": "rear_damper_rebound_high",
+   "at": 86,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_rebound_high",
+   "path": "title.gt1.equip.setup.rear.damper_rebound_high"
+  },
+  {
+   "name": "rear_brake_balance_step",
+   "at": 87,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear brake_balance_step",
+   "path": "title.gt1.equip.setup.rear.brake_balance_step"
+  },
+  {
+   "name": "rear_stabilizer_step",
+   "at": 88,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear stabilizer_step",
+   "path": "title.gt1.equip.setup.rear.stabilizer_step"
+  },
+  {
+   "name": "rear_damper_step",
+   "at": 89,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "CAR-FORMAT.md 3.3 (8006BC44.., GTMENU 80031B98 / 80031B1C for the steps)",
+   "role": "rear damper_step",
+   "path": "title.gt1.equip.setup.rear.damper_step"
+  },
+  {
+   "name": "dirt",
+   "at": 90,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "car dirt: GTMAIN 800202B0 car+0x7D8 = v*600000/4096; reflection dullness ctx[0x39C] (80021A24, GTMENU 8001DF44); GTMENU CAR_WASH 80026D4C sets 0 for 50 Cr; GTMAIN 80027AB0 writes it back at race end",
+   "role": "car dirt (0 clean .. 4096)",
+   "path": "title.gt1.equip.state.dirt"
+  },
+  {
+   "name": "race_slot_c",
+   "at": 92,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "GTMAIN 8001E600 sets +0x5C..+0x5E from the entrant bytes 3..5",
+   "role": "race slot byte",
+   "path": "title.gt1.equip.race_slot_c"
+  },
+  {
+   "name": "race_slot_d",
+   "at": 93,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "as +0x5C",
+   "role": "race slot byte",
+   "path": "title.gt1.equip.race_slot_d"
+  },
+  {
+   "name": "race_slot_e",
+   "at": 94,
+   "ty": "u8",
+   "status": "p",
+   "evidence": "as +0x5C",
+   "role": "race slot byte",
+   "path": "title.gt1.equip.race_slot_e"
+  },
+  {
+   "name": "special_model",
+   "at": 95,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "GTMAIN 8004AB60 refuses all parts but tires when 1",
+   "role": "special model",
+   "path": "title.gt1.equip.special_model"
+  },
+  {
+   "name": "code_text",
+   "at": 96,
+   "ty": "bytes",
+   "status": "unread",
+   "evidence": "GTMAIN / GTMENU slots hold only the first 0x60 bytes (memcpy 0x60: GTMENU 80011B18, 80013C50)",
+   "role": "car code + \"en\" (build-tool key)",
+   "len": 12
+  }
+ ]
+}

@@ -1,0 +1,1059 @@
+{
+ "title": "gt4",
+ "name": "SpecdbRace",
+ "size": 151,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbRace",
+ "fields": [
+  {
+   "name": "course_row",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "COURSE row",
+   "evidence": "legacy SPECDB.md (published figures / data); RaceSpec__setCourse (004470E8) copies +0 to RaceSpec +0xA0",
+   "path": "title.gt4.specdb.specdb_race.course_row"
+  },
+  {
+   "name": "course_table",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "34",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_race.course_table"
+  },
+  {
+   "name": "ref_row",
+   "at": 8,
+   "ty": "u32",
+   "status": "open",
+   "role": "a {row, table} pair: table 45 on 256 rows, else FFFFFFFF",
+   "evidence": "census; no reader found"
+  },
+  {
+   "name": "ref_table",
+   "at": 12,
+   "ty": "u32",
+   "status": "open",
+   "role": "45 or FFFFFFFF",
+   "evidence": "census; no reader found"
+  },
+  {
+   "name": "u10",
+   "at": 16,
+   "ty": "u32",
+   "status": "open",
+   "role": "532..536",
+   "evidence": "census; no reader found"
+  },
+  {
+   "name": "start_pos_0",
+   "at": 20,
+   "ty": "i32",
+   "status": "p",
+   "role": "grid slot 0 start position offset (low 16 bits used; -600..0)",
+   "evidence": "0035E108 -> S+0x54 (s16) <- DynamicsConductor__getStartPosition(0)",
+   "path": "title.gt4.specdb.specdb_race.start_pos_0"
+  },
+  {
+   "name": "limit_time",
+   "at": 24,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "race time limit, 0 = none (1440 = 24 h)",
+   "evidence": "DynamicsConductor__getLimitTime: S+0x38 x 60000 ms; MRaceData.getLimitTime",
+   "unit": "min",
+   "path": "title.gt4.specdb.specdb_race.limit_time"
+  },
+  {
+   "name": "ms_fast",
+   "at": 26,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "target time A, ms part (fastest of the three on license tests)",
+   "evidence": "RaceSpec__getBronzeTime: +0x76 min x 60000 + +0x77 s x 1000 + this; data: usl0b0011 17.650 / 18.000 / 19.400",
+   "unit": "ms",
+   "path": "title.gt4.specdb.specdb_race.ms_fast"
+  },
+  {
+   "name": "ms_mid",
+   "at": 28,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "target time B, ms",
+   "evidence": "RaceSpec__getGoldTime",
+   "unit": "ms",
+   "path": "title.gt4.specdb.specdb_race.ms_mid"
+  },
+  {
+   "name": "ms_slow",
+   "at": 30,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "target time C, ms",
+   "evidence": "RaceSpec__getSilverTime",
+   "unit": "ms",
+   "path": "title.gt4.specdb.specdb_race.ms_slow"
+  },
+  {
+   "name": "prize_0",
+   "at": 32,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize money by finishing place 1..6",
+   "evidence": "004475A8 (0x4475A8..0x447610): lhu RaceSpec +0x20 + 2 k, x 100 <- MRaceData.getPrize; shown by gtmode.adc EventInfoDialog (GetMoneyString)",
+   "scale": 100.0,
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_race.prize_0"
+  },
+  {
+   "name": "prize_1",
+   "at": 34,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize money by finishing place 1..6",
+   "evidence": "004475A8 (0x4475A8..0x447610): lhu RaceSpec +0x20 + 2 k, x 100 <- MRaceData.getPrize; shown by gtmode.adc EventInfoDialog (GetMoneyString)",
+   "scale": 100.0,
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_race.prize_1"
+  },
+  {
+   "name": "prize_2",
+   "at": 36,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize money by finishing place 1..6",
+   "evidence": "004475A8 (0x4475A8..0x447610): lhu RaceSpec +0x20 + 2 k, x 100 <- MRaceData.getPrize; shown by gtmode.adc EventInfoDialog (GetMoneyString)",
+   "scale": 100.0,
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_race.prize_2"
+  },
+  {
+   "name": "prize_3",
+   "at": 38,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize money by finishing place 1..6",
+   "evidence": "004475A8 (0x4475A8..0x447610): lhu RaceSpec +0x20 + 2 k, x 100 <- MRaceData.getPrize; shown by gtmode.adc EventInfoDialog (GetMoneyString)",
+   "scale": 100.0,
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_race.prize_3"
+  },
+  {
+   "name": "prize_4",
+   "at": 40,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize money by finishing place 1..6",
+   "evidence": "004475A8 (0x4475A8..0x447610): lhu RaceSpec +0x20 + 2 k, x 100 <- MRaceData.getPrize; shown by gtmode.adc EventInfoDialog (GetMoneyString)",
+   "scale": 100.0,
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_race.prize_4"
+  },
+  {
+   "name": "prize_5",
+   "at": 42,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "prize money by finishing place 1..6",
+   "evidence": "004475A8 (0x4475A8..0x447610): lhu RaceSpec +0x20 + 2 k, x 100 <- MRaceData.getPrize; shown by gtmode.adc EventInfoDialog (GetMoneyString)",
+   "scale": 100.0,
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_race.prize_5"
+  },
+  {
+   "name": "prize_gc",
+   "at": 44,
+   "ty": "i16",
+   "status": "p",
+   "role": "series prize, raw x 100 credits; shown for a series by gtmode.adc EventCourseRoot.add_series_entry_item when > 0 (when it is paid: not traced)",
+   "evidence": "MRaceData.getPrizeGC: raw x 100; gtmode.adc @0xb6f87",
+   "scale": 100.0,
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_race.prize_gc"
+  },
+  {
+   "name": "start_pos_1",
+   "at": 46,
+   "ty": "i16",
+   "status": "p",
+   "role": "grid slots 1..5 start position offset (unit not proved)",
+   "evidence": "004477D0 -> 0035E108 -> S+0x56.. <- DynamicsConductor__getStartPosition",
+   "path": "title.gt4.specdb.specdb_race.start_pos_1"
+  },
+  {
+   "name": "start_pos_2",
+   "at": 48,
+   "ty": "i16",
+   "status": "p",
+   "role": "grid slots 1..5 start position offset (unit not proved)",
+   "evidence": "004477D0 -> 0035E108 -> S+0x56.. <- DynamicsConductor__getStartPosition",
+   "path": "title.gt4.specdb.specdb_race.start_pos_2"
+  },
+  {
+   "name": "start_pos_3",
+   "at": 50,
+   "ty": "i16",
+   "status": "p",
+   "role": "grid slots 1..5 start position offset (unit not proved)",
+   "evidence": "004477D0 -> 0035E108 -> S+0x56.. <- DynamicsConductor__getStartPosition",
+   "path": "title.gt4.specdb.specdb_race.start_pos_3"
+  },
+  {
+   "name": "start_pos_4",
+   "at": 52,
+   "ty": "i16",
+   "status": "p",
+   "role": "grid slots 1..5 start position offset (unit not proved)",
+   "evidence": "004477D0 -> 0035E108 -> S+0x56.. <- DynamicsConductor__getStartPosition",
+   "path": "title.gt4.specdb.specdb_race.start_pos_4"
+  },
+  {
+   "name": "start_pos_5",
+   "at": 54,
+   "ty": "i16",
+   "status": "p",
+   "role": "grid slots 1..5 start position offset (unit not proved)",
+   "evidence": "004477D0 -> 0035E108 -> S+0x56.. <- DynamicsConductor__getStartPosition",
+   "path": "title.gt4.specdb.specdb_race.start_pos_5"
+  },
+  {
+   "name": "year_min",
+   "at": 56,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "entry rule: earliest model year, 0 none",
+   "evidence": "MRaceData.getNeedYearRange",
+   "unit": "year",
+   "path": "title.gt4.specdb.specdb_race.year_min"
+  },
+  {
+   "name": "year_max",
+   "at": 58,
+   "ty": "i16",
+   "status": "decoded",
+   "role": "entry rule: latest model year, 0 none",
+   "evidence": "MRaceData.getNeedYearRange",
+   "unit": "year",
+   "path": "title.gt4.specdb.specdb_race.year_max"
+  },
+  {
+   "name": "u3c",
+   "at": 60,
+   "ty": "u16",
+   "status": "open",
+   "role": "0 / 256 / 512",
+   "evidence": "census; no reader found"
+  },
+  {
+   "name": "entries",
+   "at": 62,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "number of cars in the race (player included)",
+   "evidence": "MRaceData.get_entry_num; 0035E108 -> S+0x40 = raw - 1 (003F8818, DynamicsConductor__initialize)",
+   "path": "title.gt4.specdb.specdb_race.entries"
+  },
+  {
+   "name": "u3f",
+   "at": 63,
+   "ty": "u8",
+   "status": "open",
+   "role": "0 / 1 / 2",
+   "evidence": "census; no reader found"
+  },
+  {
+   "name": "start_type",
+   "at": 64,
+   "ty": "u8",
+   "status": "p",
+   "role": "start type: 0 a hold of +0x41 seconds, 1 the opening shots and an 8 s hold, 2 the same with 10 s, 3 no hold (pass 7: u40)",
+   "evidence": "003C0190 (start reset: race information +0x40 -> start +0xB4) and 003C0208 (jump table 0x6A29C0 by type + 1: 1 -> 8 s, 2 -> 10 s, 3 / -1 -> 0); the information is the RACE row copied by 004470E8 (getRow into the object at +0); GT4 Revisited race_flow.md:26-44 (pass 8)",
+   "path": "title.gt4.specdb.specdb_race.start_type"
+  },
+  {
+   "name": "start_seconds",
+   "at": 65,
+   "ty": "u8",
+   "status": "p",
+   "role": "start hold seconds, used by start type 0 only (7 on the 4 machine tests; pass 7: u41)",
+   "evidence": "003C0190 (+0x41 -> start +0xB8, the hold in seconds); as start_type",
+   "unit": "s",
+   "path": "title.gt4.specdb.specdb_race.start_seconds"
+  },
+  {
+   "name": "launch_speed_0",
+   "at": 66,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slot 0 launch speed; 0 = standing start (unit not proved)",
+   "evidence": "0035E108 -> S+0x4E <- DynamicsConductor__getLaunchSpeed, getStartingFormat (standing when 0)",
+   "path": "title.gt4.specdb.specdb_race.launch_speed_0"
+  },
+  {
+   "name": "laps",
+   "at": 67,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "number of laps",
+   "evidence": "MRaceData.getNumberOfLaps; 0035E108 -> S+0x01 (DynamicsConductorLicense__isDataLoggerMultiLap: != 1)",
+   "unit": "laps",
+   "path": "title.gt4.specdb.specdb_race.laps"
+  },
+  {
+   "name": "race_kind",
+   "at": 68,
+   "ty": "u8",
+   "status": "p",
+   "role": "conductor race kind (0, 1, 2, 3 license, 6)",
+   "evidence": "0035E108 -> S+0x02 <- DynamicsConductor__ProcessGoalLine (2), DynamicsConductorLicense__ProcessControlLine / isDataLoggerMultiLap (3), 003F8818 (1, 3, 4, 6)",
+   "path": "title.gt4.specdb.specdb_race.race_kind"
+  },
+  {
+   "name": "need_license",
+   "at": 69,
+   "ty": "u8",
+   "status": "p",
+   "role": "entry rule: license (0 none, 1..5)",
+   "evidence": "MRaceData.getNeedLicense",
+   "path": "title.gt4.specdb.specdb_race.need_license"
+  },
+  {
+   "name": "need_drivetrain",
+   "at": 70,
+   "ty": "u8",
+   "status": "p",
+   "role": "entry rule: drivetrain (0 none)",
+   "evidence": "MRaceData.getNeedDrivetrain",
+   "path": "title.gt4.specdb.specdb_race.need_drivetrain"
+  },
+  {
+   "name": "u47",
+   "at": 71,
+   "ty": "u8",
+   "status": "unread",
+   "role": "0 on every row",
+   "evidence": "census (R5)"
+  },
+  {
+   "name": "need_aspiration",
+   "at": 72,
+   "ty": "u8",
+   "status": "p",
+   "role": "entry rule: aspiration (0 none)",
+   "evidence": "MRaceData.getNeedAspiration",
+   "path": "title.gt4.specdb.specdb_race.need_aspiration"
+  },
+  {
+   "name": "need_car_type",
+   "at": 73,
+   "ty": "u8",
+   "status": "p",
+   "role": "entry rule: car type (0 none)",
+   "evidence": "MRaceData.getNeedCarType",
+   "path": "title.gt4.specdb.specdb_race.need_car_type"
+  },
+  {
+   "name": "need_tire",
+   "at": 74,
+   "ty": "u8",
+   "status": "p",
+   "role": "entry rule: tire (0 none)",
+   "evidence": "MRaceData.getNeedTire",
+   "path": "title.gt4.specdb.specdb_race.need_tire"
+  },
+  {
+   "name": "grip_front_0",
+   "at": 75,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "class 0: front axle grip x raw / 100 (0 = 100); the column is the driveline class 0 of the car (car +0x31 = 00466B28(DRIVETRAIN layout, 4WD mode): 0 FR / MR / RR, 1 FF, 2 / 3 4WD by mode; written by 00361908 at 0x361E88, pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x04; 00361908 (setup->front[car +0x31], mode 2): car +0xFD0 x raw x 0.01",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.grip_front_0"
+  },
+  {
+   "name": "grip_front_1",
+   "at": 76,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "class 1: front axle grip x raw / 100 (0 = 100); the column is the driveline class 1 of the car (car +0x31 = 00466B28(DRIVETRAIN layout, 4WD mode): 0 FR / MR / RR, 1 FF, 2 / 3 4WD by mode; written by 00361908 at 0x361E88, pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x05; 00361908 (setup->front[car +0x31], mode 2): car +0xFD0 x raw x 0.01",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.grip_front_1"
+  },
+  {
+   "name": "grip_front_2",
+   "at": 77,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "class 2: front axle grip x raw / 100 (0 = 100); the column is the driveline class 2 of the car (car +0x31 = 00466B28(DRIVETRAIN layout, 4WD mode): 0 FR / MR / RR, 1 FF, 2 / 3 4WD by mode; written by 00361908 at 0x361E88, pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x06; 00361908 (setup->front[car +0x31], mode 2): car +0xFD0 x raw x 0.01",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.grip_front_2"
+  },
+  {
+   "name": "grip_front_3",
+   "at": 78,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "class 3: front axle grip x raw / 100 (0 = 100); the column is the driveline class 3 of the car (car +0x31 = 00466B28(DRIVETRAIN layout, 4WD mode): 0 FR / MR / RR, 1 FF, 2 / 3 4WD by mode; written by 00361908 at 0x361E88, pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x07; 00361908 (setup->front[car +0x31], mode 2): car +0xFD0 x raw x 0.01",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.grip_front_3"
+  },
+  {
+   "name": "grip_rear_0",
+   "at": 79,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "class 0: rear axle grip x raw / 100 (0 = 100); column = driveline class (see grip_front_0)",
+   "evidence": "0035E108 -> S+0x08; 00361908: car +0xFD4 x raw x 0.01",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.grip_rear_0"
+  },
+  {
+   "name": "grip_rear_1",
+   "at": 80,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "class 1: rear axle grip x raw / 100 (0 = 100); column = driveline class (see grip_front_0)",
+   "evidence": "0035E108 -> S+0x09; 00361908: car +0xFD4 x raw x 0.01",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.grip_rear_1"
+  },
+  {
+   "name": "grip_rear_2",
+   "at": 81,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "class 2: rear axle grip x raw / 100 (0 = 100); column = driveline class (see grip_front_0)",
+   "evidence": "0035E108 -> S+0x0A; 00361908: car +0xFD4 x raw x 0.01",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.grip_rear_2"
+  },
+  {
+   "name": "grip_rear_3",
+   "at": 82,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "class 3: rear axle grip x raw / 100 (0 = 100); column = driveline class (see grip_front_0)",
+   "evidence": "0035E108 -> S+0x0B; 00361908: car +0xFD4 x raw x 0.01",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.grip_rear_3"
+  },
+  {
+   "name": "wheel_bonus_0",
+   "at": 83,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 0: two wheel factors (wheel +0x58, +0x60) x (1 + raw / 100); 0 is replaced by 20; column = driveline class (see grip_front_0)",
+   "evidence": "0035E108 -> S+0x18; 003535B0 (signed), 00353570",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.wheel_bonus_0"
+  },
+  {
+   "name": "wheel_bonus_1",
+   "at": 84,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 1: two wheel factors (wheel +0x58, +0x60) x (1 + raw / 100); 0 is replaced by 20; column = driveline class (see grip_front_0)",
+   "evidence": "0035E108 -> S+0x19; 003535B0 (signed), 00353570",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.wheel_bonus_1"
+  },
+  {
+   "name": "wheel_bonus_2",
+   "at": 85,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 2: two wheel factors (wheel +0x58, +0x60) x (1 + raw / 100); 0 is replaced by 20; column = driveline class (see grip_front_0)",
+   "evidence": "0035E108 -> S+0x1A; 003535B0 (signed), 00353570",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.wheel_bonus_2"
+  },
+  {
+   "name": "wheel_bonus_3",
+   "at": 86,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 3: two wheel factors (wheel +0x58, +0x60) x (1 + raw / 100); 0 is replaced by 20; column = driveline class (see grip_front_0)",
+   "evidence": "0035E108 -> S+0x1B; 003535B0 (signed), 00353570",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.wheel_bonus_3"
+  },
+  {
+   "name": "ai_57_0",
+   "at": 87,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 0: computer driver AI driver +0xB8 x raw / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x14; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_57_0"
+  },
+  {
+   "name": "ai_57_1",
+   "at": 88,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 1: computer driver AI driver +0xB8 x raw / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x15; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_57_1"
+  },
+  {
+   "name": "ai_57_2",
+   "at": 89,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 2: computer driver AI driver +0xB8 x raw / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x16; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_57_2"
+  },
+  {
+   "name": "ai_57_3",
+   "at": 90,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 3: computer driver AI driver +0xB8 x raw / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x17; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_57_3"
+  },
+  {
+   "name": "ai_5b_0",
+   "at": 91,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 0: computer driver AI driver +0xBC x raw / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x10; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_5b_0"
+  },
+  {
+   "name": "ai_5b_1",
+   "at": 92,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 1: computer driver AI driver +0xBC x raw / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x11; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_5b_1"
+  },
+  {
+   "name": "ai_5b_2",
+   "at": 93,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 2: computer driver AI driver +0xBC x raw / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x12; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_5b_2"
+  },
+  {
+   "name": "ai_5b_3",
+   "at": 94,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 3: computer driver AI driver +0xBC x raw / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x13; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_5b_3"
+  },
+  {
+   "name": "ai_5f_0",
+   "at": 95,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 0: computer driver AI output +0x6C = min(raw, 100) / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x0C; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_5f_0"
+  },
+  {
+   "name": "ai_5f_1",
+   "at": 96,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 1: computer driver AI output +0x6C = min(raw, 100) / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x0D; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_5f_1"
+  },
+  {
+   "name": "ai_5f_2",
+   "at": 97,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 2: computer driver AI output +0x6C = min(raw, 100) / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x0E; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_5f_2"
+  },
+  {
+   "name": "ai_5f_3",
+   "at": 98,
+   "ty": "u8",
+   "status": "p",
+   "role": "class 3: computer driver AI output +0x6C = min(raw, 100) / 100 (0 = 100); column = driveline class (car +0x31, the index 00467148 receives; pass 8 census C7)",
+   "evidence": "0035E108 -> S+0x0F; 00467148 (AI driver setup)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.ai_5f_3"
+  },
+  {
+   "name": "boost_percent",
+   "at": 99,
+   "ty": "u8",
+   "status": "p",
+   "role": "tuning percentage (0 = 100) -> conductor +0x94 x 0.01",
+   "evidence": "0035E108 -> S+0x20; 00365480 (called by SetupGlobalStatusPre after SetupSlowCarBoost)",
+   "unit": "%",
+   "path": "title.gt4.specdb.specdb_race.boost_percent"
+  },
+  {
+   "name": "slow_car_boost_type",
+   "at": 100,
+   "ty": "u8",
+   "status": "p",
+   "role": "slow car boost type",
+   "evidence": "0035E108 -> S+0x22 <- DynamicsConductorTraining__getSlowCarBoostType, DynamicsConductor*__virtual_39",
+   "path": "title.gt4.specdb.specdb_race.slow_car_boost_type"
+  },
+  {
+   "name": "boost_a_0",
+   "at": 101,
+   "ty": "u8",
+   "status": "p",
+   "role": "group 1 value x 0.01 -> conductor +0x7C",
+   "evidence": "0035E108 -> S+0x24; 00365480",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_race.boost_a_0"
+  },
+  {
+   "name": "boost_a_1",
+   "at": 102,
+   "ty": "u8",
+   "status": "p",
+   "role": "group 1 value -> conductor +0x80",
+   "evidence": "0035E108 -> S+0x25; 00365480",
+   "path": "title.gt4.specdb.specdb_race.boost_a_1"
+  },
+  {
+   "name": "boost_a_2",
+   "at": 103,
+   "ty": "u8",
+   "status": "p",
+   "role": "group 1 value x 10 -> conductor +0x84",
+   "evidence": "0035E108 -> S+0x26; 00365480",
+   "scale": 10.0,
+   "path": "title.gt4.specdb.specdb_race.boost_a_2"
+  },
+  {
+   "name": "boost_b_0",
+   "at": 104,
+   "ty": "u8",
+   "status": "p",
+   "role": "group 2 value x 0.01 -> conductor +0x88 (0 on every row)",
+   "evidence": "0035E108 -> S+0x28; 00365480",
+   "scale": 0.01,
+   "path": "title.gt4.specdb.specdb_race.boost_b_0"
+  },
+  {
+   "name": "boost_b_1",
+   "at": 105,
+   "ty": "u8",
+   "status": "p",
+   "role": "group 2 value -> conductor +0x8C (0 on every row)",
+   "evidence": "0035E108 -> S+0x29; 00365480",
+   "path": "title.gt4.specdb.specdb_race.boost_b_1"
+  },
+  {
+   "name": "boost_b_2",
+   "at": 106,
+   "ty": "u8",
+   "status": "p",
+   "role": "group 2 value x 10 -> conductor +0x90 (0 on every row)",
+   "evidence": "0035E108 -> S+0x2A; 00365480",
+   "scale": 10.0,
+   "path": "title.gt4.specdb.specdb_race.boost_b_2"
+  },
+  {
+   "name": "u6b",
+   "at": 107,
+   "ty": "u8",
+   "status": "open",
+   "role": "set (8 40 12 1 5 5 5 4) on 498 rows; S+0x31 = 4 when +0x6B set and +0x72 zero",
+   "evidence": "0035E108 -> S+0x2C; no reader of S+0x2C..+0x34 found"
+  },
+  {
+   "name": "u6c",
+   "at": 108,
+   "ty": "u8",
+   "status": "open",
+   "role": "set (8 40 12 1 5 5 5 4) on 498 rows; S+0x31 = 4 when +0x6B set and +0x72 zero",
+   "evidence": "0035E108 -> S+0x2D; no reader of S+0x2C..+0x34 found"
+  },
+  {
+   "name": "u6d",
+   "at": 109,
+   "ty": "u8",
+   "status": "open",
+   "role": "set (8 40 12 1 5 5 5 4) on 498 rows; S+0x31 = 4 when +0x6B set and +0x72 zero",
+   "evidence": "0035E108 -> S+0x2E; no reader of S+0x2C..+0x34 found"
+  },
+  {
+   "name": "u6e",
+   "at": 110,
+   "ty": "u8",
+   "status": "open",
+   "role": "set (8 40 12 1 5 5 5 4) on 498 rows; S+0x31 = 4 when +0x6B set and +0x72 zero",
+   "evidence": "0035E108 -> S+0x2F; no reader of S+0x2C..+0x34 found"
+  },
+  {
+   "name": "u6f",
+   "at": 111,
+   "ty": "u8",
+   "status": "open",
+   "role": "set (8 40 12 1 5 5 5 4) on 498 rows; S+0x31 = 4 when +0x6B set and +0x72 zero",
+   "evidence": "0035E108 -> S+0x30; no reader of S+0x2C..+0x34 found"
+  },
+  {
+   "name": "u70",
+   "at": 112,
+   "ty": "u8",
+   "status": "open",
+   "role": "set (8 40 12 1 5 5 5 4) on 498 rows; S+0x31 = 4 when +0x6B set and +0x72 zero",
+   "evidence": "0035E108 -> S+0x33; no reader of S+0x2C..+0x34 found"
+  },
+  {
+   "name": "u71",
+   "at": 113,
+   "ty": "u8",
+   "status": "open",
+   "role": "set (8 40 12 1 5 5 5 4) on 498 rows; S+0x31 = 4 when +0x6B set and +0x72 zero",
+   "evidence": "0035E108 -> S+0x34; no reader of S+0x2C..+0x34 found"
+  },
+  {
+   "name": "u72",
+   "at": 114,
+   "ty": "u8",
+   "status": "open",
+   "role": "set (8 40 12 1 5 5 5 4) on 498 rows; S+0x31 = 4 when +0x6B set and +0x72 zero",
+   "evidence": "0035E108 -> S+0x31; no reader of S+0x2C..+0x34 found"
+  },
+  {
+   "name": "u73",
+   "at": 115,
+   "ty": "u8",
+   "status": "open",
+   "role": "set (8 40 12 1 5 5 5 4) on 498 rows; S+0x31 = 4 when +0x6B set and +0x72 zero",
+   "evidence": "0035E108 -> S+0x32; no reader of S+0x2C..+0x34 found"
+  },
+  {
+   "name": "u74",
+   "at": 116,
+   "ty": "u8",
+   "status": "unread",
+   "role": "0 on every row",
+   "evidence": "census (R5)"
+  },
+  {
+   "name": "pylons",
+   "at": 117,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "pylons to touch (0 none; 50, 100)",
+   "evidence": "0035E108 -> S+0x46 <- DynamicsConductor__GetNumberOfPylonsToBeTouched, 0035DF28, 003F8818",
+   "unit": "count",
+   "path": "title.gt4.specdb.specdb_race.pylons"
+  },
+  {
+   "name": "min_fast",
+   "at": 118,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "time A minutes",
+   "evidence": "RaceSpec__getBronzeTime",
+   "unit": "min",
+   "path": "title.gt4.specdb.specdb_race.min_fast"
+  },
+  {
+   "name": "sec_fast",
+   "at": 119,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "time A seconds",
+   "evidence": "RaceSpec__getBronzeTime",
+   "unit": "s",
+   "path": "title.gt4.specdb.specdb_race.sec_fast"
+  },
+  {
+   "name": "min_mid",
+   "at": 120,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "time B minutes",
+   "evidence": "RaceSpec__getGoldTime",
+   "unit": "min",
+   "path": "title.gt4.specdb.specdb_race.min_mid"
+  },
+  {
+   "name": "sec_mid",
+   "at": 121,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "time B seconds",
+   "evidence": "RaceSpec__getGoldTime",
+   "unit": "s",
+   "path": "title.gt4.specdb.specdb_race.sec_mid"
+  },
+  {
+   "name": "min_slow",
+   "at": 122,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "time C minutes",
+   "evidence": "RaceSpec__getSilverTime",
+   "unit": "min",
+   "path": "title.gt4.specdb.specdb_race.min_slow"
+  },
+  {
+   "name": "sec_slow",
+   "at": 123,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "time C seconds",
+   "evidence": "RaceSpec__getSilverTime",
+   "unit": "s",
+   "path": "title.gt4.specdb.specdb_race.sec_slow"
+  },
+  {
+   "name": "u7c",
+   "at": 124,
+   "ty": "u32",
+   "status": "open",
+   "role": "0 or 0x32000000 (97 rows)",
+   "evidence": "census; no reader found"
+  },
+  {
+   "name": "launch_speed_1",
+   "at": 128,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slots 1..5 launch speed, 0 = the slot 0 value (unit not proved)",
+   "evidence": "00447778 -> 0035E108 -> S+0x4F.. <- DynamicsConductor__getLaunchSpeed",
+   "path": "title.gt4.specdb.specdb_race.launch_speed_1"
+  },
+  {
+   "name": "launch_speed_2",
+   "at": 129,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slots 1..5 launch speed, 0 = the slot 0 value (unit not proved)",
+   "evidence": "00447778 -> 0035E108 -> S+0x4F.. <- DynamicsConductor__getLaunchSpeed",
+   "path": "title.gt4.specdb.specdb_race.launch_speed_2"
+  },
+  {
+   "name": "launch_speed_3",
+   "at": 130,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slots 1..5 launch speed, 0 = the slot 0 value (unit not proved)",
+   "evidence": "00447778 -> 0035E108 -> S+0x4F.. <- DynamicsConductor__getLaunchSpeed",
+   "path": "title.gt4.specdb.specdb_race.launch_speed_3"
+  },
+  {
+   "name": "launch_speed_4",
+   "at": 131,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slots 1..5 launch speed, 0 = the slot 0 value (unit not proved)",
+   "evidence": "00447778 -> 0035E108 -> S+0x4F.. <- DynamicsConductor__getLaunchSpeed",
+   "path": "title.gt4.specdb.specdb_race.launch_speed_4"
+  },
+  {
+   "name": "launch_speed_5",
+   "at": 132,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slots 1..5 launch speed, 0 = the slot 0 value (unit not proved)",
+   "evidence": "00447778 -> 0035E108 -> S+0x4F.. <- DynamicsConductor__getLaunchSpeed",
+   "path": "title.gt4.specdb.specdb_race.launch_speed_5"
+  },
+  {
+   "name": "u85",
+   "at": 133,
+   "ty": "u8",
+   "status": "open",
+   "role": "0 (1 on one row)",
+   "evidence": "0035E108 -> S+0x00; no reader of S+0x00 found"
+  },
+  {
+   "name": "judge_mode",
+   "at": 134,
+   "ty": "u8",
+   "status": "p",
+   "role": "overrides the kind-based choice in 003F8818 (1, 2, 3); 0 on every row",
+   "evidence": "0035E108 -> S+0x41 <- 003F8818",
+   "path": "title.gt4.specdb.specdb_race.judge_mode"
+  },
+  {
+   "name": "u87",
+   "at": 135,
+   "ty": "u8",
+   "status": "p",
+   "role": "0 on every row",
+   "evidence": "0035E108 -> S+0x44 <- 003FA228 (a getter; callers not traced)",
+   "path": "title.gt4.specdb.specdb_race.u87"
+  },
+  {
+   "name": "crash_penalty",
+   "at": 136,
+   "ty": "u8",
+   "status": "p",
+   "role": "crash penalty (0 off, 5; 255 = the special form) handed to AutomobileSetCrashPenalty",
+   "evidence": "0035E108 -> S+0x4A <- DynamicsConductor__issueCrashEvent; arcade option overrides in SetupGlobalStatusPre",
+   "path": "title.gt4.specdb.specdb_race.crash_penalty"
+  },
+  {
+   "name": "section",
+   "at": 137,
+   "ty": "i8",
+   "status": "decoded",
+   "role": "course section to run, -1 = whole course (clamped to >= -1; >= section count -> -1)",
+   "evidence": "0035E108 -> S+0x21 <- DynamicsConductor__SetupGlobalStatusPre -> RaceCourse__setSectionNumber",
+   "path": "title.gt4.specdb.specdb_race.section"
+  },
+  {
+   "name": "crash_car_threshold",
+   "at": 138,
+   "ty": "u8",
+   "status": "p",
+   "role": "car contact threshold for the crash penalty (8)",
+   "evidence": "0035E108 -> S+0x49 <- DynamicsConductor__issueCrashEvent (case 0, impulse / mass)",
+   "path": "title.gt4.specdb.specdb_race.crash_car_threshold"
+  },
+  {
+   "name": "crash_wall_threshold",
+   "at": 139,
+   "ty": "u8",
+   "status": "p",
+   "role": "wall contact threshold for the crash penalty (20, 40)",
+   "evidence": "0035E108 -> S+0x48 <- DynamicsConductor__issueCrashEvent (case 1, x 100)",
+   "path": "title.gt4.specdb.specdb_race.crash_wall_threshold"
+  },
+  {
+   "name": "start_delay_1",
+   "at": 140,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slots 1..5 start delay (unit not proved)",
+   "evidence": "00447828 -> 0035E108 -> S+0x62.. <- 00465078 (AI)",
+   "path": "title.gt4.specdb.specdb_race.start_delay_1"
+  },
+  {
+   "name": "start_delay_2",
+   "at": 141,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slots 1..5 start delay (unit not proved)",
+   "evidence": "00447828 -> 0035E108 -> S+0x62.. <- 00465078 (AI)",
+   "path": "title.gt4.specdb.specdb_race.start_delay_2"
+  },
+  {
+   "name": "start_delay_3",
+   "at": 142,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slots 1..5 start delay (unit not proved)",
+   "evidence": "00447828 -> 0035E108 -> S+0x62.. <- 00465078 (AI)",
+   "path": "title.gt4.specdb.specdb_race.start_delay_3"
+  },
+  {
+   "name": "start_delay_4",
+   "at": 143,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slots 1..5 start delay (unit not proved)",
+   "evidence": "00447828 -> 0035E108 -> S+0x62.. <- 00465078 (AI)",
+   "path": "title.gt4.specdb.specdb_race.start_delay_4"
+  },
+  {
+   "name": "start_delay_5",
+   "at": 144,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slots 1..5 start delay (unit not proved)",
+   "evidence": "00447828 -> 0035E108 -> S+0x62.. <- 00465078 (AI)",
+   "path": "title.gt4.specdb.specdb_race.start_delay_5"
+  },
+  {
+   "name": "start_delay_0",
+   "at": 145,
+   "ty": "u8",
+   "status": "p",
+   "role": "grid slot 0 start delay; nonzero = delayed start",
+   "evidence": "00447828(0) -> 0035E108 -> S+0x60 <- DynamicsConductor__IsDelayStart, 00465078",
+   "path": "title.gt4.specdb.specdb_race.start_delay_0"
+  },
+  {
+   "name": "need_power",
+   "at": 146,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "entry rule: power limit, 0 none",
+   "evidence": "MRaceData.getNeedPs: raw x 10",
+   "scale": 10.0,
+   "unit": "PS",
+   "path": "title.gt4.specdb.specdb_race.need_power"
+  },
+  {
+   "name": "need_price",
+   "at": 147,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "entry rule: price limit (0 on every row)",
+   "evidence": "MRaceData.getNeedPrice: raw x 10000",
+   "scale": 10000.0,
+   "unit": "credits",
+   "path": "title.gt4.specdb.specdb_race.need_price"
+  },
+  {
+   "name": "limit_weight",
+   "at": 148,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "entry rule: weight limit, 0 none",
+   "evidence": "MRaceData.getLimitedWeight: raw x 10",
+   "scale": 10.0,
+   "unit": "kg",
+   "path": "title.gt4.specdb.specdb_race.limit_weight"
+  },
+  {
+   "name": "limit_length",
+   "at": 149,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "entry rule: length limit, 0 none",
+   "evidence": "MRaceData.getLimitedLength: raw x 100",
+   "scale": 100.0,
+   "unit": "mm",
+   "path": "title.gt4.specdb.specdb_race.limit_length"
+  },
+  {
+   "name": "need_country",
+   "at": 150,
+   "ty": "u8",
+   "status": "p",
+   "role": "entry rule: maker country id, 0 none",
+   "evidence": "MRaceData.getNeedCountryID, getNeedCountry",
+   "path": "title.gt4.specdb.specdb_race.need_country"
+  }
+ ],
+ "note": "RaceSpec +0..+0x96 is the RACE row; readers: MRaceData natives (row at object +0x10), RaceSpec getters, 0035E108 (conductor settings S = conductor +0xF818)",
+ "tables": [
+  "RACE"
+ ]
+}

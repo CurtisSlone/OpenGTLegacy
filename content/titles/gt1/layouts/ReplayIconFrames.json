@@ -1,0 +1,18 @@
+{
+ "title": "gt1",
+ "name": "ReplayIconFrames",
+ "size": 256,
+ "samples": "$GTL_SAMPLES/gt1/samples/ReplayIconFrames",
+ "fields": [
+  {
+   "name": "frames",
+   "at": 0,
+   "ty": "bytes",
+   "status": "p",
+   "evidence": "file +0x100..+0x1FF: two more 16 x 16 4-bit frames after CardSaveHeader +0x80; the header flag 0x11 shows one frame; no GT1 reader found (GTOS reads from +0x200)",
+   "role": "icon frames 2 and 3",
+   "len": 256,
+   "path": "title.replay.replay_icon_frames.frames"
+  }
+ ]
+}

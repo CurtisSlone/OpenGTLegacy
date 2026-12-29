@@ -1,0 +1,108 @@
+{
+ "title": "gt4",
+ "name": "Rnw4Section",
+ "size": 40,
+ "samples": "$GTL_SAMPLES/gt4/samples/Rnw4Section",
+ "fields": [
+  {
+   "name": "a_x",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "cross-section point a x",
+   "evidence": "003E6610 (V from the a-b, b-c quads)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_section.a_x"
+  },
+  {
+   "name": "a_y",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "cross-section point a y",
+   "evidence": "003E6610 (V from the a-b, b-c quads)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_section.a_y"
+  },
+  {
+   "name": "a_z",
+   "at": 8,
+   "ty": "f32",
+   "status": "p",
+   "role": "cross-section point a z",
+   "evidence": "003E6610 (V from the a-b, b-c quads)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_section.a_z"
+  },
+  {
+   "name": "b_x",
+   "at": 12,
+   "ty": "f32",
+   "status": "p",
+   "role": "cross-section point b x",
+   "evidence": "003E6610 (V from the a-b, b-c quads)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_section.b_x"
+  },
+  {
+   "name": "b_y",
+   "at": 16,
+   "ty": "f32",
+   "status": "p",
+   "role": "cross-section point b y",
+   "evidence": "003E6610 (V from the a-b, b-c quads)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_section.b_y"
+  },
+  {
+   "name": "b_z",
+   "at": 20,
+   "ty": "f32",
+   "status": "p",
+   "role": "cross-section point b z",
+   "evidence": "003E6610 (V from the a-b, b-c quads)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_section.b_z"
+  },
+  {
+   "name": "c_x",
+   "at": 24,
+   "ty": "f32",
+   "status": "p",
+   "role": "cross-section point c x",
+   "evidence": "003E6610 (V from the a-b, b-c quads)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_section.c_x"
+  },
+  {
+   "name": "c_y",
+   "at": 28,
+   "ty": "f32",
+   "status": "p",
+   "role": "cross-section point c y",
+   "evidence": "003E6610 (V from the a-b, b-c quads)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_section.c_y"
+  },
+  {
+   "name": "c_z",
+   "at": 32,
+   "ty": "f32",
+   "status": "p",
+   "role": "cross-section point c z",
+   "evidence": "003E6610 (V from the a-b, b-c quads)",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_section.c_z"
+  },
+  {
+   "name": "v",
+   "at": 36,
+   "ty": "f32",
+   "status": "decoded",
+   "role": "distance along the course of this cross-section",
+   "evidence": "003E6610",
+   "unit": "m",
+   "path": "title.gt4.runway.rnw4_section.v"
+  }
+ ]
+}

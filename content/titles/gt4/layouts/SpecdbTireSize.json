@@ -1,0 +1,52 @@
+{
+ "title": "gt4",
+ "name": "SpecdbTireSize",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbTireSize",
+ "fields": [
+  {
+   "name": "aspect",
+   "at": 0,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "aspect ratio",
+   "evidence": "00442218",
+   "scale": 0.05,
+   "unit": "fraction",
+   "path": ".size.aspect"
+  },
+  {
+   "name": "zero",
+   "at": 1,
+   "ty": "u8",
+   "status": "unread",
+   "role": "0 on every row",
+   "evidence": "00442218 reads b0, b2, b3 only"
+  },
+  {
+   "name": "rim",
+   "at": 2,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "rim diameter",
+   "evidence": "00442218",
+   "scale": 0.00254,
+   "unit": "m",
+   "path": ".size.rim_m"
+  },
+  {
+   "name": "width",
+   "at": 3,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "tire width",
+   "evidence": "00442218",
+   "scale": 0.005,
+   "unit": "m",
+   "path": ".size.width_m"
+  }
+ ],
+ "tables": [
+  "TIRESIZE"
+ ]
+}

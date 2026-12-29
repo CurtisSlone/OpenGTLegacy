@@ -1,0 +1,24 @@
+{
+ "title": "gt4",
+ "name": "CarRuntimeSlot",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/CarRuntimeSlot",
+ "fields": [
+  {
+   "name": "zero",
+   "at": 0,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 on disc (filled at run time)",
+   "evidence": "census; CarInfo +0x08..+0x14"
+  },
+  {
+   "name": "zero_4",
+   "at": 4,
+   "ty": "u32",
+   "status": "unread",
+   "role": "0 on disc",
+   "evidence": "census"
+  }
+ ]
+}

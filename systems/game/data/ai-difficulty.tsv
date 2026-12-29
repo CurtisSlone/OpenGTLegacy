@@ -1,0 +1,40 @@
+# How hard the opponents are to beat (systems/game/src/difficulty.rs reads it). Tab separated.
+# Easy has no line here: it is the draw and the driving from before the setting.
+#
+# field	SETTING	LEVEL	front	limit	rivals	close	last	tuned	tiers	most	bend	brake
+#	one line for each setting and level of physics
+#	front	how much quicker than the event's own quickest the first rival is, percent of a lap
+#	limit	or, where that is quicker, how far behind a middling car of the event tuned to its limit the first rival is, percent of a lap
+#	rivals	how many cars race for the lead with it
+#	close	how far behind the first the last of these is, percent
+#	last	how far behind the first the slowest car is, as a share of the event's own spread, percent
+#	tuned	how many of the cars have brand parts, percent
+#	tiers	the makers' tiers these come from: b Budget, c Club, t Tuned, w Works
+#	most	the farthest kit (below) a car may have
+#	bend	what is left of each style's margin in bends, percent (100: as the styles are)
+#	brake	how much of its best braking a car counts on, percent (90: as the styles are)
+# kit	N	ABOUT	KIND STAGE ...	the Nth kit: how much of a lap it mostly takes off, percent (where the search for a car's
+#	kit begins), and its parts beside the ones of the kits before; a higher stage takes the lower one's place
+# gain	PROFILE	power	weight	tires 1	tires 2	tires 3	strong	measured (tools/mixed-cars kits, 300 cars; 1.2 % off
+#	on 150 others): a lap's time for a share more power or weight (natural logarithms), on GT Auto's tires against the car's
+#	own, and how much less a strong car has of more power
+version	1
+
+field	normal	classic	1.0	3.5	3	1.0	70	60	bc	4	65	90
+field	normal	amateur	1.5	3.0	3	1.0	80	65	ct	5	65	90
+field	normal	professional	1.0	3.0	3	0.8	90	70	t	5	65	90
+field	normal	master	1.0	3.0	3	0.8	90	70	w	6	70	90
+field	hard	classic	4.0	0.5	3	1.0	60	80	bc	5	45	90
+field	hard	amateur	3.5	0.5	3	1.0	70	80	ct	6	45	90
+field	hard	professional	2.5	0.5	3	0.8	80	85	t	6	45	90
+field	hard	master	2.0	0.5	3	0.8	80	85	w	6	50	90
+
+kit	1	1.1	muffler 1	computer 1	intercooler 1
+kit	2	3.4	port_polish 1	flywheel 1	weight_reduction 1	tires 1
+kit	3	7.4	turbo 1	na_tune 1	engine_balance 1	muffler 2	brakes 1	suspension 1
+kit	4	10	turbo 2	na_tune 2	intercooler 2	weight_reduction 2	suspension 2
+kit	5	12	muffler 3	tires 2	weight_reduction 3
+kit	6	13	turbo 3	na_tune 3	tires 3
+
+gain	classic	-0.119	0.205	-0.012	-0.025	-0.034	0.055
+gain	modern	-0.117	0.269	-0.010	-0.017	-0.028	0.049

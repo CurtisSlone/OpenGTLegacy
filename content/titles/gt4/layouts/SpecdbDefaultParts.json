@@ -1,0 +1,661 @@
+{
+ "title": "gt4",
+ "name": "SpecdbDefaultParts",
+ "size": 208,
+ "samples": "$GTL_SAMPLES/gt4/samples/SpecdbDefaultParts",
+ "fields": [
+  {
+   "name": "brake_row",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "BRAKE row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbBrake",
+    "table": "BRAKE",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "brake_table",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 1 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.brake_table"
+  },
+  {
+   "name": "brakecontroller_row",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "BRAKECONTROLLER row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbBrakeController",
+    "table": "BRAKECONTROLLER",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "brakecontroller_table",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 2 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.brakecontroller_table"
+  },
+  {
+   "name": "suspension_row",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "SUSPENSION row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbSuspension",
+    "table": "SUSPENSION",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "suspension_table",
+   "at": 20,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 3 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.suspension_table"
+  },
+  {
+   "name": "ascc_row",
+   "at": 24,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "ASCC row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbAscc",
+    "table": "ASCC",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "ascc_table",
+   "at": 28,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 4 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.ascc_table"
+  },
+  {
+   "name": "tcsc_row",
+   "at": 32,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "TCSC row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbTcsc",
+    "table": "TCSC",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "tcsc_table",
+   "at": 36,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 5 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.tcsc_table"
+  },
+  {
+   "name": "chassis_row",
+   "at": 40,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "CHASSIS row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbChassis",
+    "table": "CHASSIS",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "chassis_table",
+   "at": 44,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 6 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.chassis_table"
+  },
+  {
+   "name": "racingmodify_row",
+   "at": 48,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "RACINGMODIFY row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbRacingModify",
+    "table": "RACINGMODIFY",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "racingmodify_table",
+   "at": 52,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 7 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.racingmodify_table"
+  },
+  {
+   "name": "lightweight_row",
+   "at": 56,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "LIGHTWEIGHT row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbLightweight",
+    "table": "LIGHTWEIGHT",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "lightweight_table",
+   "at": 60,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 8 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.lightweight_table"
+  },
+  {
+   "name": "steer_row",
+   "at": 64,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "STEER row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbSteer",
+    "table": "STEER",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "steer_table",
+   "at": 68,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 9 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.steer_table"
+  },
+  {
+   "name": "drivetrain_row",
+   "at": 72,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "DRIVETRAIN row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbDrivetrain",
+    "table": "DRIVETRAIN",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "drivetrain_table",
+   "at": 76,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 10 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.drivetrain_table"
+  },
+  {
+   "name": "gear_row",
+   "at": 80,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "GEAR row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbGear",
+    "table": "GEAR",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "gear_table",
+   "at": 84,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 11 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.gear_table"
+  },
+  {
+   "name": "engine_row",
+   "at": 88,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "ENGINE row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbEngine",
+    "table": "ENGINE",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "engine_table",
+   "at": 92,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 12 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.engine_table"
+  },
+  {
+   "name": "natune_row",
+   "at": 96,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "NATUNE row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbNaTune",
+    "table": "NATUNE",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "natune_table",
+   "at": 100,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 13 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.natune_table"
+  },
+  {
+   "name": "turbinekit_row",
+   "at": 104,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "TURBINEKIT row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbTurbineKit",
+    "table": "TURBINEKIT",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "turbinekit_table",
+   "at": 108,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 14 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.turbinekit_table"
+  },
+  {
+   "name": "portpolish_row",
+   "at": 112,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "PORTPOLISH row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbEnginePart7",
+    "table": "PORTPOLISH",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "portpolish_table",
+   "at": 116,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 15 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.portpolish_table"
+  },
+  {
+   "name": "enginebalance_row",
+   "at": 120,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "ENGINEBALANCE row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbEngineBalance",
+    "table": "ENGINEBALANCE",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "enginebalance_table",
+   "at": 124,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 16 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.enginebalance_table"
+  },
+  {
+   "name": "displacement_row",
+   "at": 128,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "DISPLACEMENT row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbEnginePart7",
+    "table": "DISPLACEMENT",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "displacement_table",
+   "at": 132,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 17 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.displacement_table"
+  },
+  {
+   "name": "computer_row",
+   "at": 136,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "COMPUTER row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbEnginePart7",
+    "table": "COMPUTER",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "computer_table",
+   "at": 140,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 18 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.computer_table"
+  },
+  {
+   "name": "intercooler_row",
+   "at": 144,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "INTERCOOLER row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbEnginePart7",
+    "table": "INTERCOOLER",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "intercooler_table",
+   "at": 148,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 19 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.intercooler_table"
+  },
+  {
+   "name": "muffler_row",
+   "at": 152,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "MUFFLER row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbEnginePart7",
+    "table": "MUFFLER",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "muffler_table",
+   "at": 156,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 20 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.muffler_table"
+  },
+  {
+   "name": "clutch_row",
+   "at": 160,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "CLUTCH row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbClutch",
+    "table": "CLUTCH",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "clutch_table",
+   "at": 164,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 21 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.clutch_table"
+  },
+  {
+   "name": "flywheel_row",
+   "at": 168,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "FLYWHEEL row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbFlywheel",
+    "table": "FLYWHEEL",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "flywheel_table",
+   "at": 172,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 22 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.flywheel_table"
+  },
+  {
+   "name": "propellershaft_row",
+   "at": 176,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "PROPELLERSHAFT row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbPropellerShaft",
+    "table": "PROPELLERSHAFT",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "propellershaft_table",
+   "at": 180,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 23 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.propellershaft_table"
+  },
+  {
+   "name": "lsd_row",
+   "at": 184,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "LSD row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbLsd",
+    "table": "LSD",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "lsd_table",
+   "at": 188,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 24 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.lsd_table"
+  },
+  {
+   "name": "fronttire_row",
+   "at": 192,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "FRONTTIRE row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbFrontTire",
+    "table": "FRONTTIRE",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "fronttire_table",
+   "at": 196,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 25 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.fronttire_table"
+  },
+  {
+   "name": "reartire_row",
+   "at": 200,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "REARTIRE row id (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data); 004413C8 reads each part row by the garage slot it fills",
+   "link": {
+    "to": "SpecdbRearTire",
+    "table": "REARTIRE",
+    "base": "car.spec",
+    "none": [
+     4294967295
+    ]
+   }
+  },
+  {
+   "name": "reartire_table",
+   "at": 204,
+   "ty": "u32",
+   "status": "decoded",
+   "role": "table id 26 (0xFFFFFFFF none)",
+   "evidence": "legacy SPECDB.md (published figures / data)",
+   "path": "title.gt4.specdb.specdb_default_parts.reartire_table"
+  }
+ ],
+ "tables": [
+  "DEFAULT_PARTS"
+ ]
+}

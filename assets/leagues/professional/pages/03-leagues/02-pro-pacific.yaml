@@ -1,0 +1,22 @@
+version: 1
+id: gtl-event-pro-pacific
+name: "Pacific League"
+entry:
+  countries: [JP, US]
+  power_hp: { max: 500 }
+opponents:
+  pace_s: [88.5, 92.5]
+races:
+  - laps: 3
+    courses: [gt3-akasaka, gt4-akasaka, gt1-circuit, gt2-circuit]
+  - laps: 4
+    courses: [gt2-laguna, gt3-laguna, gt4-laguna, gt1-autumn]
+  - laps: 3
+    courses: [gt4-fisco, gt1-testline, gt2-testline, gt3-trialmt]
+  - laps: 4
+    courses: [gt1-rev-circuit, gt2-rev_circuit, gt3-r-grandvalley, gt4-r-grandvalley]
+  - laps: 4
+    courses: [gt4-seattle, gt2-seattle, gt3-seattle, gt1-highway]
+title_bonus: 40000
+prize:
+  cars: [gt4-dodg0004, gt2-uv12n, gt3-do0020]

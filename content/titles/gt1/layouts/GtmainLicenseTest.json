@@ -1,0 +1,69 @@
+{
+ "title": "gt1",
+ "name": "GtmainLicenseTest",
+ "size": 24,
+ "samples": "$GTL_SAMPLES/gt1/samples/GtmainLicenseTest",
+ "fields": [
+  {
+   "name": "kind",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN license table 8008FB1C (3 class pointers B, A, IA -> 8 x 24 B; 80029A3C picks class 800CB828, test 800CB829): 80029AFC -> 80056E10(kind, ...) and the judge 80057148: 1 stop between splits 0 and 1, 2 cross split 0, 3 laps (best lap), 4 five laps (total)",
+   "role": "test kind",
+   "enum": {
+    "1": "stop_box",
+    "2": "section",
+    "3": "best_lap",
+    "4": "five_laps"
+   },
+   "path": "title.gt1.events.gtmain_license_test.kind"
+  },
+  {
+   "name": "limit",
+   "at": 4,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN license table 8008FB1C (3 class pointers B, A, IA -> 8 x 24 B; 80029A3C picks class 800CB828, test 800CB829): 80029F90: result 800BF55C > limit = fail; else the grade compares with the state test block (8002A394) +0x28 and +0x0C (0 there = this limit)",
+   "role": "pass time (bronze edge)",
+   "unit": "ms (P)",
+   "path": "title.gt1.events.gtmain_license_test.limit"
+  },
+  {
+   "name": "car",
+   "at": 8,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN license table 8008FB1C (3 class pointers B, A, IA -> 8 x 24 B; 80029A3C picks class 800CB828, test 800CB829): 8002A554 lw +8 (the test car code, char *)",
+   "role": "RAM address of the car code",
+   "path": "title.gt1.events.gtmain_license_test.car"
+  },
+  {
+   "name": "course",
+   "at": 12,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN license table 8008FB1C (3 class pointers B, A, IA -> 8 x 24 B; 80029A3C picks class 800CB828, test 800CB829): 8002A550 lw +0xC -> 8006E93C (course name to index, as 80022AE0 for events) -> 800B63EC",
+   "role": "RAM address of the course name",
+   "path": "title.gt1.events.gtmain_license_test.course"
+  },
+  {
+   "name": "number",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN license table 8008FB1C (3 class pointers B, A, IA -> 8 x 24 B; 80029A3C picks class 800CB828, test 800CB829): class x 8 + test on all 24; 8002A068 passes it to 80029708 and 8002987C (result -> 8008F8D4; what those two load is not traced)",
+   "role": "test number 0..23",
+   "path": "title.gt1.events.gtmain_license_test.number"
+  },
+  {
+   "name": "w5",
+   "at": 20,
+   "ty": "u32",
+   "status": "p",
+   "evidence": "GTMAIN license table 8008FB1C (3 class pointers B, A, IA -> 8 x 24 B; 80029A3C picks class 800CB828, test 800CB829): 8002A0B8 passes it to the same 80029708 / 8002987C as number (a second call path); 0 on all 24",
+   "role": "second index for 80029708 (role P)",
+   "path": "title.gt1.events.gtmain_license_test.w5"
+  }
+ ]
+}

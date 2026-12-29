@@ -1,0 +1,169 @@
+{
+ "title": "gt2",
+ "name": "SndInstTone",
+ "size": 20,
+ "samples": "$GTL_SAMPLES/gt2/samples/SndInstTone",
+ "fields": [
+  {
+   "name": "start",
+   "at": 0,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "80078884 adds (sound RAM address - sample_base) / 8; 800783B0 / 800784B8 / 80079370 -> request +6 -> 8007A9A4 -> voice -> 8007907C writes 0x1F801C06 (SPU start address)",
+   "role": "start of the sample in the bank's sample data",
+   "unit": "8 bytes",
+   "path": "title.sound.snd_inst_tone.start"
+  },
+  {
+   "name": "level",
+   "at": 2,
+   "ty": "i16",
+   "status": "decoded",
+   "evidence": "800783B0: v = sfx option x volume / 255 x level >> 14; 80079370 / 80079A74: channel level x program level x velocity curve >> 14 x level >> 14",
+   "role": "tone level",
+   "unit": "1 (Q14)",
+   "scale": 6.103515625e-05,
+   "path": "title.sound.snd_inst_tone.level"
+  },
+  {
+   "name": "root_key",
+   "at": 4,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "8007A43C(key << 8, root_key): pitch = 4096 x 2^((key x 256 - root_key) / 3072) (table D_8008FAFC, octave shifts); callers 800783B0, 800784B8, 80079370, 80079A74",
+   "role": "key that plays at 44,100 Hz",
+   "unit": "MIDI key",
+   "scale": 0.00390625,
+   "path": "title.sound.snd_inst_tone.root_key"
+  },
+  {
+   "name": "length",
+   "at": 6,
+   "ty": "u16",
+   "status": "decoded",
+   "evidence": "800783B0 / 800784B8 / 80079370 -> request +0xC -> 8007A9A4: voice+0x1C = length x D_801EF850+6; 8007907C adds the voice pitch register each flush and keys the voice off when the sum passes it (0 = no limit); pass 3: D_801EF850+6 = (60 << 8) / 60 = 256 (80079D3C(60) from boot 80010E14 and 80079CCC), so the limit is length x 256; 8007907C runs once per VBlank (VBlank callback 800685B0 -> 80079050) and adds the SPU pitch register (4096 = 44,100 Hz) to the sum, so one length step = 256/4096 VBlank of samples at pitch 1.0 = 44,100 / 960 = 45.94 source samples (NTSC 60 Hz VBlank)",
+   "role": "play length (key-off point)",
+   "unit": "source samples at pitch 1.0 (key-off; 0 = no limit)",
+   "scale": 45.9375,
+   "path": "title.sound.snd_inst_tone.length"
+  },
+  {
+   "name": "priority",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "request +0xE -> 8007A4AC -> 8007A848: a playing voice is stolen only when its priority >= the request's (lower wins); 0 in every tone",
+   "role": "voice steal priority",
+   "path": "title.sound.snd_inst_tone.priority"
+  },
+  {
+   "name": "pan",
+   "at": 9,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80079370 / 80079A74: pan = channel pan + program pan + tone pan - 128, clamped 0..127, into the pan law 8007A080 (D_8008FEFC); one-shots and loops take pan from the caller",
+   "role": "tone pan",
+   "unit": "0..127, 64 = center",
+   "path": "title.sound.snd_inst_tone.pan"
+  },
+  {
+   "name": "reverb",
+   "at": 10,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "request +0xF (800783B0, 800784B8, 80079370) -> 8007A9A4 keeps bit 0 -> voice+0x24 -> 8007907C writes the reverb-on mask 0x1F801D98 / 0x1F801D9A",
+   "role": "reverb send on",
+   "bits": [
+    0,
+    1
+   ],
+   "path": "title.sound.snd_inst_tone.reverb"
+  },
+  {
+   "name": "flag_hi",
+   "at": 10,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "8007A9A4 masks the byte with 1; 0 in every tone",
+   "role": "unused flag bits",
+   "bits": [
+    1,
+    7
+   ]
+  },
+  {
+   "name": "b11",
+   "at": 11,
+   "ty": "u8",
+   "status": "unread",
+   "evidence": "tone readers: 800783B0 (one-shot), 800784B8 (loop), 80079370 (sequencer note on), 80079A74 (sequencer slots) read +0, 2, 4, 6, 8, 9, 10, 12..16 only; 0 in every tone",
+   "role": "unused byte"
+  },
+  {
+   "name": "key_lo",
+   "at": 12,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80079370: the tone sounds for keys key_lo..key_hi; 800783B0 / 800784B8 play the tone at key_lo (key_lo << 8 into 8007A43C)",
+   "role": "lowest key (one-shots: the key played)",
+   "unit": "MIDI key",
+   "path": "title.sound.snd_inst_tone.key_lo"
+  },
+  {
+   "name": "key_hi",
+   "at": 13,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80079370 (key range, inclusive)",
+   "role": "highest key",
+   "unit": "MIDI key",
+   "path": "title.sound.snd_inst_tone.key_hi"
+  },
+  {
+   "name": "bend_down",
+   "at": 14,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80079370 / 80079A74: bend < 0 adds bend x bend_down >> 5 (1/256 semitone, bend -8192..8191) to the key before 8007A43C",
+   "role": "pitch bend range down",
+   "unit": "semitones",
+   "path": "title.sound.snd_inst_tone.bend_down"
+  },
+  {
+   "name": "bend_up",
+   "at": 15,
+   "ty": "u8",
+   "status": "decoded",
+   "evidence": "80079370 / 80079A74 (bend > 0)",
+   "role": "pitch bend range up",
+   "unit": "semitones",
+   "path": "title.sound.snd_inst_tone.bend_up"
+  },
+  {
+   "name": "adsr1",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "request +8 -> 8007A9A4 -> voice+0x10 -> 8007907C writes 0x1F801C08 (SPU ADSR1: sustain level, decay, attack)",
+   "role": "SPU ADSR1 register value",
+   "bits": [
+    0,
+    16
+   ],
+   "path": "title.sound.snd_inst_tone.adsr1"
+  },
+  {
+   "name": "adsr2",
+   "at": 16,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "voice+0x12 -> 8007907C writes 0x1F801C0A (SPU ADSR2: release, sustain)",
+   "role": "SPU ADSR2 register value",
+   "bits": [
+    16,
+    16
+   ],
+   "path": "title.sound.snd_inst_tone.adsr2"
+  }
+ ]
+}

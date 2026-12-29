@@ -1,0 +1,26 @@
+{
+ "title": "gt4",
+ "name": "CrsRep4Key",
+ "size": 8,
+ "samples": "$GTL_SAMPLES/gt4/samples/CrsRep4Key",
+ "fields": [
+  {
+   "name": "t",
+   "at": 0,
+   "ty": "f32",
+   "status": "p",
+   "role": "key position (0 on the first key; progress of the shot)",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap",
+   "path": "title.gt4.course.crs_rep4_key.t"
+  },
+  {
+   "name": "v",
+   "at": 4,
+   "ty": "f32",
+   "status": "p",
+   "role": "value",
+   "evidence": "the earlier port's COURSE-FORMAT.md 13 and GT4 Revisited course.md; framed on all 110 courses with no overlap",
+   "path": "title.gt4.course.crs_rep4_key.v"
+  }
+ ]
+}

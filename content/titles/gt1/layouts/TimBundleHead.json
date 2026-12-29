@@ -1,0 +1,17 @@
+{
+ "title": "gt1",
+ "name": "TimBundleHead",
+ "size": 4,
+ "samples": "$GTL_SAMPLES/gt1/samples/TimBundleHead",
+ "fields": [
+  {
+   "name": "count",
+   "at": 0,
+   "ty": "u32",
+   "status": "decoded",
+   "evidence": "GTMAIN 800310E8 (sky loader 8001C7A0, course loader 80024E68): loop count; 80030DAC sizes the 24-byte row table by it; 0 (sky 9) .. 230",
+   "role": "TIM count",
+   "path": "title.tim_bundle.count"
+  }
+ ]
+}

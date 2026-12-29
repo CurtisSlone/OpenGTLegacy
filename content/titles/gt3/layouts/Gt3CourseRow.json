@@ -1,0 +1,77 @@
+{
+ "title": "gt3",
+ "name": "Gt3CourseRow",
+ "size": 16,
+ "samples": "$GTL_SAMPLES/gt3/samples/Gt3CourseRow",
+ "fields": [
+  {
+   "name": "id",
+   "at": 0,
+   "ty": "u64",
+   "status": "decoded",
+   "role": "course label",
+   "unit": "",
+   "evidence": "id code (GT3.md 3.2 hash)",
+   "path": "title.paramdb.course_row.id"
+  },
+  {
+   "name": "kind",
+   "at": 8,
+   "ty": "u8",
+   "status": "decoded",
+   "role": "course kind",
+   "unit": "",
+   "evidence": "getCourseKind (GT3.md 2.5)",
+   "path": "title.paramdb.course_row.kind",
+   "enum": {
+    "0": "tarmac",
+    "1": "wet",
+    "2": "dirt"
+   }
+  },
+  {
+   "name": "unused_09",
+   "at": 9,
+   "ty": "u8",
+   "status": "unread",
+   "role": "zero",
+   "unit": "",
+   "evidence": "CourseRecord.unk_09",
+   "path": ""
+  },
+  {
+   "name": "label",
+   "at": 10,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "file name (paramstr)",
+   "unit": "",
+   "evidence": "",
+   "path": "title.paramdb.course_row.label"
+  },
+  {
+   "name": "name",
+   "at": 12,
+   "ty": "u16",
+   "status": "decoded",
+   "role": "shown name (paramunistr)",
+   "unit": "",
+   "evidence": "getCourseName",
+   "path": "title.paramdb.course_row.name"
+  },
+  {
+   "name": "name0e",
+   "at": 14,
+   "ty": "u16",
+   "status": "p",
+   "role": "a string (953 = \"c\" on all)",
+   "unit": "",
+   "evidence": "F_00238A48",
+   "path": "title.paramdb.course_row.name0e"
+  }
+ ],
+ "key": "id",
+ "tables": [
+  "t34"
+ ]
+}
