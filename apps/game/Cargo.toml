@@ -35,8 +35,8 @@ log.workspace = true
 nvml-wrapper.workspace = true
 sysinfo.workspace = true
 
-# The audio device: Windows and Linux builds always have it.
-[target.'cfg(any(windows, target_os = "linux"))'.dependencies]
+# The audio device: Windows, Linux and macOS builds always have it.
+[target.'cfg(any(windows, target_os = "linux", target_os = "macos"))'.dependencies]
 engine-audio = { workspace = true, features = ["device"] }
 
 [target.'cfg(windows)'.dependencies]

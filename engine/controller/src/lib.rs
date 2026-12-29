@@ -5,19 +5,19 @@
 //!   systems' business (the menus' actions in `input`, the driving controls in the game).
 //! * [`feed::PadFeed`]: the four slots read on their own thread, for a game that takes them in its tick. On Windows
 //!   the XInput slots (`rusty-xinput`, the DLL loaded at run time) and Sony's own controllers over HID; on Linux
-//!   the controllers through `gilrs`. [`feed::PadSource`] is where the states come from (a test gives its own).
+//!   and macOS the controllers through `gilrs`. [`feed::PadSource`] is where the states come from (a test gives its own).
 //! * [`rumble::Motors`]: what a slot's two motors do; the feed sends it.
 //! * [`keys::Key`]: the keyboard's keys a player can drive with, by the names the window code gives them.
 //! * [`DeviceId`] and [`Kind`]: which device, and what it is, for the systems that give devices to players.
 //!
 //! No window library here: the app hands key and pointer events over, already named. The modules that read the
-//! devices (`pads`, `pads_linux`, `playstation`, `same`) are private.
+//! devices (`pads`, `pads_gilrs`, `playstation`, `same`) are private.
 
 pub mod feed;
 pub mod keys;
 mod pads;
-#[cfg(target_os = "linux")]
-mod pads_linux;
+#[cfg(any(target_os = "linux", target_os = "macos"))]
+mod pads_gilrs;
 #[cfg(any(windows, test))]
 mod playstation;
 pub mod rumble;

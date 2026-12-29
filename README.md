@@ -42,7 +42,7 @@ target/release/ovol-tools assets target/release/content assets
 target/release/game
 ```
 
-The game draws through Metal. The macOS build has no sound output and reads no controllers yet: play with the keyboard.
+The game draws through Metal and plays through CoreAudio. Controllers work without vibration.
 
 ### Checks
 

@@ -125,7 +125,7 @@ engine/controller/src/feed.rs 1
 engine/controller/src/keys.rs 1
 engine/controller/src/lib.rs 1
 engine/controller/src/pads.rs 1
-engine/controller/src/pads_linux.rs 3
+engine/controller/src/pads_gilrs.rs 3
 engine/controller/src/playstation/hid.rs 2
 engine/controller/src/playstation/pads.rs 9
 engine/controller/src/playstation/report/tests.rs 4

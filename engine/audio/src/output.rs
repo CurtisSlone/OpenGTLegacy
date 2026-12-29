@@ -1,4 +1,5 @@
-//! The audio device: the default output (cpal on Windows, `pulse` on Linux), playing a [`Mixer`] fed by [`Command`]s.
+//! The audio device: the default output (cpal on Windows and macOS, `pulse` on Linux), playing a [`Mixer`] fed by
+//! [`Command`]s.
 //!
 //! The device's callback (a thread of its library) drains the command channel without blocking, then renders. The
 //! sender never blocks either, so neither the window nor the sim waits on sound. Errors the device reports later

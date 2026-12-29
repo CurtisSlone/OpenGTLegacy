@@ -1,6 +1,7 @@
-//! Controllers on Linux through `gilrs`, four slots as XInput has.
+//! Controllers on Linux and macOS through `gilrs`, four slots as XInput has.
 //!
-//! * `gilrs` reads the kernel's input devices and lays each pad out with the community controller database
+//! * `gilrs` reads the system's input devices (the kernel's on Linux, IOKit's HID devices on macOS) and
+//!   lays each pad out with the community controller database
 //!   (SDL_GameControllerDB, built into `gilrs`; a player's own lines in `SDL_GAMECONTROLLERCONFIG` are added), so
 //!   pads that do not use the kernel's standard gamepad names still get the right buttons. Its own filters (deadzone,
 //!   jitter) are off: the game has its own deadzone, as on XInput.
@@ -8,7 +9,7 @@
 //!   since the last one, then reads the slot's pad as it is now.
 //! * Vibration is two endless effects for a pad that has motors, one for each, whose strength follows the game; made when
 //!   the pad first shakes. `gilrs` has a thread of its own for them, which tells the pad every 50 ms, each time for 100 ms: a
-//!   game that is gone leaves no motor on.
+//!   game that is gone leaves no motor on. On macOS `gilrs` has no vibration: no pad there has motors.
 //! * A device the player may not read is passed over by `gilrs` (most systems let the seat's user read controllers;
 //!   elsewhere the player needs the `input` group).
 
@@ -19,23 +20,23 @@ use crate::PadSnapshot;
 use crate::rumble::Motors;
 
 /// The four slots.
-pub(crate) struct LinuxPads {
+pub(crate) struct GilrsPads {
     gilrs: Option<Gilrs>,
     slots: [Option<GamepadId>; 4],
     /// The motors' effects (strong, weak) of the pad in each slot.
     effects: [Option<(GamepadId, [Effect; 2])>; 4],
 }
 
-impl LinuxPads {
+impl GilrsPads {
     /// `gilrs` started, and the pads already there in the slots (the error: why no controller can be read).
-    pub(crate) fn new() -> (LinuxPads, Option<String>) {
+    pub(crate) fn new() -> (GilrsPads, Option<String>) {
         let built = GilrsBuilder::new().with_default_filters(false).add_env_mappings(true).add_included_mappings(true).build();
         let (gilrs, error) = match built {
             Ok(g) => (Some(g), None),
             Err(gilrs::Error::NotImplemented(_)) => (None, Some("controllers cannot be read on this system".into())),
             Err(e) => (None, Some(format!("controllers could not be read ({e}): no controller"))),
         };
-        let mut p = LinuxPads { gilrs, slots: [None; 4], effects: Default::default() };
+        let mut p = GilrsPads { gilrs, slots: [None; 4], effects: Default::default() };
         p.take_events();
         (p, error)
     }

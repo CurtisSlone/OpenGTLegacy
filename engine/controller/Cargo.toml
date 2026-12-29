@@ -1,6 +1,6 @@
 [package]
 name = "engine-controller"
-description = "Every controller the game reads, in one neutral form: XInput on Windows (and Sony's controllers over HID), gilrs on Linux; the motors; the keyboard's drive keys. Title-neutral, no window library."
+description = "Every controller the game reads, in one neutral form: XInput on Windows (and Sony's controllers over HID), gilrs on Linux and macOS; the motors; the keyboard's drive keys. Title-neutral, no window library."
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
@@ -14,8 +14,8 @@ rusty-xinput.workspace = true
 hidapi.workspace = true
 
 # Linux: gilrs (the kernel's input devices with the community controller database; needs libudev, which every
-# desktop system has; building needs its development files: libudev-dev or systemd-devel).
-[target.'cfg(target_os = "linux")'.dependencies]
+# desktop system has; building needs its development files: libudev-dev or systemd-devel). macOS: gilrs over IOKit, which every system has; no vibration.
+[target.'cfg(any(target_os = "linux", target_os = "macos"))'.dependencies]
 gilrs.workspace = true
 
 [lints]

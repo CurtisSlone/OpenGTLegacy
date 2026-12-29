@@ -7,7 +7,7 @@ rust-version.workspace = true
 publish.workspace = true
 
 [features]
-# The audio device (WASAPI through cpal on Windows; the sound server's own protocol on Linux, pulse.rs). Off: the mixer
+# The audio device (cpal: WASAPI on Windows, CoreAudio on macOS; the sound server's own protocol on Linux, pulse.rs). Off: the mixer
 # only, and `Output::open_later` says no device was built in.
 device = ["dep:cpal", "dep:pulseaudio", "dep:futures-executor"]
 

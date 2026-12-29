@@ -5,7 +5,7 @@
 //!   step. Plain code: it runs on the device's thread, and in tests without a device.
 //! * [`Command`]: what the game sends. The game never touches the mixer; it sends commands over a channel that the
 //!   device's callback drains without blocking (the sim and the window never wait on sound).
-//! * [`Output`]: the audio device (WASAPI on Windows, the PulseAudio or PipeWire server on Linux), behind the
+//! * [`Output`]: the audio device (WASAPI on Windows, CoreAudio on macOS, the PulseAudio or PipeWire server on Linux), behind the
 //!   `device` feature. Opening it can fail (no device, no feature): the caller logs the error and runs without
 //!   sound.
 //! * [`Feed`], [`Resampler`] and [`StreamCommand`]: music, decoded a little at a time on another thread, played
