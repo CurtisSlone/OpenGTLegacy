@@ -18,8 +18,9 @@ fn every_item_is_done_once_whatever_the_thread_count() {
 
 #[test]
 fn threads_that_cannot_start_leave_the_work_to_the_caller() {
-    // a 32 TB stack: no machine maps it, so every helper fails to start
-    let huge = || std::thread::Builder::new().stack_size(1 << 45);
+    // a 128 TB stack, all of a 47-bit address space: it cannot be mapped, so every helper fails to start (macOS does
+    // map 32 TB)
+    let huge = || std::thread::Builder::new().stack_size(1 << 47);
     let mut out = vec![0u32; 20];
     let parts: Vec<(usize, &mut u32)> = out.iter_mut().enumerate().collect();
     let started = each_on(parts, 4, huge, |(i, v)| *v = i as u32 * 2);

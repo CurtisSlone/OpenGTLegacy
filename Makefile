@@ -21,7 +21,12 @@ SHELL := /bin/bash
 CARGO   ?= cargo
 JOBS    ?= 2
 MEMKB   ?= 9000000
+# macOS has no address-space limit (`ulimit -v` is an error there): niced only.
+ifeq ($(shell uname -s),Darwin)
+RUN      = nice -n 19
+else
 RUN      = ulimit -v $(MEMKB); nice -n 19
+endif
 WINDOWS := x86_64-pc-windows-gnu
 
 # Nothing to build until the first crate is listed in Cargo.toml's members.

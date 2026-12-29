@@ -31,6 +31,21 @@ You need the Rust toolchain named in `rust-toolchain.toml` (rustup installs it o
 cargo build --release -p game-app
 ```
 
+### macOS (Apple Silicon)
+
+Install Apple's command line tools (`xcode-select --install`) and [rustup](https://rustup.rs), then build the game and
+its own files (menu layout and pictures), which it looks for in `content` next to the program:
+
+```
+cargo build --release -p game-app -p ovol-tools
+target/release/ovol-tools assets target/release/content assets
+target/release/game
+```
+
+The game draws through Metal. The macOS build has no sound output and reads no controllers yet: play with the keyboard.
+
+### Checks
+
 `make` runs formatting checks, clippy and the tests. See the top of the `Makefile` for the other targets, including
 the Windows build.
 
